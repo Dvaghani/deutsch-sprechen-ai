@@ -6,7 +6,6 @@ models/
 *.flac
 *.ogg
 *.webm
-!eval/stt_errors/*.wav
 
 # Secrets and local config
 .env

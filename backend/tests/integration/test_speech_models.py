@@ -3,7 +3,7 @@
 import pytest
 
 from app.adapters.audio.resample import resample_linear
-from app.adapters.stt.factory import STT_BACKENDS, SttBackend, create_stt
+from app.adapters.stt.factory import STT_BACKENDS, SttBackend, create_stt, model_dir_for
 from app.adapters.tts.piper import PiperTextToSpeech
 from app.domain.text_compare import normalize_words, word_error_rate
 from app.ports.speech import STT_SAMPLE_RATE, AudioClip
@@ -34,7 +34,7 @@ def synthesized_16k(settings: Settings) -> AudioClip:
 def test_stt_backend_reads_back_synthesised_german(
     backend: SttBackend, settings: Settings, synthesized_16k: AudioClip
 ) -> None:
-    model_dir = settings.parakeet_dir if backend == "parakeet" else settings.whisper_dir
+    model_dir = model_dir_for(backend, settings)
     if not model_dir.is_dir():
         pytest.skip(f"{backend} model missing at {model_dir}; run `make models`")
     transcript = create_stt(backend, settings).transcribe(synthesized_16k)

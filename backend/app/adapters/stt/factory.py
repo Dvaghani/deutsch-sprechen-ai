@@ -1,5 +1,6 @@
 """Build a speech-to-text adapter by backend name."""
 
+from pathlib import Path
 from typing import Literal, get_args
 
 from app.adapters.stt.faster_whisper import FasterWhisperSpeechToText
@@ -11,7 +12,17 @@ SttBackend = Literal["parakeet", "whisper"]
 STT_BACKENDS: tuple[SttBackend, ...] = get_args(SttBackend)
 
 
+def model_dir_for(backend: SttBackend, settings: Settings) -> Path:
+    """Folder that holds the backend's model files."""
+    return {
+        "parakeet": settings.parakeet_dir,
+        "whisper": settings.whisper_dir,
+    }[backend]
+
+
 def create_stt(backend: SttBackend, settings: Settings) -> SpeechToText:
+    threads = settings.stt_threads
+    model_dir = model_dir_for(backend, settings)
     if backend == "parakeet":
-        return ParakeetSpeechToText(settings.parakeet_dir, settings.stt_threads)
-    return FasterWhisperSpeechToText(settings.whisper_dir, settings.stt_threads)
+        return ParakeetSpeechToText(model_dir, threads)
+    return FasterWhisperSpeechToText(backend, model_dir, threads)

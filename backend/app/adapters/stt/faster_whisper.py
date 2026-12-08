@@ -1,4 +1,8 @@
-"""faster-whisper ``small`` (int8, CPU) speech-to-text, kept as a comparison backend."""
+"""faster-whisper (int8, CPU) speech-to-text, kept as a comparison backend.
+
+One adapter serves every model size: the caller says which model folder to load and which backend
+name to report.
+"""
 
 import logging
 import time
@@ -16,7 +20,6 @@ from app.ports.speech import (
 
 logger = logging.getLogger(__name__)
 
-BACKEND_NAME = "whisper"
 REQUIRED_FILES = ("model.bin", "config.json", "tokenizer.json", "vocabulary.txt")
 LANGUAGE = "de"
 
@@ -24,11 +27,13 @@ LANGUAGE = "de"
 class FasterWhisperSpeechToText:
     """Loads the model once in the constructor; ``transcribe`` is blocking.
 
+    ``backend_name`` is reported in each transcript (for example ``whisper``).
     Decoding is configured for the least "correction" of learner errors: greedy (temperature 0),
     no initial prompt and no conditioning on previous text.
     """
 
-    def __init__(self, model_dir: Path, threads: int) -> None:
+    def __init__(self, backend_name: str, model_dir: Path, threads: int) -> None:
+        self._backend_name = backend_name
         for name in REQUIRED_FILES:
             if not (model_dir / name).is_file():
                 raise ModelNotFoundError(model_dir / name)
@@ -36,7 +41,7 @@ class FasterWhisperSpeechToText:
         self._model = WhisperModel(
             str(model_dir), device="cpu", compute_type="int8", cpu_threads=threads
         )
-        logger.info("Loaded faster-whisper in %.2f s", time.perf_counter() - started)
+        logger.info("Loaded %s in %.2f s", backend_name, time.perf_counter() - started)
 
     def transcribe(self, clip: AudioClip) -> Transcript:
         require_stt_sample_rate(clip)
@@ -62,7 +67,7 @@ class FasterWhisperSpeechToText:
         return Transcript(
             text=text,
             words=words,
-            backend=BACKEND_NAME,
+            backend=self._backend_name,
             inference_s=inference_s,
             audio_s=clip.duration_s,
         )

@@ -17,10 +17,13 @@ mistake survived, was corrected, or came out as something else.
 - Record one clip: `make record-clip N=01` (prints the sentence first, writes `01.wav` at
   16 kHz mono; add `ARGS=--force` to re-record). Do this for `01` to `30`.
 
+The `.wav` recordings are your own voice and stay **local only**: `*.wav` is gitignored, so they
+are never committed or pushed. Only the sentences and the `NN.json` files are in git.
+
 ## Run the test
 
 ```bash
-make stt-eval                         # both backends over eval/stt_errors
+make stt-eval                         # both backends over eval/stt_errors, then a comparison table
 make stt-eval ARGS="--backends parakeet"
 ```
 
