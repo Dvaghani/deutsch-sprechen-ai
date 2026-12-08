@@ -10,6 +10,7 @@ order is in [docs/PLAN.md](docs/PLAN.md).
 - [uv](https://docs.astral.sh/uv/) (it installs Python 3.12 for you)
 - Node.js 22 and npm
 - GNU make and git
+- `espeak-ng` (system package; the drill-answer scorer phonemizes candidate sentences with it)
 
 ## exFAT drive note
 
@@ -59,7 +60,7 @@ use `HF_HOME=<repo>/.cache/huggingface` (set by the Makefile and `scripts/env.sh
 lands on the internal disk.
 
 ```bash
-make models        # idempotent; downloads Parakeet int8 (~670 MB), faster-whisper small (~490 MB), Piper Thorsten (~63 MB)
+make models        # idempotent; downloads Parakeet int8 (~670 MB), faster-whisper small (~490 MB), Piper Thorsten (~63 MB), wav2vec2 espeak-phoneme CTC (~635 MB)
 make roundtrip                                      # mic -> STT -> Piper -> speakers, seconds per stage
 make roundtrip ARGS="--stt whisper --once"           # other backend (parakeet, whisper), one turn
 make roundtrip ARGS="--input-wav some.wav --once --no-playback"   # measure latency without speaking
@@ -70,11 +71,37 @@ The STT error test measures whether deliberate learner mistakes survive transcri
 
 1. Read [eval/stt_errors/README.md](eval/stt_errors/README.md) (30 sentences, recording tips).
 2. `make record-clip N=01` for each clip (writes `eval/stt_errors/01.wav`, 16 kHz mono). The recordings are your own voice, so they
-   stay local: `*.wav` is gitignored and never committed.
+   stay local: `*.wav` is gitignored and never committed. Later, `make record-clip N=01 ARGS=--correct`
+   records the corrected sentence as `01-correct.wav` (see below); `stt-eval` ignores those files.
 3. `make stt-eval` reports per clip and in total: survived / corrected / other, WER and
    real-time factor per backend, then one comparison table (with a count of transcripts that
    drifted into another language). The two backends (`parakeet`, `whisper`) are loaded
    one after the other, never together. Pick one with `make stt-eval ARGS="--backends parakeet"`.
+
+### Drill-answer verification (candidate scoring)
+
+Open transcription changes what a learner said toward correct German, so a drill answer is
+checked differently: `make stt-candidates` scores a short list of candidate sentences
+(`[spoken, corrected]`, built from each clip's `mistakes[0]`) as log P(candidate | audio) with a
+wav2vec2 CTC phoneme model that has no language model, and the highest wins. Candidates are
+phonemized with the `espeak-ng` command line. Why this model and not Parakeet or a character
+model: [docs/adr/0002-stt-and-drill-verification.md](docs/adr/0002-stt-and-drill-verification.md).
+
+Sets: **A** your real clips (the sentence with the mistake: expect "spoken"); **B-real** your
+`NN-correct.wav` clips (expect "corrected"); **B** Piper saying the corrected sentence and **C**
+Piper saying the wrong one, as deterministic controls. Piper audio stays in memory.
+
+Record the corrected versions after the mistake clips, one by one:
+
+```bash
+make record-clip N=01 ARGS=--correct   # shows the corrected sentence; writes eval/stt_errors/01-correct.wav
+```
+
+Read the corrected sentence naturally, as you would say it in a conversation. Existing files need
+`ARGS="--correct --force"`. Missing correct clips are listed as "not recorded yet" and skipped.
+Balanced accuracy is mean(A, B-real) when any correct clips exist, otherwise mean(A, B), and the
+output says which. Options go through `ARGS`: `--margin 0 1 2 4` (unsure thresholds in nats),
+`--phoneme-model FILE` (another ONNX file in the model folder), `--verbose`.
 
 Settings (env prefix `TUTOR_`, see `.env.example`): `TUTOR_MODELS_DIR`, `TUTOR_STT_THREADS`.
 
@@ -83,6 +110,8 @@ Settings (env prefix `TUTOR_`, see `.env.example`): `TUTOR_MODELS_DIR`, `TUTOR_S
 - **Parakeet TDT 0.6B v3** speech-to-text model by NVIDIA, licensed CC BY 4.0
   (ONNX conversion by istupakov, `istupakov/parakeet-tdt-0.6b-v3-onnx`).
 - **Thorsten voice** (`de_DE-thorsten-medium`, Thorsten Mueller) for Piper, CC0.
+- **wav2vec2-lv-60-espeak-cv-ft** (phoneme model) by Meta AI, Apache-2.0; ONNX export
+  (`sadda-speech/wav2vec2-espeak-ctc`) by sadda-speech.
 - **faster-whisper `small`** (Systran conversions of OpenAI Whisper), MIT; used for comparison only.
 - **piper-tts** (the Python package) is GPL-3.0. That is fine for running on your own machine
   or server; check before shipping it inside a downloadable app.

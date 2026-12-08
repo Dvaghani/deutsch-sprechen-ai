@@ -5,7 +5,7 @@ One phase at a time. Each phase ends with the full `check` command passing, a re
 | Phase | Status |
 | --- | --- |
 | 0. Setup and hardware check | done |
-| 1. Speech test | in progress |
+| 1. Speech test | done |
 | 2. LLM adapter | not started |
 | 3. Domain core and database | not started |
 | 4. Content pipeline | not started |
@@ -33,6 +33,8 @@ Update the status column at the end of each phase.
 - `eval/stt_errors/README.md`: recording instructions and 30 sentences for me to read aloud, each with a deliberate case or ending mistake (such as "Ich habe ein Hund").
 
 **Done when** both scripts run on my laptop and report latency per stage. I then record the clips, and we choose the STT model from the numbers.
+
+Chosen: Parakeet for open transcription, and the phoneme CTC (`wav2vec2-lv-60-espeak-cv-ft`) to verify drill answers by scoring the expected and known-wrong answers; see `docs/adr/0002-stt-and-drill-verification.md`.
 
 ## Phase 2: LLM adapter
 

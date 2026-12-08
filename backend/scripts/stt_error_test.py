@@ -5,15 +5,13 @@ import gc
 import logging
 import sys
 import time
-from dataclasses import dataclass
 from pathlib import Path
 
-from pydantic import ValidationError
-
+from app.adapters.audio.clips import Clip, discover
 from app.adapters.audio.wav import read_wav
 from app.adapters.stt.factory import STT_BACKENDS, SttBackend, create_stt
 from app.domain.language_check import is_non_german
-from app.domain.stt_eval import ClipSpec, MistakeResult, Outcome, classify_mistakes
+from app.domain.stt_eval import MistakeResult, Outcome, classify_mistakes
 from app.domain.stt_report import BackendTotals, format_comparison_table
 from app.domain.text_compare import normalize_words, word_error_rate
 from app.ports.speech import SpeechError, SpeechToText
@@ -22,34 +20,6 @@ from app.settings import REPO_ROOT, get_settings
 logger = logging.getLogger("stt_error_test")
 
 DEFAULT_CLIPS_DIR = REPO_ROOT / "eval" / "stt_errors"
-
-
-@dataclass(frozen=True)
-class Clip:
-    name: str
-    wav: Path
-    spec: ClipSpec
-
-
-def discover(clips_dir: Path) -> tuple[list[Clip], list[str]]:
-    """Pair NN.wav with NN.json. Returns the valid clips and human-readable problems."""
-    problems: list[str] = []
-    wavs = {path.stem: path for path in clips_dir.glob("*.wav")}
-    jsons = {path.stem: path for path in clips_dir.glob("*.json")}
-    clips: list[Clip] = []
-    for name in sorted(wavs.keys() | jsons.keys()):
-        if name not in jsons:
-            problems.append(f"{name}.wav has no {name}.json (skipped)")
-        elif name not in wavs:
-            problems.append(f"{name}.json has no {name}.wav (not recorded yet, skipped)")
-        else:
-            try:
-                spec = ClipSpec.model_validate_json(jsons[name].read_text(encoding="utf-8"))
-            except ValidationError as exc:
-                problems.append(f"{name}.json is invalid (skipped): {exc}")
-                continue
-            clips.append(Clip(name, wavs[name], spec))
-    return clips, problems
 
 
 def evaluate_clip(stt: SpeechToText, clip: Clip, totals: BackendTotals) -> None:

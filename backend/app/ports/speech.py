@@ -3,6 +3,7 @@
 Both ports are synchronous and blocking. Async callers run them in a worker thread.
 """
 
+from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import Protocol
 
@@ -26,6 +27,10 @@ class ModelNotFoundError(SpeechError):
 
 class UnsupportedAudioError(SpeechError):
     """The audio given to an adapter has a format the adapter does not accept."""
+
+
+class CandidateTokenizationError(SpeechError):
+    """A candidate sentence has nothing the model vocabulary can represent."""
 
 
 @dataclass(frozen=True)
@@ -77,9 +82,49 @@ class SynthesizedSpeech:
     inference_s: float
 
 
+@dataclass(frozen=True)
+class CandidateScores:
+    """Log-likelihood log P(candidate | audio) for each candidate, in the order given.
+
+    ``encoder_s`` is the share of ``inference_s`` spent on the audio encoder, which runs once per
+    clip however many candidates there are.
+    """
+
+    log_likelihoods: tuple[float, ...]
+    inference_s: float
+    encoder_s: float
+
+    def __post_init__(self) -> None:
+        if not self.log_likelihoods:
+            raise ValueError("CandidateScores needs at least one candidate")
+
+    @property
+    def best_index(self) -> int:
+        """Index of the most likely candidate (the first one wins an exact tie)."""
+        return max(range(len(self.log_likelihoods)), key=self.log_likelihoods.__getitem__)
+
+    @property
+    def margin(self) -> float:
+        """Best minus second-best log-likelihood in nats; infinite with a single candidate."""
+        if len(self.log_likelihoods) == 1:
+            return float("inf")
+        best, second = sorted(self.log_likelihoods, reverse=True)[:2]
+        return best - second
+
+
 class SpeechToText(Protocol):
     def transcribe(self, clip: AudioClip) -> Transcript:
         """Transcribe 16 kHz mono audio; raise ``UnsupportedAudioError`` for other rates."""
+        ...
+
+
+class CandidateScorer(Protocol):
+    def score(self, clip: AudioClip, candidates: Sequence[str]) -> CandidateScores:
+        """Score each candidate sentence against 16 kHz mono audio.
+
+        Raise ``UnsupportedAudioError`` for other rates and ``SpeechError`` for a candidate the
+        model cannot represent.
+        """
         ...
 
 

@@ -20,6 +20,15 @@ mistake survived, was corrected, or came out as something else.
 The `.wav` recordings are your own voice and stay **local only**: `*.wav` is gitignored, so they
 are never committed or pushed. Only the sentences and the `NN.json` files are in git.
 
+### Correct versions (for the drill-answer scorer)
+
+After the mistake clips, record each sentence again **with the mistake corrected**:
+`make record-clip N=01 ARGS=--correct` shows the corrected sentence and writes `01-correct.wav`
+(add `--force` in `ARGS` to re-record). Read it naturally, at your normal pace, as you would say it
+in a conversation: do not stress the corrected word. `make stt-candidates` uses these clips as
+set B-real (the scorer should pick the corrected sentence); `make stt-eval` ignores them, since
+they are not mistake clips. They are your voice and stay local, like the other `.wav` files.
+
 ## Run the test
 
 ```bash

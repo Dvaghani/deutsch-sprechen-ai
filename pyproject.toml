@@ -34,6 +34,11 @@ select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "S"]
 
 [tool.ruff.lint.per-file-ignores]
 "backend/tests/**" = ["S101"]
+# These files hold IPA phoneme symbols (ʏ, ɪ, ː ...) that RUF001-003 flag as look-alikes of ASCII.
+"backend/app/domain/ctc_targets.py" = ["RUF002"]
+"backend/app/adapters/stt/espeak_phonemes.py" = ["RUF002"]
+"backend/app/adapters/stt/ctc_models.py" = ["RUF001", "RUF003"]
+"backend/tests/unit/test_ctc_targets.py" = ["S101", "RUF001", "RUF003"]
 
 [tool.mypy]
 strict = true

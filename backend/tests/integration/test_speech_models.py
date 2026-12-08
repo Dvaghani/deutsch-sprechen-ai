@@ -3,6 +3,8 @@
 import pytest
 
 from app.adapters.audio.resample import resample_linear
+from app.adapters.stt.ctc import CtcCandidateScorer
+from app.adapters.stt.ctc_models import create_phoneme_scorer
 from app.adapters.stt.factory import STT_BACKENDS, SttBackend, create_stt, model_dir_for
 from app.adapters.tts.piper import PiperTextToSpeech
 from app.domain.text_compare import normalize_words, word_error_rate
@@ -43,3 +45,35 @@ def test_stt_backend_reads_back_synthesised_german(
     assert transcript.backend == backend
     assert transcript.inference_s > 0
     assert transcript.words
+
+
+DEN_DEM_PAIR = "Ich habe einen Hund und wir gehen heute in dem Park."
+MINIMAL_PAIRS = [
+    "Ich habe einen Hut und wir gehen heute in den Park.",
+    "Ich habe einem Hund und wir gehen heute in den Park.",
+    DEN_DEM_PAIR,
+]
+
+
+@pytest.fixture(scope="module")
+def ctc_scorer(settings: Settings) -> CtcCandidateScorer:
+    if not settings.phoneme_dir.is_dir():
+        pytest.skip(f"phoneme model missing at {settings.phoneme_dir}; run `make models`")
+    return create_phoneme_scorer(settings)
+
+
+@pytest.mark.parametrize("minimal_pair", MINIMAL_PAIRS)
+def test_ctc_scorer_prefers_the_sentence_piper_said_over_a_minimal_pair(
+    request: pytest.FixtureRequest,
+    ctc_scorer: CtcCandidateScorer,
+    synthesized_16k: AudioClip,
+    minimal_pair: str,
+) -> None:
+    if minimal_pair == DEN_DEM_PAIR:
+        # Known limit: final m versus n is a weak acoustic cue for the phoneme model (it picks
+        # "dem" over "den" on some Piper renderings); xfail keeps the pair measured, not hidden.
+        request.applymarker(pytest.mark.xfail(strict=False, reason="den/dem: m vs n is weak"))
+    scores = ctc_scorer.score(synthesized_16k, [minimal_pair, SENTENCE])
+    assert scores.best_index == 1, scores.log_likelihoods
+    assert scores.margin > 1.0
+    assert 0 < scores.encoder_s <= scores.inference_s

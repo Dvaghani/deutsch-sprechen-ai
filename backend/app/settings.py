@@ -18,6 +18,7 @@ DEFAULT_STT_THREADS = 4
 PARAKEET_DIRNAME = "parakeet-tdt-0.6b-v3-onnx"
 WHISPER_DIRNAME = "faster-whisper-small"
 PIPER_VOICE_NAME = "de_DE-thorsten-medium"
+PHONEME_DIRNAME = "wav2vec2-espeak-ctc"
 
 
 class Settings(BaseSettings):
@@ -37,6 +38,10 @@ class Settings(BaseSettings):
     @property
     def whisper_dir(self) -> Path:
         return self.models_dir / WHISPER_DIRNAME
+
+    @property
+    def phoneme_dir(self) -> Path:
+        return self.models_dir / PHONEME_DIRNAME
 
     @property
     def piper_model_path(self) -> Path:

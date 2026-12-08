@@ -14,6 +14,7 @@ from pathlib import Path
 
 from app.settings import (
     PARAKEET_DIRNAME,
+    PHONEME_DIRNAME,
     PIPER_VOICE_NAME,
     WHISPER_DIRNAME,
     Settings,
@@ -51,6 +52,10 @@ DOWNLOADS: tuple[ModelFile, ...] = (
     *(
         ModelFile("Systran/faster-whisper-small", name, WHISPER_DIRNAME)
         for name in ("model.bin", "config.json", "tokenizer.json", "vocabulary.txt")
+    ),
+    *(
+        ModelFile("sadda-speech/wav2vec2-espeak-ctc", name, PHONEME_DIRNAME)
+        for name in ("model.onnx", "vocab.json")
     ),
     *(
         ModelFile("rhasspy/piper-voices", f"{PIPER_REPO_PATH}/{name}", "piper", PIPER_REPO_PATH)

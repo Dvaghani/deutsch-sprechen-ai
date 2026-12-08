@@ -22,6 +22,7 @@ A speaking-first AI German tutor. Self-use for now, sold as a product later: add
 | Front end | React + TypeScript (Vite), served by FastAPI in production mode |
 | Database | SQLite through SQLAlchemy 2.0, Alembic migrations from the first table (moves to Postgres later). Every table carries `learner_id` |
 | Speech-to-text | Parakeet TDT 0.6B v3, int8 ONNX, through `onnx-asr` (or `sherpa-onnx` if `onnx-asr` doesn't work on this OS). faster-whisper `small` int8 as a comparison backend only |
+| Drill answer verification | Phoneme CTC `wav2vec2-lv-60-espeak-cv-ft` (Apache-2.0, ONNX) scores the expected and known-wrong answers against the audio; candidates phonemized with `espeak-ng`. Parakeet stays for open transcription. See `docs/adr/0002-stt-and-drill-verification.md` |
 | Text-to-speech | Piper with the `de_DE-thorsten-medium` voice (CC0). Don't use voices with non-commercial licences |
 | End-of-turn detection | Silero VAD in the browser (web build) |
 | LLM | Claude through my Pro plan, by calling the `claude` CLI in print mode (`claude -p`) as a subprocess. Check `claude --help` for the exact flags the installed version supports; don't assume them |
@@ -69,6 +70,7 @@ Run from the repo root. The Makefile sets the uv and npm environment variables (
 - `make models`: download the allow-listed speech models into `models/` (idempotent; sets `HF_HOME` to `.cache/huggingface`)
 - `make roundtrip ARGS="..."`: `speech_roundtrip.py`, mic (or `--input-wav`) to STT to Piper, seconds per stage
 - `make stt-eval ARGS="..."`: `stt_error_test.py` over `eval/stt_errors`, both STT backends (parakeet, whisper) one at a time, then a comparison table (`--backends` to pick)
-- `make record-clip N=01`: record one STT test clip (`ARGS=--force` to overwrite)
+- `make stt-candidates ARGS="..."`: `candidate_scoring_eval.py`, the phoneme CTC drill-answer scorer picks `[spoken, corrected]` on set A (your mistake clips), set B-real (your `NN-correct.wav` clips, when recorded) and two Piper control sets; balanced accuracy is mean(A, B-real), or mean(A, B-piper) until correct clips exist. Also `--margin 0 1 2 4`, `--phoneme-model`, `--verbose`. Needs the `espeak-ng` command line
+- `make record-clip N=01`: record one STT test clip (`ARGS=--force` to overwrite); `make record-clip N=01 ARGS=--correct` records the corrected sentence as `NN-correct.wav` (ignored by `stt-eval`)
 - `make test-integration`: pytest `-m integration` (needs the models; skipped by default)
 - `source scripts/env.sh`: sets the same environment variables for interactive `uv run`
