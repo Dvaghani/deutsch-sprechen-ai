@@ -1,0 +1,49 @@
+# Environment defaults: the drive holding the repo is exFAT (no symlinks), so the venv
+# and the uv cache (which also uses symlinks) live on the internal disk. See docs/adr/0001-venv-on-internal-disk.md.
+# Run make from the repo root (or `make -C <repo>`). $(CURDIR) is used because make cannot
+# split paths that contain spaces.
+ROOT := $(CURDIR)
+export UV_PROJECT_ENVIRONMENT ?= $(HOME)/.cache/german-tutor/venv
+export UV_CACHE_DIR ?= $(HOME)/.cache/german-tutor/uv
+export UV_LINK_MODE ?= copy
+export npm_config_cache ?= $(ROOT)/.cache/npm
+
+.PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
+	dev-backend dev-frontend
+
+setup:
+	cd "$(ROOT)" && uv sync
+	cd "$(ROOT)/frontend" && npm ci
+
+check: check-backend check-frontend
+
+check-backend:
+	cd "$(ROOT)" && uv run ruff format --check
+	cd "$(ROOT)" && uv run ruff check
+	cd "$(ROOT)" && uv run mypy
+	cd "$(ROOT)" && uv run pytest
+
+check-frontend:
+	cd "$(ROOT)/frontend" && npm run format:check
+	cd "$(ROOT)/frontend" && npm run lint
+	cd "$(ROOT)/frontend" && npm run typecheck
+	cd "$(ROOT)/frontend" && npm run test
+
+format:
+	cd "$(ROOT)" && uv run ruff format
+	cd "$(ROOT)/frontend" && npm run format
+
+test: test-backend test-frontend
+
+test-backend:
+	cd "$(ROOT)" && uv run pytest
+
+test-frontend:
+	cd "$(ROOT)/frontend" && npm run test
+
+dev-backend:
+	cd "$(ROOT)" && uv run uvicorn app.main:app --reload --reload-dir backend \
+		--host 127.0.0.1 --port 8000
+
+dev-frontend:
+	cd "$(ROOT)/frontend" && npm run dev
