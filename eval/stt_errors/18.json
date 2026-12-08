@@ -1,0 +1,10 @@
+{
+  "text": "Er hat einen alte Wagen.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "alte",
+      "right": "alten"
+    }
+  ]
+}

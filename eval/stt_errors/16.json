@@ -1,0 +1,10 @@
+{
+  "text": "Sie hat ein schöne Kleid.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "schöne",
+      "right": "schönes"
+    }
+  ]
+}

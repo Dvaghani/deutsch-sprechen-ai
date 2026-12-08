@@ -1,0 +1,10 @@
+{
+  "text": "Ich helfe den Kinder bei den Hausaufgaben.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "kinder",
+      "right": "kindern"
+    }
+  ]
+}

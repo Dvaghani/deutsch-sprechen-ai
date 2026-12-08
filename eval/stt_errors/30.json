@@ -1,0 +1,10 @@
+{
+  "text": "Wir müssen heute früh aufstehe.",
+  "mistakes": [
+    {
+      "index": 4,
+      "wrong": "aufstehe",
+      "right": "aufstehen"
+    }
+  ]
+}

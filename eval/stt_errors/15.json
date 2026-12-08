@@ -1,0 +1,10 @@
+{
+  "text": "Ich habe eine neu Wohnung.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "neu",
+      "right": "neue"
+    }
+  ]
+}

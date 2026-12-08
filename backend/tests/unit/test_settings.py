@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 from pydantic import ValidationError
 
@@ -25,3 +27,31 @@ def test_cors_origins_parsed_from_json_env(monkeypatch: pytest.MonkeyPatch) -> N
 
 def test_get_settings_is_cached() -> None:
     assert get_settings() is get_settings()
+
+
+def test_models_dir_defaults_to_repo_models_regardless_of_cwd(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    monkeypatch.delenv("TUTOR_MODELS_DIR", raising=False)
+    monkeypatch.chdir(tmp_path)
+    settings = Settings(_env_file=None)
+    assert settings.models_dir.name == "models"
+    assert (settings.models_dir.parent / "pyproject.toml").is_file()
+
+
+def test_model_paths_are_derived_from_models_dir(tmp_path: Path) -> None:
+    settings = Settings(_env_file=None, models_dir=tmp_path)
+    assert settings.parakeet_dir == tmp_path / "parakeet-tdt-0.6b-v3-onnx"
+    assert settings.whisper_dir == tmp_path / "faster-whisper-small"
+    assert settings.piper_model_path == tmp_path / "piper" / "de_DE-thorsten-medium.onnx"
+
+
+def test_stt_threads_defaults_to_four(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.delenv("TUTOR_STT_THREADS", raising=False)
+    assert Settings(_env_file=None).stt_threads == 4
+
+
+@pytest.mark.parametrize("value", [0, -1])
+def test_stt_threads_below_one_is_rejected(value: int) -> None:
+    with pytest.raises(ValidationError):
+        Settings(_env_file=None, stt_threads=value)

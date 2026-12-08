@@ -1,0 +1,10 @@
+{
+  "text": "Er kauft ein Kuchen für die Party.",
+  "mistakes": [
+    {
+      "index": 2,
+      "wrong": "ein",
+      "right": "einen"
+    }
+  ]
+}

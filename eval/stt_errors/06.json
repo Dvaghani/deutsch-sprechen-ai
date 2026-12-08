@@ -1,0 +1,10 @@
+{
+  "text": "Ich trinke jeden Morgen ein Tee mit Milch.",
+  "mistakes": [
+    {
+      "index": 4,
+      "wrong": "ein",
+      "right": "einen"
+    }
+  ]
+}

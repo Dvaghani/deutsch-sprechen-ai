@@ -1,0 +1,10 @@
+{
+  "text": "Ich habe ein Hund zu Hause.",
+  "mistakes": [
+    {
+      "index": 2,
+      "wrong": "ein",
+      "right": "einen"
+    }
+  ]
+}

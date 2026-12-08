@@ -1,0 +1,10 @@
+{
+  "text": "Ich wohne bei mein Onkel in Hamburg.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "mein",
+      "right": "meinem"
+    }
+  ]
+}

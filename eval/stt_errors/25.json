@@ -1,0 +1,10 @@
+{
+  "text": "Ich habe zwei Bruder und eine Schwester.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "bruder",
+      "right": "brüder"
+    }
+  ]
+}

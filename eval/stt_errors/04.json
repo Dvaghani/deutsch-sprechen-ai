@@ -1,0 +1,10 @@
+{
+  "text": "Sie hat kein Bruder, aber zwei Schwestern.",
+  "mistakes": [
+    {
+      "index": 2,
+      "wrong": "kein",
+      "right": "keinen"
+    }
+  ]
+}

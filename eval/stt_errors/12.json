@@ -1,0 +1,10 @@
+{
+  "text": "Wo sind mein Schlüssel?",
+  "mistakes": [
+    {
+      "index": 2,
+      "wrong": "mein",
+      "right": "meine"
+    }
+  ]
+}

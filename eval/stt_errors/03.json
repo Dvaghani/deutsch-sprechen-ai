@@ -1,0 +1,10 @@
+{
+  "text": "Ich sehe der Mann vor dem Haus.",
+  "mistakes": [
+    {
+      "index": 2,
+      "wrong": "der",
+      "right": "den"
+    }
+  ]
+}

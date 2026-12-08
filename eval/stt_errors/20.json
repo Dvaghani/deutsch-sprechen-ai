@@ -1,0 +1,10 @@
+{
+  "text": "Er spielen jeden Tag Gitarre.",
+  "mistakes": [
+    {
+      "index": 1,
+      "wrong": "spielen",
+      "right": "spielt"
+    }
+  ]
+}

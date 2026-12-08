@@ -1,0 +1,10 @@
+{
+  "text": "Ich lese ein interessant Buch.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "interessant",
+      "right": "interessantes"
+    }
+  ]
+}

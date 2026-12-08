@@ -1,0 +1,10 @@
+{
+  "text": "Du mache das sehr gut.",
+  "mistakes": [
+    {
+      "index": 1,
+      "wrong": "mache",
+      "right": "machst"
+    }
+  ]
+}

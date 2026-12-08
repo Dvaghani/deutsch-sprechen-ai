@@ -1,0 +1,97 @@
+"""Speech ports: speech-to-text and text-to-speech interfaces plus their value types.
+
+Both ports are synchronous and blocking. Async callers run them in a worker thread.
+"""
+
+from dataclasses import dataclass
+from typing import Protocol
+
+import numpy as np
+import numpy.typing as npt
+
+STT_SAMPLE_RATE = 16_000
+
+
+class SpeechError(Exception):
+    """Base class for speech adapter errors."""
+
+
+class ModelNotFoundError(SpeechError):
+    """A model file the adapter needs is missing on disk."""
+
+    def __init__(self, path: object) -> None:
+        super().__init__(f"Model file not found: {path}. Run `make models` to download it.")
+        self.path = path
+
+
+class UnsupportedAudioError(SpeechError):
+    """The audio given to an adapter has a format the adapter does not accept."""
+
+
+@dataclass(frozen=True)
+class AudioClip:
+    """Mono float32 audio in [-1, 1] with its sample rate."""
+
+    samples: npt.NDArray[np.float32]
+    sample_rate: int
+
+    def __post_init__(self) -> None:
+        if self.samples.ndim != 1:
+            raise ValueError(f"AudioClip needs 1-D mono samples, got {self.samples.ndim}-D")
+        if self.samples.dtype != np.float32:
+            raise ValueError(f"AudioClip needs float32 samples, got {self.samples.dtype}")
+        if self.sample_rate <= 0:
+            raise ValueError(f"Sample rate must be positive, got {self.sample_rate}")
+
+    @property
+    def duration_s(self) -> float:
+        return len(self.samples) / self.sample_rate
+
+
+@dataclass(frozen=True)
+class WordTiming:
+    word: str
+    start_s: float
+    end_s: float
+
+
+@dataclass(frozen=True)
+class Transcript:
+    """Raw recognised text. ``words`` is empty when the model gives no timestamps."""
+
+    text: str
+    words: tuple[WordTiming, ...]
+    backend: str
+    inference_s: float
+    audio_s: float
+
+    @property
+    def real_time_factor(self) -> float:
+        """Inference seconds per audio second (below 1.0 is faster than real time)."""
+        return self.inference_s / self.audio_s if self.audio_s > 0 else float("inf")
+
+
+@dataclass(frozen=True)
+class SynthesizedSpeech:
+    audio: AudioClip
+    inference_s: float
+
+
+class SpeechToText(Protocol):
+    def transcribe(self, clip: AudioClip) -> Transcript:
+        """Transcribe 16 kHz mono audio; raise ``UnsupportedAudioError`` for other rates."""
+        ...
+
+
+class TextToSpeech(Protocol):
+    def synthesize(self, text: str) -> SynthesizedSpeech:
+        """Synthesise speech at the voice's native sample rate."""
+        ...
+
+
+def require_stt_sample_rate(clip: AudioClip) -> None:
+    """Raise ``UnsupportedAudioError`` unless the clip is at the STT sample rate."""
+    if clip.sample_rate != STT_SAMPLE_RATE:
+        raise UnsupportedAudioError(
+            f"Speech-to-text needs {STT_SAMPLE_RATE} Hz audio, got {clip.sample_rate} Hz"
+        )

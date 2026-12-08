@@ -1,0 +1,10 @@
+{
+  "text": "Er arbeite in einem Büro.",
+  "mistakes": [
+    {
+      "index": 1,
+      "wrong": "arbeite",
+      "right": "arbeitet"
+    }
+  ]
+}

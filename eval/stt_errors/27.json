@@ -1,0 +1,10 @@
+{
+  "text": "Wir kaufen drei Apfel auf dem Markt.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "apfel",
+      "right": "äpfel"
+    }
+  ]
+}

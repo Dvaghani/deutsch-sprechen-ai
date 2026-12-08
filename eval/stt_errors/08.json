@@ -1,0 +1,10 @@
+{
+  "text": "Ich gehe mit meine Schwester ins Kino.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "meine",
+      "right": "meiner"
+    }
+  ]
+}

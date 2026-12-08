@@ -1,0 +1,10 @@
+{
+  "text": "Ich fahre mit der Bus zur Arbeit.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "der",
+      "right": "dem"
+    }
+  ]
+}

@@ -7,9 +7,11 @@ export UV_PROJECT_ENVIRONMENT ?= $(HOME)/.cache/german-tutor/venv
 export UV_CACHE_DIR ?= $(HOME)/.cache/german-tutor/uv
 export UV_LINK_MODE ?= copy
 export npm_config_cache ?= $(ROOT)/.cache/npm
+# Hugging Face downloads stay on the repo drive, not on the nearly full internal disk.
+export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
-	dev-backend dev-frontend
+	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -47,3 +49,20 @@ dev-backend:
 
 dev-frontend:
 	cd "$(ROOT)/frontend" && npm run dev
+
+# Speech test (Phase 1). Extra arguments: make roundtrip ARGS="--stt whisper --once"
+models:
+	cd "$(ROOT)" && uv run python backend/scripts/download_models.py
+
+roundtrip:
+	cd "$(ROOT)" && uv run python backend/scripts/speech_roundtrip.py $(ARGS)
+
+stt-eval:
+	cd "$(ROOT)" && uv run python backend/scripts/stt_error_test.py $(ARGS)
+
+record-clip:
+	@test -n "$(N)" || { echo "usage: make record-clip N=01 [ARGS=--force]"; exit 2; }
+	cd "$(ROOT)" && uv run python backend/scripts/record_clip.py $(N) $(ARGS)
+
+test-integration:
+	cd "$(ROOT)" && uv run pytest -m integration

@@ -1,0 +1,10 @@
+{
+  "text": "Das ist ein gute Film.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "gute",
+      "right": "guter"
+    }
+  ]
+}

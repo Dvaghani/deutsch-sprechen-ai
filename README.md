@@ -52,7 +52,35 @@ make test     # tests only
 
 Tests marked `integration` (slow, need real models or hardware) are skipped by default.
 
-## Models
+## Models and speech test (Phase 1)
 
-Speech models will live in `models/` at the repository root. The directory is gitignored; model
-files are never committed.
+Speech models live in `models/` at the repository root (gitignored, never committed). Downloads
+use `HF_HOME=<repo>/.cache/huggingface` (set by the Makefile and `scripts/env.sh`) so nothing
+lands on the internal disk.
+
+```bash
+make models        # idempotent; downloads Parakeet int8 (~670 MB), faster-whisper small (~490 MB), Piper Thorsten (~63 MB)
+make roundtrip                                      # mic -> STT -> Piper -> speakers, seconds per stage
+make roundtrip ARGS="--stt whisper --once"          # other backend, one turn
+make roundtrip ARGS="--input-wav some.wav --once --no-playback"   # measure latency without speaking
+make test-integration                               # slow tests with the real models
+```
+
+The STT error test measures whether deliberate learner mistakes survive transcription:
+
+1. Read [eval/stt_errors/README.md](eval/stt_errors/README.md) (30 sentences, recording tips).
+2. `make record-clip N=01` for each clip (writes `eval/stt_errors/01.wav`, 16 kHz mono).
+3. `make stt-eval` reports per clip and in total: survived / corrected / other, WER and
+   real-time factor per backend. Both backends are loaded one after the other, not together.
+
+Settings (env prefix `TUTOR_`, see `.env.example`): `TUTOR_MODELS_DIR`, `TUTOR_STT_THREADS`.
+
+## Attribution and licences
+
+- **Parakeet TDT 0.6B v3** speech-to-text model by NVIDIA, licensed CC BY 4.0
+  (ONNX conversion by istupakov, `istupakov/parakeet-tdt-0.6b-v3-onnx`).
+- **Thorsten voice** (`de_DE-thorsten-medium`, Thorsten Mueller) for Piper, CC0.
+- **faster-whisper `small`** (Systran conversion of OpenAI Whisper), MIT; used for comparison only.
+- **piper-tts** (the Python package) is GPL-3.0. That is fine for running on your own machine
+  or server; check before shipping it inside a downloadable app.
+- `onnx-asr` and `sounddevice` are MIT licensed.

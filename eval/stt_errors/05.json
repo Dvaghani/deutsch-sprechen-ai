@@ -1,0 +1,10 @@
+{
+  "text": "Ich spiele mit meinen Freunde Fußball.",
+  "mistakes": [
+    {
+      "index": 4,
+      "wrong": "freunde",
+      "right": "freunden"
+    }
+  ]
+}

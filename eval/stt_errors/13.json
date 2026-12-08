@@ -1,0 +1,10 @@
+{
+  "text": "Ich kenne dein Schwester gut.",
+  "mistakes": [
+    {
+      "index": 2,
+      "wrong": "dein",
+      "right": "deine"
+    }
+  ]
+}

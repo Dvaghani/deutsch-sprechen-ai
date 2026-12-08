@@ -1,0 +1,10 @@
+{
+  "text": "Er spricht mit der Kind auf dem Spielplatz.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "der",
+      "right": "dem"
+    }
+  ]
+}

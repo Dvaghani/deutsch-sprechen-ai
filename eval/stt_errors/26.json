@@ -1,0 +1,10 @@
+{
+  "text": "Die Kind spielen im Garten.",
+  "mistakes": [
+    {
+      "index": 1,
+      "wrong": "kind",
+      "right": "kinder"
+    }
+  ]
+}

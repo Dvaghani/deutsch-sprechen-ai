@@ -1,0 +1,10 @@
+{
+  "text": "Ich lernt seit zwei Jahren Deutsch.",
+  "mistakes": [
+    {
+      "index": 1,
+      "wrong": "lernt",
+      "right": "lerne"
+    }
+  ]
+}

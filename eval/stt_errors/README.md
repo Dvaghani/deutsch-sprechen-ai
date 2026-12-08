@@ -1,0 +1,69 @@
+# STT error test: recordings and sentences
+
+Goal: find out whether a speech-to-text model keeps a learner's grammar mistake or silently
+"fixes" it. Each sentence below contains exactly one deliberate case or ending mistake. You read
+it aloud **as written, mistake included**; `stt_error_test.py` then counts, per model, whether the
+mistake survived, was corrected, or came out as something else.
+
+## Recording
+
+- Quiet room, normal speaking speed, the same microphone for all 30 clips. Note which one you
+  used (the default here is the Bluetooth headset; a wired or laptop mic is fine, but stay
+  consistent).
+- Read the sentence exactly as printed. Do **not** say the correct form, do not pause on the
+  wrong word, do not stress it.
+- Wait about half a second after starting the recorder before you speak (it measures the room
+  noise for the first 0.3 s). Recording stops after 1.2 s of silence.
+- Record one clip: `make record-clip N=01` (prints the sentence first, writes `01.wav` at
+  16 kHz mono; add `ARGS=--force` to re-record). Do this for `01` to `30`.
+
+## Run the test
+
+```bash
+make stt-eval                         # both backends over eval/stt_errors
+make stt-eval ARGS="--backends parakeet"
+```
+
+Clips without a `.json`, and `.json` files without a recording yet, are reported and skipped.
+Outcomes per mistake: **survived** (the transcript has the wrong form: good, the STT is
+faithful), **corrected** (the transcript has the right form: bad, the error is hidden), **other**
+(anything else, including a missing word).
+
+`NN.json` holds the sentence and the mistake: `index` is the position of the wrong word in the
+lowercased, punctuation-free word list; `wrong` and `right` are written in that normalised
+form (lowercase).
+
+## Sentences
+
+| No. | Sentence (read exactly like this) | Wrong → right | Kind |
+| --- | --- | --- | --- |
+| 01 | Ich habe ein Hund zu Hause. | ein → einen | accusative article |
+| 02 | Er kauft ein Kuchen für die Party. | ein → einen | accusative article |
+| 03 | Ich sehe der Mann vor dem Haus. | der → den | accusative article |
+| 04 | Sie hat kein Bruder, aber zwei Schwestern. | kein → keinen | accusative article |
+| 05 | Ich spiele mit meinen Freunde Fußball. | freunde → freunden | dative plural -n |
+| 06 | Ich trinke jeden Morgen ein Tee mit Milch. | ein → einen | accusative article |
+| 07 | Ich fahre mit der Bus zur Arbeit. | der → dem | dative after preposition |
+| 08 | Ich gehe mit meine Schwester ins Kino. | meine → meiner | dative possessive |
+| 09 | Er spricht mit der Kind auf dem Spielplatz. | der → dem | dative after preposition |
+| 10 | Ich wohne bei mein Onkel in Hamburg. | mein → meinem | dative possessive |
+| 11 | Das ist mein Mutter, sie kommt aus Spanien. | mein → meine | possessive ending |
+| 12 | Wo sind mein Schlüssel? | mein → meine | possessive ending (plural noun) |
+| 13 | Ich kenne dein Schwester gut. | dein → deine | possessive ending |
+| 14 | Das ist ein gute Film. | gute → guter | adjective ending |
+| 15 | Ich habe eine neu Wohnung. | neu → neue | adjective ending (missing -e) |
+| 16 | Sie hat ein schöne Kleid. | schöne → schönes | adjective ending |
+| 17 | Ich lese ein interessant Buch. | interessant → interessantes | adjective ending (missing ending) |
+| 18 | Er hat einen alte Wagen. | alte → alten | adjective ending |
+| 19 | Du mache das sehr gut. | mache → machst | verb ending |
+| 20 | Er spielen jeden Tag Gitarre. | spielen → spielt | verb ending |
+| 21 | Ich lernt seit zwei Jahren Deutsch. | lernt → lerne | verb ending |
+| 22 | Wir gehst heute ins Kino. | gehst → gehen | verb ending |
+| 23 | Ihr kommen morgen zu uns. | kommen → kommt | verb ending |
+| 24 | Er arbeite in einem Büro. | arbeite → arbeitet | verb ending (missing -t) |
+| 25 | Ich habe zwei Bruder und eine Schwester. | bruder → brüder | plural ending |
+| 26 | Die Kind spielen im Garten. | kind → kinder | plural ending |
+| 27 | Wir kaufen drei Apfel auf dem Markt. | apfel → äpfel | plural ending |
+| 28 | Wir haben zwei Katze zu Hause. | katze → katzen | plural ending (missing -n) |
+| 29 | Ich helfe den Kinder bei den Hausaufgaben. | kinder → kindern | dative plural (missing final -n) |
+| 30 | Wir müssen heute früh aufstehe. | aufstehe → aufstehen | infinitive (missing final -n) |

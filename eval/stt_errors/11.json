@@ -1,0 +1,10 @@
+{
+  "text": "Das ist mein Mutter, sie kommt aus Spanien.",
+  "mistakes": [
+    {
+      "index": 2,
+      "wrong": "mein",
+      "right": "meine"
+    }
+  ]
+}

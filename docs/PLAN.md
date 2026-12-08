@@ -5,7 +5,7 @@ One phase at a time. Each phase ends with the full `check` command passing, a re
 | Phase | Status |
 | --- | --- |
 | 0. Setup and hardware check | done |
-| 1. Speech test | not started |
+| 1. Speech test | in progress |
 | 2. LLM adapter | not started |
 | 3. Domain core and database | not started |
 | 4. Content pipeline | not started |

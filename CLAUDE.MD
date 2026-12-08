@@ -66,4 +66,9 @@ Run from the repo root. The Makefile sets the uv and npm environment variables (
 - `make test`: backend and frontend tests only
 - `make dev-backend`: uvicorn with reload on 127.0.0.1:8000
 - `make dev-frontend`: Vite dev server on localhost:5173, proxying `/api` to the backend
+- `make models`: download the allow-listed speech models into `models/` (idempotent; sets `HF_HOME` to `.cache/huggingface`)
+- `make roundtrip ARGS="..."`: `speech_roundtrip.py`, mic (or `--input-wav`) to STT to Piper, seconds per stage
+- `make stt-eval ARGS="..."`: `stt_error_test.py` over `eval/stt_errors`, per backend
+- `make record-clip N=01`: record one STT test clip (`ARGS=--force` to overwrite)
+- `make test-integration`: pytest `-m integration` (needs the models; skipped by default)
 - `source scripts/env.sh`: sets the same environment variables for interactive `uv run`

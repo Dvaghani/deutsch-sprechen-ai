@@ -1,0 +1,10 @@
+{
+  "text": "Wir haben zwei Katze zu Hause.",
+  "mistakes": [
+    {
+      "index": 3,
+      "wrong": "katze",
+      "right": "katzen"
+    }
+  ]
+}

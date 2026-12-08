@@ -1,0 +1,10 @@
+{
+  "text": "Wir gehst heute ins Kino.",
+  "mistakes": [
+    {
+      "index": 1,
+      "wrong": "gehst",
+      "right": "gehen"
+    }
+  ]
+}
