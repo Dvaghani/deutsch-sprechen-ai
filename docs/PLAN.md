@@ -7,7 +7,7 @@ One phase at a time. Each phase ends with the full `check` command passing, a re
 | 0. Setup and hardware check | done |
 | 1. Speech test | done |
 | 2. LLM adapter | done |
-| 3. Domain core and database | not started |
+| 3. Domain core and database | done |
 | 4. Content pipeline | not started |
 | 5. Web app shell and writing drill | not started |
 | 6. Mistake engine | not started |

@@ -1,0 +1,11 @@
+{
+  "session_id": "s-0142",
+  "date": "2026-12-08",
+  "taught": ["A1-akk-01"],
+  "stopped_at": {"lesson_id": "A1-akk-01", "phase": "speaking_drill", "exercise_id": "ex-8815"},
+  "wins": ["pronounced ich correctly all session"],
+  "pattern_updates": [{"pattern_id": "pat-akk-masc", "change": "improving"}],
+  "fluency": {"words_per_min": 62, "mean_pause_s": 1.4},
+  "mood": "motivated",
+  "next_time": "Warm up on einen/keinen, then start Dativ prepositions"
+}

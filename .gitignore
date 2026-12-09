@@ -32,3 +32,6 @@ __pycache__/
 .coverage.*
 htmlcov/
 coverage/
+
+# Local data (SQLite database)
+data/

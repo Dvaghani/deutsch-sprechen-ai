@@ -1,0 +1,15 @@
+{
+  "error_id": "err-30431",
+  "session_id": "s-0142",
+  "exercise_id": "ex-8812",
+  "source": "speech",
+  "learner_said": "Ich habe ein Hund.",
+  "correct": "Ich habe einen Hund.",
+  "category": "grammar",
+  "subtype": "case.accusative.article",
+  "span": {"wrong": "ein", "right": "einen"},
+  "rule_id": "grammar.accusative.articles",
+  "explanation_en": "haben takes an accusative object; masculine ein becomes einen.",
+  "severity": "meaning_ok",
+  "pattern_id": "pat-akk-masc"
+}

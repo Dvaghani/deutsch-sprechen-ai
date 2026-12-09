@@ -1,0 +1,23 @@
+{
+  "learner_id": "u-1",
+  "native_language": "en",
+  "goals": ["speak naturally at work"],
+  "interests": ["cars", "cooking"],
+  "levels": {"speaking": "A2", "grammar": "A2", "pronunciation": 0.62},
+  "skills": {
+    "grammar.accusative.articles": {"mastery": 0.55, "last_seen": "2026-12-07", "next_review": "2026-12-09"}
+  },
+  "patterns": [
+    {
+      "pattern_id": "pat-akk-masc",
+      "description": "Uses ein/der instead of einen/den for masculine objects",
+      "count": 14,
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-07",
+      "correct_streak_sessions": 1,
+      "seen_in_free_talk": false,
+      "status": "active"
+    }
+  ],
+  "facts": ["works as an engineer"]
+}

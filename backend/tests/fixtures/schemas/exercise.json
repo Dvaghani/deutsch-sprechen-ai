@@ -1,0 +1,13 @@
+{
+  "exercise_id": "ex-8812",
+  "lesson_id": "A1-akk-01",
+  "skill_id": "grammar.accusative.articles",
+  "mode": "speak",
+  "type": "answer_question",
+  "prompt_en": "Say what pets you have.",
+  "prompt_de": "Hast du Haustiere?",
+  "expected": ["Ich habe einen Hund.", "Ich habe keinen Hund."],
+  "accept_rule": "any sentence with correct masc. accusative article",
+  "hint_en": "Hund is masculine.",
+  "difficulty": 2
+}

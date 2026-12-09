@@ -11,7 +11,7 @@ export npm_config_cache ?= $(ROOT)/.cache/npm
 export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
-	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency
+	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency migrate
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -76,3 +76,7 @@ llm-latency:
 
 test-integration:
 	cd "$(ROOT)" && uv run pytest -m integration
+
+# Create or update the database (Phase 3). URL: TUTOR_DATABASE_URL, default <repo>/data/tutor.db.
+migrate:
+	cd "$(ROOT)" && uv run alembic -c backend/alembic.ini upgrade head

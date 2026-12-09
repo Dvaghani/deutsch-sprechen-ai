@@ -16,6 +16,7 @@ VITE_DEV_ORIGIN = "http://localhost:5173"
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_STT_THREADS = 4
 DEFAULT_LLM_TIMEOUT_S = 90.0
+DEFAULT_DATABASE_URL = f"sqlite:///{REPO_ROOT / 'data' / 'tutor.db'}"
 
 PARAKEET_DIRNAME = "parakeet-tdt-0.6b-v3-onnx"
 WHISPER_DIRNAME = "faster-whisper-small"
@@ -37,6 +38,7 @@ class Settings(BaseSettings):
     llm_model: str = Field(default="sonnet", min_length=1)
     llm_timeout_s: float = Field(default=DEFAULT_LLM_TIMEOUT_S, gt=0)
     prompts_dir: Path = REPO_ROOT / "backend" / "prompts"
+    database_url: str = Field(default=DEFAULT_DATABASE_URL, min_length=1)
 
     @property
     def parakeet_dir(self) -> Path:

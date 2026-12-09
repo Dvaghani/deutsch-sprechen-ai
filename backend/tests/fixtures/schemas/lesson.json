@@ -1,0 +1,18 @@
+{
+  "lesson_id": "A1-akk-01",
+  "skill_ids": ["grammar.accusative.articles"],
+  "level": "A1",
+  "goal": "Use den/einen/keinen for masculine direct objects",
+  "slides": [
+    {
+      "title": "Who does what to whom",
+      "explanation_en": "The direct object changes der to den, only for masculine nouns.",
+      "examples": [
+        {"de": "Ich sehe den Hund.", "en": "I see the dog.", "highlight": ["den"]}
+      ],
+      "say_it": "Ich habe einen Bruder."
+    }
+  ],
+  "key_points": ["der -> den (masc. accusative)", "die/das unchanged"],
+  "vocab": [{"de": "der Hund", "en": "dog", "audio": true}]
+}

@@ -53,6 +53,19 @@ make test     # tests only
 
 Tests marked `integration` (slow, need real models or hardware) are skipped by default.
 
+## Database (Phase 3)
+
+Learner data (skills, error patterns, session summaries, facts) lives in SQLite at
+`data/tutor.db` (gitignored; the folder is created on first use). Set `TUTOR_DATABASE_URL` to
+use another SQLAlchemy URL. Create or update the tables with:
+
+```bash
+make migrate    # alembic upgrade head
+```
+
+Migrations are in `backend/migrations/`; the Alembic config is `backend/alembic.ini`. Repositories
+are synchronous, so call them from plain `def` FastAPI endpoints (run in the thread pool).
+
 ## Models and speech test (Phase 1)
 
 Speech models live in `models/` at the repository root (gitignored, never committed). Downloads
