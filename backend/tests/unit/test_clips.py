@@ -35,3 +35,11 @@ def test_json_without_recording_is_reported_and_skipped(tmp_path: Path) -> None:
     clips, problems = discover(tmp_path)
     assert clips == []
     assert "not recorded yet" in problems[0]
+
+
+def test_review_json_is_not_mistaken_for_a_sentence_file(tmp_path: Path) -> None:
+    write_clip(tmp_path, "01")
+    (tmp_path / "review.json").write_text("{}", encoding="utf-8")
+    clips, problems = discover(tmp_path)
+    assert [clip.name for clip in clips] == ["01"]
+    assert problems == []

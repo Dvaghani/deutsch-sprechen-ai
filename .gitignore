@@ -6,6 +6,7 @@ models/
 *.flac
 *.ogg
 *.webm
+eval/stt_errors/review.json
 
 # Secrets and local config
 .env

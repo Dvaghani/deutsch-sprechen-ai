@@ -24,6 +24,8 @@ from pathlib import Path
 
 from app.adapters.audio.clips import Clip, discover
 from app.adapters.audio.resample import resample_linear
+from app.adapters.audio.review_cli import add_review_arguments, apply_review_filter
+from app.adapters.audio.review_store import ReviewStoreError
 from app.adapters.audio.wav import read_wav
 from app.adapters.stt.ctc import CtcCandidateScorer
 from app.adapters.stt.ctc_models import MODEL_FILE, create_phoneme_scorer
@@ -121,7 +123,8 @@ def report_correct_clips(clips: Sequence[Clip]) -> None:
     else:
         print(
             f"{SET_B_REAL}: {len(clips) - len(missing)} of {len(clips)} correct clips recorded; "
-            f"not recorded yet: {', '.join(missing)} (make record-clip N=NN ARGS=--correct)"
+            f"not usable: {', '.join(missing)} (not recorded, or excluded by the review filter; "
+            "record with make record-clip N=NN ARGS=--correct)"
         )
 
 
@@ -213,6 +216,7 @@ def run_scorer(settings: Settings, trials: Sequence[Trial], args: argparse.Names
     reset_peak_rss()
     scorer = create_phoneme_scorer(settings, args.phoneme_model)
     results = score_trials(scorer, trials, args.verbose)
+    print("\nClips per set: " + ", ".join(f"{k} {len(v)}" for k, v in results.items()))
     show_phoneme_decodes(scorer, trials)
     peak = peak_rss_mb()
     del scorer
@@ -237,6 +241,7 @@ def parse_args(argv: list[str] | None) -> argparse.Namespace:
         help="margin thresholds in nats for the unsure table (default: 0 1 2 4)",
     )
     parser.add_argument("--verbose", action="store_true", help="show every clip and set")
+    add_review_arguments(parser)
     args = parser.parse_args(argv)
     return args
 
@@ -249,6 +254,12 @@ def main(argv: list[str] | None = None) -> int:
     clips, problems = discover(args.clips_dir)
     for problem in problems:
         print(f"warning: {problem}")
+    try:
+        selection = apply_review_filter(args, clips, include_correct=True)
+    except ReviewStoreError as exc:
+        logger.error("%s", exc)
+        return 2
+    clips = list(selection.clips)
     if not clips:
         logger.error("No clips to score in %s", args.clips_dir)
         return 1

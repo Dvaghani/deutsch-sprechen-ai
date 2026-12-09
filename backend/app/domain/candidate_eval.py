@@ -10,6 +10,8 @@ from app.domain.text_compare import RIGHT_QUOTE, normalize_words
 SPOKEN_INDEX = 0  # candidates are always [spoken, corrected]
 CORRECTED_INDEX = 1
 DEFAULT_MARGINS_NATS = (0.0, 1.0, 2.0, 4.0)
+TARGET_OPEN = "\u00bb"  # »
+TARGET_CLOSE = "\u00ab"  # «
 
 # A word as normalize_words sees it: letters and digits, with apostrophes dropped inside.
 _APOSTROPHES = "'" + RIGHT_QUOTE
@@ -26,18 +28,46 @@ def _match_case(original: str, replacement: str) -> str:
     return replacement
 
 
-def corrected_sentence(spec: ClipSpec, mistake_position: int = 0) -> str:
-    """``spec.text`` with one mistake's wrong word replaced by the right form.
-
-    The surrounding punctuation and the casing style of the original token are kept.
-    """
+def _target_match(spec: ClipSpec, mistake_position: int) -> re.Match[str]:
+    """The regex match of one mistake's wrong word inside ``spec.text`` (original casing)."""
     mistake = spec.mistakes[mistake_position]
     words = [match for match in _WORD_RUN.finditer(spec.text) if match.group().strip(_APOSTROPHES)]
     match = words[mistake.index]
     if normalize_words(match.group()) != [mistake.wrong]:
         raise ValueError(f"word {mistake.index} of {spec.text!r} is not {mistake.wrong!r}")
-    replacement = _match_case(match.group(), mistake.right)
+    return match
+
+
+def _right_form(spec: ClipSpec, match: re.Match[str], mistake_position: int) -> str:
+    return _match_case(match.group(), spec.mistakes[mistake_position].right)
+
+
+def corrected_sentence(spec: ClipSpec, mistake_position: int = 0) -> str:
+    """``spec.text`` with one mistake's wrong word replaced by the right form.
+
+    The surrounding punctuation and the casing style of the original token are kept.
+    """
+    match = _target_match(spec, mistake_position)
+    replacement = _right_form(spec, match, mistake_position)
     return spec.text[: match.start()] + replacement + spec.text[match.end() :]
+
+
+def target_form(spec: ClipSpec, *, correct: bool, mistake_position: int = 0) -> str:
+    """The word the learner must say: the wrong form, or the right one with ``correct=True``."""
+    match = _target_match(spec, mistake_position)
+    return _right_form(spec, match, mistake_position) if correct else match.group()
+
+
+def marked_sentence(spec: ClipSpec, *, correct: bool, mistake_position: int = 0) -> str:
+    """The sentence the learner must say, with the target word between » and «.
+
+    ``correct=False``: ``spec.text`` with the wrong word marked. ``correct=True``: the corrected
+    sentence with the right form marked. Casing and punctuation are kept.
+    """
+    match = _target_match(spec, mistake_position)
+    target = target_form(spec, correct=correct, mistake_position=mistake_position)
+    before, after = spec.text[: match.start()], spec.text[match.end() :]
+    return f"{before}{TARGET_OPEN}{target}{TARGET_CLOSE}{after}"
 
 
 @dataclass(frozen=True)

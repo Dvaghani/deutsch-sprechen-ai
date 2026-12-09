@@ -8,6 +8,8 @@ import time
 from pathlib import Path
 
 from app.adapters.audio.clips import Clip, discover
+from app.adapters.audio.review_cli import add_review_arguments, apply_review_filter
+from app.adapters.audio.review_store import ReviewStoreError
 from app.adapters.audio.wav import read_wav
 from app.adapters.stt.factory import STT_BACKENDS, SttBackend, create_stt
 from app.domain.language_check import is_non_german
@@ -74,6 +76,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--clips-dir", type=Path, default=DEFAULT_CLIPS_DIR)
     parser.add_argument("--backends", nargs="+", choices=STT_BACKENDS, default=list(STT_BACKENDS))
+    add_review_arguments(parser)
     args = parser.parse_args(argv)
     logging.basicConfig(
         level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s"
@@ -85,6 +88,12 @@ def main(argv: list[str] | None = None) -> int:
     clips, problems = discover(args.clips_dir)
     for problem in problems:
         print(f"warning: {problem}")
+    try:
+        selection = apply_review_filter(args, clips, include_correct=False)
+    except ReviewStoreError as exc:
+        logger.error("%s", exc)
+        return 2
+    clips = list(selection.clips)
     if not clips:
         logger.error("No clips to score in %s", args.clips_dir)
         return 1

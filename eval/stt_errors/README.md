@@ -14,8 +14,10 @@ mistake survived, was corrected, or came out as something else.
   wrong word, do not stress it.
 - Wait about half a second after starting the recorder before you speak (it measures the room
   noise for the first 0.3 s). Recording stops after 1.2 s of silence.
-- Record one clip: `make record-clip N=01` (prints the sentence first, writes `01.wav` at
-  16 kHz mono; add `ARGS=--force` to re-record). Do this for `01` to `30`.
+- Record one clip: `make record-clip N=01` (prints the sentence with the word to say between
+  » and «, records, plays the take back and asks `[k]eep / [r]edo / [p]lay again / [q]uit`;
+  only keep writes `01.wav` at 16 kHz mono; add `ARGS=--force` to re-record, `ARGS=--no-playback`
+  to skip the confirm step). Do this for `01` to `30`.
 
 The `.wav` recordings are your own voice and stay **local only**: `*.wav` is gitignored, so they
 are never committed or pushed. Only the sentences and the `NN.json` files are in git.
@@ -28,6 +30,31 @@ After the mistake clips, record each sentence again **with the mistake corrected
 in a conversation: do not stress the corrected word. `make stt-candidates` uses these clips as
 set B-real (the scorer should pick the corrected sentence); `make stt-eval` ignores them, since
 they are not mistake clips. They are your voice and stay local, like the other `.wav` files.
+
+## Verify your recordings
+
+Listen to every clip before you trust any eval number. When you read many sentences with wrong
+forms in a row, the wrong forms stick: you end up saying the correct form on a mistake clip, or
+the mistake on a correct clip (it has happened: `20-correct`, `23-correct` and `26-correct` held
+the wrong forms). The evals cannot tell, so they would score the wrong ground truth.
+
+```bash
+make review-clips                      # every NN.wav and NN-correct.wav, one by one
+make review-clips ARGS="--unreviewed"  # only clips without a verdict yet
+make review-clips ARGS="--only correct --start 15"   # --only mistakes|correct, --start NN
+```
+
+Each clip is played with its sentence on screen (the word to hear is between » and «). Answer
+`y` (matches), `n` (doesn't match), `p` (play again), `s` (skip) or `q` (quit). Every answer is saved
+at once to `eval/stt_errors/review.json` (local and gitignored, like the recordings), so quitting
+loses nothing. At the end the tool prints the mismatches and the `make record-clip ...` commands to
+re-record them; a clip you keep in `record-clip` is marked `ok` automatically (a take written with
+`--no-playback` drops the old verdict, since the file changed).
+
+`make stt-eval` and `make stt-candidates` never use clips marked `mismatch`. Once `review.json`
+exists they use only clips marked `ok` (`--verified-only`, the default); `--include-unreviewed`
+also uses clips nobody reviewed yet. Both print the mode, the clips used and the excluded names;
+accuracy is over the clips actually used.
 
 ## Run the test
 

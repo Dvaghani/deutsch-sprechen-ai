@@ -9,6 +9,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
+from app.domain.clip_review import REVIEW_FILE_NAME
 from app.domain.stt_eval import ClipSpec
 
 CORRECT_SUFFIX = "-correct"
@@ -34,7 +35,7 @@ def discover(clips_dir: Path) -> tuple[list[Clip], list[str]]:
         for path in clips_dir.glob("*.wav")
         if not path.stem.endswith(CORRECT_SUFFIX)
     }
-    jsons = {path.stem: path for path in clips_dir.glob("*.json")}
+    jsons = {path.stem: path for path in clips_dir.glob("*.json") if path.name != REVIEW_FILE_NAME}
     clips: list[Clip] = []
     for name in sorted(wavs.keys() | jsons.keys()):
         if name not in jsons:

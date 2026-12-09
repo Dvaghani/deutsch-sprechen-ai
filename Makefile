@@ -11,7 +11,7 @@ export npm_config_cache ?= $(ROOT)/.cache/npm
 export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
-	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates
+	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -66,6 +66,9 @@ stt-candidates:
 record-clip:
 	@test -n "$(N)" || { echo "usage: make record-clip N=01 [ARGS=--force]"; exit 2; }
 	cd "$(ROOT)" && uv run python backend/scripts/record_clip.py $(N) $(ARGS)
+
+review-clips:
+	cd "$(ROOT)" && uv run python backend/scripts/review_clips.py $(ARGS)
 
 test-integration:
 	cd "$(ROOT)" && uv run pytest -m integration

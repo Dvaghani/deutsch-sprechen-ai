@@ -80,7 +80,7 @@ def test_count_outcomes() -> None:
 
 
 def test_committed_eval_clips_are_valid() -> None:
-    paths = sorted((REPO_ROOT / "eval" / "stt_errors").glob("*.json"))
+    paths = sorted((REPO_ROOT / "eval" / "stt_errors").glob("[0-9][0-9].json"))
     assert len(paths) == 30
     for path in paths:
         parsed = ClipSpec.model_validate(json.loads(path.read_text(encoding="utf-8")))
