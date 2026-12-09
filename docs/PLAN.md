@@ -9,6 +9,7 @@ One phase at a time. Each phase ends with the full `check` command passing, a re
 | 2. LLM adapter | done |
 | 3. Domain core and database | done |
 | 4. Content pipeline | done |
+| 4b. Lesson proofreading and narration scripts | not started |
 | 5. Web app shell and writing drill | not started |
 | 6. Mistake engine | not started |
 | 7. Speaking drill end to end | not started |
@@ -64,19 +65,32 @@ Chosen (on verified clips): faster-whisper `small` for open transcription, and t
 
 **Done when** all my skill items have validated lessons and exercises loaded into the database.
 
+## Phase 4b: Lesson proofreading and narration scripts
+
+- One pass per lesson: proofread the German as a teacher, then write the narration script for each slide (inline markup: English by default, German inside `{de:...}`), with cues that point at the slide's examples and blocks and 1–2 quick-check questions with expected answers.
+- Narration fields added to the lesson schema and checked by `make content-check`.
+- Narration is validated with `narration_style_issues` (`app/domain/speech_markup.py`): German only as whole sentences at sentence boundaries, never a German word inside an English sentence (the English and German voices hand over only between sentences).
+
+**Done when** all lessons are proofread and every slide has a validated narration script.
+
 ## Phase 5: Web app shell and writing drill
 
 - Level picker (A1–B2) and the two-pane layout: lesson slides left, tutor and exercises right.
 - Typed API client; every view handles loading, error and empty states.
 - Writing drill on the exercises of one lesson.
+- The React components for the lesson blocks (`content/BLOCKS.md`) and a gallery page to preview each one.
+- Slide player with narration: each slide's scripted narration is spoken (English by the English voice, German by Thorsten, see the TTS row in `CLAUDE.md`), audio generated once and cached; narration cues highlight words and start block animations; quick-check pauses take a spoken or typed answer, checked in code.
+- A text box next to every microphone button: everything the learner can say, they can also type (a typed answer to a speaking exercise counts as writing practice).
 
-**Done when** I can pick a level, read a lesson and answer its written exercises in the browser.
+**Done when** I can pick a level, follow a narrated lesson and answer its written exercises in the browser.
 
 ## Phase 6: Mistake engine
 
 - Takes the exercise, the learner's answer and the curated rule list; returns error records. Explanations come from the stored rule text for the `rule_id`; if no rule matches, it corrects without explaining.
 - Drill answers are first compared word by word with the expected answers in code; the LLM is only called when the answer is neither an exact match nor a known wrong form.
 - `eval/mistakes/`: 50 wrong sentences with expected errors (draft them; I review them) and `scripts/eval_mistakes.py`, which reports precision, recall and any invented rule.
+
+- Ask the tutor: during a lesson the learner can interrupt and ask a question (typed now, spoken from Phase 7). Claude answers from the current slide, the skill's rule text and the learner's patterns, may attach one block from the catalog (for example a `contrast_pair`), and the answer is spoken by the TTS voices.
 
 **Done when** the eval runs and its numbers are in the report.
 

@@ -43,7 +43,22 @@ def test_model_paths_are_derived_from_models_dir(tmp_path: Path) -> None:
     settings = Settings(_env_file=None, models_dir=tmp_path)
     assert settings.parakeet_dir == tmp_path / "parakeet-tdt-0.6b-v3-onnx"
     assert settings.whisper_dir == tmp_path / "faster-whisper-small"
-    assert settings.piper_model_path == tmp_path / "piper" / "de_DE-thorsten-medium.onnx"
+    assert settings.piper_dir == tmp_path / "piper"
+    assert settings.piper_model_path("x-y_z") == tmp_path / "piper" / "x-y_z.onnx"
+
+
+def test_tts_voice_defaults(monkeypatch: pytest.MonkeyPatch) -> None:
+    for name in ("VOICE_DE", "VOICE_EN", "BACKEND_DE", "BACKEND_EN"):
+        monkeypatch.delenv(f"TUTOR_TTS_{name}", raising=False)
+    settings = Settings(_env_file=None)
+    assert settings.tts_voice_de == "de_DE-thorsten-medium"
+    assert settings.tts_voice_en == "en_US-mike-medium"
+    assert settings.tts_backend_de == settings.tts_backend_en == "piper"
+
+
+def test_tts_voice_can_be_set_from_env(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("TUTOR_TTS_VOICE_EN", "en_US-other-medium")
+    assert Settings(_env_file=None).tts_voice_en == "en_US-other-medium"
 
 
 def test_stt_threads_defaults_to_four(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -55,3 +70,13 @@ def test_stt_threads_defaults_to_four(monkeypatch: pytest.MonkeyPatch) -> None:
 def test_stt_threads_below_one_is_rejected(value: int) -> None:
     with pytest.raises(ValidationError):
         Settings(_env_file=None, stt_threads=value)
+
+
+def test_accent_phonemizer_defaults_to_mike_and_english_backend_accepts_accented(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.delenv("TUTOR_TTS_ACCENT_PHONEMIZER", raising=False)
+    assert Settings(_env_file=None).tts_accent_phonemizer == "en_US-mike-medium"
+    assert Settings(_env_file=None, tts_backend_en="piper_accented").tts_backend_en == (
+        "piper_accented"
+    )

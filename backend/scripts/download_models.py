@@ -13,9 +13,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from app.settings import (
+    DEFAULT_VOICE_DE,
+    DEFAULT_VOICE_EN,
     PARAKEET_DIRNAME,
     PHONEME_DIRNAME,
-    PIPER_VOICE_NAME,
+    PIPER_DIRNAME,
     WHISPER_DIRNAME,
     Settings,
     get_settings,
@@ -36,7 +38,12 @@ class ModelFile:
     strip_prefix: str = ""  # leading repo path removed locally
 
 
-PIPER_REPO_PATH = "de/de_DE/thorsten/medium"
+PIPER_REPO = "rhasspy/piper-voices"
+# Piper voice name -> folder in the repo. Both voices are CC0.
+PIPER_VOICE_REPO_PATHS = {
+    DEFAULT_VOICE_DE: "de/de_DE/thorsten/medium",
+    DEFAULT_VOICE_EN: "en/en_US/mike/medium",
+}
 
 DOWNLOADS: tuple[ModelFile, ...] = (
     *(
@@ -58,12 +65,15 @@ DOWNLOADS: tuple[ModelFile, ...] = (
         for name in ("model.onnx", "vocab.json")
     ),
     *(
-        ModelFile("rhasspy/piper-voices", f"{PIPER_REPO_PATH}/{name}", "piper", PIPER_REPO_PATH)
-        for name in (
-            f"{PIPER_VOICE_NAME}.onnx",
-            f"{PIPER_VOICE_NAME}.onnx.json",
-            "MODEL_CARD",
-        )
+        ModelFile(PIPER_REPO, f"{repo_path}/{name}", PIPER_DIRNAME, repo_path)
+        for voice, repo_path in PIPER_VOICE_REPO_PATHS.items()
+        for name in (f"{voice}.onnx", f"{voice}.onnx.json")
+    ),
+    ModelFile(
+        PIPER_REPO,
+        f"{PIPER_VOICE_REPO_PATHS[DEFAULT_VOICE_DE]}/MODEL_CARD",
+        PIPER_DIRNAME,
+        PIPER_VOICE_REPO_PATHS[DEFAULT_VOICE_DE],
     ),
 )
 

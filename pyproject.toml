@@ -8,6 +8,8 @@ dependencies = [
     "alembic>=1.13",
     "fastapi>=0.165.2",
     "faster-whisper>=1.2.1",
+    "google-cloud-speech>=2.41.0",
+    "google-cloud-texttospeech>=2.38.0",
     "huggingface-hub>=2.6.0",
     "numpy>=2.5.5",
     "onnx-asr[cpu,hub]>=0.12.0",
@@ -52,6 +54,12 @@ files = ["backend/app", "backend/tests", "backend/scripts"]
 [[tool.mypy.overrides]]
 module = ["sounddevice", "faster_whisper", "onnxruntime"]
 ignore_missing_imports = true
+
+# google-api-core and google-auth ship partly untyped constructors and loaders; these modules
+# call them (the setting applies to the calling module).
+[[tool.mypy.overrides]]
+module = ["app.adapters.google_common", "tests.unit.test_google_common", "tests.unit.test_google_stt", "tests.unit.test_google_tts"]
+disallow_untyped_calls = false
 
 [tool.pytest.ini_options]
 testpaths = ["backend/tests"]

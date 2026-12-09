@@ -1,4 +1,4 @@
-"""Measure the delay of LLM calls through the configured backend (real calls, Pro plan usage)."""
+"""Measure the delay of LLM calls through the configured backend (real calls, plan usage)."""
 
 import argparse
 import asyncio
@@ -6,11 +6,12 @@ import logging
 import statistics
 import sys
 import time
+from typing import get_args
 
 from app.adapters.llm.factory import create_llm
 from app.domain.latency_probe import NounFacts
 from app.ports.llm import LLMClient, LLMError
-from app.settings import get_settings
+from app.settings import LlmBackend, Settings, get_settings
 
 DEFAULT_CALLS = 5
 PROBE_PROMPT_ID = "latency_probe"
@@ -38,18 +39,32 @@ async def time_calls(llm: LLMClient, calls: int) -> list[float]:
     return latencies
 
 
+def apply_overrides(settings: Settings, backend: LlmBackend | None, model: str | None) -> Settings:
+    """Return settings with the chosen backend, and ``model`` set on that backend's model field."""
+    updates: dict[str, str] = {}
+    if backend:
+        updates["llm_backend"] = backend
+    selected = backend or settings.llm_backend
+    if model:
+        updates["agy_model" if selected == "agy" else "llm_model"] = model
+    return settings.model_copy(update=updates)
+
+
+def active_model(settings: Settings) -> str:
+    return settings.agy_model if settings.llm_backend == "agy" else settings.llm_model
+
+
 async def main(args: argparse.Namespace) -> int:
-    settings = get_settings()
-    if args.model:
-        settings = settings.model_copy(update={"llm_model": args.model})
+    settings = apply_overrides(get_settings(), args.backend, args.model)
+    model = active_model(settings)
     llm = create_llm(settings)
-    print(f"LLM backend {settings.llm_backend}, model {settings.llm_model}, {args.calls} calls")
+    print(f"LLM backend {settings.llm_backend}, model {model}, {args.calls} calls")
     latencies = await time_calls(llm, args.calls)
     failed = args.calls - len(latencies)
     if latencies:
         print(
             f"median {statistics.median(latencies):.2f} s, worst {max(latencies):.2f} s "
-            f"(model {settings.llm_model}, {len(latencies)} ok, {failed} failed)"
+            f"(model {model}, {len(latencies)} ok, {failed} failed)"
         )
     else:
         print(f"all {failed} calls failed")
@@ -59,7 +74,16 @@ async def main(args: argparse.Namespace) -> int:
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--calls", type=int, default=DEFAULT_CALLS, help="number of calls")
-    parser.add_argument("--model", help="override TUTOR_LLM_MODEL (e.g. haiku, sonnet, opus)")
+    parser.add_argument(
+        "--backend",
+        choices=get_args(LlmBackend),
+        help="override TUTOR_LLM_BACKEND (default: from settings)",
+    )
+    parser.add_argument(
+        "--model",
+        help="model for the chosen backend, overriding TUTOR_LLM_MODEL or TUTOR_AGY_MODEL "
+        "(e.g. haiku, sonnet, opus for claude_code; gemini-4-neon-low for agy)",
+    )
     args = parser.parse_args(argv)
     if args.calls < 1:
         parser.error("--calls must be at least 1")

@@ -10,6 +10,8 @@ from typing import Protocol
 import numpy as np
 import numpy.typing as npt
 
+from app.domain.speech_markup import SpeechSegment
+
 STT_SAMPLE_RATE = 16_000
 
 
@@ -25,8 +27,36 @@ class ModelNotFoundError(SpeechError):
         self.path = path
 
 
+class UnknownBackendError(SpeechError):
+    """The settings name a speech backend that has no adapter."""
+
+
+class InvalidVoiceNameError(SpeechError):
+    """A voice name is not a plain model name (it could point outside the models folder)."""
+
+
+class MissingVoiceError(SpeechError):
+    """A multilingual speaker was built without a voice for one of the languages."""
+
+
 class UnsupportedAudioError(SpeechError):
     """The audio given to an adapter has a format the adapter does not accept."""
+
+
+class SpeechCredentialsError(SpeechError):
+    """A cloud speech backend has no usable credentials (missing, unreadable or malformed)."""
+
+
+class SpeechAuthError(SpeechError):
+    """A cloud speech service rejected the credentials or the account may not use the API."""
+
+
+class SpeechQuotaError(SpeechError):
+    """A cloud speech service refused the request because a quota or rate limit is used up."""
+
+
+class SpeechNetworkError(SpeechError):
+    """A cloud speech service could not be reached or did not answer in time."""
 
 
 class CandidateTokenizationError(SpeechError):
@@ -131,6 +161,12 @@ class CandidateScorer(Protocol):
 class TextToSpeech(Protocol):
     def synthesize(self, text: str) -> SynthesizedSpeech:
         """Synthesise speech at the voice's native sample rate."""
+        ...
+
+
+class MultilingualSpeaker(Protocol):
+    def speak(self, segments: Sequence[SpeechSegment]) -> SynthesizedSpeech:
+        """Read the segments in order, each in its language's voice, as one clip."""
         ...
 
 

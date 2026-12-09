@@ -97,12 +97,55 @@ use `HF_HOME=<repo>/.cache/huggingface` (set by the Makefile and `scripts/env.sh
 lands on the internal disk.
 
 ```bash
-make models        # idempotent; downloads Parakeet int8 (~670 MB), faster-whisper small (~490 MB), Piper Thorsten (~63 MB), wav2vec2 espeak-phoneme CTC (~635 MB)
+make models        # idempotent; downloads Parakeet int8 (~670 MB), faster-whisper small (~490 MB), Piper voices Thorsten and Mike (~63 MB each), wav2vec2 espeak-phoneme CTC (~635 MB)
 make roundtrip                                      # mic -> STT -> Piper -> speakers, seconds per stage
 make roundtrip ARGS="--stt parakeet --once"          # comparison backend (default whisper), one turn
 make roundtrip ARGS="--input-wav some.wav --once --no-playback"   # measure latency without speaking
+make speak ARGS='"Hund is masculine, so {de:der} becomes {de:den}."'   # mixed English and German, two voices
 make test-integration                               # slow tests with the real models
 ```
+
+### Voices
+
+Text-to-speech uses one Piper voice per language behind the `TextToSpeech` port: German
+`de_DE-thorsten-medium`, English `en_US-mike-medium`. A `MultilingualSpeaker` reads text where
+English is the default and German parts sit inside `{de:...}`, joining the pieces into one clip
+with a short pause where the language changes. Change a voice with `TUTOR_TTS_VOICE_DE` /
+`TUTOR_TTS_VOICE_EN` (a Piper model name under `models/piper/`); another engine is added by a new
+value in `TtsBackend` / `TtsBackendEn` (settings) and a branch in `adapters/tts/factory.py`.
+
+English can also be spoken by Thorsten with a German accent: `TUTOR_TTS_BACKEND_EN=piper_accented`,
+`TUTOR_TTS_VOICE_EN=de_DE-thorsten-medium` (the model that speaks), and
+`TUTOR_TTS_ACCENT_PHONEMIZER=en_US-mike-medium` (used only to turn English text into phonemes,
+which are then mapped onto sounds German has). This is a style option and is less intelligible than
+Mike. Try it for one run with `make speak ARGS='--en-backend piper_accented "..."'`.
+
+### Google Cloud speech (optional)
+
+Local models stay the default and work offline. Google Cloud Text-to-Speech (Chirp 3 HD voices)
+and Speech-to-Text v2 (`chirp_3`, location `eu`) can replace them, chosen by settings. The
+drill-answer checker (phoneme CTC) always stays local. **Audio and text leave the laptop and are
+billed to your GCP project.**
+
+1. In the Google Cloud console, create or pick a project with billing on, and enable the
+   "Cloud Text-to-Speech API" and "Cloud Speech-to-Text API".
+2. Create a service account (give it "Cloud Speech Client" for Speech-to-Text), create a JSON key
+   and save it outside the repository.
+3. Point the standard variable at it: `export GOOGLE_APPLICATION_CREDENTIALS=/path/to/key.json`
+   (or `TUTOR_GOOGLE_CREDENTIALS_FILE` in `.env`). Set `TUTOR_GOOGLE_PROJECT_ID` if the key file
+   has no project id. Never commit the key.
+4. Choose backends: `TUTOR_TTS_BACKEND_DE=google` and/or `TUTOR_TTS_BACKEND_EN=google` (voices
+   `TUTOR_GOOGLE_TTS_VOICE_DE` / `_EN`, default `de-DE-Chirp3-HD-Charon` / `en-US-Chirp3-HD-Charon`,
+   speed `TUTOR_GOOGLE_TTS_SPEAKING_RATE`); speech-to-text with `--stt google` in
+   `make roundtrip`, or `make stt-eval ARGS="--backends google"` (never part of the default
+   comparison). Model and location: `TUTOR_GOOGLE_STT_MODEL`, `TUTOR_GOOGLE_STT_LOCATION`.
+5. Try it: `make speak ARGS='--de-backend google --en-backend google "Listen. {de:Guten Tag.}"'`
+   and `make test-integration` (the Google tests run only when credentials are set).
+
+Missing credentials, rejected credentials, quota and network problems each raise a clear error.
+Narration style: English narration and German examples hand over only at sentence boundaries
+(see `narration_style_issues`); the handover pause is 0.45 s. See
+[docs/adr/0004-optional-google-cloud-speech.md](docs/adr/0004-optional-google-cloud-speech.md).
 
 The STT error test measures whether deliberate learner mistakes survive transcription:
 
@@ -149,19 +192,22 @@ Settings (env prefix `TUTOR_`, see `.env.example`): `TUTOR_MODELS_DIR`, `TUTOR_S
 
 ## LLM adapter (Phase 2)
 
-Code talks to the `LLMClient` port (`backend/app/ports/llm.py`): `generate(prompt_id, variables, ResponseModel)` returns a validated Pydantic instance. The only backend so far calls the `claude` CLI in print mode, signed in with the Pro plan (`ANTHROPIC_API_KEY` is removed from the child environment, so it never bills an API key). Prompts are files in `backend/prompts/<name>.md`: first line `version: <n>`, then the text with `{{name}}` slots. An invalid answer is retried once with the validation error, then raises `LLMResponseValidationError`. Each call logs prompt id, version, model, attempts, latency and outcome at INFO; full prompts and raw output only at DEBUG.
+Code talks to the `LLMClient` port (`backend/app/ports/llm.py`): `generate(prompt_id, variables, ResponseModel)` returns a validated Pydantic instance. `TUTOR_LLM_BACKEND` picks the backend: `claude_code` (default) calls the `claude` CLI in print mode, signed in with the Pro plan; `agy` calls the Google Antigravity CLI (`agy -p`, Gemini or Claude models on the Antigravity plan; model ids from `agy models`). Both run in an empty temporary directory without tools, with API-key variables removed from the child environment, so neither bills an API key. `agy` has no system-prompt flag and takes the prompt as an argument, so the system prompt is a delimited block at the top of the prompt and `--sandbox` and `--disable-slash-commands` are set. Prompts are files in `backend/prompts/<name>.md`: first line `version: <n>`, then the text with `{{name}}` slots. An invalid answer is retried once with the validation error, then raises `LLMResponseValidationError`. Each call logs prompt id, version, model, attempts, latency and outcome at INFO; full prompts and raw output only at DEBUG.
 
 ```bash
 make llm-latency ARGS="--calls 5 --model haiku"   # real calls; median and worst latency
+make llm-latency ARGS="--backend agy --calls 3"   # same through the Antigravity CLI
 ```
 
-Settings: `TUTOR_LLM_BACKEND`, `TUTOR_LLM_COMMAND`, `TUTOR_LLM_MODEL`, `TUTOR_LLM_TIMEOUT_S`, `TUTOR_PROMPTS_DIR` (see `.env.example`).
+Settings: `TUTOR_LLM_BACKEND`, `TUTOR_LLM_COMMAND`, `TUTOR_LLM_MODEL`, `TUTOR_LLM_TIMEOUT_S`, `TUTOR_AGY_COMMAND`, `TUTOR_AGY_MODEL`, `TUTOR_AGY_TIMEOUT_S`, `TUTOR_PROMPTS_DIR` (see `.env.example`).
 
 ## Attribution and licences
 
 - **Parakeet TDT 0.6B v3** speech-to-text model by NVIDIA, licensed CC BY 4.0
   (ONNX conversion by istupakov, `istupakov/parakeet-tdt-0.6b-v3-onnx`).
 - **Thorsten voice** (`de_DE-thorsten-medium`, Thorsten Mueller) for Piper, CC0.
+- **Mike voice** (`en_US-mike-medium`) for Piper, CC0: OHF-Voice voice-datasets
+  (`github.com/OHF-Voice/voice-datasets`), packaged in `rhasspy/piper-voices`.
 - **wav2vec2-lv-60-espeak-cv-ft** (phoneme model) by Meta AI, Apache-2.0; ONNX export
   (`sadda-speech/wav2vec2-espeak-ctc`) by sadda-speech.
 - **faster-whisper `small`** (Systran conversions of OpenAI Whisper), MIT; used for comparison only.

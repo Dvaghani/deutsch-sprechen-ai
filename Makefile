@@ -12,7 +12,7 @@ export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
 	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency migrate \
-	content-check content-load blocks-catalog pictures-manifest pictures
+	speak content-check content-load blocks-catalog pictures-manifest pictures
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -58,6 +58,10 @@ models:
 roundtrip:
 	cd "$(ROOT)" && uv run python backend/scripts/speech_roundtrip.py $(ARGS)
 
+# Speak mixed-language text. Example: make speak ARGS='"Hund is masculine, so {de:der} becomes {de:den}."'
+speak:
+	cd "$(ROOT)" && uv run python backend/scripts/speak.py $(ARGS)
+
 stt-eval:
 	cd "$(ROOT)" && uv run python backend/scripts/stt_error_test.py $(ARGS)
 
@@ -71,7 +75,7 @@ record-clip:
 review-clips:
 	cd "$(ROOT)" && uv run python backend/scripts/review_clips.py $(ARGS)
 
-# LLM delay (Phase 2, real calls on the Pro plan). Example: make llm-latency ARGS="--calls 5 --model haiku"
+# LLM delay (real calls on the plan). Example: make llm-latency ARGS="--backend agy --calls 3"
 llm-latency:
 	cd "$(ROOT)" && uv run python backend/scripts/llm_latency.py $(ARGS)
 

@@ -11,7 +11,12 @@ from app.adapters.audio.clips import Clip, discover
 from app.adapters.audio.review_cli import add_review_arguments, apply_review_filter
 from app.adapters.audio.review_store import ReviewStoreError
 from app.adapters.audio.wav import read_wav
-from app.adapters.stt.factory import STT_BACKENDS, SttBackend, create_stt
+from app.adapters.stt.factory import (
+    LOCAL_STT_BACKENDS,
+    STT_BACKENDS,
+    SttBackend,
+    create_stt,
+)
 from app.domain.language_check import is_non_german
 from app.domain.stt_eval import MistakeResult, Outcome, classify_mistakes
 from app.domain.stt_report import BackendTotals, format_comparison_table
@@ -75,7 +80,13 @@ def print_totals(backend: str, totals: BackendTotals) -> None:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--clips-dir", type=Path, default=DEFAULT_CLIPS_DIR)
-    parser.add_argument("--backends", nargs="+", choices=STT_BACKENDS, default=list(STT_BACKENDS))
+    parser.add_argument(
+        "--backends",
+        nargs="+",
+        choices=STT_BACKENDS,
+        default=list(LOCAL_STT_BACKENDS),
+        help="backends to compare; 'google' is never a default (audio leaves the laptop, billed)",
+    )
     add_review_arguments(parser)
     args = parser.parse_args(argv)
     logging.basicConfig(

@@ -29,7 +29,7 @@ from app.adapters.audio.review_store import ReviewStoreError
 from app.adapters.audio.wav import read_wav
 from app.adapters.stt.ctc import CtcCandidateScorer
 from app.adapters.stt.ctc_models import MODEL_FILE, create_phoneme_scorer
-from app.adapters.tts.piper import PiperTextToSpeech
+from app.adapters.tts.factory import create_tts
 from app.domain.candidate_eval import (
     CORRECTED_INDEX,
     DEFAULT_MARGINS_NATS,
@@ -49,7 +49,7 @@ from app.domain.candidate_report import (
     comparison_table,
 )
 from app.domain.text_compare import word_error_rate
-from app.ports.speech import STT_SAMPLE_RATE, AudioClip, SpeechError
+from app.ports.speech import STT_SAMPLE_RATE, AudioClip, SpeechError, TextToSpeech
 from app.settings import REPO_ROOT, Settings, get_settings
 
 logger = logging.getLogger("candidate_scoring_eval")
@@ -101,7 +101,7 @@ def to_16k(clip: AudioClip) -> AudioClip:
     return resample_linear(clip, STT_SAMPLE_RATE)
 
 
-def build_trials(clips: Sequence[Clip], tts: PiperTextToSpeech) -> list[Trial]:
+def build_trials(clips: Sequence[Clip], tts: TextToSpeech) -> list[Trial]:
     trials = []
     for clip in clips:
         spoken, corrected = clip.spec.text, corrected_sentence(clip.spec)
@@ -265,7 +265,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     settings = get_settings()
     try:
-        tts = PiperTextToSpeech(settings.piper_model_path, deterministic=True)
+        tts = create_tts("de", settings, deterministic=True)
         trials = build_trials(clips, tts)
         del tts
         report_correct_clips(clips)

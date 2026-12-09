@@ -57,9 +57,9 @@ A spoken turn must feel like talking to a teacher: the tutor should start answer
 | Stage | Target latency | Choice (see Next steps) |
 | --- | --- | --- |
 | VAD end-of-turn | 0.6–1.2 s silence | Silero VAD, in the browser |
-| STT | under 1 s after end of turn (measured RTF 0.32: about 0.6 s for a 2 s answer) | faster-whisper small int8, German forced, local; drills check the answer with a phoneme scorer |
-| Mistake engine + tutor LLM first token | under 600 ms | Claude; code-based comparison first in drills |
-| TTS first audio | under 300 ms | Piper, Thorsten voice, local |
+| STT | under 1 s after end of turn (measured RTF 0.32: about 0.6 s for a 2 s answer) | faster-whisper small int8, German forced, local (Google Chirp 3 optional: about 0.76 s per clip); drills check the answer with a phoneme scorer |
+| Mistake engine + tutor LLM first token | under 600 ms | Claude (`claude -p`) or Gemini/Claude through Antigravity (`agy -p`); code-based comparison first in drills |
+| TTS first audio | under 300 ms | Piper locally (Mike for English, Thorsten for German), or Google Chirp 3 HD Charon (about 0.55 s per sentence, so narration audio is generated once and cached) |
  
 Two paths keep latency down. Conversation practice can send the reply first and run the mistake engine on the transcript in the background; feedback then arrives at the end of the exchange. Drills use the full pipeline, because there feedback is the point.
  
@@ -275,21 +275,24 @@ Build the brain and the speaking loop first; the avatar comes last because it ad
 - **Web app first**; mobile comes later.
 - **The learner picks their level** (A1 to B2) at sign-up and can change it any time; the scheduler starts from the chosen level's curriculum items. Content is written for the creator's own level first, other levels after.
 - **Self-use first, then sold as a product.** Sign-in, per-user data and per-user API cost tracking are built from the start, so selling later is not a rewrite.
-- **Speech runs locally:** Piper for text-to-speech, faster-whisper small for open speech-to-text, and a phoneme CTC model to check drill answers (see Next steps for why).
-- **Claude through the Pro subscription while it is self-use only**, switching to an API key before anyone else uses the app.
+- **Speech runs locally by default:** Piper for text-to-speech, faster-whisper small for open speech-to-text, and a phoneme CTC model to check drill answers (see Next steps for why). Google Cloud text-to-speech and speech-to-text are optional backends chosen in settings; the drill checker always stays local.
+- **Claude through the Pro subscription while it is self-use only** (or Gemini/Claude through the Antigravity CLI, chosen in settings), switching to an API key before anyone else uses the app.
  
 ## Next steps
  
-Everything except the LLM runs on the laptop's CPU, with no GPU needed: faster-whisper small needs about 1 GB of RAM, the phoneme drill checker about 2 GB, and Piper far less. Claude runs through the Pro subscription while the app is self-use only.
+By default everything except the LLM runs on the laptop's CPU, with no GPU needed: faster-whisper small needs about 1 GB of RAM, the phoneme drill checker about 2 GB, and Piper far less. Google Cloud speech is optional and billed to the GCP project. Claude runs through the Pro subscription (or a model through the Antigravity plan) while the app is self-use only.
  
 | Part | Runs where | Choice | Why |
 | --- | --- | --- | --- |
 | Speech-to-text | Laptop CPU | faster-whisper small, int8, language forced to German | Measured on 30 verified learner clips (`docs/adr/0003-whisper-open-transcription-verified-clips.md`): kept 11 of 30 mistakes against Parakeet's 8, lower word error rate, and never drifted to another language (Parakeet did on 5 clips). About 1.7 s per 5–7 s clip on this laptop. MIT licence |
 | Drill answer check | Laptop CPU | Phoneme CTC `wav2vec2-lv-60-espeak-cv-ft` (ONNX), candidates phonemized with espeak-ng | Has no language model, so it does not correct the learner. It scores the expected answer and the known wrong answers against the audio: 93% on mistake clips, 77% on correct clips. It is weak on hard-to-hear pairs (-e/-er, umlauts, final -e/-n), so feedback there is soft ("did you mean ...?"). Apache-2.0 |
 | Speech-to-text comparison | Laptop CPU | Parakeet TDT 0.6B v3, int8 ONNX, through onnx-asr | Faster (about 0.3 s per clip) but cannot force German and corrected as many mistakes; kept only for comparison runs |
-| Text-to-speech | Laptop CPU | Piper with the Thorsten voice (de_DE-thorsten-medium or -high) | Runs offline on weak hardware. Thorsten's voice data is CC0, so it is safe to sell; many other Piper voices are non-commercial, so check each voice's licence. Kerstin (CC0) is a female voice |
+| Speech-to-text (optional) | Google Cloud | Speech-to-Text v2, `chirp_3`, `de-DE`, EU region | On the same 30 clips: kept the same 11 mistakes as Whisper, lower word error rate (0.17 against 0.26), about 0.76 s per clip. Audio leaves the laptop and is billed (`docs/adr/0004-optional-google-cloud-speech.md`) |
+| Text-to-speech | Laptop CPU | Piper, one voice per language: Thorsten (`de_DE-thorsten-medium`) for German, Mike (`en_US-mike-medium`) for English, or Thorsten with a German accent for English | Runs offline on weak hardware. Both voices are CC0, so they are safe to sell; many other Piper voices are non-commercial, so check each voice's licence. Narration hands over between the English and German voice only at sentence boundaries; a German word inside an English sentence sounds like two people interrupting each other |
+| Text-to-speech (optional) | Google Cloud | Chirp 3 HD, the Charon voice in both `de-DE` and `en-US` | One speaker in both languages, more natural; about 0.55 s per sentence, billed. Signed in with `gcloud auth application-default login` (service-account keys are blocked by the organisation policy) |
 | End of turn | Browser | Silero VAD, web build | Detects when the learner stops speaking before audio is sent |
-| LLM | Anthropic, through Pro | `claude -p` or the Agent SDK, signed in with the Pro plan | Uses Pro usage limits, shared with normal Claude and Claude Code use. Not allowed for other people's requests, so switch to an API key before selling |
+| LLM | Anthropic, through Pro | `claude -p`, signed in with the Pro plan (default) | Uses Pro usage limits, shared with normal Claude and Claude Code use. Not allowed for other people's requests, so switch to an API key before selling. About 2.3 s per call |
+| LLM (alternative) | Google Antigravity | `agy -p` with a Gemini or Claude model, signed in with the Antigravity plan | Chosen by `TUTOR_LLM_BACKEND=agy`. About 7.7 s per call with `gemini-4-neon-low`, so better for slower tasks (session summaries) than live conversation |
 | Database | Laptop | SQLite | No setup; the same tables move to Postgres later |
 | Front end | Browser | React (Vite), served by FastAPI | Light enough for a weak laptop |
  
@@ -298,7 +301,7 @@ Everything except the LLM runs on the laptop's CPU, with no GPU needed: faster-w
 - **Generate lessons and exercises ahead of time, not live.** Use Claude Code during development to write the lesson and exercise JSON for each skill item, review it, and store it. Live calls are then only the mistake engine and the tutor reply, which saves Pro usage.
 - **Expect start-up delay.** Each `claude -p` call starts a new process. For conversation, keep one Agent SDK session open and send turns into it; measure the delay before building on it.
 - **Ask for JSON that matches the schemas** and validate every response; retry once on failure.
-- **One `LLMClient` interface, two backends:** Claude Code now, the Anthropic API before selling. Nothing else in the app knows which one is running.
+- **One `LLMClient` interface, several backends:** Claude Code and the Antigravity CLI now, the Anthropic API before selling. Nothing else in the app knows which one is running.
  
 **The speech-to-text risk**
  
@@ -325,6 +328,6 @@ Faithfulness matters more than speed. *Ein Hund* and *einen Hund* differ by one 
  
 - Switch the LLM backend to an Anthropic API key and log cost per user.
 - Move speech-to-text and text-to-speech to a server. Both run on CPUs, so start with a CPU server and measure how many learners it serves at once before paying for more.
-- Voice recordings count as personal data under GDPR. Processing speech on your own server helps, because audio never goes to a third party. Still plan for consent at sign-up, EU hosting, a delete-my-data button, and keeping raw audio only as long as the analysis needs it.
-- Licences: faster-whisper and the Whisper weights are MIT; the phoneme CTC model is Apache-2.0; the Thorsten voice is CC0; Parakeet (CC BY 4.0, comparison only) needs attribution if it ships. espeak-ng is GPL-3.0, so check before bundling it in a downloadable app. The current piper-tts Python package is GPL, which is fine for running on your own server; check before shipping it inside a downloadable app.
+- Voice recordings count as personal data under GDPR. Processing speech on your own server helps, because audio never goes to a third party; the optional Google Cloud speech backends send audio to Google, so they need a data processing agreement and an EU region before other people use them. Still plan for consent at sign-up, EU hosting, a delete-my-data button, and keeping raw audio only as long as the analysis needs it.
+- Licences: faster-whisper and the Whisper weights are MIT; the phoneme CTC model is Apache-2.0; the Thorsten and Mike voices are CC0; Parakeet (CC BY 4.0, comparison only) needs attribution if it ships. espeak-ng is GPL-3.0, so check before bundling it in a downloadable app. The current piper-tts Python package is GPL, which is fine for running on your own server; check before shipping it inside a downloadable app.
  

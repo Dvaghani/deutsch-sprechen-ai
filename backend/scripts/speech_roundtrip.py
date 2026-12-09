@@ -11,7 +11,7 @@ from app.adapters.audio.endpointer import EndpointerConfig
 from app.adapters.audio.resample import resample_linear
 from app.adapters.audio.wav import read_wav
 from app.adapters.stt.factory import STT_BACKENDS, SttBackend, create_stt
-from app.adapters.tts.piper import PiperTextToSpeech
+from app.adapters.tts.factory import create_tts
 from app.ports.speech import STT_SAMPLE_RATE, AudioClip, SpeechError, SpeechToText, TextToSpeech
 from app.settings import get_settings
 
@@ -80,8 +80,8 @@ def main(argv: list[str] | None = None) -> int:
         stt = create_stt(backend, settings)
         print(f"Loaded STT {backend} in {time.perf_counter() - started:.2f} s")
         started = time.perf_counter()
-        tts = PiperTextToSpeech(settings.piper_model_path)
-        print(f"Loaded TTS piper in {time.perf_counter() - started:.2f} s")
+        tts = create_tts("de", settings)
+        print(f"Loaded TTS in {time.perf_counter() - started:.2f} s")
         config = EndpointerConfig(silence_s=args.silence_s)
         while True:
             if args.input_wav is not None:

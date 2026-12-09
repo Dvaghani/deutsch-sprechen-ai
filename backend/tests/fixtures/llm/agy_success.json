@@ -1,0 +1,1 @@
+{"conversation_id":"00000000-0000-4000-8000-000000000001","status":"SUCCESS","response":"{\"word\":\"Hund\",\"gender\":\"m\"}\n","duration_seconds":3.35,"num_turns":1,"structured_output":{"word":"Hund","gender":"m"},"json_schema":{"type":"object"},"usage":{"input_tokens":9952,"output_tokens":84,"thinking_tokens":69,"cache_read_tokens":0,"total_tokens":10036}}

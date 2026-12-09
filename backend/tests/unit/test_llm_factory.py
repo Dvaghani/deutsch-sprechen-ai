@@ -3,6 +3,7 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
+from app.adapters.llm.agy_cli import AgyCliLLMClient
 from app.adapters.llm.claude_cli import ClaudeCliLLMClient
 from app.adapters.llm.factory import create_llm
 from app.settings import Settings
@@ -43,5 +44,25 @@ def test_invalid_llm_settings_are_rejected(monkeypatch: pytest.MonkeyPatch, name
 
 def test_unknown_backend_is_rejected(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("TUTOR_LLM_BACKEND", "gpt")
+    with pytest.raises(ValidationError):
+        Settings(_env_file=None)
+
+
+def test_agy_backend_is_built_from_its_own_settings(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("TUTOR_LLM_BACKEND", "agy")
+    monkeypatch.setenv("TUTOR_AGY_MODEL", "gemini-4-neon-medium")
+    monkeypatch.setenv("TUTOR_AGY_TIMEOUT_S", "30")
+    settings = Settings(_env_file=None)
+    assert (settings.agy_command, settings.agy_model, settings.agy_timeout_s) == (
+        "agy",
+        "gemini-4-neon-medium",
+        30,
+    )
+    assert isinstance(create_llm(settings), AgyCliLLMClient)
+
+
+@pytest.mark.parametrize("name", ["TUTOR_AGY_TIMEOUT_S", "TUTOR_AGY_COMMAND", "TUTOR_AGY_MODEL"])
+def test_invalid_agy_settings_are_rejected(monkeypatch: pytest.MonkeyPatch, name: str) -> None:
+    monkeypatch.setenv(name, "0" if name.endswith("_S") else "")
     with pytest.raises(ValidationError):
         Settings(_env_file=None)
