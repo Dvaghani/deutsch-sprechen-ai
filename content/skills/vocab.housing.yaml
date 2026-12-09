@@ -1,0 +1,82 @@
+skill_id: vocab.housing
+kind: vocabulary
+level: A1
+order: 240
+topic: Wohnen
+title: Flat and rooms
+rule_en: 'die Wohnung (flat), das Haus (house) and das Zimmer (room). Rooms: das Wohnzimmer, das Schlafzimmer,
+  die Küche, das Bad and der Balkon. A compound noun takes the article of its last part: das Schlafzimmer
+  (schlafen + das Zimmer). Describe rooms with sein and an adjective (Die Küche ist klein) and say what
+  is there with "es gibt" + accusative: Es gibt einen Balkon.'
+examples:
+- de: Die Wohnung hat drei Zimmer.
+  en: The flat has three rooms.
+  highlight:
+  - Zimmer
+- de: Die Küche ist klein.
+  en: The kitchen is small.
+  highlight:
+  - Küche
+- de: Es gibt einen Balkon.
+  en: There is a balcony.
+  highlight:
+  - gibt
+  - einen
+- de: Das Schlafzimmer ist hell.
+  en: The bedroom is bright.
+  highlight:
+  - Schlafzimmer
+- de: Wir suchen eine Wohnung.
+  en: We are looking for a flat.
+  highlight:
+  - Wohnung
+prerequisites:
+- grammar.articles.nominative
+- grammar.plural_nouns
+common_errors:
+- wrong: Der Schlafzimmer ist hell.
+  right: Das Schlafzimmer ist hell.
+  note_en: 'A compound takes the article of its last part: das Zimmer.'
+- wrong: Es gibt ein Balkon.
+  right: Es gibt einen Balkon.
+  note_en: es gibt takes the accusative; Balkon is masculine.
+vocab:
+- de: das Haus
+  en: house
+  picture: house
+- de: die Wohnung
+  en: flat, apartment
+  picture: house_with_garden
+- de: das Zimmer
+  en: room
+  picture: door
+- de: das Bad
+  en: bathroom
+  picture: bathtub
+- de: das Bett
+  en: bed
+  picture: bed
+- de: der Stuhl
+  en: chair
+  picture: chair
+- de: der Tisch
+  en: table
+- de: das Sofa
+  en: sofa
+  picture: couch_and_lamp
+- de: das Fenster
+  en: window
+  picture: window
+- de: die Tür
+  en: door
+  picture: door
+- de: die Lampe
+  en: lamp
+  picture: light_bulb
+- de: der Schlüssel
+  en: key
+  picture: key
+- de: die Küche
+  en: kitchen
+- de: der Balkon
+  en: balcony

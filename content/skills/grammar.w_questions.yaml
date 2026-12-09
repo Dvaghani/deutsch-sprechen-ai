@@ -1,0 +1,48 @@
+skill_id: grammar.w_questions
+kind: grammar
+level: A1
+order: 40
+topic: Person
+title: W-questions
+rule_en: 'W-questions start with a question word: wer (who), was (what), wo (where), woher (where from),
+  wohin (where to), wie (how), wann (when), warum (why), wie viel (how much). The conjugated verb comes
+  directly after the question word, and the subject follows the verb: Woher kommst du? The voice goes
+  down at the end.'
+examples:
+- de: Wie heißt du?
+  en: What is your name?
+  highlight:
+  - Wie
+  - heißt
+- de: Woher kommen Sie?
+  en: Where are you from?
+  highlight:
+  - Woher
+  - kommen
+- de: Wo wohnst du?
+  en: Where do you live?
+  highlight:
+  - Wo
+  - wohnst
+- de: Was machst du heute?
+  en: What are you doing today?
+  highlight:
+  - Was
+  - machst
+- de: Wann beginnt der Kurs?
+  en: When does the course start?
+  highlight:
+  - Wann
+  - beginnt
+prerequisites:
+- grammar.present_regular
+common_errors:
+- wrong: Woher du kommst?
+  right: Woher kommst du?
+  note_en: The verb comes right after the question word.
+- wrong: Wo wohnen du?
+  right: Wo wohnst du?
+  note_en: du takes the ending -st.
+- wrong: Wie du heißt?
+  right: Wie heißt du?
+  note_en: The verb comes right after the question word.

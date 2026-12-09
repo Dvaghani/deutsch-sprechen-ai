@@ -23,7 +23,8 @@ from typing import Literal
 
 from pydantic import AwareDatetime
 
-from app.domain.schemas import DomainModel, IdStr, SkillState
+from app.domain.base import DomainModel
+from app.domain.schemas import IdStr, SkillState
 
 PracticeContext = Literal["drill", "guided", "free_talk"]
 

@@ -1,0 +1,45 @@
+skill_id: grammar.plural_nouns
+kind: grammar
+level: A1
+order: 150
+topic: Alltag
+title: Plural of nouns
+rule_en: 'The plural article is always die. Learn the plural with each noun, but use these patterns: most
+  feminine nouns add -n or -en (die Lampe – die Lampen, die Frau – die Frauen); many masculine nouns add
+  -e, often with an umlaut (der Tisch – die Tische, der Stuhl – die Stühle); many short neuter nouns add
+  -er with an umlaut (das Buch – die Bücher, das Kind – die Kinder); words from English and nouns ending
+  in -a, -i, -o or -u add -s (das Auto – die Autos); masculine and neuter nouns ending in -er, -el or
+  -en often stay the same or only take an umlaut (der Lehrer – die Lehrer, der Bruder – die Brüder).'
+examples:
+- de: Die Kinder spielen im Garten.
+  en: The children are playing in the garden.
+  highlight:
+  - Kinder
+- de: Ich habe zwei Katzen.
+  en: I have two cats.
+  highlight:
+  - Katzen
+- de: Die Bücher sind neu.
+  en: The books are new.
+  highlight:
+  - Bücher
+- de: Wir kaufen drei Äpfel.
+  en: We are buying three apples.
+  highlight:
+  - Äpfel
+- de: Die Autos sind teuer.
+  en: The cars are expensive.
+  highlight:
+  - Autos
+prerequisites:
+- grammar.articles.nominative
+common_errors:
+- wrong: Die Kind spielen im Garten.
+  right: Die Kinder spielen im Garten.
+  note_en: The plural of Kind is Kinder.
+- wrong: Wir haben zwei Katze zu Hause.
+  right: Wir haben zwei Katzen zu Hause.
+  note_en: The plural of Katze is Katzen.
+- wrong: Wir kaufen drei Apfel.
+  right: Wir kaufen drei Äpfel.
+  note_en: The plural of Apfel is Äpfel, with an umlaut.

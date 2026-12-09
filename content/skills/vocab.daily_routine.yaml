@@ -1,0 +1,76 @@
+skill_id: vocab.daily_routine
+kind: vocabulary
+level: A1
+order: 210
+topic: Alltag
+title: Daily routine
+rule_en: 'Daily-routine verbs are often separable (aufstehen, einkaufen, fernsehen) and go together with
+  times: Ich stehe um sechs Uhr auf. Use zuerst (first), dann (then) and danach (after that) to tell the
+  order. They take position 1, so the verb follows immediately: Dann frühstücke ich.'
+examples:
+- de: Zuerst stehe ich auf.
+  en: First I get up.
+  highlight:
+  - Zuerst
+- de: Dann frühstücke ich.
+  en: Then I have breakfast.
+  highlight:
+  - frühstücke
+- de: Danach fahre ich zur Arbeit.
+  en: After that I go to work.
+  highlight:
+  - Danach
+- de: Am Abend koche ich.
+  en: In the evening I cook.
+  highlight:
+  - koche
+- de: Um elf Uhr gehe ich schlafen.
+  en: At eleven o'clock I go to bed.
+  highlight:
+  - schlafen
+prerequisites:
+- grammar.separable_verbs
+common_errors:
+- wrong: Dann ich frühstücke.
+  right: Dann frühstücke ich.
+  note_en: After dann the verb comes next, then the subject.
+- wrong: Zuerst ich stehe auf.
+  right: Zuerst stehe ich auf.
+  note_en: After zuerst the verb comes next, then the subject.
+vocab:
+- de: aufstehen
+  en: to get up
+  picture: alarm_clock
+- de: frühstücken
+  en: to have breakfast
+  picture: croissant
+- de: duschen
+  en: to shower
+  picture: shower
+- de: arbeiten
+  en: to work
+  picture: briefcase
+- de: einkaufen
+  en: to go shopping
+  picture: shopping_cart
+- de: kochen
+  en: to cook
+  picture: cook
+- de: essen
+  en: to eat
+  picture: fork_and_knife
+- de: fernsehen
+  en: to watch TV
+  picture: television
+- de: lesen
+  en: to read
+  picture: open_book
+- de: schlafen
+  en: to sleep
+  picture: sleeping_face
+- de: zur Arbeit fahren
+  en: to go to work
+  picture: bus
+- de: nach Hause kommen
+  en: to come home
+  picture: house

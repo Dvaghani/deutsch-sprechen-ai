@@ -1,0 +1,356 @@
+"""Cross-file content rules. Pure: works on parsed models, does no I/O.
+
+Every rule appends to one list of issues, so a single run reports everything that is wrong.
+``Sourced`` carries the file each item came from so messages can name it.
+
+Level rule: a lesson's ``level`` must be at least the level of each of its skills (a B1 lesson may
+revisit an A1 skill; an A1 lesson may not teach a B1 skill). It need not equal the highest one.
+"""
+
+from collections import defaultdict
+from collections.abc import Callable, Iterable, Mapping, Sequence
+from collections.abc import Set as AbstractSet
+from dataclasses import dataclass
+from typing import Literal
+
+from app.domain.blocks import DialogueBlock
+from app.domain.content import (
+    LessonBundle,
+    SkillItemSpec,
+    bundle_picture_refs,
+    missing_highlights,
+    skill_picture_refs,
+)
+from app.domain.schemas import CEFR_ORDER, Exercise
+from app.domain.text import normalize_answer
+
+# Lesson size rules. They are errors, not warnings: a lesson below them is too thin to teach from.
+MIN_SLIDES_PER_LESSON = 6
+MIN_EXERCISES_PER_LESSON = 20
+MIN_VOCAB_PER_LESSON = 20
+MIN_DIALOGUES_PER_LESSON = 1
+MIN_LISTEN_EXERCISES_PER_LESSON = 2
+MIN_EXERCISE_TYPES_PER_LESSON = 3
+REQUIRED_EXERCISE_MODES = ("speak", "write")
+
+Severity = Literal["error", "warning"]
+
+
+@dataclass(frozen=True)
+class Sourced[T]:
+    """A parsed item and the file it came from (relative to the content folder)."""
+
+    source: str
+    item: T
+
+
+@dataclass(frozen=True)
+class ContentIssue:
+    severity: Severity
+    source: str
+    field: str
+    message: str
+
+    def __str__(self) -> str:
+        where = f"{self.source}: {self.field}" if self.field else self.source
+        return f"{self.severity.upper()} {where}: {self.message}"
+
+
+def error(source: str, field: str, message: str) -> ContentIssue:
+    return ContentIssue("error", source, field, message)
+
+
+def warning(source: str, field: str, message: str) -> ContentIssue:
+    return ContentIssue("warning", source, field, message)
+
+
+@dataclass(frozen=True)
+class ContentReport:
+    """Everything that parsed, plus every issue found while reading and validating."""
+
+    skills: tuple[Sourced[SkillItemSpec], ...]
+    bundles: tuple[Sourced[LessonBundle], ...]
+    issues: tuple[ContentIssue, ...]
+
+    @property
+    def errors(self) -> tuple[ContentIssue, ...]:
+        return tuple(i for i in self.issues if i.severity == "error")
+
+    @property
+    def warnings(self) -> tuple[ContentIssue, ...]:
+        return tuple(i for i in self.issues if i.severity == "warning")
+
+    @property
+    def exercise_count(self) -> int:
+        return sum(len(b.item.exercises) for b in self.bundles)
+
+    @property
+    def ok(self) -> bool:
+        return not self.errors
+
+
+def format_report(report: ContentReport) -> str:
+    lines = [str(issue) for issue in (*report.errors, *report.warnings)]
+    lines.append(
+        f"{len(report.skills)} skill items, {len(report.bundles)} lessons, "
+        f"{report.exercise_count} exercises; "
+        f"{len(report.errors)} errors, {len(report.warnings)} warnings"
+    )
+    return "\n".join(lines)
+
+
+def _duplicates[T](
+    items: Iterable[Sourced[T]], key: Callable[[T], object]
+) -> dict[object, list[str]]:
+    seen: dict[object, list[str]] = defaultdict(list)
+    for entry in items:
+        seen[key(entry.item)].append(entry.source)
+    return {k: sources for k, sources in seen.items() if len(sources) > 1}
+
+
+def _check_unique_skills(skills: Sequence[Sourced[SkillItemSpec]]) -> list[ContentIssue]:
+    issues: list[ContentIssue] = []
+    for skill_id, sources in _duplicates(skills, lambda s: s.skill_id).items():
+        for source in sources:
+            issues.append(error(source, "skill_id", f"duplicate skill_id {skill_id!r}"))
+    for order, sources in _duplicates(skills, lambda s: s.order).items():
+        for source in sources:
+            issues.append(
+                error(source, "order", f"order {order} is also used by {_others(sources, source)}")
+            )
+    return issues
+
+
+def _others(sources: Sequence[str], this: str) -> str:
+    return ", ".join(s for s in sources if s != this)
+
+
+def _check_prerequisites(skills: Sequence[Sourced[SkillItemSpec]]) -> list[ContentIssue]:
+    by_id = {s.item.skill_id: s for s in skills}
+    issues: list[ContentIssue] = []
+    for entry in skills:
+        for prerequisite in entry.item.prerequisites:
+            target = by_id.get(prerequisite)
+            if target is None:
+                issues.append(
+                    error(entry.source, "prerequisites", f"unknown prerequisite {prerequisite!r}")
+                )
+            elif CEFR_ORDER[target.item.level] > CEFR_ORDER[entry.item.level]:
+                issues.append(
+                    error(
+                        entry.source,
+                        "prerequisites",
+                        f"prerequisite {prerequisite!r} is level {target.item.level}, above "
+                        f"this item's level {entry.item.level}",
+                    )
+                )
+    issues.extend(_cycle_issues(by_id))
+    return issues
+
+
+def _cycle_issues(by_id: Mapping[str, Sourced[SkillItemSpec]]) -> list[ContentIssue]:
+    """Report each prerequisite cycle once, at the file of its first member (depth-first)."""
+    graph = {sid: [p for p in s.item.prerequisites if p in by_id] for sid, s in by_id.items()}
+    finished: set[str] = set()
+    path: list[str] = []
+    issues: list[ContentIssue] = []
+
+    def visit(node: str) -> None:
+        path.append(node)
+        for child in graph[node]:
+            if child in path:
+                cycle = [*path[path.index(child) :], child]
+                issues.append(
+                    error(
+                        by_id[cycle[0]].source,
+                        "prerequisites",
+                        f"prerequisite cycle: {' -> '.join(cycle)}",
+                    )
+                )
+            elif child not in finished:
+                visit(child)
+        path.pop()
+        finished.add(node)
+
+    for skill_id in graph:
+        if skill_id not in finished:
+            visit(skill_id)
+    return issues
+
+
+def _check_lesson_ids(bundles: Sequence[Sourced[LessonBundle]]) -> list[ContentIssue]:
+    issues: list[ContentIssue] = []
+    for lesson_id, sources in _duplicates(bundles, lambda b: b.lesson.lesson_id).items():
+        issues.extend(
+            error(s, "lesson.lesson_id", f"duplicate lesson_id {lesson_id!r}") for s in sources
+        )
+    seen: dict[str, list[str]] = defaultdict(list)
+    for entry in bundles:
+        for exercise in entry.item.exercises:
+            seen[exercise.exercise_id].append(entry.source)
+    for exercise_id, sources in seen.items():
+        if len(sources) > 1:
+            for source in dict.fromkeys(sources):
+                issues.append(
+                    error(
+                        source,
+                        "exercises.exercise_id",
+                        f"duplicate exercise_id {exercise_id!r} (found {len(sources)} times in: "
+                        f"{', '.join(dict.fromkeys(sources))})",
+                    )
+                )
+    return issues
+
+
+def _check_bundle(
+    entry: Sourced[LessonBundle], skills_by_id: Mapping[str, SkillItemSpec]
+) -> list[ContentIssue]:
+    bundle, source = entry.item, entry.source
+    lesson = bundle.lesson
+    issues: list[ContentIssue] = []
+    for skill_id in lesson.skill_ids:
+        skill = skills_by_id.get(skill_id)
+        if skill is None:
+            issues.append(error(source, "lesson.skill_ids", f"unknown skill_id {skill_id!r}"))
+        elif CEFR_ORDER[skill.level] > CEFR_ORDER[lesson.level]:
+            issues.append(
+                error(
+                    source,
+                    "lesson.level",
+                    f"lesson level {lesson.level} is below the level {skill.level} of "
+                    f"skill {skill_id!r}",
+                )
+            )
+    for s_index, slide in enumerate(lesson.slides):
+        for e_index, example in enumerate(slide.examples):
+            for word in missing_highlights(example):
+                issues.append(
+                    error(
+                        source,
+                        f"lesson.slides.{s_index}.examples.{e_index}.highlight",
+                        f"{word!r} does not occur as a word in {example.de!r}",
+                    )
+                )
+    issues.extend(_check_lesson_size(source, bundle))
+    for index, exercise in enumerate(bundle.exercises):
+        issues.extend(_check_exercise(source, index, lesson.lesson_id, lesson.skill_ids, exercise))
+    return issues
+
+
+def _check_lesson_size(source: str, bundle: LessonBundle) -> list[ContentIssue]:
+    lesson, exercises = bundle.lesson, bundle.exercises
+    issues: list[ContentIssue] = []
+
+    def too_few(field: str, found: int, required: int, what: str) -> None:
+        if found < required:
+            issues.append(error(source, field, f"{found} {what}, at least {required} required"))
+
+    too_few("lesson.slides", len(lesson.slides), MIN_SLIDES_PER_LESSON, "slides")
+    too_few("lesson.vocab", len(lesson.vocab), MIN_VOCAB_PER_LESSON, "vocab items")
+    too_few("exercises", len(exercises), MIN_EXERCISES_PER_LESSON, "exercises")
+    dialogues = sum(isinstance(b, DialogueBlock) for slide in lesson.slides for b in slide.blocks)
+    too_few("lesson.slides", dialogues, MIN_DIALOGUES_PER_LESSON, "dialogue blocks")
+    listening = sum(e.mode == "listen" for e in exercises)
+    too_few("exercises", listening, MIN_LISTEN_EXERCISES_PER_LESSON, "exercises with mode listen")
+    types = len({e.type for e in exercises})
+    too_few("exercises", types, MIN_EXERCISE_TYPES_PER_LESSON, "distinct exercise types")
+    modes = {e.mode for e in exercises}
+    issues.extend(
+        error(source, "exercises", f"no exercise with mode {mode!r}")
+        for mode in REQUIRED_EXERCISE_MODES
+        if mode not in modes
+    )
+    return issues
+
+
+def _check_exercise(
+    source: str,
+    index: int,
+    lesson_id: str,
+    lesson_skill_ids: Sequence[str],
+    exercise: Exercise,
+) -> list[ContentIssue]:
+    prefix = f"exercises.{index}"
+    issues: list[ContentIssue] = []
+    if exercise.lesson_id != lesson_id:
+        issues.append(
+            error(
+                source,
+                f"{prefix}.lesson_id",
+                f"{exercise.lesson_id!r} does not match the bundle's lesson {lesson_id!r}",
+            )
+        )
+    if exercise.skill_id not in lesson_skill_ids:
+        issues.append(
+            error(
+                source,
+                f"{prefix}.skill_id",
+                f"{exercise.skill_id!r} is not in the lesson's skill_ids",
+            )
+        )
+    for field_name, answers in (
+        ("expected", exercise.expected),
+        ("wrong_answers", exercise.wrong_answers),
+    ):
+        issues.extend(_duplicate_answers(source, f"{prefix}.{field_name}", answers))
+    overlap = {normalize_answer(a) for a in exercise.expected} & {
+        normalize_answer(a) for a in exercise.wrong_answers
+    }
+    for answer in exercise.wrong_answers:
+        if normalize_answer(answer) in overlap:
+            issues.append(
+                error(source, f"{prefix}.wrong_answers", f"{answer!r} is also an expected answer")
+            )
+    return issues
+
+
+def _duplicate_answers(source: str, field: str, answers: Sequence[str]) -> list[ContentIssue]:
+    seen: set[str] = set()
+    issues: list[ContentIssue] = []
+    for answer in answers:
+        key = normalize_answer(answer)
+        if key in seen:
+            issues.append(error(source, field, f"duplicate answer {answer!r}"))
+        seen.add(key)
+    return issues
+
+
+def _check_pictures(
+    skills: Sequence[Sourced[SkillItemSpec]],
+    bundles: Sequence[Sourced[LessonBundle]],
+    picture_ids: AbstractSet[str],
+) -> list[ContentIssue]:
+    refs = [(s.source, skill_picture_refs(s.item)) for s in skills]
+    refs.extend((b.source, bundle_picture_refs(b.item)) for b in bundles)
+    return [
+        error(source, field, f"unknown picture {picture!r} (not in the picture manifest)")
+        for source, entries in refs
+        for field, picture in entries
+        if picture not in picture_ids
+    ]
+
+
+def validate_content(
+    skills: Sequence[Sourced[SkillItemSpec]],
+    bundles: Sequence[Sourced[LessonBundle]],
+    picture_ids: AbstractSet[str] | None,
+) -> tuple[ContentIssue, ...]:
+    """Check everything that spans items. Per-item format errors are caught when parsing.
+
+    ``picture_ids`` are the ids in the picture manifest; ``None`` means the manifest could not be
+    read (reported by the caller), so picture ids are not checked.
+    """
+    issues = [*_check_unique_skills(skills), *_check_prerequisites(skills)]
+    issues.extend(_check_lesson_ids(bundles))
+    if picture_ids is not None:
+        issues.extend(_check_pictures(skills, bundles, picture_ids))
+    skills_by_id = {s.item.skill_id: s.item for s in skills}
+    for entry in bundles:
+        issues.extend(_check_bundle(entry, skills_by_id))
+    taught = {sid for b in bundles for sid in b.item.lesson.skill_ids}
+    issues.extend(
+        warning(s.source, "skill_id", f"skill {s.item.skill_id!r} has no lesson yet")
+        for s in skills
+        if s.item.skill_id not in taught
+    )
+    return tuple(issues)

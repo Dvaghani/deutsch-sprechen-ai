@@ -6,8 +6,29 @@
   "type": "answer_question",
   "prompt_en": "Say what pets you have.",
   "prompt_de": "Hast du Haustiere?",
-  "expected": ["Ich habe einen Hund.", "Ich habe keinen Hund."],
+  "expected": [
+    "Ich habe einen Hund.",
+    "Ich habe keinen Hund."
+  ],
+  "wrong_answers": [
+    "Ich habe ein Hund.",
+    "Ich habe kein Hund."
+  ],
   "accept_rule": "any sentence with correct masc. accusative article",
   "hint_en": "Hund is masculine.",
-  "difficulty": 2
+  "difficulty": 2,
+  "blocks": [
+    {
+      "type": "picture_scene",
+      "pictures": [
+        {
+          "picture": "dog"
+        },
+        {
+          "picture": "cat"
+        }
+      ],
+      "caption_en": "Which pets do you see?"
+    }
+  ]
 }

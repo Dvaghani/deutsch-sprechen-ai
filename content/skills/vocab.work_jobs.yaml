@@ -1,0 +1,79 @@
+skill_id: vocab.work_jobs
+kind: vocabulary
+level: A1
+order: 350
+topic: Arbeit und Beruf
+title: Work and jobs
+rule_en: 'Most jobs have a masculine and a feminine form, usually with -in: der Lehrer – die Lehrerin,
+  der Arzt – die Ärztin. After sein and werden there is no article: Ich bin Ingenieur. Ask "Was sind Sie
+  von Beruf?" or "Was machst du beruflich?". Say what you work as with als (Ich arbeite als Koch) and
+  where with bei + company (bei Siemens) or in + place (in einem Krankenhaus).'
+examples:
+- de: Was sind Sie von Beruf?
+  en: What do you do for a living?
+  highlight:
+  - Beruf
+- de: Ich bin Ingenieurin.
+  en: I am an engineer.
+  highlight:
+  - Ingenieurin
+- de: Er arbeitet als Koch.
+  en: He works as a cook.
+  highlight:
+  - als
+- de: Sie arbeitet bei einer Bank.
+  en: She works at a bank.
+  highlight:
+  - bei
+- de: Mein Vater ist Arzt.
+  en: My father is a doctor.
+  highlight:
+  - Arzt
+prerequisites:
+- grammar.pronouns_sein
+- grammar.dative_prepositions
+common_errors:
+- wrong: Ich arbeite wie Koch.
+  right: Ich arbeite als Koch.
+  note_en: Use als for the job you work as.
+- wrong: Sie ist Lehrer.
+  right: Sie ist Lehrerin.
+  note_en: For a woman use the -in form.
+- wrong: Ich bin ein Ingenieur.
+  right: Ich bin Ingenieur.
+  note_en: After sein a job usually has no article.
+vocab:
+- de: der Lehrer
+  en: teacher (man)
+  picture: man_teacher
+- de: die Lehrerin
+  en: teacher (woman)
+  picture: woman_teacher
+- de: der Arzt
+  en: doctor (man)
+  picture: man_health_worker
+- de: die Ärztin
+  en: doctor (woman)
+  picture: woman_health_worker
+- de: der Koch
+  en: cook (man)
+  picture: man_cook
+- de: die Köchin
+  en: cook (woman)
+  picture: woman_cook
+- de: der Student
+  en: student (man)
+  picture: man_student
+- de: die Studentin
+  en: student (woman)
+  picture: woman_student
+- de: der Ingenieur
+  en: engineer (man)
+- de: die Ingenieurin
+  en: engineer (woman)
+- de: das Büro
+  en: office
+  picture: office_building
+- de: die Arbeit
+  en: work
+  picture: briefcase

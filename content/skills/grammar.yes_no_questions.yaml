@@ -1,0 +1,42 @@
+skill_id: grammar.yes_no_questions
+kind: grammar
+level: A1
+order: 100
+topic: Person
+title: Yes/no questions
+rule_en: 'In a yes/no question the conjugated verb comes first and the subject second: Kommst du aus Indien?
+  The voice goes up at the end. Answer with ja or nein. To answer yes to a negative question use doch:
+  Kommst du nicht mit? – Doch!'
+examples:
+- de: Kommst du aus Indien?
+  en: Do you come from India?
+  highlight:
+  - Kommst
+- de: Sprechen Sie Englisch?
+  en: Do you speak English?
+  highlight:
+  - Sprechen
+- de: Ist das dein Handy?
+  en: Is that your phone?
+  highlight:
+  - Ist
+- de: Wohnt ihr in Berlin?
+  en: Do you (all) live in Berlin?
+  highlight:
+  - Wohnt
+- de: Hast du heute Zeit?
+  en: Do you have time today?
+  highlight:
+  - Hast
+prerequisites:
+- grammar.w_questions
+common_errors:
+- wrong: Du kommst aus Indien?
+  right: Kommst du aus Indien?
+  note_en: In a neutral yes/no question the verb comes first.
+- wrong: Sprechen du Englisch?
+  right: Sprichst du Englisch?
+  note_en: du takes sprichst.
+- wrong: Ist das deine Handy?
+  right: Ist das dein Handy?
+  note_en: Handy is neuter (das Handy), so dein has no ending.

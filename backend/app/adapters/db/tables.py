@@ -1,9 +1,12 @@
 """SQLAlchemy tables. Portable types only, so the move to Postgres is a URL change.
 
-Every table carries ``learner_id`` (indexed through the leading column of its key or an explicit
-index) and, except ``learners`` itself, a foreign key to ``learners``. Composite keys start with
-``learner_id`` so that adding users never needs a key change. Lessons and exercises are not
-stored here; Phase 4 loads them from committed content files.
+Every learner table carries ``learner_id`` (indexed through the leading column of its key or an
+explicit index) and, except ``learners`` itself, a foreign key to ``learners``. Composite keys
+start with ``learner_id`` so that adding users never needs a key change.
+
+The content tables (``skill_items``, ``lessons``, ``exercises``) are the shared curriculum, the
+same for every learner, so they carry no ``learner_id``. They mirror the committed files in
+``content/`` and are rewritten by ``make content-load``.
 """
 
 import datetime as dt
@@ -148,3 +151,47 @@ class LearnerFactRow(Base):
     learner_id: Mapped[str] = mapped_column(learner_fk())
     text: Mapped[str] = mapped_column(String(500))
     created_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
+
+
+class SkillItemRow(Base):
+    __tablename__ = "skill_items"
+    __table_args__ = (UniqueConstraint("order"),)
+
+    skill_id: Mapped[str] = mapped_column(String(ID_LENGTH), primary_key=True)
+    kind: Mapped[str] = mapped_column(String(STATUS_LENGTH))
+    level: Mapped[str] = mapped_column(String(STATUS_LENGTH))
+    order: Mapped[int] = mapped_column(Integer)
+    title: Mapped[str] = mapped_column(Text)
+    rule_en: Mapped[str] = mapped_column(Text)
+    examples: Mapped[list[dict[str, Any]]] = mapped_column(JSON)
+    prerequisites: Mapped[list[str]] = mapped_column(JSON)
+    common_errors: Mapped[list[dict[str, Any]]] = mapped_column(JSON)
+    topic: Mapped[str | None] = mapped_column(Text, nullable=True)
+    vocab: Mapped[list[dict[str, Any]]] = mapped_column(JSON)
+
+
+class LessonRow(Base):
+    __tablename__ = "lessons"
+
+    lesson_id: Mapped[str] = mapped_column(String(ID_LENGTH), primary_key=True)
+    level: Mapped[str] = mapped_column(String(STATUS_LENGTH))
+    goal: Mapped[str] = mapped_column(Text)
+    skill_ids: Mapped[list[str]] = mapped_column(JSON)
+    # The full lesson (slides, key points, vocab) as JSON.
+    payload: Mapped[dict[str, Any]] = mapped_column(JSON)
+
+
+class ExerciseRow(Base):
+    __tablename__ = "exercises"
+    __table_args__ = (
+        Index("ix_exercises_lesson_id", "lesson_id"),
+        Index("ix_exercises_skill_id", "skill_id"),
+    )
+
+    exercise_id: Mapped[str] = mapped_column(String(ID_LENGTH), primary_key=True)
+    lesson_id: Mapped[str] = mapped_column(ForeignKey("lessons.lesson_id", ondelete="CASCADE"))
+    skill_id: Mapped[str] = mapped_column(String(ID_LENGTH))
+    mode: Mapped[str] = mapped_column(String(STATUS_LENGTH))
+    type: Mapped[str] = mapped_column(String(CATEGORY_LENGTH))
+    difficulty: Mapped[int] = mapped_column(Integer)
+    payload: Mapped[dict[str, Any]] = mapped_column(JSON)

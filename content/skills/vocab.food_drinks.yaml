@@ -1,0 +1,91 @@
+skill_id: vocab.food_drinks
+kind: vocabulary
+level: A1
+order: 130
+topic: Essen und Trinken
+title: Food and drinks
+rule_en: 'Learn food and drink nouns with their article. Many drinks are masculine (der Kaffee, der Tee,
+  der Saft, der Wein), but das Wasser, das Bier and die Milch are not. essen changes its stem (ich esse,
+  du isst, er isst); trinken is regular. When you talk about food in general, use no article: Ich trinke
+  gern Tee. Ich esse kein Fleisch.'
+examples:
+- de: Ich trinke gern Kaffee.
+  en: I like drinking coffee.
+  highlight:
+  - Kaffee
+- de: Das Brot ist frisch.
+  en: The bread is fresh.
+  highlight:
+  - Brot
+- de: Er isst einen Apfel.
+  en: He is eating an apple.
+  highlight:
+  - Apfel
+- de: Wir trinken Wasser.
+  en: We are drinking water.
+  highlight:
+  - Wasser
+- de: Möchtest du Käse?
+  en: Would you like some cheese?
+  highlight:
+  - Käse
+prerequisites:
+- grammar.articles.nominative
+common_errors:
+- wrong: Ich trinke gern das Kaffee.
+  right: Ich trinke gern Kaffee.
+  note_en: Kaffee is masculine, and in general statements it takes no article.
+- wrong: Du esst Brot.
+  right: Du isst Brot.
+  note_en: 'essen changes its stem: du isst, er isst.'
+- wrong: Der Milch ist kalt.
+  right: Die Milch ist kalt.
+  note_en: 'Milch is feminine: die Milch.'
+vocab:
+- de: der Kaffee
+  en: coffee
+  picture: hot_beverage
+- de: der Tee
+  en: tea
+  picture: teacup_without_handle
+- de: das Wasser
+  en: water
+  picture: droplet
+- de: die Milch
+  en: milk
+  picture: glass_of_milk
+- de: der Saft
+  en: juice
+- de: das Brot
+  en: bread
+  picture: bread
+- de: der Käse
+  en: cheese
+  picture: cheese_wedge
+- de: das Ei
+  en: egg
+  picture: egg
+- de: der Apfel
+  en: apple
+  picture: red_apple
+- de: die Banane
+  en: banana
+  picture: banana
+- de: der Fisch
+  en: fish
+  picture: fish
+- de: das Fleisch
+  en: meat
+  picture: cut_of_meat
+- de: die Pizza
+  en: pizza
+  picture: pizza
+- de: der Kuchen
+  en: cake
+  picture: shortcake
+- de: die Kartoffel
+  en: potato
+  picture: potato
+- de: der Reis
+  en: rice
+  picture: cooked_rice

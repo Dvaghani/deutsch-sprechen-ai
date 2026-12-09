@@ -22,10 +22,59 @@ EXPECTED_TABLES = {
 }
 
 
+CONTENT_TABLES = {"skill_items", "lessons", "exercises"}
+
+
 def test_upgrade_head_creates_all_tables(migrated_engine: Engine) -> None:
     tables = set(inspect(migrated_engine).get_table_names())
+    assert tables >= EXPECTED_TABLES | CONTENT_TABLES
+    assert tables - EXPECTED_TABLES - CONTENT_TABLES == {"alembic_version"}
+
+
+def test_content_tables_are_shared_and_carry_no_learner_id(migrated_engine: Engine) -> None:
+    inspector = inspect(migrated_engine)
+    for table in CONTENT_TABLES:
+        assert "learner_id" not in {c["name"] for c in inspector.get_columns(table)}, table
+
+
+def test_content_tables_have_the_specified_columns(migrated_engine: Engine) -> None:
+    inspector = inspect(migrated_engine)
+    columns = {t: {c["name"] for c in inspector.get_columns(t)} for t in CONTENT_TABLES}
+    assert columns["skill_items"] == {
+        "skill_id", "kind", "level", "order", "title", "rule_en",
+        "examples", "prerequisites", "common_errors", "topic", "vocab",
+    }  # fmt: skip
+    assert columns["lessons"] == {"lesson_id", "level", "goal", "skill_ids", "payload"}
+    assert columns["exercises"] >= {
+        "exercise_id",
+        "lesson_id",
+        "skill_id",
+        "mode",
+        "type",
+        "payload",
+    }
+
+
+def test_skill_item_order_is_unique(migrated_engine: Engine) -> None:
+    uniques = inspect(migrated_engine).get_unique_constraints("skill_items")
+    assert [u["column_names"] for u in uniques] == [["order"]]
+
+
+def test_exercises_cascade_from_lessons(migrated_engine: Engine) -> None:
+    (fk,) = inspect(migrated_engine).get_foreign_keys("exercises")
+    assert fk["referred_table"] == "lessons"
+    assert fk["options"]["ondelete"] == "CASCADE"
+
+
+def test_downgrade_to_0001_drops_only_the_content_tables(
+    db_url: str, migrated_engine: Engine
+) -> None:
+    command.downgrade(alembic_config(db_url), "0001")
+    tables = set(inspect(migrated_engine).get_table_names())
+    assert not tables & CONTENT_TABLES
     assert tables >= EXPECTED_TABLES
-    assert tables - EXPECTED_TABLES == {"alembic_version"}
+    command.upgrade(alembic_config(db_url), "head")
+    assert set(inspect(migrated_engine).get_table_names()) >= CONTENT_TABLES
 
 
 def test_every_table_carries_an_indexed_learner_id(migrated_engine: Engine) -> None:

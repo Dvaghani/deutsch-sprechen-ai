@@ -11,7 +11,8 @@ export npm_config_cache ?= $(ROOT)/.cache/npm
 export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
-	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency migrate
+	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency migrate \
+	content-check content-load blocks-catalog pictures-manifest pictures
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -80,3 +81,21 @@ test-integration:
 # Create or update the database (Phase 3). URL: TUTOR_DATABASE_URL, default <repo>/data/tutor.db.
 migrate:
 	cd "$(ROOT)" && uv run alembic -c backend/alembic.ini upgrade head
+
+# Content pipeline (Phase 4): validate content/ and mirror it into the database.
+content-check:
+	cd "$(ROOT)" && uv run python backend/scripts/content_check.py $(ARGS)
+
+content-load:
+	cd "$(ROOT)" && uv run python backend/scripts/content_load.py $(ARGS)
+
+# Block catalog for the lesson-generating AI: content/BLOCKS.md and content/schema/*.json.
+blocks-catalog:
+	cd "$(ROOT)" && uv run python backend/scripts/blocks_catalog.py $(ARGS)
+
+# Pictures (Fluent Emoji, MIT): pin the manifest, then download what content/ uses.
+pictures-manifest:
+	cd "$(ROOT)" && uv run python backend/scripts/pictures.py manifest $(ARGS)
+
+pictures:
+	cd "$(ROOT)" && uv run python backend/scripts/pictures.py fetch $(ARGS)

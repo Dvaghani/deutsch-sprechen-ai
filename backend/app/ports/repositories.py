@@ -9,7 +9,16 @@ from collections.abc import Sequence
 from datetime import datetime
 from typing import Protocol
 
-from app.domain.schemas import ErrorRecord, Learner, Pattern, SessionSummary, SkillState
+from app.domain.content import ContentSyncResult, LessonBundle, SkillItemSpec
+from app.domain.schemas import (
+    ErrorRecord,
+    Exercise,
+    Learner,
+    Lesson,
+    Pattern,
+    SessionSummary,
+    SkillState,
+)
 
 
 class RepositoryError(Exception):
@@ -87,4 +96,31 @@ class FactRepository(Protocol):
 
     def list_all(self, learner_id: str) -> Sequence[str]:
         """Oldest first."""
+        ...
+
+
+class ContentRepository(Protocol):
+    """The shared curriculum (no ``learner_id``): skill items, lessons and exercises."""
+
+    def list_skill_items(self) -> tuple[SkillItemSpec, ...]:
+        """All skill items in curriculum order."""
+        ...
+
+    def get_lesson(self, lesson_id: str) -> Lesson:
+        """Raise ``NotFoundError`` for an unknown lesson."""
+        ...
+
+    def list_lessons_for_skill(self, skill_id: str) -> tuple[Lesson, ...]:
+        """Lessons that teach ``skill_id``, by lesson id."""
+        ...
+
+    def list_exercises(self, lesson_id: str) -> tuple[Exercise, ...]:
+        """Exercises of a lesson, easiest first (ties by exercise id); empty if none."""
+        ...
+
+    def replace_all(
+        self, skills: Sequence[SkillItemSpec], bundles: Sequence[LessonBundle]
+    ) -> ContentSyncResult:
+        """Make the stored content equal to the given content: insert new, update changed,
+        delete what is no longer given. Must run inside one transaction."""
         ...

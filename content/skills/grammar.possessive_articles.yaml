@@ -1,0 +1,45 @@
+skill_id: grammar.possessive_articles
+kind: grammar
+level: A1
+order: 90
+topic: Familie
+title: 'Possessive articles: mein, dein, sein, ihr'
+rule_en: 'Possessive articles say who something belongs to: mein (my), dein (your, informal), sein (his,
+  its), ihr (her), unser (our), euer (your, plural), ihr (their) and Ihr (your, formal). In the nominative
+  they take the same endings as ein: no ending for masculine and neuter nouns (mein Vater, mein Kind)
+  and -e for feminine and plural nouns (meine Mutter, meine Eltern). euer drops its second e before an
+  ending: eure Kinder.'
+examples:
+- de: Mein Bruder wohnt in Hamburg.
+  en: My brother lives in Hamburg.
+  highlight:
+  - Mein
+- de: Ist das deine Tasche?
+  en: Is that your bag?
+  highlight:
+  - deine
+- de: Sein Auto ist neu.
+  en: His car is new.
+  highlight:
+  - Sein
+- de: Ihre Kinder sind klein.
+  en: Her children are small.
+  highlight:
+  - Ihre
+- de: Unsere Wohnung ist groß.
+  en: Our flat is big.
+  highlight:
+  - Unsere
+prerequisites:
+- grammar.articles.nominative
+- vocab.family
+common_errors:
+- wrong: Das ist mein Mutter.
+  right: Das ist meine Mutter.
+  note_en: Mutter is feminine, so mein becomes meine.
+- wrong: Wo sind mein Schlüssel?
+  right: Wo sind meine Schlüssel?
+  note_en: Schlüssel is plural here, so mein becomes meine.
+- wrong: Dein Schwester ist nett.
+  right: Deine Schwester ist nett.
+  note_en: Schwester is feminine, so dein becomes deine.

@@ -1,0 +1,78 @@
+skill_id: vocab.weather
+kind: vocabulary
+level: A1
+order: 300
+topic: Wetter
+title: Weather and seasons
+rule_en: 'Weather sentences use es: Es regnet. Es schneit. Es ist warm, kalt or sonnig. Die Sonne scheint.
+  Ask "Wie ist das Wetter?". The seasons are masculine (der Frühling, der Sommer, der Herbst, der Winter)
+  and take im: im Winter.'
+examples:
+- de: Wie ist das Wetter heute?
+  en: What is the weather like today?
+  highlight:
+  - Wetter
+- de: Es regnet.
+  en: It is raining.
+  highlight:
+  - regnet
+- de: Die Sonne scheint.
+  en: The sun is shining.
+  highlight:
+  - scheint
+- de: Im Winter schneit es oft.
+  en: In winter it often snows.
+  highlight:
+  - schneit
+- de: Es ist sehr kalt.
+  en: It is very cold.
+  highlight:
+  - kalt
+prerequisites:
+- vocab.time_days
+- grammar.time_prepositions
+common_errors:
+- wrong: Es ist regnet.
+  right: Es regnet.
+  note_en: regnen is the verb itself, so no ist.
+- wrong: Ist kalt.
+  right: Es ist kalt.
+  note_en: Weather sentences need es.
+- wrong: In Sommer ist es heiß.
+  right: Im Sommer ist es heiß.
+  note_en: Seasons take im.
+vocab:
+- de: die Sonne
+  en: sun
+  picture: sun
+- de: der Regen
+  en: rain
+  picture: cloud_with_rain
+- de: der Schnee
+  en: snow
+  picture: snowflake
+- de: die Wolke
+  en: cloud
+  picture: cloud
+- de: der Wind
+  en: wind
+  picture: wind_face
+- de: das Gewitter
+  en: thunderstorm
+  picture: cloud_with_lightning
+- de: der Frühling
+  en: spring
+  picture: cherry_blossom
+- de: der Sommer
+  en: summer
+  picture: beach_with_umbrella
+- de: der Herbst
+  en: autumn
+  picture: fallen_leaf
+- de: der Winter
+  en: winter
+  picture: snowman
+- de: warm
+  en: warm
+- de: kalt
+  en: cold

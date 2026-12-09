@@ -1,0 +1,48 @@
+skill_id: grammar.perfekt_sein
+kind: grammar
+level: A1
+order: 330
+topic: Freizeit
+title: Perfekt with sein
+rule_en: 'Verbs of moving from one place to another (gehen, fahren, kommen, fliegen, laufen) and verbs
+  of change of state (aufstehen, einschlafen) form the Perfekt with sein instead of haben: Ich bin nach
+  Hause gegangen. sein and bleiben also take sein: Ich bin in Berlin gewesen. Ich bin zu Hause geblieben.
+  Most of these participles end in -en: gegangen, gefahren, gekommen, geflogen.'
+examples:
+- de: Ich bin nach Berlin gefahren.
+  en: I went to Berlin.
+  highlight:
+  - bin
+  - gefahren
+- de: Wann bist du gekommen?
+  en: When did you come?
+  highlight:
+  - bist
+  - gekommen
+- de: Wir sind ins Kino gegangen.
+  en: We went to the cinema.
+  highlight:
+  - sind
+  - gegangen
+- de: Er ist um sechs Uhr aufgestanden.
+  en: He got up at six o'clock.
+  highlight:
+  - ist
+  - aufgestanden
+- de: Sie ist zu Hause geblieben.
+  en: She stayed at home.
+  highlight:
+  - ist
+  - geblieben
+prerequisites:
+- grammar.perfekt_haben
+common_errors:
+- wrong: Ich habe nach Berlin gefahren.
+  right: Ich bin nach Berlin gefahren.
+  note_en: fahren (going somewhere) takes sein.
+- wrong: Wir haben ins Kino gegangen.
+  right: Wir sind ins Kino gegangen.
+  note_en: gehen takes sein.
+- wrong: Er ist um sechs Uhr aufgesteht.
+  right: Er ist um sechs Uhr aufgestanden.
+  note_en: 'aufstehen is irregular: aufgestanden.'

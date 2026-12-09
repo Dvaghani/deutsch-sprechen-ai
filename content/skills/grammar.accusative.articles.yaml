@@ -1,0 +1,45 @@
+skill_id: grammar.accusative.articles
+kind: grammar
+level: A1
+order: 120
+topic: Einkaufen
+title: 'Accusative articles: den, einen, keinen'
+rule_en: 'The direct object of a verb (the person or thing that the action is done to) takes the accusative
+  case. Verbs such as haben, sehen, kaufen, brauchen and möchten take an accusative object. Only the masculine
+  articles change in the accusative: der becomes den, ein becomes einen and kein becomes keinen. Feminine,
+  neuter and plural articles stay the same as in the nominative (die Katze, das Haus, die Hunde; eine,
+  ein, keine). The subject stays in the nominative: in "Ich sehe den Hund", ich is the subject and den
+  Hund is the object.'
+examples:
+- de: Ich sehe den Hund.
+  en: I see the dog.
+  highlight:
+  - den
+- de: Ich habe einen Bruder.
+  en: I have a brother.
+  highlight:
+  - einen
+- de: Er kauft einen Kuchen.
+  en: He is buying a cake.
+  highlight:
+  - einen
+- de: Sie hat keinen Hund.
+  en: She does not have a dog.
+  highlight:
+  - keinen
+- de: Wir sehen die Katze.
+  en: We see the cat.
+  highlight:
+  - die
+prerequisites:
+- grammar.articles.nominative
+common_errors:
+- wrong: Ich habe ein Hund.
+  right: Ich habe einen Hund.
+  note_en: Hund is masculine and the direct object of haben, so ein becomes einen.
+- wrong: Ich sehe der Mann.
+  right: Ich sehe den Mann.
+  note_en: Mann is masculine and the direct object of sehen, so der becomes den.
+- wrong: Er hat kein Bruder.
+  right: Er hat keinen Bruder.
+  note_en: Bruder is masculine and the direct object of haben, so kein becomes keinen.

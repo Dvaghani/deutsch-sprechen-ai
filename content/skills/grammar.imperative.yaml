@@ -1,0 +1,47 @@
+skill_id: grammar.imperative
+kind: grammar
+level: A1
+order: 280
+topic: Alltag
+title: 'The imperative: requests and instructions'
+rule_en: 'Sie form: verb first, then Sie: Kommen Sie bitte! du form: take the du form and drop -st and
+  du: du kommst becomes Komm!, du nimmst becomes Nimm! Verbs that change a to ä drop the umlaut: du fährst
+  becomes Fahr! ihr form: the ihr form without ihr: Kommt! sein is irregular: Sei leise! Seid leise! Seien
+  Sie leise! Separable prefixes go to the end: Steh auf! Add bitte to make it polite.'
+examples:
+- de: Kommen Sie bitte herein!
+  en: Please come in!
+  highlight:
+  - Kommen
+  - Sie
+- de: Nimm das Buch!
+  en: Take the book!
+  highlight:
+  - Nimm
+- de: Mach bitte das Fenster zu!
+  en: Please close the window!
+  highlight:
+  - Mach
+  - zu
+- de: Seid bitte leise!
+  en: Please be quiet, everyone!
+  highlight:
+  - Seid
+- de: Steh auf!
+  en: Get up!
+  highlight:
+  - Steh
+  - auf
+prerequisites:
+- grammar.stem_changing_verbs
+- grammar.separable_verbs
+common_errors:
+- wrong: Kommst bitte!
+  right: Komm bitte!
+  note_en: In the du imperative drop -st and du.
+- wrong: Nehm das Buch!
+  right: Nimm das Buch!
+  note_en: 'nehmen keeps its i in the du imperative: nimm.'
+- wrong: Sie kommen bitte!
+  right: Kommen Sie bitte!
+  note_en: In the Sie imperative the verb comes first.

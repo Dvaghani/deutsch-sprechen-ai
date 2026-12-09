@@ -1,0 +1,82 @@
+skill_id: vocab.body_health
+kind: vocabulary
+level: A1
+order: 290
+topic: Gesundheit
+title: Body and health
+rule_en: 'Say what hurts with wehtun: Mein Kopf tut weh (one thing), Meine Füße tun weh (several). Or
+  use -schmerzen: Ich habe Kopfschmerzen, Bauchschmerzen, Rückenschmerzen. Say how you feel with sein
+  (Ich bin krank, Ich bin müde) and symptoms with haben (Ich habe Fieber, Ich habe Husten). The doctor
+  gives instructions in the imperative: Bleiben Sie im Bett!'
+examples:
+- de: Mein Kopf tut weh.
+  en: My head hurts.
+  highlight:
+  - tut
+  - weh
+- de: Meine Füße tun weh.
+  en: My feet hurt.
+  highlight:
+  - tun
+- de: Ich habe Fieber.
+  en: I have a fever.
+  highlight:
+  - Fieber
+- de: Ich bin krank.
+  en: I am ill.
+  highlight:
+  - krank
+- de: Bleiben Sie zwei Tage im Bett!
+  en: Stay in bed for two days!
+  highlight:
+  - Bleiben
+prerequisites:
+- grammar.articles.nominative
+- grammar.imperative
+common_errors:
+- wrong: Meine Füße tut weh.
+  right: Meine Füße tun weh.
+  note_en: Füße is plural, so the verb is tun.
+- wrong: Ich bin Fieber.
+  right: Ich habe Fieber.
+  note_en: 'Symptoms go with haben: Ich habe Fieber.'
+vocab:
+- de: der Kopf
+  en: head
+- de: das Auge
+  en: eye
+  picture: eye
+- de: das Ohr
+  en: ear
+  picture: ear
+- de: die Nase
+  en: nose
+  picture: nose
+- de: der Mund
+  en: mouth
+  picture: mouth
+- de: die Hand
+  en: hand
+  picture: raised_hand
+- de: der Fuß
+  en: foot
+  picture: foot
+- de: das Bein
+  en: leg
+  picture: leg
+- de: der Bauch
+  en: belly, stomach
+- de: der Rücken
+  en: back
+- de: der Arzt
+  en: doctor (man)
+  picture: man_health_worker
+- de: die Ärztin
+  en: doctor (woman)
+  picture: woman_health_worker
+- de: das Fieber
+  en: fever
+  picture: thermometer
+- de: die Tablette
+  en: tablet, pill
+  picture: pill

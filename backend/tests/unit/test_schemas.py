@@ -149,3 +149,130 @@ def test_session_phase_must_be_known() -> None:
     data["stopped_at"]["phase"] = "nap"
     with pytest.raises(ValidationError):
         SessionSummary.model_validate(data)
+
+
+# --- blocks, pictures and the exercise types added with the block catalog ------------------
+
+
+def exercise(**overrides: Any) -> dict[str, Any]:
+    return {**load("exercise"), **overrides}
+
+
+def dialogue_block() -> dict[str, Any]:
+    line = {"speaker": "A", "de": "Hallo.", "en": "Hello."}
+    return {"type": "dialogue", "lines": [line, {**line, "speaker": "B"}]}
+
+
+def test_slide_blocks_and_vocab_pictures_are_parsed_as_typed_models() -> None:
+    lesson = Lesson.model_validate(load("lesson"))
+    assert lesson.slides[0].blocks[0].type == "contrast_pair"
+    assert lesson.vocab[0].picture == "dog"
+
+
+def test_blocks_default_to_empty_so_old_lessons_still_parse() -> None:
+    data = load("lesson")
+    del data["slides"][0]["blocks"]
+    del data["vocab"][0]["picture"]
+    lesson = Lesson.model_validate(data)
+    assert lesson.slides[0].blocks == ()
+    assert lesson.vocab[0].picture is None
+
+
+def test_a_slide_with_an_unknown_block_type_is_rejected() -> None:
+    data = load("lesson")
+    data["slides"][0]["blocks"] = [{"type": "hologram"}]
+    with pytest.raises(ValidationError):
+        Lesson.model_validate(data)
+
+
+def test_a_slide_block_with_a_bad_prop_is_rejected_with_its_path() -> None:
+    data = load("lesson")
+    data["slides"][0]["blocks"] = [{"type": "clock", "time": "25:00", "formal_de": "x"}]
+    with pytest.raises(ValidationError, match=r"slides\.0\.blocks\.0\.clock\.time"):
+        Lesson.model_validate(data)
+
+
+def test_exercise_blocks_are_parsed() -> None:
+    parsed = Exercise.model_validate(load("exercise"))
+    assert parsed.blocks[0].type == "picture_scene"
+
+
+def test_multiple_choice_with_valid_choices_parses() -> None:
+    parsed = Exercise.model_validate(
+        exercise(
+            type="multiple_choice",
+            choices=["einen", "ein", "eine"],
+            expected=["einen"],
+            wrong_answers=[],
+        )
+    )
+    assert parsed.choices == ("einen", "ein", "eine")
+
+
+@pytest.mark.parametrize(
+    ("choices", "expected", "message"),
+    [
+        (["einen"], ["einen"], "at least 2 distinct"),
+        ([], ["einen"], "at least 2 distinct"),
+        (["einen", "Einen"], ["einen"], "at least 2 distinct"),
+        (["einen", "ein"], [], "at least one expected"),
+        (["einen", "ein"], ["eine"], "not one of the choices"),
+        (["einen", "ein"], ["einen", "eine"], "'eine'"),
+    ],
+)
+def test_multiple_choice_rules(choices: list[str], expected: list[str], message: str) -> None:
+    with pytest.raises(ValidationError, match=message):
+        Exercise.model_validate(
+            exercise(type="multiple_choice", choices=choices, expected=expected, wrong_answers=[])
+        )
+
+
+def test_listen_exercise_needs_audio_or_a_dialogue_block() -> None:
+    with pytest.raises(ValidationError, match="audio_de or a dialogue"):
+        Exercise.model_validate(exercise(mode="listen", type="answer_question", blocks=[]))
+    assert Exercise.model_validate(exercise(mode="listen", audio_de="Hast du Haustiere?"))
+    assert Exercise.model_validate(
+        exercise(mode="listen", type="answer_question", blocks=[dialogue_block()])
+    )
+
+
+def test_a_non_dialogue_block_does_not_satisfy_a_listen_exercise() -> None:
+    with pytest.raises(ValidationError, match="audio_de or a dialogue"):
+        Exercise.model_validate(exercise(mode="listen", type="answer_question"))
+
+
+def dictation(**overrides: Any) -> dict[str, Any]:
+    base = {
+        "mode": "listen",
+        "type": "dictation",
+        "audio_de": "Ich habe einen Hund.",
+        "expected": ["Ich habe einen Hund."],
+        "wrong_answers": [],
+    }
+    return exercise(**{**base, **overrides})
+
+
+def test_valid_dictation_parses() -> None:
+    assert Exercise.model_validate(dictation()).audio_de == "Ich habe einen Hund."
+
+
+@pytest.mark.parametrize(
+    ("changes", "message"),
+    [
+        ({"mode": "write"}, "mode 'listen'"),
+        ({"audio_de": None}, "audio_de"),
+        ({"expected": ["Ich habe einen Hund"]}, r"exactly \[audio_de\]"),
+        ({"expected": ["Ich habe einen Hund.", "Ich habe keinen Hund."]}, r"exactly \[audio_de\]"),
+        ({"expected": []}, r"exactly \[audio_de\]"),
+    ],
+)
+def test_dictation_rules(changes: dict[str, Any], message: str) -> None:
+    with pytest.raises(ValidationError, match=message):
+        Exercise.model_validate(dictation(**changes))
+
+
+def test_new_exercise_fields_default_to_empty_for_old_exercises() -> None:
+    data = load("exercise")
+    del data["blocks"]
+    parsed = Exercise.model_validate(data)
+    assert (parsed.blocks, parsed.choices, parsed.audio_de) == ((), (), None)

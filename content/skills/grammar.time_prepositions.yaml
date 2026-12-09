@@ -1,0 +1,42 @@
+skill_id: grammar.time_prepositions
+kind: grammar
+level: A1
+order: 170
+topic: Zeit
+title: 'Time prepositions: um, am, im'
+rule_en: Use um with clock times (um acht Uhr), am with days and parts of the day (am Montag, am Morgen,
+  am Abend, am Wochenende; but in der Nacht), and im with months and seasons (im Mai, im Sommer). Ask
+  "Wann ...?" for when and "Um wie viel Uhr ...?" for the exact time.
+examples:
+- de: Der Kurs beginnt um neun Uhr.
+  en: The course starts at nine o'clock.
+  highlight:
+  - um
+- de: Am Montag arbeite ich.
+  en: On Monday I work.
+  highlight:
+  - Am
+- de: Im Sommer fahren wir nach Italien.
+  en: In summer we go to Italy.
+  highlight:
+  - Im
+- de: Am Abend sehe ich fern.
+  en: In the evening I watch TV.
+  highlight:
+  - Am
+- de: Mein Geburtstag ist im April.
+  en: My birthday is in April.
+  highlight:
+  - im
+prerequisites:
+- vocab.time_days
+common_errors:
+- wrong: Ich komme am acht Uhr.
+  right: Ich komme um acht Uhr.
+  note_en: Clock times take um.
+- wrong: Im Montag habe ich frei.
+  right: Am Montag habe ich frei.
+  note_en: Days take am.
+- wrong: Am Mai ist es warm.
+  right: Im Mai ist es warm.
+  note_en: Months take im.

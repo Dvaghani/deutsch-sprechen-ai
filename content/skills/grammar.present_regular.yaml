@@ -1,0 +1,42 @@
+skill_id: grammar.present_regular
+kind: grammar
+level: A1
+order: 30
+topic: Person
+title: Present tense of regular verbs
+rule_en: 'Remove -en from the infinitive to get the stem (wohn-en) and add the endings: ich -e, du -st,
+  er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Stems ending in -t or -d add an e before -st and -t: du
+  arbeitest, er arbeitet. Stems ending in -s, -ß or -z only add -t for du: du heißt, du tanzt.'
+examples:
+- de: Ich wohne in Berlin.
+  en: I live in Berlin.
+  highlight:
+  - wohne
+- de: Du lernst Deutsch.
+  en: You are learning German.
+  highlight:
+  - lernst
+- de: Er kommt aus Spanien.
+  en: He comes from Spain.
+  highlight:
+  - kommt
+- de: Wir spielen Fußball.
+  en: We play football.
+  highlight:
+  - spielen
+- de: Sie arbeitet in München.
+  en: She works in Munich.
+  highlight:
+  - arbeitet
+prerequisites:
+- grammar.pronouns_sein
+common_errors:
+- wrong: Er spielen Gitarre.
+  right: Er spielt Gitarre.
+  note_en: er, sie and es take the ending -t.
+- wrong: Ich lernt Deutsch.
+  right: Ich lerne Deutsch.
+  note_en: ich takes the ending -e.
+- wrong: Du arbeitst viel.
+  right: Du arbeitest viel.
+  note_en: 'A stem ending in -t adds an e: du arbeitest.'

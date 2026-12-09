@@ -1,0 +1,43 @@
+skill_id: grammar.pronouns_sein
+kind: grammar
+level: A1
+order: 20
+topic: Person
+title: Personal pronouns and the verb sein
+rule_en: 'The personal pronouns are ich, du, er, sie, es, wir, ihr, sie (they) and Sie (formal you, singular
+  and plural). The verb sein (to be) is irregular: ich bin, du bist, er/sie/es ist, wir sind, ihr seid,
+  sie/Sie sind. Use sein for names, origin, jobs and descriptions. After sein a job usually has no article:
+  Ich bin Lehrerin.'
+examples:
+- de: Ich bin Ravi.
+  en: I am Ravi.
+  highlight:
+  - bin
+- de: Du bist sehr nett.
+  en: You are very nice.
+  highlight:
+  - bist
+- de: Sie ist Ärztin.
+  en: She is a doctor.
+  highlight:
+  - ist
+- de: Wir sind aus Indien.
+  en: We are from India.
+  highlight:
+  - sind
+- de: Seid ihr müde?
+  en: Are you (all) tired?
+  highlight:
+  - Seid
+prerequisites:
+- chunk.greetings
+common_errors:
+- wrong: Er bist Lehrer.
+  right: Er ist Lehrer.
+  note_en: er, sie and es take ist.
+- wrong: Wir ist aus Indien.
+  right: Wir sind aus Indien.
+  note_en: wir takes sind.
+- wrong: Ich bin ein Lehrer.
+  right: Ich bin Lehrer.
+  note_en: After sein a job usually has no article.

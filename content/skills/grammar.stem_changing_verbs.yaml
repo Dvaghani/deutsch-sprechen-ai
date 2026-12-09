@@ -1,0 +1,44 @@
+skill_id: grammar.stem_changing_verbs
+kind: grammar
+level: A1
+order: 190
+topic: Alltag
+title: Verbs with a stem change
+rule_en: 'Some common verbs change their stem vowel, but only in the du and er/sie/es forms: e becomes
+  i (sprechen: du sprichst, er spricht; essen: du isst, er isst; nehmen: du nimmst, er nimmt; helfen:
+  du hilfst, er hilft), e becomes ie (lesen: du liest, er liest; sehen: du siehst, er sieht), and a becomes
+  ä (fahren: du fährst, er fährt; schlafen: du schläfst, er schläft). ich, wir, ihr and sie/Sie keep the
+  normal stem.'
+examples:
+- de: Er spricht gut Deutsch.
+  en: He speaks German well.
+  highlight:
+  - spricht
+- de: Du fährst zu schnell.
+  en: You drive too fast.
+  highlight:
+  - fährst
+- de: Sie liest ein Buch.
+  en: She is reading a book.
+  highlight:
+  - liest
+- de: Was isst du gern?
+  en: What do you like to eat?
+  highlight:
+  - isst
+- de: Das Baby schläft.
+  en: The baby is sleeping.
+  highlight:
+  - schläft
+prerequisites:
+- grammar.present_regular
+common_errors:
+- wrong: Er sprecht Deutsch.
+  right: Er spricht Deutsch.
+  note_en: 'sprechen changes e to i: er spricht.'
+- wrong: Du fahrst nach Hause.
+  right: Du fährst nach Hause.
+  note_en: 'fahren changes a to ä: du fährst.'
+- wrong: Sie lest ein Buch.
+  right: Sie liest ein Buch.
+  note_en: 'lesen changes e to ie: sie liest.'

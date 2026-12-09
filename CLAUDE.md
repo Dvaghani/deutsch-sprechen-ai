@@ -20,7 +20,7 @@ A speaking-first AI German tutor. Self-use for now, sold as a product later: add
 | --- | --- |
 | Backend | Python 3.12, FastAPI, uv for environment and dependencies, one `pyproject.toml` |
 | Front end | React + TypeScript (Vite), served by FastAPI in production mode |
-| Database | SQLite through SQLAlchemy 2.0, Alembic migrations from the first table (moves to Postgres later). Every table carries `learner_id` |
+| Database | SQLite through SQLAlchemy 2.0, Alembic migrations from the first table (moves to Postgres later). Every learner-data table carries `learner_id`; shared curriculum tables (skill items, lessons, exercises) do not |
 | Speech-to-text | faster-whisper `small` int8, language forced to German, for open transcription. Parakeet TDT 0.6B v3 int8 ONNX (`onnx-asr`) as the comparison backend only. See `docs/adr/0003-whisper-open-transcription-verified-clips.md` |
 | Drill answer verification | Phoneme CTC `wav2vec2-lv-60-espeak-cv-ft` (Apache-2.0, ONNX) scores the expected and known-wrong answers against the audio; candidates phonemized with `espeak-ng`. Soft feedback: never a hard "wrong" on an unsure margin or a hard-to-hear pair (-e/-er, umlauts, final -e/-n); ask "did you mean ...?" and offer a replay. See `docs/adr/0003-whisper-open-transcription-verified-clips.md` |
 | Text-to-speech | Piper with the `de_DE-thorsten-medium` voice (CC0). Don't use voices with non-commercial licences |
@@ -75,5 +75,10 @@ Run from the repo root. The Makefile sets the uv and npm environment variables (
 - `make review-clips ARGS="..."`: `review_clips.py`, listen to every recorded clip and mark it matches / doesn't match (`--only mistakes|correct`, `--unreviewed`, `--start NN`); prints re-record commands for mismatches. `stt-eval` and `stt-candidates` skip mismatch clips and, once `review.json` exists, use only verified ones (`--include-unreviewed` to override)
 - `make llm-latency ARGS="..."`: `llm_latency.py`, 5 sequential real calls through `create_llm` (the `claude -p` backend, uses Pro usage) with the `latency_probe` prompt; prints per-call latency, median and worst (`--calls N`, `--model haiku|sonnet|opus`); exits non-zero if any call failed
 - `make migrate`: Alembic `upgrade head` on `TUTOR_DATABASE_URL` (default `data/tutor.db`, gitignored); creates the file and tables
+- `make content-check ARGS="..."`: `content_check.py`, validates `content/` (skill item YAML, lesson bundle JSON, cross-file rules); prints every error and warning with file and field, then counts; exits 1 on any error (`--content-dir` to point elsewhere)
+- `make content-load ARGS="..."`: `content_load.py`, runs the same validation (refuses to load on any error), then mirrors `content/` into the database (`TUTOR_DATABASE_URL`, run `make migrate` first): inserts, updates and deletes in one transaction, prints counts; safe to run repeatedly
+- `make blocks-catalog ARGS="..."`: `blocks_catalog.py`, regenerates `content/BLOCKS.md` (block catalog, lesson size rules and composition guide for the lesson-generating AI) and `content/schema/lesson-bundle.schema.json` (for the Phase 5 TS/zod mirror) from `backend/app/domain/blocks.py`; `--check` exits 1 if either is stale (a unit test also fails when they are)
+- `make pictures-manifest ARGS="..."`: `pictures.py manifest`, writes `content/pictures/manifest.json` (picture id to Fluent Emoji SVG path, MIT, pinned to a commit; keeps the pinned commit unless `--latest` or `--commit SHA`); picture ids in content are validated against it
+- `make pictures`: `pictures.py fetch`, downloads only the SVGs `content/` uses into `frontend/public/pictures/` (committed to git) with the MIT licence file; skips files already there
 - `make test-integration`: pytest `-m integration` (needs the models; skipped by default)
 - `source scripts/env.sh`: sets the same environment variables for interactive `uv run`

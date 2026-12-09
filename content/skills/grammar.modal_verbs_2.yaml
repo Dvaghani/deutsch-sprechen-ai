@@ -1,0 +1,44 @@
+skill_id: grammar.modal_verbs_2
+kind: grammar
+level: A1
+order: 230
+topic: Alltag
+title: 'Modal verbs: müssen and dürfen'
+rule_en: 'müssen (must, have to): muss, musst, muss, müssen, müsst, müssen. dürfen (may, be allowed to):
+  darf, darfst, darf, dürfen, dürft, dürfen. They build the same sentence frame as können: Ich muss heute
+  arbeiten. Careful with the negative: nicht müssen means "don''t have to" (Du musst nicht kommen), while
+  nicht dürfen means "must not" (Hier darf man nicht parken).'
+examples:
+- de: Ich muss heute arbeiten.
+  en: I have to work today.
+  highlight:
+  - muss
+  - arbeiten
+- de: Du musst nicht kommen.
+  en: You don't have to come.
+  highlight:
+  - musst
+  - nicht
+- de: Hier darf man nicht parken.
+  en: You must not park here.
+  highlight:
+  - darf
+- de: Darf ich das Fenster öffnen?
+  en: May I open the window?
+  highlight:
+  - Darf
+  - öffnen
+- de: Wir müssen früh aufstehen.
+  en: We have to get up early.
+  highlight:
+  - müssen
+  - aufstehen
+prerequisites:
+- grammar.modal_verbs_1
+common_errors:
+- wrong: Wir müssen heute früh aufstehe.
+  right: Wir müssen heute früh aufstehen.
+  note_en: After a modal verb use the full infinitive with -en.
+- wrong: Er muss arbeitet.
+  right: Er muss arbeiten.
+  note_en: The second verb is an infinitive at the end.

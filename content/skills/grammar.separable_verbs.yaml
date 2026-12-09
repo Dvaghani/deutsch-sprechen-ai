@@ -1,0 +1,48 @@
+skill_id: grammar.separable_verbs
+kind: grammar
+level: A1
+order: 200
+topic: Alltag
+title: Separable verbs
+rule_en: 'Many verbs have a stressed prefix such as auf-, an-, ein-, aus-, mit-, fern- or zurück-. In
+  statements and questions the prefix goes to the very end of the sentence, while the conjugated verb
+  stays in position 2 (or position 1 in a yes/no question): aufstehen becomes Ich stehe um sieben Uhr
+  auf. In the infinitive, for example after a modal verb, the verb stays together: Ich muss früh aufstehen.'
+examples:
+- de: Ich stehe um sieben Uhr auf.
+  en: I get up at seven o'clock.
+  highlight:
+  - stehe
+  - auf
+- de: Wann rufst du mich an?
+  en: When will you call me?
+  highlight:
+  - rufst
+  - an
+- de: Wir kaufen im Supermarkt ein.
+  en: We shop at the supermarket.
+  highlight:
+  - kaufen
+  - ein
+- de: Am Abend sieht er fern.
+  en: In the evening he watches TV.
+  highlight:
+  - sieht
+  - fern
+- de: Kommst du mit?
+  en: Are you coming along?
+  highlight:
+  - Kommst
+  - mit
+prerequisites:
+- grammar.word_order_v2
+common_errors:
+- wrong: Ich aufstehe um sieben Uhr.
+  right: Ich stehe um sieben Uhr auf.
+  note_en: The prefix auf goes to the end of the sentence.
+- wrong: Wir einkaufen heute.
+  right: Wir kaufen heute ein.
+  note_en: The prefix ein goes to the end of the sentence.
+- wrong: Er ruft an mich.
+  right: Er ruft mich an.
+  note_en: The prefix an comes last, after the object.

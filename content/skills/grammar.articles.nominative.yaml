@@ -1,0 +1,44 @@
+skill_id: grammar.articles.nominative
+kind: grammar
+level: A1
+order: 70
+topic: Alltag
+title: 'Articles: der, die, das and ein, eine'
+rule_en: 'Every German noun has one of three genders: masculine, feminine or neuter. The definite article
+  (the) is der for masculine, die for feminine and das for neuter nouns; in the plural it is die for all
+  genders. The indefinite article (a, an) is ein for masculine and neuter nouns and eine for feminine
+  nouns; there is no plural form of ein. The gender is not predictable from the meaning, so learn every
+  noun together with its article (der Hund, die Katze, das Haus). In the nominative, which is the case
+  of the subject of the sentence, these are the forms you use.'
+examples:
+- de: Der Hund ist klein.
+  en: The dog is small.
+  highlight:
+  - Der
+- de: Die Katze schläft.
+  en: The cat is sleeping.
+  highlight:
+  - Die
+- de: Das Haus ist groß.
+  en: The house is big.
+  highlight:
+  - Das
+- de: Ein Mann kommt.
+  en: A man is coming.
+  highlight:
+  - Ein
+- de: Eine Frau liest ein Buch.
+  en: A woman is reading a book.
+  highlight:
+  - Eine
+prerequisites: []
+common_errors:
+- wrong: Das Hund ist klein.
+  right: Der Hund ist klein.
+  note_en: Hund is masculine, so the definite article is der, not das.
+- wrong: Der Katze schläft.
+  right: Die Katze schläft.
+  note_en: Katze is feminine, so the definite article is die.
+- wrong: Ein Frau kommt.
+  right: Eine Frau kommt.
+  note_en: Frau is feminine, so the indefinite article is eine.

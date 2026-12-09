@@ -1,0 +1,42 @@
+skill_id: grammar.adjectives_predicative
+kind: grammar
+level: A1
+order: 250
+topic: Wohnen
+title: Adjectives after sein
+rule_en: 'After sein and finden an adjective has no ending: Das Zimmer ist groß. Ich finde die Wohnung
+  schön. Make it stronger with sehr (very), weaker with ziemlich (quite), and use zu for too: Die Wohnung
+  ist zu teuer. Learn adjectives in pairs of opposites: groß – klein, alt – neu, alt – jung, teuer – billig,
+  hell – dunkel.'
+examples:
+- de: Das Zimmer ist sehr groß.
+  en: The room is very big.
+  highlight:
+  - groß
+- de: Die Wohnung ist zu teuer.
+  en: The flat is too expensive.
+  highlight:
+  - zu
+  - teuer
+- de: Ich finde die Küche schön.
+  en: I think the kitchen is nice.
+  highlight:
+  - schön
+- de: Der Film ist langweilig.
+  en: The film is boring.
+  highlight:
+  - langweilig
+- de: Mein Opa ist alt, aber fit.
+  en: My grandpa is old but fit.
+  highlight:
+  - alt
+prerequisites:
+- grammar.pronouns_sein
+- vocab.housing
+common_errors:
+- wrong: Das Zimmer ist großes.
+  right: Das Zimmer ist groß.
+  note_en: After sein the adjective has no ending.
+- wrong: Ich finde die Küche ist schön.
+  right: Ich finde die Küche schön.
+  note_en: With finden, leave out ist.

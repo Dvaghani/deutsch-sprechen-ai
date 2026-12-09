@@ -1,0 +1,45 @@
+skill_id: grammar.negation
+kind: grammar
+level: A1
+order: 110
+topic: Alltag
+title: 'Negation: nicht and kein'
+rule_en: 'Use kein to negate a noun that would have ein or no article: Ich habe ein Auto becomes Ich habe
+  kein Auto, and Ich trinke Kaffee becomes Ich trinke keinen Kaffee. kein takes the same endings as ein.
+  Use nicht for everything else: verbs, adjectives, names, and nouns with der, die, das or mein. nicht
+  usually goes to the end of the sentence or right before the word it negates: Er kommt heute nicht. Das
+  ist nicht mein Buch.'
+examples:
+- de: Ich habe kein Auto.
+  en: I don't have a car.
+  highlight:
+  - kein
+- de: Das ist keine Katze.
+  en: That is not a cat.
+  highlight:
+  - keine
+- de: Er kommt heute nicht.
+  en: He is not coming today.
+  highlight:
+  - nicht
+- de: Das Essen ist nicht teuer.
+  en: The food is not expensive.
+  highlight:
+  - nicht
+- de: Das ist nicht mein Handy.
+  en: That is not my phone.
+  highlight:
+  - nicht
+prerequisites:
+- grammar.articles.nominative
+- grammar.yes_no_questions
+common_errors:
+- wrong: Ich habe nicht Auto.
+  right: Ich habe kein Auto.
+  note_en: Negate a noun without der, die or das with kein.
+- wrong: Das ist kein mein Buch.
+  right: Das ist nicht mein Buch.
+  note_en: With mein, negate with nicht.
+- wrong: Ich nicht komme.
+  right: Ich komme nicht.
+  note_en: nicht goes after the verb, here at the end.

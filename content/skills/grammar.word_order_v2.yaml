@@ -1,0 +1,44 @@
+skill_id: grammar.word_order_v2
+kind: grammar
+level: A1
+order: 180
+topic: Alltag
+title: The verb in position 2
+rule_en: 'In a German statement the conjugated verb is always the second element. The first position can
+  be the subject, but also a time, a place or an object; then the subject moves directly behind the verb:
+  Ich arbeite heute becomes Heute arbeite ich. The first element can be several words (Am Montag, In Berlin)
+  and still counts as one position.'
+examples:
+- de: Heute arbeite ich zu Hause.
+  en: Today I am working from home.
+  highlight:
+  - arbeite
+- de: Am Wochenende spielen wir Fußball.
+  en: At the weekend we play football.
+  highlight:
+  - spielen
+- de: In Berlin wohnt mein Bruder.
+  en: My brother lives in Berlin.
+  highlight:
+  - wohnt
+- de: Morgen kommt meine Mutter.
+  en: My mother is coming tomorrow.
+  highlight:
+  - kommt
+- de: Jetzt lerne ich Deutsch.
+  en: Now I am learning German.
+  highlight:
+  - lerne
+prerequisites:
+- grammar.time_prepositions
+- grammar.present_regular
+common_errors:
+- wrong: Heute ich arbeite zu Hause.
+  right: Heute arbeite ich zu Hause.
+  note_en: The verb comes second, so the subject moves behind it.
+- wrong: Am Montag wir spielen Fußball.
+  right: Am Montag spielen wir Fußball.
+  note_en: Am Montag is position 1, the verb is position 2.
+- wrong: Morgen meine Mutter kommt.
+  right: Morgen kommt meine Mutter.
+  note_en: The verb comes second, right after Morgen.

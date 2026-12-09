@@ -1,0 +1,83 @@
+skill_id: vocab.city_transport
+kind: vocabulary
+level: A1
+order: 260
+topic: Reisen und Verkehr
+title: 'In the city: places and transport'
+rule_en: 'Places: der Bahnhof, die Post, die Bank, der Supermarkt, das Krankenhaus, die Schule, die Apotheke.
+  Transport: der Bus, die U-Bahn, der Zug, das Auto, das Fahrrad, das Taxi, das Flugzeug. Ask the way
+  with "Wo ist ...?" or "Wie komme ich zum Bahnhof?". Say how you travel with mit and the dative: mit
+  dem Bus, mit der U-Bahn (more on the dative in the next items).'
+examples:
+- de: Wo ist der Bahnhof?
+  en: Where is the station?
+  highlight:
+  - Bahnhof
+- de: Ich fahre mit dem Bus.
+  en: I go by bus.
+  highlight:
+  - Bus
+- de: Die Apotheke ist hier links.
+  en: The pharmacy is here on the left.
+  highlight:
+  - Apotheke
+- de: Wie komme ich zum Krankenhaus?
+  en: How do I get to the hospital?
+  highlight:
+  - Krankenhaus
+- de: Das Taxi wartet.
+  en: The taxi is waiting.
+  highlight:
+  - Taxi
+prerequisites:
+- grammar.articles.nominative
+common_errors:
+- wrong: Wo ist die Bahnhof?
+  right: Wo ist der Bahnhof?
+  note_en: 'Bahnhof is masculine: der Bahnhof.'
+- wrong: Ich fahre mit Bus.
+  right: Ich fahre mit dem Bus.
+  note_en: 'mit needs an article here: mit dem Bus.'
+vocab:
+- de: der Bahnhof
+  en: station
+  picture: station
+- de: die Bank
+  en: bank
+  picture: bank
+- de: der Supermarkt
+  en: supermarket
+  picture: shopping_cart
+- de: das Krankenhaus
+  en: hospital
+  picture: hospital
+- de: die Schule
+  en: school
+  picture: school
+- de: die Post
+  en: post office
+  picture: post_office
+- de: die Apotheke
+  en: pharmacy
+  picture: pill
+- de: der Bus
+  en: bus
+  picture: bus
+- de: der Zug
+  en: train
+  picture: train
+- de: die U-Bahn
+  en: underground, subway
+  picture: metro
+- de: das Auto
+  en: car
+  picture: automobile
+- de: das Fahrrad
+  en: bicycle
+  picture: bicycle
+- de: das Taxi
+  en: taxi
+  picture: taxi
+- de: das Flugzeug
+  en: aeroplane
+  picture: airplane

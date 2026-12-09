@@ -1,0 +1,73 @@
+skill_id: vocab.time_days
+kind: vocabulary
+level: A1
+order: 160
+topic: Zeit
+title: Days of the week and telling the time
+rule_en: 'The days are Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag and Sonntag; all are masculine
+  (der Montag). Ask the time with "Wie spät ist es?" or "Wie viel Uhr ist es?". Official times use 24
+  hours: Es ist vierzehn Uhr dreißig. In everyday speech say Viertel nach drei (3:15), halb vier (3:30,
+  literally half to four) and Viertel vor vier (3:45). Uhr never takes a plural ending: acht Uhr.'
+examples:
+- de: Es ist acht Uhr.
+  en: It is eight o'clock.
+  highlight:
+  - Uhr
+- de: Es ist halb vier.
+  en: It is half past three.
+  highlight:
+  - halb
+- de: Heute ist Montag.
+  en: Today is Monday.
+  highlight:
+  - Montag
+- de: Es ist Viertel nach zwei.
+  en: It is quarter past two.
+  highlight:
+  - Viertel
+  - nach
+- de: Morgen ist Samstag.
+  en: Tomorrow is Saturday.
+  highlight:
+  - Samstag
+prerequisites:
+- vocab.numbers
+common_errors:
+- wrong: Es ist halb drei.
+  right: Es ist halb vier.
+  note_en: 'For 3:30 say halb vier: halb counts toward the next hour.'
+- wrong: Es ist acht Uhren.
+  right: Es ist acht Uhr.
+  note_en: Uhr has no plural ending in times.
+vocab:
+- de: der Montag
+  en: Monday
+- de: der Dienstag
+  en: Tuesday
+- de: der Mittwoch
+  en: Wednesday
+- de: der Donnerstag
+  en: Thursday
+- de: der Freitag
+  en: Friday
+- de: der Samstag
+  en: Saturday
+- de: der Sonntag
+  en: Sunday
+- de: die Uhr
+  en: clock; o'clock
+  picture: alarm_clock
+- de: die Woche
+  en: week
+  picture: calendar
+- de: der Monat
+  en: month
+  picture: tear_off_calendar
+- de: das Jahr
+  en: year
+- de: heute
+  en: today
+- de: morgen
+  en: tomorrow
+- de: halb vier
+  en: half past three

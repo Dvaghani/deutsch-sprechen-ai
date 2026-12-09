@@ -5,24 +5,38 @@ Each repository wraps one ``Session`` and never commits: the caller owns the tra
 by ``learner_id``.
 """
 
-from collections.abc import Sequence
+from collections.abc import Iterable, Mapping, Sequence
+from dataclasses import replace
 from datetime import UTC, datetime
+from typing import Any
 
-from sqlalchemy import select
+from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 
 from app.adapters.db.tables import (
+    Base,
     ErrorRecordRow,
+    ExerciseRow,
     LearnerFactRow,
     LearnerRow,
+    LessonRow,
     PatternRow,
     SessionSummaryRow,
+    SkillItemRow,
     SkillStateRow,
+)
+from app.domain.content import (
+    ContentSyncResult,
+    LessonBundle,
+    SkillItemSpec,
+    SyncCounts,
 )
 from app.domain.patterns import pattern_id_for
 from app.domain.schemas import (
     ErrorRecord,
+    Exercise,
     Learner,
+    Lesson,
     Levels,
     Pattern,
     SessionSummary,
@@ -284,3 +298,139 @@ class SqlFactRepository(_Base):
                 .order_by(LearnerFactRow.created_at, LearnerFactRow.id)
             )
         )
+
+
+def _skill_values(spec: SkillItemSpec) -> dict[str, Any]:
+    data = spec.model_dump(mode="json")
+    return {name: data[name] for name in _SKILL_COLUMNS}
+
+
+def _lesson_values(lesson: Lesson) -> dict[str, Any]:
+    return {
+        "lesson_id": lesson.lesson_id,
+        "level": lesson.level,
+        "goal": lesson.goal,
+        "skill_ids": list(lesson.skill_ids),
+        "payload": lesson.model_dump(mode="json"),
+    }
+
+
+def _exercise_values(exercise: Exercise) -> dict[str, Any]:
+    return {
+        "exercise_id": exercise.exercise_id,
+        "lesson_id": exercise.lesson_id,
+        "skill_id": exercise.skill_id,
+        "mode": exercise.mode,
+        "type": exercise.type,
+        "difficulty": exercise.difficulty,
+        "payload": exercise.model_dump(mode="json"),
+    }
+
+
+_SKILL_COLUMNS = (
+    "skill_id",
+    "kind",
+    "level",
+    "order",
+    "title",
+    "rule_en",
+    "examples",
+    "prerequisites",
+    "common_errors",
+    "topic",
+    "vocab",
+)
+
+
+class SqlContentRepository(_Base):
+    """The shared curriculum. Not scoped by learner: it is the same for everyone."""
+
+    def list_skill_items(self) -> tuple[SkillItemSpec, ...]:
+        rows = self._session.scalars(select(SkillItemRow).order_by(SkillItemRow.order))
+        return tuple(SkillItemSpec.model_validate(_row_values(row, _SKILL_COLUMNS)) for row in rows)
+
+    def get_lesson(self, lesson_id: str) -> Lesson:
+        row = self._session.get(LessonRow, lesson_id)
+        if row is None:
+            raise NotFoundError(f"lesson {lesson_id!r} does not exist")
+        return Lesson.model_validate(row.payload)
+
+    def list_lessons_for_skill(self, skill_id: str) -> tuple[Lesson, ...]:
+        rows = self._session.scalars(select(LessonRow).order_by(LessonRow.lesson_id))
+        return tuple(
+            Lesson.model_validate(row.payload) for row in rows if skill_id in row.skill_ids
+        )
+
+    def list_exercises(self, lesson_id: str) -> tuple[Exercise, ...]:
+        rows = self._session.scalars(
+            select(ExerciseRow)
+            .where(ExerciseRow.lesson_id == lesson_id)
+            .order_by(ExerciseRow.difficulty, ExerciseRow.exercise_id)
+        )
+        return tuple(Exercise.model_validate(row.payload) for row in rows)
+
+    def replace_all(
+        self, skills: Sequence[SkillItemSpec], bundles: Sequence[LessonBundle]
+    ) -> ContentSyncResult:
+        lessons = {b.lesson.lesson_id: _lesson_values(b.lesson) for b in bundles}
+        exercises = {e.exercise_id: _exercise_values(e) for b in bundles for e in b.exercises}
+        skill_values = {s.skill_id: _skill_values(s) for s in skills}
+        # Lessons are added before exercises (foreign key) but removed after them, so exercises
+        # that moved to another lesson are updated before the old lesson goes, and every removed
+        # exercise is counted (not silently cascaded).
+        lesson_counts = self._sync(LessonRow, "lesson_id", lessons, delete_stale=False)
+        exercise_counts = self._sync(ExerciseRow, "exercise_id", exercises)
+        lesson_deleted = self._delete_missing(LessonRow, "lesson_id", lessons)
+        skill_counts = self._sync(SkillItemRow, "skill_id", skill_values, swap_column="order")
+        return ContentSyncResult(
+            skill_counts, replace(lesson_counts, deleted=lesson_deleted), exercise_counts
+        )
+
+    def _delete_missing(self, row_type: type[Base], key: str, wanted: Mapping[str, object]) -> int:
+        column = getattr(row_type, key)
+        stale = [k for k in self._session.scalars(select(column)) if k not in wanted]
+        if stale:
+            self._session.execute(delete(row_type).where(column.in_(stale)))
+            self._session.expire_all()
+        return len(stale)
+
+    def _sync(
+        self,
+        row_type: type[Base],
+        key: str,
+        wanted: Mapping[str, Mapping[str, Any]],
+        swap_column: str | None = None,
+        delete_stale: bool = True,
+    ) -> SyncCounts:
+        deleted = self._delete_missing(row_type, key, wanted) if delete_stale else 0
+        existing = {
+            getattr(row, key): row
+            for row in self._session.scalars(select(row_type))
+            if getattr(row, key) in wanted
+        }
+        changed = {k for k, row in existing.items() if _row_values(row, wanted[k]) != wanted[k]}
+        if swap_column:
+            # A unique column may be handed from one row to another in a single sync (a swap):
+            # park the changed rows on negative values first so no intermediate state collides.
+            for offset, k in enumerate(sorted(changed), start=1):
+                setattr(existing[k], swap_column, -offset)
+            self._session.flush()
+        for k, values in wanted.items():
+            if k in existing:
+                if k in changed:
+                    for name, value in values.items():
+                        setattr(existing[k], name, value)
+            else:
+                self._session.add(row_type(**values))
+        self._session.flush()
+        inserted = len(wanted) - len(existing)
+        return SyncCounts(
+            inserted=inserted,
+            updated=len(changed),
+            deleted=deleted,
+            unchanged=len(existing) - len(changed),
+        )
+
+
+def _row_values(row: object, names: Iterable[str]) -> dict[str, Any]:
+    return {name: getattr(row, name) for name in names}

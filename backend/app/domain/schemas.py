@@ -11,20 +11,18 @@ level, while pronunciation is a 0..1 score (the SPEC example has ``"pronunciatio
 from datetime import date as Date
 from typing import Annotated, Literal, Self
 
-from pydantic import (
-    BaseModel,
-    ConfigDict,
-    Field,
-    StringConstraints,
-    model_validator,
-)
+from pydantic import Field, StringConstraints, model_validator
+
+from app.domain.base import DomainModel, PictureId, Text
+from app.domain.blocks import Block, DialogueBlock
+from app.domain.text import normalize_answer
 
 # Ids are used in file names, URLs and (hashed) keys, so the charset is restricted. Dots, colons
 # and hyphens appear in the SPEC ids ("grammar.accusative.articles", "A1-akk-01", "s-0142").
 IdStr = Annotated[str, StringConstraints(pattern=r"^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$")]
-Text = Annotated[str, StringConstraints(min_length=1)]
 Score = Annotated[float, Field(ge=0.0, le=1.0)]
 Difficulty = Annotated[int, Field(ge=1, le=5)]
+MIN_CHOICES = 2
 
 CefrLevel = Literal["A1", "A2", "B1", "B2"]
 CEFR_ORDER: dict[CefrLevel, int] = {"A1": 1, "A2": 2, "B1": 3, "B2": 4}
@@ -38,6 +36,8 @@ ExerciseType = Literal[
     "answer_question",
     "describe_picture",
     "roleplay",
+    "multiple_choice",
+    "dictation",
 ]
 ErrorCategory = Literal["grammar", "vocabulary", "word_order", "pronunciation", "naturalness"]
 Severity = Literal["meaning_ok", "meaning_unclear", "meaning_wrong"]
@@ -51,12 +51,6 @@ SessionPhase = Literal[
     "free_conversation",
     "review",
 ]
-
-
-class DomainModel(BaseModel):
-    """Base for all schema models: immutable, no unknown fields."""
-
-    model_config = ConfigDict(frozen=True, extra="forbid")
 
 
 # --- Lesson -------------------------------------------------------------------------------
@@ -73,12 +67,15 @@ class Slide(DomainModel):
     explanation_en: Text
     examples: tuple[Example, ...] = ()
     say_it: Text | None = None
+    # Interactive blocks shown after the explanation and examples (see ``domain.blocks``).
+    blocks: tuple[Block, ...] = ()
 
 
 class VocabItem(DomainModel):
     de: Text
     en: Text
     audio: bool = False
+    picture: PictureId | None = None
 
 
 class Lesson(DomainModel):
@@ -103,9 +100,47 @@ class Exercise(DomainModel):
     prompt_en: Text
     prompt_de: Text | None = None
     expected: tuple[Text, ...] = ()
+    # Answers learners typically give that are wrong; the drill checker scores them against
+    # ``expected`` (see docs/adr/0003).
+    wrong_answers: tuple[Text, ...] = ()
     accept_rule: Text | None = None
     hint_en: Text | None = None
     difficulty: Difficulty
+    # Blocks shown with the prompt (a picture_scene for describe_picture, a dialogue to listen to).
+    blocks: tuple[Block, ...] = ()
+    # The options of a multiple_choice exercise; every expected answer is one of them.
+    choices: tuple[Text, ...] = ()
+    # The German text the app speaks with text-to-speech in a listening exercise.
+    audio_de: Text | None = None
+
+    @model_validator(mode="after")
+    def _type_and_mode_rules(self) -> Self:
+        if self.type == "multiple_choice":
+            self._check_multiple_choice()
+        if self.mode == "listen" and not (
+            self.audio_de or any(isinstance(b, DialogueBlock) for b in self.blocks)
+        ):
+            raise ValueError("a listen exercise needs audio_de or a dialogue block")
+        if self.type == "dictation":
+            self._check_dictation()
+        return self
+
+    def _check_multiple_choice(self) -> None:
+        keys = {normalize_answer(choice) for choice in self.choices}
+        if len(keys) < MIN_CHOICES or len(keys) != len(self.choices):
+            raise ValueError(f"multiple_choice needs at least {MIN_CHOICES} distinct choices")
+        if not self.expected:
+            raise ValueError("multiple_choice needs at least one expected answer")
+        if outside := [a for a in self.expected if a not in self.choices]:
+            raise ValueError(f"expected {', '.join(map(repr, outside))} is not one of the choices")
+
+    def _check_dictation(self) -> None:
+        if self.mode != "listen":
+            raise ValueError("dictation must use mode 'listen'")
+        if not self.audio_de:
+            raise ValueError("dictation needs audio_de")
+        if self.expected != (self.audio_de,):
+            raise ValueError("dictation expected must be exactly [audio_de]")
 
 
 # --- Error record -------------------------------------------------------------------------

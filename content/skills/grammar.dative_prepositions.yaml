@@ -1,0 +1,47 @@
+skill_id: grammar.dative_prepositions
+kind: grammar
+level: A1
+order: 270
+topic: Reisen und Verkehr
+title: Dative after mit, bei, zu and in (where?)
+rule_en: 'Some prepositions are always followed by the dative. At A1 the most important ones are mit (with,
+  by: mit dem Bus), bei (at someone''s place or company: bei meiner Oma, bei Siemens), zu (to: zum Arzt),
+  von (from) and in or an when they answer "Wo?" (where): in der Küche, im Kino. Dative articles: der
+  and das become dem, die becomes der, plural die becomes den and the noun adds -n; ein becomes einem,
+  eine becomes einer, mein becomes meinem or meiner. Short forms: in dem = im, zu dem = zum, zu der =
+  zur, bei dem = beim.'
+examples:
+- de: Ich fahre mit dem Zug.
+  en: I go by train.
+  highlight:
+  - dem
+- de: Sie wohnt bei ihrer Tante.
+  en: She lives with her aunt.
+  highlight:
+  - ihrer
+- de: Wir sind im Kino.
+  en: We are at the cinema.
+  highlight:
+  - im
+- de: Er geht zum Arzt.
+  en: He is going to the doctor.
+  highlight:
+  - zum
+- de: Ich spiele mit meinen Freunden.
+  en: I am playing with my friends.
+  highlight:
+  - meinen
+  - Freunden
+prerequisites:
+- vocab.city_transport
+- grammar.accusative.articles
+common_errors:
+- wrong: Ich fahre mit der Bus zur Arbeit.
+  right: Ich fahre mit dem Bus zur Arbeit.
+  note_en: mit takes the dative; Bus is masculine, so der becomes dem.
+- wrong: Ich wohne bei mein Onkel.
+  right: Ich wohne bei meinem Onkel.
+  note_en: 'bei takes the dative: mein becomes meinem.'
+- wrong: Ich spiele mit meinen Freunde Fußball.
+  right: Ich spiele mit meinen Freunden Fußball.
+  note_en: 'In the dative plural the noun adds -n: Freunden.'

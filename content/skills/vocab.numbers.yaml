@@ -1,0 +1,72 @@
+skill_id: vocab.numbers
+kind: vocabulary
+level: A1
+order: 50
+topic: Zahlen
+title: Numbers 0 to 100
+rule_en: '0 to 12 are single words: null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn,
+  elf, zwölf. 13 to 19 add -zehn (dreizehn, vierzehn), but sechzehn and siebzehn drop letters. The tens
+  end in -zig (zwanzig, vierzig, fünfzig), except dreißig. From 21 say the unit first, then und, then
+  the tens: einundzwanzig, fünfundvierzig. 100 is hundert. Before a noun eins becomes ein: ein Euro.'
+examples:
+- de: Ich bin dreißig Jahre alt.
+  en: I am thirty years old.
+  highlight:
+  - dreißig
+- de: Das kostet fünf Euro.
+  en: That costs five euros.
+  highlight:
+  - fünf
+- de: Meine Hausnummer ist siebzehn.
+  en: My house number is seventeen.
+  highlight:
+  - siebzehn
+- de: Er ist einundzwanzig.
+  en: He is twenty-one.
+  highlight:
+  - einundzwanzig
+prerequisites:
+- chunk.greetings
+common_errors:
+- wrong: zwanzigeins
+  right: einundzwanzig
+  note_en: Say the unit first, then und, then the tens.
+- wrong: Ich bin dreizig.
+  right: Ich bin dreißig.
+  note_en: 30 is spelled dreißig.
+- wrong: sechszehn
+  right: sechzehn
+  note_en: '16 drops the s: sechzehn.'
+vocab:
+- de: 'null'
+  en: zero
+- de: eins
+  en: one
+- de: zwei
+  en: two
+- de: drei
+  en: three
+- de: vier
+  en: four
+- de: fünf
+  en: five
+- de: sechs
+  en: six
+- de: sieben
+  en: seven
+- de: acht
+  en: eight
+- de: neun
+  en: nine
+- de: zehn
+  en: ten
+- de: elf
+  en: eleven
+- de: zwölf
+  en: twelve
+- de: zwanzig
+  en: twenty
+- de: dreißig
+  en: thirty
+- de: hundert
+  en: one hundred

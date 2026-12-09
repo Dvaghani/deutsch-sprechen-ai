@@ -1,0 +1,77 @@
+skill_id: vocab.clothing
+kind: vocabulary
+level: A1
+order: 310
+topic: Kleidung
+title: Clothes
+rule_en: 'Learn clothes with their article and plural: der Pullover, die Hose, die Jacke, das Hemd, das
+  Kleid, der Schuh – die Schuhe. Talk about clothes with tragen (du trägst, er trägt) and anziehen (Ich
+  ziehe eine Jacke an). Give your opinion with sein and an adjective: Die Hose ist zu groß.'
+examples:
+- de: Ich trage heute eine Jacke.
+  en: I am wearing a jacket today.
+  highlight:
+  - Jacke
+- de: Die Schuhe sind zu klein.
+  en: The shoes are too small.
+  highlight:
+  - Schuhe
+- de: Er trägt ein Hemd.
+  en: He is wearing a shirt.
+  highlight:
+  - trägt
+- de: Das Kleid ist schön.
+  en: The dress is pretty.
+  highlight:
+  - Kleid
+- de: Zieh einen Pullover an!
+  en: Put on a jumper!
+  highlight:
+  - Pullover
+prerequisites:
+- grammar.accusative.articles
+- grammar.adjectives_predicative
+common_errors:
+- wrong: Er tragt ein Hemd.
+  right: Er trägt ein Hemd.
+  note_en: 'tragen changes a to ä: er trägt.'
+- wrong: Ich trage ein Jacke.
+  right: Ich trage eine Jacke.
+  note_en: 'Jacke is feminine: eine Jacke.'
+vocab:
+- de: der Pullover
+  en: jumper, sweater
+- de: die Hose
+  en: trousers
+  picture: jeans
+- de: die Jacke
+  en: jacket
+  picture: coat
+- de: der Mantel
+  en: coat
+  picture: coat
+- de: das Hemd
+  en: shirt
+- de: das T-Shirt
+  en: T-shirt
+  picture: t_shirt
+- de: das Kleid
+  en: dress
+  picture: dress
+- de: der Rock
+  en: skirt
+- de: der Schuh
+  en: shoe
+  picture: running_shoe
+- de: die Socken
+  en: socks
+  picture: socks
+- de: der Hut
+  en: hat
+  picture: top_hat
+- de: der Schal
+  en: scarf
+  picture: scarf
+- de: die Handschuhe
+  en: gloves
+  picture: gloves

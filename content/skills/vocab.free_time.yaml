@@ -1,0 +1,78 @@
+skill_id: vocab.free_time
+kind: vocabulary
+level: A1
+order: 360
+topic: Freizeit
+title: Free time and hobbies
+rule_en: 'Say what you like doing with gern right after the verb: Ich spiele gern Fußball. lieber means
+  prefer and am liebsten means like most of all: Ich lese gern, ich schwimme lieber, aber am liebsten
+  tanze ich. Ask "Was machst du gern?" or "Was sind deine Hobbys?". Use oft (often), manchmal (sometimes)
+  and nie (never) for how often.'
+examples:
+- de: Ich spiele gern Gitarre.
+  en: I like playing the guitar.
+  highlight:
+  - gern
+- de: Was machst du in deiner Freizeit?
+  en: What do you do in your free time?
+  highlight:
+  - Freizeit
+- de: Er schwimmt lieber.
+  en: He prefers swimming.
+  highlight:
+  - lieber
+- de: Am liebsten tanze ich.
+  en: Most of all I like dancing.
+  highlight:
+  - liebsten
+- de: Wir gehen manchmal ins Kino.
+  en: We sometimes go to the cinema.
+  highlight:
+  - manchmal
+prerequisites:
+- grammar.present_regular
+- grammar.stem_changing_verbs
+common_errors:
+- wrong: Ich gern spiele Gitarre.
+  right: Ich spiele gern Gitarre.
+  note_en: gern comes after the verb.
+- wrong: Ich liebe zu tanzen.
+  right: Ich tanze sehr gern.
+  note_en: German says what you like with gern, not "lieben zu".
+vocab:
+- de: Fußball spielen
+  en: to play football
+  picture: soccer_ball
+- de: Gitarre spielen
+  en: to play the guitar
+  picture: guitar
+- de: schwimmen
+  en: to swim
+  picture: person_swimming
+- de: lesen
+  en: to read
+  picture: open_book
+- de: tanzen
+  en: to dance
+  picture: woman_dancing
+- de: kochen
+  en: to cook
+  picture: cook
+- de: Rad fahren
+  en: to cycle
+  picture: bicycle
+- de: ins Kino gehen
+  en: to go to the cinema
+  picture: film_projector
+- de: Musik hören
+  en: to listen to music
+  picture: headphone
+- de: fotografieren
+  en: to take photos
+  picture: camera
+- de: wandern
+  en: to hike
+  picture: hiking_boot
+- de: reisen
+  en: to travel
+  picture: airplane

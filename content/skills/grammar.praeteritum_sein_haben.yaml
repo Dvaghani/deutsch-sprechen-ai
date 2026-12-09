@@ -1,0 +1,39 @@
+skill_id: grammar.praeteritum_sein_haben
+kind: grammar
+level: A1
+order: 340
+topic: Freizeit
+title: 'Past of sein and haben: war and hatte'
+rule_en: 'For sein and haben, German speakers usually use the simple past (Präteritum) instead of the
+  Perfekt, even when speaking. sein: ich war, du warst, er/sie/es war, wir waren, ihr wart, sie/Sie waren.
+  haben: ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie/Sie hatten.'
+examples:
+- de: Ich war gestern krank.
+  en: I was ill yesterday.
+  highlight:
+  - war
+- de: Wo warst du am Wochenende?
+  en: Where were you at the weekend?
+  highlight:
+  - warst
+- de: Wir hatten keine Zeit.
+  en: We had no time.
+  highlight:
+  - hatten
+- de: Das Wetter war schön.
+  en: The weather was nice.
+  highlight:
+  - war
+- de: Hattest du Hunger?
+  en: Were you hungry?
+  highlight:
+  - Hattest
+prerequisites:
+- grammar.perfekt_sein
+common_errors:
+- wrong: Ich warst krank.
+  right: Ich war krank.
+  note_en: ich takes war.
+- wrong: Wir hattet keine Zeit.
+  right: Wir hatten keine Zeit.
+  note_en: wir takes hatten.

@@ -4,7 +4,8 @@ from typing import Annotated
 
 from pydantic import Field
 
-from app.domain.schemas import CefrLevel, DomainModel, IdStr, Text
+from app.domain.base import DomainModel, Text
+from app.domain.schemas import CefrLevel, IdStr
 
 
 class SkillItem(DomainModel):

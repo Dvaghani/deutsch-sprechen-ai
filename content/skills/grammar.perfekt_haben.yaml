@@ -1,0 +1,50 @@
+skill_id: grammar.perfekt_haben
+kind: grammar
+level: A1
+order: 320
+topic: Freizeit
+title: Perfekt with haben
+rule_en: 'In conversation the past is usually expressed with the Perfekt: haben in position 2 and the
+  past participle at the end: Ich habe Pizza gegessen. Regular verbs form the participle with ge- + stem
+  + -t: machen – gemacht, kaufen – gekauft, arbeiten – gearbeitet. Many common irregular verbs end in
+  -en: essen – gegessen, trinken – getrunken, sehen – gesehen, schreiben – geschrieben. Separable verbs
+  put ge between prefix and stem: einkaufen – eingekauft. Verbs ending in -ieren have no ge-: telefonieren
+  – telefoniert.'
+examples:
+- de: Ich habe Deutsch gelernt.
+  en: I learned German.
+  highlight:
+  - habe
+  - gelernt
+- de: Hast du schon gegessen?
+  en: Have you eaten yet?
+  highlight:
+  - Hast
+  - gegessen
+- de: Wir haben einen Film gesehen.
+  en: We watched a film.
+  highlight:
+  - haben
+  - gesehen
+- de: Er hat gestern eingekauft.
+  en: He went shopping yesterday.
+  highlight:
+  - hat
+  - eingekauft
+- de: Sie hat mit ihrer Mutter telefoniert.
+  en: She talked to her mother on the phone.
+  highlight:
+  - telefoniert
+prerequisites:
+- grammar.word_order_v2
+- grammar.stem_changing_verbs
+common_errors:
+- wrong: Ich habe gelernt Deutsch.
+  right: Ich habe Deutsch gelernt.
+  note_en: The participle goes to the end.
+- wrong: Ich habe Pizza geesst.
+  right: Ich habe Pizza gegessen.
+  note_en: 'essen is irregular: gegessen.'
+- wrong: Er hat gestern geeinkauft.
+  right: Er hat gestern eingekauft.
+  note_en: In separable verbs ge goes between prefix and stem.

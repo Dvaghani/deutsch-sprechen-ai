@@ -1,6 +1,8 @@
 {
   "lesson_id": "A1-akk-01",
-  "skill_ids": ["grammar.accusative.articles"],
+  "skill_ids": [
+    "grammar.accusative.articles"
+  ],
   "level": "A1",
   "goal": "Use den/einen/keinen for masculine direct objects",
   "slides": [
@@ -8,11 +10,40 @@
       "title": "Who does what to whom",
       "explanation_en": "The direct object changes der to den, only for masculine nouns.",
       "examples": [
-        {"de": "Ich sehe den Hund.", "en": "I see the dog.", "highlight": ["den"]}
+        {
+          "de": "Ich sehe den Hund.",
+          "en": "I see the dog.",
+          "highlight": [
+            "den"
+          ]
+        }
       ],
-      "say_it": "Ich habe einen Bruder."
+      "say_it": "Ich habe einen Bruder.",
+      "blocks": [
+        {
+          "type": "contrast_pair",
+          "wrong": {
+            "de": "Ich sehe der Hund."
+          },
+          "right": {
+            "de": "Ich sehe den Hund.",
+            "en": "I see the dog."
+          },
+          "note_en": "Hund is masculine, so the object takes den."
+        }
+      ]
     }
   ],
-  "key_points": ["der -> den (masc. accusative)", "die/das unchanged"],
-  "vocab": [{"de": "der Hund", "en": "dog", "audio": true}]
+  "key_points": [
+    "der -> den (masc. accusative)",
+    "die/das unchanged"
+  ],
+  "vocab": [
+    {
+      "de": "der Hund",
+      "en": "dog",
+      "audio": true,
+      "picture": "dog"
+    }
+  ]
 }

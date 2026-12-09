@@ -66,6 +66,30 @@ make migrate    # alembic upgrade head
 Migrations are in `backend/migrations/`; the Alembic config is `backend/alembic.ini`. Repositories
 are synchronous, so call them from plain `def` FastAPI endpoints (run in the thread pool).
 
+## Content pipeline (Phase 4)
+
+The curriculum lives in `content/`: hand-written skill items in `content/skills/*.yaml` (see
+`content/skills/README.md`) and generated, reviewed lessons with exercises in
+`content/lessons/*.json` (see `content/lessons/README.md`).
+
+```bash
+make content-check   # validate all files and the rules between them; exit 1 on any error
+make content-load    # validate, then mirror content/ into the database (run make migrate first)
+```
+
+Lessons are built from typed blocks (noun card, article table, word order, dialogue, ...). The
+block catalog for the lesson-generating AI is `content/BLOCKS.md`, generated from the models:
+
+```bash
+make blocks-catalog     # rewrite content/BLOCKS.md and content/schema/lesson-bundle.schema.json
+make pictures-manifest  # pin the Fluent Emoji picture list in content/pictures/manifest.json
+make pictures           # download only the pictures content/ uses into frontend/public/pictures/
+```
+
+The content tables (`skill_items`, `lessons`, `exercises`) are shared by all learners and carry
+no `learner_id`. The database always mirrors the files: `content-load` inserts new items, updates
+changed ones and deletes the ones whose files are gone.
+
 ## Models and speech test (Phase 1)
 
 Speech models live in `models/` at the repository root (gitignored, never committed). Downloads
@@ -144,3 +168,6 @@ Settings: `TUTOR_LLM_BACKEND`, `TUTOR_LLM_COMMAND`, `TUTOR_LLM_MODEL`, `TUTOR_LL
 - **piper-tts** (the Python package) is GPL-3.0. That is fine for running on your own machine
   or server; check before shipping it inside a downloadable app.
 - `onnx-asr` and `sounddevice` are MIT licensed.
+- **Fluent Emoji** (flat style SVGs in `frontend/public/pictures/`) by Microsoft Corporation,
+  MIT, from `github.com/microsoft/fluentui-emoji`; the licence text ships next to the pictures
+  (`LICENSE-fluentui-emoji.txt`).

@@ -1,0 +1,41 @@
+skill_id: chunk.appointments
+kind: chunk
+level: A1
+order: 370
+topic: Termine
+title: Making appointments
+rule_en: 'Ask whether someone has time: "Hast du am Samstag Zeit?" or "Haben Sie morgen Zeit?". Suggest
+  something with "Wollen wir ...?" or "Wie wäre es mit ...?". Agree with "Gern!", "Gute Idee!" or "Das
+  passt.". Decline politely with "Leider kann ich nicht" and a reason: Ich muss arbeiten. At a doctor''s
+  or an office say "Ich möchte einen Termin machen."'
+examples:
+- de: Hast du am Samstag Zeit?
+  en: Are you free on Saturday?
+  highlight:
+  - Zeit
+- de: Wollen wir ins Kino gehen?
+  en: Shall we go to the cinema?
+  highlight:
+  - Wollen
+- de: Leider kann ich nicht.
+  en: Unfortunately I can't.
+  highlight:
+  - Leider
+- de: Wie wäre es mit Freitag?
+  en: How about Friday?
+  highlight:
+  - wäre
+- de: Ich möchte einen Termin machen.
+  en: I would like to make an appointment.
+  highlight:
+  - Termin
+prerequisites:
+- grammar.time_prepositions
+- grammar.modal_verbs_1
+common_errors:
+- wrong: Leider ich kann nicht.
+  right: Leider kann ich nicht.
+  note_en: leider takes position 1, so the verb comes next.
+- wrong: Ich habe keine Zeit, ich muss arbeite.
+  right: Ich habe keine Zeit, ich muss arbeiten.
+  note_en: 'After muss use the infinitive: arbeiten.'

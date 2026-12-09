@@ -1,0 +1,43 @@
+skill_id: chunk.shopping_ordering
+kind: chunk
+level: A1
+order: 140
+topic: Einkaufen
+title: Shopping and ordering
+rule_en: 'To order or buy politely say "Ich möchte ..." or "Ich hätte gern ..." followed by the accusative:
+  Ich hätte gern einen Kaffee. Ask the price with "Was kostet ...?" for one thing and "Was kosten ...?"
+  for several. "Das macht ... Euro" gives the total. In a café ask for the bill with "Zahlen, bitte!"
+  and pay by card with "Mit Karte, bitte."'
+examples:
+- de: Ich hätte gern einen Tee.
+  en: I would like a tea.
+  highlight:
+  - hätte
+  - gern
+- de: Was kostet das Brot?
+  en: How much is the bread?
+  highlight:
+  - kostet
+- de: Was kosten die Äpfel?
+  en: How much are the apples?
+  highlight:
+  - kosten
+- de: Das macht drei Euro fünfzig.
+  en: That comes to three euros fifty.
+  highlight:
+  - macht
+- de: Zahlen, bitte!
+  en: The bill, please!
+  highlight:
+  - Zahlen
+prerequisites:
+- grammar.accusative.articles
+- vocab.food_drinks
+- vocab.numbers
+common_errors:
+- wrong: Ich hätte gern ein Kaffee.
+  right: Ich hätte gern einen Kaffee.
+  note_en: Kaffee is masculine and the object, so ein becomes einen.
+- wrong: Was kostet die Äpfel?
+  right: Was kosten die Äpfel?
+  note_en: Äpfel is plural, so the verb is kosten.

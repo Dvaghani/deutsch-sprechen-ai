@@ -1,0 +1,49 @@
+skill_id: grammar.modal_verbs_1
+kind: grammar
+level: A1
+order: 220
+topic: Freizeit
+title: 'Modal verbs: können, wollen, möchten'
+rule_en: 'können (can), wollen (want to) and möchten (would like to) go in position 2 and send a second
+  verb, in the infinitive, to the end of the sentence: Ich kann gut kochen. With ich and er/sie/es the
+  modal verb has the same form and no ending: ich kann, er kann; ich will, er will; ich möchte, er möchte.
+  können: kann, kannst, kann, können, könnt, können. wollen: will, willst, will, wollen, wollt, wollen.
+  möchte is more polite than will.'
+examples:
+- de: Ich kann gut kochen.
+  en: I can cook well.
+  highlight:
+  - kann
+  - kochen
+- de: Kannst du mir helfen?
+  en: Can you help me?
+  highlight:
+  - Kannst
+  - helfen
+- de: Er will Arzt werden.
+  en: He wants to become a doctor.
+  highlight:
+  - will
+  - werden
+- de: Wir möchten ins Kino gehen.
+  en: We would like to go to the cinema.
+  highlight:
+  - möchten
+  - gehen
+- de: Möchtest du einen Tee trinken?
+  en: Would you like to drink a tea?
+  highlight:
+  - Möchtest
+  - trinken
+prerequisites:
+- grammar.separable_verbs
+common_errors:
+- wrong: Er kannt Deutsch sprechen.
+  right: Er kann Deutsch sprechen.
+  note_en: er kann has no ending.
+- wrong: Ich will gehen ins Kino.
+  right: Ich will ins Kino gehen.
+  note_en: The infinitive goes to the end.
+- wrong: Ich kann kochen gut.
+  right: Ich kann gut kochen.
+  note_en: The infinitive goes to the very end.

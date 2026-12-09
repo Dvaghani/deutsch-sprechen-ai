@@ -1,0 +1,43 @@
+skill_id: chunk.greetings
+kind: chunk
+level: A1
+order: 10
+topic: Kontakte
+title: Greetings and introducing yourself
+rule_en: Greet with Hallo (informal) or, by time of day, Guten Morgen, Guten Tag and Guten Abend (formal).
+  Give your name with "Ich heiße ..." or "Ich bin ..." and ask "Wie heißt du?" (informal) or "Wie heißen
+  Sie?" (formal). Use du with friends, family and children and Sie with adults you do not know; formal
+  Sie is always written with a capital S. Ask "Wie geht es dir?" / "Wie geht es Ihnen?" and answer "Gut,
+  danke. Und dir?" / "Und Ihnen?". Say goodbye with Tschüss (informal) or Auf Wiedersehen (formal).
+examples:
+- de: Hallo, ich heiße Anna.
+  en: Hello, my name is Anna.
+  highlight:
+  - heiße
+- de: Guten Tag, wie heißen Sie?
+  en: Good afternoon, what is your name?
+  highlight:
+  - Sie
+- de: Wie geht es dir?
+  en: How are you?
+  highlight:
+  - dir
+- de: Gut, danke. Und Ihnen?
+  en: Fine, thank you. And you?
+  highlight:
+  - Ihnen
+- de: Tschüss, bis morgen!
+  en: Bye, see you tomorrow!
+  highlight:
+  - Tschüss
+prerequisites: []
+common_errors:
+- wrong: Wie heißen du?
+  right: Wie heißt du?
+  note_en: 'With du the verb ends in -t here: du heißt.'
+- wrong: Wie geht es Sie?
+  right: Wie geht es Ihnen?
+  note_en: After "Wie geht es" use dir (for du) or Ihnen (for Sie).
+- wrong: Ich bin heiße Anna.
+  right: Ich heiße Anna.
+  note_en: Use either "Ich heiße Anna" or "Ich bin Anna", not both verbs.

@@ -1,0 +1,68 @@
+skill_id: vocab.countries_languages
+kind: vocabulary
+level: A1
+order: 60
+topic: Person
+title: Countries, languages and origin
+rule_en: 'Say where you come from with "Ich komme aus ..." and where you live with "Ich wohne in ...".
+  Most countries have no article (aus Deutschland, aus Indien), but a few do: die Schweiz, die Türkei,
+  die USA (plural), so Ich komme aus der Schweiz, aus der Türkei, aus den USA. Languages are written with
+  a capital letter and without an article after sprechen: Ich spreche Deutsch und Englisch.'
+examples:
+- de: Ich komme aus Indien.
+  en: I come from India.
+  highlight:
+  - aus
+- de: Sie wohnt in Österreich.
+  en: She lives in Austria.
+  highlight:
+  - in
+- de: Er kommt aus der Schweiz.
+  en: He comes from Switzerland.
+  highlight:
+  - der
+- de: Wir sprechen Englisch und Hindi.
+  en: We speak English and Hindi.
+  highlight:
+  - sprechen
+- de: Sprichst du Spanisch?
+  en: Do you speak Spanish?
+  highlight:
+  - Sprichst
+prerequisites:
+- grammar.pronouns_sein
+common_errors:
+- wrong: Ich komme von Indien.
+  right: Ich komme aus Indien.
+  note_en: Origin uses aus.
+- wrong: Er kommt aus Schweiz.
+  right: Er kommt aus der Schweiz.
+  note_en: 'die Schweiz keeps its article: aus der Schweiz.'
+- wrong: Ich spreche das Deutsch.
+  right: Ich spreche Deutsch.
+  note_en: No article before a language after sprechen.
+vocab:
+- de: aus Deutschland
+  en: from Germany
+- de: aus Österreich
+  en: from Austria
+- de: aus der Schweiz
+  en: from Switzerland
+- de: aus Indien
+  en: from India
+- de: aus der Türkei
+  en: from Turkey
+- de: aus den USA
+  en: from the USA
+- de: aus Spanien
+  en: from Spain
+- de: aus England
+  en: from England
+- de: Deutsch sprechen
+  en: to speak German
+- de: Englisch sprechen
+  en: to speak English
+- de: Spanisch sprechen
+  en: to speak Spanish
+- de: Hindi sprechen
+  en: to speak Hindi

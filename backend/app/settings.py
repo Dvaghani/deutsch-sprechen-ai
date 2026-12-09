@@ -38,6 +38,7 @@ class Settings(BaseSettings):
     llm_model: str = Field(default="sonnet", min_length=1)
     llm_timeout_s: float = Field(default=DEFAULT_LLM_TIMEOUT_S, gt=0)
     prompts_dir: Path = REPO_ROOT / "backend" / "prompts"
+    content_dir: Path = REPO_ROOT / "content"
     database_url: str = Field(default=DEFAULT_DATABASE_URL, min_length=1)
 
     @property

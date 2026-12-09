@@ -1,0 +1,88 @@
+skill_id: vocab.family
+kind: vocabulary
+level: A1
+order: 80
+topic: Familie
+title: Family
+rule_en: 'Family words are nouns, so learn each one with its article: der Vater, die Mutter, die Eltern
+  (parents, plural only). Geschwister means brothers and sisters together. Talk about your family with
+  mein (masculine and neuter) and meine (feminine and plural): mein Bruder, meine Schwester, meine Eltern.
+  Oma and Opa are the everyday words for grandmother and grandfather.'
+examples:
+- de: Das ist mein Vater.
+  en: This is my father.
+  highlight:
+  - Vater
+- de: Meine Schwester heißt Priya.
+  en: My sister is called Priya.
+  highlight:
+  - Schwester
+- de: Ich habe zwei Brüder.
+  en: I have two brothers.
+  highlight:
+  - Brüder
+- de: Meine Eltern wohnen in Delhi.
+  en: My parents live in Delhi.
+  highlight:
+  - Eltern
+- de: Hast du Geschwister?
+  en: Do you have brothers or sisters?
+  highlight:
+  - Geschwister
+prerequisites:
+- grammar.articles.nominative
+common_errors:
+- wrong: Das ist meine Vater.
+  right: Das ist mein Vater.
+  note_en: Vater is masculine, so mein has no ending.
+- wrong: Ich habe zwei Bruder.
+  right: Ich habe zwei Brüder.
+  note_en: The plural of Bruder is Brüder, with an umlaut.
+- wrong: Meine Eltern wohnt in Delhi.
+  right: Meine Eltern wohnen in Delhi.
+  note_en: Eltern is plural, so the verb ends in -en.
+vocab:
+- de: der Vater
+  en: father
+  picture: man
+- de: die Mutter
+  en: mother
+  picture: woman
+- de: die Eltern
+  en: parents
+- de: der Bruder
+  en: brother
+  picture: boy
+- de: die Schwester
+  en: sister
+  picture: girl
+- de: der Sohn
+  en: son
+  picture: boy
+- de: die Tochter
+  en: daughter
+  picture: girl
+- de: das Kind
+  en: child
+  picture: child
+- de: das Baby
+  en: baby
+  picture: baby
+- de: der Opa
+  en: grandpa
+  picture: old_man
+- de: die Oma
+  en: grandma
+  picture: old_woman
+- de: die Geschwister
+  en: brothers and sisters
+- de: der Mann
+  en: husband; man
+  picture: man
+- de: die Frau
+  en: wife; woman
+  picture: woman
+- de: der Onkel
+  en: uncle
+- de: die Tante
+  en: aunt
