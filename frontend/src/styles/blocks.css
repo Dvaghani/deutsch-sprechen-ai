@@ -1,0 +1,728 @@
+/* Styles for the 12 interactive lesson blocks, consistent gender colours, and cue animations. */
+
+.block {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+  margin: 0;
+  transition:
+    border-color var(--transition-medium),
+    box-shadow var(--transition-medium),
+    transform var(--transition-medium),
+    background-color var(--transition-medium);
+}
+
+.block--active {
+  border-color: var(--cue-ring);
+  background: var(--cue-bg);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--cue-ring) 25%, transparent);
+  transform: translateY(-2px);
+}
+
+.block__heading {
+  margin: 0 0 0.65rem;
+  font-size: 1rem;
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+.block__caption {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.de-highlight {
+  background: var(--highlight-bg);
+  color: var(--highlight-text);
+  padding: 0.08em 0.3em;
+  border-radius: 4px;
+  font-weight: 650;
+}
+
+/* Shared gender badge & card accents */
+.gender-badge {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.gender-badge.gender-der {
+  color: var(--gender-der);
+  background: var(--gender-der-bg);
+  border-color: var(--gender-der-border);
+}
+
+.gender-badge.gender-die {
+  color: var(--gender-die);
+  background: var(--gender-die-bg);
+  border-color: var(--gender-die-border);
+}
+
+.gender-badge.gender-das {
+  color: var(--gender-das);
+  background: var(--gender-das-bg);
+  border-color: var(--gender-das-border);
+}
+
+/* 1. noun_card */
+.block-noun-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-left-width: 5px;
+}
+
+.block-noun-card.gender-der {
+  border-left-color: var(--gender-der);
+}
+
+.block-noun-card.gender-die {
+  border-left-color: var(--gender-die);
+}
+
+.block-noun-card.gender-das {
+  border-left-color: var(--gender-das);
+}
+
+.block-noun-card__media {
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-alt);
+}
+
+.block-noun-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.block-noun-card__head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.block-noun-card__noun {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.block-noun-card__en {
+  margin: 0.2rem 0 0;
+  color: var(--text-secondary);
+}
+
+.block-noun-card__plural {
+  margin: 0.2rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* 2. vocab_grid */
+.block-vocab-grid__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+  gap: 0.75rem;
+}
+
+.vocab-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.35rem;
+  padding: 0.75rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-alt);
+  transition: transform var(--transition-fast);
+}
+
+.block--active .vocab-card {
+  transform: scale(1.02);
+}
+
+.vocab-card.gender-der {
+  background: var(--gender-der-bg);
+  border-color: var(--gender-der-border);
+}
+
+.vocab-card.gender-die {
+  background: var(--gender-die-bg);
+  border-color: var(--gender-die-border);
+}
+
+.vocab-card.gender-das {
+  background: var(--gender-das-bg);
+  border-color: var(--gender-das-border);
+}
+
+.vocab-card__de {
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+.vocab-card.gender-der .vocab-card__de {
+  color: var(--gender-der);
+}
+
+.vocab-card.gender-die .vocab-card__de {
+  color: var(--gender-die);
+}
+
+.vocab-card.gender-das .vocab-card__de {
+  color: var(--gender-das);
+}
+
+.vocab-card__en {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* 3. picture_scene */
+.block-picture-scene__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-alt);
+}
+
+.picture-scene__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 76px;
+}
+
+.picture-scene__label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* 4. article_table & 8. conjugation_table */
+.block-article-table__header,
+.block-conjugation__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.65rem;
+}
+
+.block-article-table__header .block__heading,
+.block-conjugation__header .block__heading {
+  margin: 0;
+}
+
+.block-article-table__legend,
+.block-conjugation__en {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.grammar-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.grammar-table th,
+.grammar-table td {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border-subtle);
+  text-align: left;
+}
+
+.grammar-table thead th {
+  background: var(--bg-surface-alt);
+  font-weight: 650;
+}
+
+.grammar-table thead th.gender-der {
+  color: var(--gender-der);
+  background: var(--gender-der-bg);
+}
+
+.grammar-table thead th.gender-die {
+  color: var(--gender-die);
+  background: var(--gender-die-bg);
+}
+
+.grammar-table thead th.gender-das {
+  color: var(--gender-das);
+  background: var(--gender-das-bg);
+}
+
+.grammar-table thead th.gender-plural {
+  color: var(--gender-plural);
+  background: var(--gender-plural-bg);
+}
+
+.grammar-table__cell--changed {
+  background: var(--highlight-bg);
+  color: var(--highlight-text);
+  font-weight: 700;
+  transition:
+    background-color var(--transition-medium),
+    transform var(--transition-medium);
+}
+
+.block--active .grammar-table__cell--changed {
+  box-shadow: inset 0 0 0 2px var(--cue-ring);
+}
+
+.grammar-table__prev {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.grammar-table__row--highlighted th,
+.grammar-table__row--highlighted td {
+  background: var(--highlight-bg);
+  color: var(--highlight-text);
+  font-weight: 650;
+}
+
+/* 5. transform */
+.block-transform__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.block-transform__header .block__heading {
+  margin: 0;
+}
+
+.block-transform__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.transform-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-alt);
+  transition:
+    opacity var(--transition-medium),
+    transform var(--transition-medium);
+}
+
+.block-transform--before-focus .transform-row--after {
+  opacity: 0.35;
+}
+
+.block--active .transform-row--after {
+  background: var(--good-bg);
+  border: 1px solid var(--good-border);
+  transform: translateX(4px);
+}
+
+.transform-row__tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  color: var(--text-muted);
+  min-width: 3.6rem;
+}
+
+.transform-row__sentence {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.block-transform__arrow {
+  text-align: center;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.diff-removed {
+  background: var(--error-bg);
+  color: var(--error-text);
+  text-decoration: line-through;
+  padding: 0.06em 0.25em;
+  border-radius: 4px;
+}
+
+.diff-added {
+  background: var(--good-bg);
+  color: var(--good-text);
+  font-weight: 700;
+  padding: 0.06em 0.25em;
+  border-radius: 4px;
+}
+
+/* 6. word_order */
+.word-order__slots {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.word-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--role-other-border);
+  background: var(--role-other-bg);
+  min-width: 78px;
+  transition: transform var(--transition-medium);
+  transition-delay: calc(var(--slot-index, 0) * 45ms);
+}
+
+.block--active .word-slot {
+  transform: translateY(-3px);
+}
+
+.word-slot.role-verb,
+.word-slot.role-verb_part {
+  background: var(--role-verb-bg);
+  border-color: var(--role-verb-border);
+}
+
+.word-slot.role-subject {
+  background: var(--role-subject-bg);
+  border-color: var(--role-subject-border);
+}
+
+.word-slot.role-object {
+  background: var(--role-object-bg);
+  border-color: var(--role-object-border);
+}
+
+.word-slot.role-time,
+.word-slot.role-place,
+.word-slot.role-manner {
+  background: var(--role-time-bg);
+  border-color: var(--role-time-border);
+}
+
+.word-slot--highlighted {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.word-slot__position {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.word-slot__text {
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.word-slot__role {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* 7. separable_verb */
+.block-separable-verb__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.65rem;
+}
+
+.separable-verb__infinitive {
+  font-size: 1.25rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+}
+
+.separable-verb__prefix {
+  background: var(--highlight-bg);
+  color: var(--highlight-text);
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  transition: transform var(--transition-medium);
+}
+
+.block-separable-verb--split .separable-verb__prefix {
+  transform: translateX(-3px);
+}
+
+.separable-verb__stem {
+  padding: 0.1rem 0.25rem;
+}
+
+.separable-verb__sentence {
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-alt);
+  font-size: 1.08rem;
+}
+
+/* 9. contrast_pair */
+.contrast-pair__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 600px) {
+  .contrast-pair__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contrast-card {
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+}
+
+.contrast-card--wrong {
+  background: var(--error-bg);
+  border-color: var(--error-border);
+}
+
+.contrast-card--right {
+  background: var(--good-bg);
+  border-color: var(--good-border);
+}
+
+.contrast-card__badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.3rem;
+}
+
+.contrast-card--wrong .contrast-card__badge {
+  color: var(--error-text);
+}
+
+.contrast-card--right .contrast-card__badge {
+  color: var(--good-text);
+}
+
+.contrast-card__de {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.contrast-card__en {
+  margin: 0.25rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+/* 10. dialogue */
+.dialogue__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.dialogue-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.dialogue-line--secondary {
+  flex-direction: row-reverse;
+}
+
+.dialogue-line__avatar {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-surface-alt);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.dialogue-line__initial {
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.dialogue-line__bubble {
+  max-width: 82%;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+}
+
+.dialogue-line--secondary .dialogue-line__bubble {
+  background: var(--accent-soft);
+}
+
+.dialogue-line__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.2rem;
+}
+
+.dialogue-line__speaker {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.dialogue-line__de {
+  margin: 0;
+  font-weight: 600;
+}
+
+.dialogue-line__en {
+  margin: 0.2rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+/* 11. clock */
+.block-clock {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.clock-svg__rim {
+  fill: var(--bg-surface-alt);
+  stroke: var(--border-strong);
+  stroke-width: 3;
+}
+
+.clock-svg__tick {
+  stroke: var(--text-muted);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.clock-svg__hand {
+  stroke-linecap: round;
+  transition: transform var(--transition-medium);
+}
+
+.clock-svg__hand--hour {
+  stroke: var(--text-primary);
+  stroke-width: 4.5;
+}
+
+.clock-svg__hand--minute {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+
+.clock-svg__pin {
+  fill: var(--accent);
+}
+
+.block-clock__digital {
+  font-family: var(--font-mono);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.block-clock__list {
+  margin: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.block-clock__list dt {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.block-clock__list dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* 12. callout */
+.block-callout {
+  border-left-width: 5px;
+}
+
+.block-callout--tip {
+  background: var(--accent-soft);
+  border-left-color: var(--accent);
+}
+
+.block-callout--warning {
+  background: var(--soft-bg);
+  border-left-color: var(--soft-border);
+}
+
+.block-callout--culture {
+  background: var(--gender-plural-bg);
+  border-left-color: var(--gender-plural);
+}
+
+.block-callout--memory_trick {
+  background: var(--good-bg);
+  border-left-color: var(--good-border);
+}
+
+.block-callout__title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.35rem;
+}
+
+.block-callout__text {
+  margin: 0;
+}
