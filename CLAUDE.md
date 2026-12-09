@@ -68,7 +68,7 @@ Run from the repo root. The Makefile sets the uv and npm environment variables (
 - `make dev-backend`: uvicorn with reload on 127.0.0.1:8000
 - `make dev-frontend`: Vite dev server on localhost:5173, proxying `/api` to the backend
 - `make models`: download the allow-listed speech models into `models/` (idempotent; sets `HF_HOME` to `.cache/huggingface`)
-- `make roundtrip ARGS="..."`: `speech_roundtrip.py`, mic (or `--input-wav`) to STT to Piper, seconds per stage
+- `make roundtrip ARGS="..."`: `speech_roundtrip.py`, mic (or `--input-wav`) to STT (default `--stt whisper`, `--stt parakeet` to compare) to Piper, seconds per stage
 - `make stt-eval ARGS="..."`: `stt_error_test.py` over `eval/stt_errors`, both STT backends (parakeet, whisper) one at a time, then a comparison table (`--backends` to pick)
 - `make stt-candidates ARGS="..."`: `candidate_scoring_eval.py`, the phoneme CTC drill-answer scorer picks `[spoken, corrected]` on set A (your mistake clips), set B-real (your `NN-correct.wav` clips, when recorded) and two Piper control sets; balanced accuracy is mean(A, B-real), or mean(A, B-piper) until correct clips exist. Also `--margin 0 1 2 4`, `--phoneme-model`, `--verbose`. Needs the `espeak-ng` command line
 - `make record-clip N=01`: record one STT test clip with the target word highlighted, played back for keep/redo (`ARGS=--force` to overwrite, `--no-playback` to skip the confirm step; a kept take is marked verified in `eval/stt_errors/review.json`); `make record-clip N=01 ARGS=--correct` records the corrected sentence as `NN-correct.wav` (ignored by `stt-eval`)

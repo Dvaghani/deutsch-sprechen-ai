@@ -57,7 +57,7 @@ A spoken turn must feel like talking to a teacher: the tutor should start answer
 | Stage | Target latency | Choice (see Next steps) |
 | --- | --- | --- |
 | VAD end-of-turn | 0.6–1.2 s silence | Silero VAD, in the browser |
-| STT | under 300 ms after end of turn | Parakeet TDT 0.6B v3, local |
+| STT | under 1 s after end of turn (measured RTF 0.32: about 0.6 s for a 2 s answer) | faster-whisper small int8, German forced, local; drills check the answer with a phoneme scorer |
 | Mistake engine + tutor LLM first token | under 600 ms | Claude; code-based comparison first in drills |
 | TTS first audio | under 300 ms | Piper, Thorsten voice, local |
  
@@ -255,17 +255,18 @@ Build the brain and the speaking loop first; the avatar comes last because it ad
 - **Web app first**; mobile comes later.
 - **The learner picks their level** (A1 to B2) at sign-up and can change it any time; the scheduler starts from the chosen level's curriculum items. Content is written for the creator's own level first, other levels after.
 - **Self-use first, then sold as a product.** Sign-in, per-user data and per-user API cost tracking are built from the start, so selling later is not a rewrite.
-- **Speech runs locally:** Piper for text-to-speech, Parakeet TDT 0.6B v3 for speech-to-text (see Next steps for why).
+- **Speech runs locally:** Piper for text-to-speech, faster-whisper small for open speech-to-text, and a phoneme CTC model to check drill answers (see Next steps for why).
 - **Claude through the Pro subscription while it is self-use only**, switching to an API key before anyone else uses the app.
  
 ## Next steps
  
-Everything except the LLM runs on the laptop's CPU, with no GPU needed: Parakeet needs about 2 GB of RAM to load and Piper far less. Claude runs through the Pro subscription while the app is self-use only.
+Everything except the LLM runs on the laptop's CPU, with no GPU needed: faster-whisper small needs about 1 GB of RAM, the phoneme drill checker about 2 GB, and Piper far less. Claude runs through the Pro subscription while the app is self-use only.
  
 | Part | Runs where | Choice | Why |
 | --- | --- | --- | --- |
-| Speech-to-text | Laptop CPU | Parakeet TDT 0.6B v3, int8 ONNX, through sherpa-onnx or onnx-asr | Covers 25 European languages including German; vendor German error rate about 5% on FLEURS; int8 ran about 17x faster than real time even on an old i7-4790 desktop CPU; CC BY 4.0, so commercial use is allowed with attribution. A German-only fine-tune, primeline/parakeet-primeline, is the upgrade to test |
-| Speech-to-text fallback | Laptop CPU | faster-whisper small, int8 | Bigger ecosystem, but Whisper tends to correct learners' wrong word forms, hiding the errors the tutor needs |
+| Speech-to-text | Laptop CPU | faster-whisper small, int8, language forced to German | Measured on 30 verified learner clips (`docs/adr/0003-whisper-open-transcription-verified-clips.md`): kept 11 of 30 mistakes against Parakeet's 8, lower word error rate, and never drifted to another language (Parakeet did on 5 clips). About 1.7 s per 5–7 s clip on this laptop. MIT licence |
+| Drill answer check | Laptop CPU | Phoneme CTC `wav2vec2-lv-60-espeak-cv-ft` (ONNX), candidates phonemized with espeak-ng | Has no language model, so it does not correct the learner. It scores the expected answer and the known wrong answers against the audio: 93% on mistake clips, 77% on correct clips. It is weak on hard-to-hear pairs (-e/-er, umlauts, final -e/-n), so feedback there is soft ("did you mean ...?"). Apache-2.0 |
+| Speech-to-text comparison | Laptop CPU | Parakeet TDT 0.6B v3, int8 ONNX, through onnx-asr | Faster (about 0.3 s per clip) but cannot force German and corrected as many mistakes; kept only for comparison runs |
 | Text-to-speech | Laptop CPU | Piper with the Thorsten voice (de_DE-thorsten-medium or -high) | Runs offline on weak hardware. Thorsten's voice data is CC0, so it is safe to sell; many other Piper voices are non-commercial, so check each voice's licence. Kerstin (CC0) is a female voice |
 | End of turn | Browser | Silero VAD, web build | Detects when the learner stops speaking before audio is sent |
 | LLM | Anthropic, through Pro | `claude -p` or the Agent SDK, signed in with the Pro plan | Uses Pro usage limits, shared with normal Claude and Claude Code use. Not allowed for other people's requests, so switch to an API key before selling |
@@ -281,15 +282,16 @@ Everything except the LLM runs on the laptop's CPU, with no GPU needed: Parakeet
  
 **The speech-to-text risk**
  
-Faithfulness matters more than speed. *Ein Hund* and *einen Hund* differ by one short syllable, and models trained on correct German tend to hear what a native would say. A study of non-native English speech found that all three systems tested corrected wrong verb and noun forms, Whisper most of all. Parakeet has no built-in text generator the way Whisper does, so it may change less, but that is untested. Two defences:
+Faithfulness matters more than speed. *Ein Hund* and *einen Hund* differ by one short syllable, and models trained on correct German tend to hear what a native would say. A study of non-native English speech found that all three systems tested corrected wrong verb and noun forms, Whisper most of all. The error test on verified clips confirmed it: Whisper small and Parakeet each turned about a third of the deliberate mistakes into correct German. Three defences:
  
 - Show the learner what the tutor heard ("I heard: *Ich habe ein Hund*") before correcting, so a transcription slip is not blamed on them.
-- In drills the expected answer is known, so the mistake engine compares the transcript word by word against it.
+- In drills the expected answer is known, so a phoneme model with no language model scores the expected answer and the known wrong answers against the audio instead of trusting the transcript.
+- When that check is unsure, or the two answers differ only by a hard-to-hear sound, the tutor never says "wrong": it asks "I heard X, did you mean Y?" and offers a replay.
  
 **First steps, in order**
  
-1. **Check the laptop:** RAM and CPU model. About 8 GB of RAM is comfortable; with 4 GB, run Parakeet and close the browser's other tabs.
-2. **Speech test (one evening):** install Parakeet int8 and Piper with the Thorsten voice, then write a script that records, transcribes and speaks the text back. Measure seconds per sentence.
+1. **Check the laptop:** RAM and CPU model. About 8 GB of RAM is comfortable; with 4 GB, run only the speech-to-text model and close the browser's other tabs.
+2. **Speech test (one evening):** install a local speech-to-text model and Piper with the Thorsten voice, then write a script that records, transcribes and speaks the text back. Measure seconds per sentence.
 3. **Error test:** record 30 sentences with deliberate case and ending mistakes and count how many survive transcription with each model. This picks the speech-to-text model.
 4. **Claude test:** call `claude -p` from Python with one lesson prompt and JSON output; measure the delay per call.
 5. **Hand-write the first 10 skill items** for your own level: rule text, 3–5 example sentences, prerequisites.
@@ -304,5 +306,5 @@ Faithfulness matters more than speed. *Ein Hund* and *einen Hund* differ by one 
 - Switch the LLM backend to an Anthropic API key and log cost per user.
 - Move speech-to-text and text-to-speech to a server. Both run on CPUs, so start with a CPU server and measure how many learners it serves at once before paying for more.
 - Voice recordings count as personal data under GDPR. Processing speech on your own server helps, because audio never goes to a third party. Still plan for consent at sign-up, EU hosting, a delete-my-data button, and keeping raw audio only as long as the analysis needs it.
-- Licences: Parakeet (CC BY 4.0) needs attribution; the Thorsten voice is CC0. The current piper-tts Python package is GPL, which is fine for running on your own server; check before shipping it inside a downloadable app.
+- Licences: faster-whisper and the Whisper weights are MIT; the phoneme CTC model is Apache-2.0; the Thorsten voice is CC0; Parakeet (CC BY 4.0, comparison only) needs attribution if it ships. espeak-ng is GPL-3.0, so check before bundling it in a downloadable app. The current piper-tts Python package is GPL, which is fine for running on your own server; check before shipping it inside a downloadable app.
  
