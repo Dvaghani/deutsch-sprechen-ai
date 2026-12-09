@@ -1,3 +1,5 @@
+import { AlertTriangle, Compass, Lightbulb, Sparkles, type LucideIcon } from "lucide-react";
+
 import type { CalloutBlock as CalloutBlockData, CalloutTone } from "../../domain/schemas";
 
 export interface CalloutBlockProps {
@@ -5,26 +7,28 @@ export interface CalloutBlockProps {
   readonly active?: boolean;
 }
 
-const TONE_META: Readonly<Record<CalloutTone, { readonly label: string; readonly icon: string }>> =
-  {
-    tip: { label: "Tip", icon: "💡" },
-    warning: { label: "Watch out", icon: "⚠️" },
-    culture: { label: "Culture note", icon: "🧭" },
-    memory_trick: { label: "Memory trick", icon: "🧠" },
-  };
+const TONE_META: Readonly<
+  Record<CalloutTone, { readonly label: string; readonly Icon: LucideIcon }>
+> = {
+  tip: { label: "Tip", Icon: Lightbulb },
+  warning: { label: "Watch out", Icon: AlertTriangle },
+  culture: { label: "Culture note", Icon: Compass },
+  memory_trick: { label: "Memory trick", Icon: Sparkles },
+};
 
 export function CalloutBlock({ block, active = false }: CalloutBlockProps) {
-  const meta = TONE_META[block.tone];
+  const { label, Icon } = TONE_META[block.tone];
 
   return (
     <aside
       className={`block block-callout block-callout--${block.tone}${active ? " block--active" : ""}`}
       data-block-type="callout"
       data-active={active ? "true" : "false"}
-      aria-label={meta.label}
+      aria-label={label}
     >
       <div className="block-callout__title">
-        <span aria-hidden="true">{meta.icon}</span> {meta.label}
+        <Icon size={15} aria-hidden="true" />
+        <span>{label}</span>
       </div>
       <p className="block-callout__text">{block.text_en}</p>
     </aside>

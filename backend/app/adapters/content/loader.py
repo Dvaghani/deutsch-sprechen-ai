@@ -40,7 +40,8 @@ class ContentTablesMissingError(ContentLoadError):
 def load_content(root: Path, engine: Engine) -> tuple[ContentReport, ContentSyncResult]:
     """Validate ``root`` and, only if it has no errors, sync it into the database in one
     transaction. Raise ``ContentInvalidError`` or ``ContentTablesMissingError`` otherwise."""
-    report = read_content_dir(root)
+    # The dictionary is not mirrored into the database, so its completeness must not block loading.
+    report = read_content_dir(root, require_lexicon=False)
     if not report.ok:
         raise ContentInvalidError(report)
     existing = set(inspect(engine).get_table_names())

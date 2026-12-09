@@ -46,9 +46,14 @@ describe("parseSpeechMarkup and SpeechCaption", () => {
     expect(container.textContent).not.toContain("{de:");
     expect(container.textContent).not.toContain("}");
 
-    const germanSegment = screen.getByText("Der Hund. Den Hund.");
+    const germanSegment = container.querySelector(".speech-caption__de");
+    expect(germanSegment).not.toBeNull();
+    expect(germanSegment).toHaveTextContent("Der Hund. Den Hund.");
     expect(germanSegment).toHaveAttribute("lang", "de");
-    expect(germanSegment).toHaveClass("speech-caption__de");
+    expect(germanSegment?.querySelectorAll(".de-word")).toHaveLength(4);
+    expect(
+      container.querySelector(".speech-caption__en")?.querySelectorAll(".de-word"),
+    ).toHaveLength(0);
   });
 
   it("falls back gracefully without crashing on malformed caption strings", () => {

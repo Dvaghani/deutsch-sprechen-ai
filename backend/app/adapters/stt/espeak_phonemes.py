@@ -2,9 +2,9 @@
 
 The phoneme CTC model was fine-tuned on espeak IPA as the ``phonemizer`` library's espeak backend
 writes it: one token per phone, so ``aɪ`` and ``ts`` are single tokens but German ``əl`` is
-``ə`` + ``l``. Only the command line reports espeak's own phone boundaries (``--sep=" "``); the
-in-process bridge inside piper-tts returns unsegmented IPA, which merges phones into the wrong
-tokens (``əl``, ``pf``, ``tʃ``) and so is not used. The text goes in on stdin, so a sentence that
+``ə`` + ``l``. Only the command line reports espeak's own phone boundaries (``--sep=" "``); an
+in-process bridge would return unsegmented IPA, which merges phones into the wrong tokens
+(``əl``, ``pf``, ``tʃ``). The text goes in on stdin, so a sentence that
 starts with a dash cannot be read as an option.
 """
 

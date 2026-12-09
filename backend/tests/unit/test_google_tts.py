@@ -104,8 +104,6 @@ def test_factory_builds_google_voice_from_settings(monkeypatch: pytest.MonkeyPat
     monkeypatch.setattr("app.adapters.tts.factory.GoogleCloudTextToSpeech", Spy)
     settings = Settings(
         _env_file=None,
-        tts_backend_de="google",
-        tts_backend_en="google",
         google_tts_speaking_rate=0.9,
     )
     create_tts("de", settings)
@@ -120,4 +118,4 @@ def test_settings_validate_google_voice_and_rate() -> None:
         Settings(_env_file=None, google_tts_voice_de="not a voice")
     with pytest.raises(ValidationError):
         Settings(_env_file=None, google_tts_speaking_rate=5.0)
-    assert Settings(_env_file=None).tts_backend_de == "piper"
+    assert Settings(_env_file=None).tts_backend == "google"

@@ -1,4 +1,6 @@
 import type { ClockBlock as ClockBlockData } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
+import { SpeakButton } from "../SpeakButton";
 
 export interface ClockBlockProps {
   readonly block: ClockBlockData;
@@ -105,12 +107,22 @@ export function ClockBlock({ block, active = false }: ClockBlockProps) {
         <dl className="block-clock__list">
           <div>
             <dt>Formal</dt>
-            <dd lang="de">{block.formal_de}</dd>
+            <div className="de-row">
+              <dd lang="de">
+                <GermanWords text={block.formal_de} />
+              </dd>
+              <SpeakButton text={block.formal_de} size="xs" />
+            </div>
           </div>
           {block.informal_de !== null ? (
             <div>
               <dt>Everyday</dt>
-              <dd lang="de">{block.informal_de}</dd>
+              <div className="de-row">
+                <dd lang="de">
+                  <GermanWords text={block.informal_de} />
+                </dd>
+                <SpeakButton text={block.informal_de} size="xs" />
+              </div>
             </div>
           ) : null}
         </dl>

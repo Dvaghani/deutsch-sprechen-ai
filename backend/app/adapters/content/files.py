@@ -10,6 +10,7 @@ from typing import Any
 import yaml
 from pydantic import BaseModel, ValidationError
 
+from app.adapters.content.lexicon_files import read_lexicon
 from app.adapters.pictures.manifest_file import (
     MANIFEST_RELATIVE_PATH,
     ManifestFileError,
@@ -105,12 +106,15 @@ def _files(
     return found, wrong
 
 
-def read_content_dir(root: Path, *, require_narration: bool = True) -> ContentReport:
+def read_content_dir(
+    root: Path, *, require_narration: bool = True, require_lexicon: bool = True
+) -> ContentReport:
     """Parse and validate everything under ``root`` (``skills/*.yaml``, ``lessons/*.json``, and the
     picture manifest ``pictures/manifest.json`` that picture ids are checked against).
 
     ``require_narration=False`` tolerates slides without a narration script (see
-    ``validate_content``)."""
+    ``validate_content``); ``require_lexicon=False`` tolerates German words without a lexicon
+    form. ``lexicon/`` is read when the folder exists."""
     issues: list[ContentIssue] = []
     if not root.is_dir():
         return ContentReport((), (), (error(str(root), "", "content folder does not exist"),))
@@ -149,8 +153,17 @@ def read_content_dir(root: Path, *, require_narration: bool = True) -> ContentRe
         picture_ids = frozenset(read_manifest(manifest_path(root)).pictures)
     except ManifestFileError as exc:
         issues.append(error(str(MANIFEST_RELATIVE_PATH), "", str(exc)))
+    lexicon, lexicon_issues = read_lexicon(root)
+    issues.extend(lexicon_issues)
     issues.extend(
-        validate_content(skills, bundles, picture_ids, require_narration=require_narration)
+        validate_content(
+            skills,
+            bundles,
+            picture_ids,
+            require_narration=require_narration,
+            lexicon=lexicon,
+            require_lexicon=require_lexicon,
+        )
     )
     logger.info(
         "read content: %d skills, %d lessons, %d issues", len(skills), len(bundles), len(issues)

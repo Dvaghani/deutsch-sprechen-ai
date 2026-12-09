@@ -28,9 +28,9 @@ Update the status column at the end of each phase.
 
 ## Phase 1: Speech test (no web app yet)
 
-- `SpeechToText` and `TextToSpeech` ports; Parakeet, faster-whisper and Piper adapters. Each returns timings; STT returns word timestamps when the model provides them.
-- `scripts/speech_roundtrip.py`: record from the microphone until silence, transcribe, print the transcript, speak it back with Piper. Print seconds per stage.
-- `scripts/stt_error_test.py`: reads `eval/stt_errors/*.wav` with an expected-transcript file per clip, runs both STT backends, and reports per clip and in total how many deliberate mistakes survived transcription, plus word error rate.
+- `SpeechToText` and `TextToSpeech` ports; faster-whisper and Google Cloud adapters (the earlier local adapters were dropped, see ADR 0005). Each returns timings; STT returns word timestamps when the model provides them.
+- `scripts/speech_roundtrip.py`: record from the microphone until silence, transcribe, print the transcript, speak it back with Google Cloud text-to-speech. Print seconds per stage.
+- `scripts/stt_error_test.py`: reads `eval/stt_errors/*.wav` with an expected-transcript file per clip, runs the chosen STT backends, and reports per clip and in total how many deliberate mistakes survived transcription, plus word error rate.
 - `eval/stt_errors/README.md`: recording instructions and 30 sentences for me to read aloud, each with a deliberate case or ending mistake (such as "Ich habe ein Hund").
 
 **Done when** both scripts run on my laptop and report latency per stage. I then record the clips, and we choose the STT model from the numbers.
@@ -75,32 +75,33 @@ Chosen (on verified clips): faster-whisper `small` for open transcription, and t
 
 ## Phase 5: Web app shell and writing drill
 
-- Level picker (A1–B2) and the two-pane layout: lesson slides left, tutor and exercises right.
+- Level picker (A1–B2) with per-lesson and overall level progress bars, backed by `lesson_progress` and `exercise_results` in the database (scoped by `learner_id`, default `"me"` via `TUTOR_LEARNER_ID`).
+- Full-viewport (`100vh`) lesson workspace with no desktop page scrolling (stacks below 900 px) and a three-stage stepper: **Slides 1..N** first (wide-screen two-column slide card, compact bottom narration bar, key points & vocabulary in a drawer), then **Exercises** (centred exercise card with progress bar), then **Summary** (slides seen, first-try vs total correct, mistakes review list, repeat / next lesson). Reopening a lesson resumes at the last slide seen, with a "Start over" option.
 - Typed API client; every view handles loading, error and empty states.
-- Writing drill on the exercises of one lesson.
+- Writing drill on the exercises of one lesson (attempts recorded automatically on `/api/exercises/{id}/check`).
 - The React components for the lesson blocks (`content/BLOCKS.md`) and a gallery page to preview each one.
-- Slide player with narration: each slide's scripted narration is spoken (English by the English voice, German by Thorsten, see the TTS row in `CLAUDE.md`), audio generated once and cached; narration cues highlight words and start block animations; quick-check pauses take a spoken or typed answer, checked in code.
-- A text box next to every microphone button: everything the learner can say, they can also type (a typed answer to a speaking exercise counts as writing practice).
+- Slide player with narration: each slide's scripted narration is spoken (English by the English voice, German by the same persona, see the TTS row in `CLAUDE.md`), audio generated once and cached; narration cues highlight words and start block animations; quick-check pauses take a spoken or typed answer, checked in code.
+- **Ask the tutor** (moved from Phase 6): persistent collapsible & resizable right-hand panel with **Transcript** (clickable lines with live cue sync and "Your turn" quick checks) and **Tutor** tabs (`POST /api/tutor/ask` via `LLMClient` and versioned `backend/prompts/tutor_ask.md`, spoken via `POST /api/speech` through the cached speaker). Shows current slide/exercise context, stops narration while asking, renders German like captions, gives hints during active exercises, and handles errors with retry.
+- **Speech input (moved from Phase 7):** browser microphone capture with Silero VAD (`@ricky0123/vad-web` + `onnxruntime-web`, local static assets, ~1.2 s end-of-turn silence, push-to-talk and 15 s cap) posting 16 kHz mono WAV to `POST /api/stt` (backed by `TUTOR_STT_BACKEND`, default local `whisper` loaded once at startup). Powers "Say it aloud" ("Your turn" card with soft "I heard: …" word-diff feedback), quick checks, exercises, and voice tutor questions (auto-send with cancel). Typing stays available beside every microphone button.
+- **Audio & voice settings:** gear icon in both headers opens a dialog for output device (browser test tone), microphone (level meter, record-and-play-back, transcribe test), the Google Chirp 3 HD persona (one voice for both languages) and STT engine (`whisper` or `google`), backed by `GET`/`PUT /api/audio-settings` (persisted to `data/audio-settings.json`, one STT model in memory, unavailable options shown with the reason).
 
-**Done when** I can pick a level, follow a narrated lesson and answer its written exercises in the browser.
+**Done when** I can pick a level, follow a narrated lesson, ask the tutor questions, answer its written exercises in the browser, and see my progress saved across sessions.
 
 ## Phase 6: Mistake engine
 
 - Takes the exercise, the learner's answer and the curated rule list; returns error records. Explanations come from the stored rule text for the `rule_id`; if no rule matches, it corrects without explaining.
 - Drill answers are first compared word by word with the expected answers in code; the LLM is only called when the answer is neither an exact match nor a known wrong form.
 - `eval/mistakes/`: 50 wrong sentences with expected errors (draft them; I review them) and `scripts/eval_mistakes.py`, which reports precision, recall and any invented rule.
-
-- Ask the tutor: during a lesson the learner can interrupt and ask a question (typed now, spoken from Phase 7). Claude answers from the current slide, the skill's rule text and the learner's patterns, may attach one block from the catalog (for example a `contrast_pair`), and the answer is spoken by the TTS voices.
+- Extending Ask the tutor (built in Phase 5) with the learner's stored error patterns and optional block attachments from the catalog (for example a `contrast_pair`).
 
 **Done when** the eval runs and its numbers are in the report.
 
 ## Phase 7: Speaking drill end to end
 
-- Browser recording with Silero VAD, upload to the backend, STT, mistake engine, tutor reply, Piper audio back.
-- Show "I heard: …" before any correction.
-- Feedback follows the drill rules in the spec: immediate, on the target point, and the learner says the corrected sentence aloud.
+- Speech input (Silero VAD, `POST /api/stt`, say-it-aloud, quick checks and voice tutor questions) moved into Phase 5.
+- Phase 7 adds the phoneme CTC drill-answer checker (`wav2vec2-lv-60-espeak-cv-ft` + `espeak-ng`) and the full speaking drill loop: spoken answer → phoneme scoring + mistake engine → tutor reply → Google audio back, with soft feedback on hard-to-hear pairs and immediate learner repetition of the corrected sentence.
 
-**Done when** a spoken drill works in the browser and the round-trip time on my laptop is measured.
+**Done when** a spoken drill works end to end with the phoneme drill checker and mistake engine in the browser and the round-trip time on my laptop is measured.
 
 ## Phase 8: The brain in the app
 

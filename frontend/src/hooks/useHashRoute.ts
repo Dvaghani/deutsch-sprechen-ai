@@ -4,7 +4,7 @@ import { CefrLevelSchema, type CefrLevel } from "../domain/schemas";
 
 export type AppRoute =
   | { readonly view: "catalog"; readonly level: CefrLevel }
-  | { readonly view: "lesson"; readonly lessonId: string }
+  | { readonly view: "lesson"; readonly lessonId: string; readonly startOver?: boolean }
   | { readonly view: "gallery" };
 
 const DEFAULT_LEVEL: CefrLevel = "A1";
@@ -23,9 +23,15 @@ export function parseHashRoute(hash: string): AppRoute {
     return { view: "catalog", level: parsed.success ? parsed.data : DEFAULT_LEVEL };
   }
   if (cleaned.startsWith("lesson/")) {
-    const lessonId = decodeURIComponent(cleaned.slice("lesson/".length));
+    const rest = cleaned.slice("lesson/".length);
+    const [rawId = "", rawQuery = ""] = rest.split("?");
+    const lessonId = decodeURIComponent(rawId);
     if (lessonId.length > 0) {
-      return { view: "lesson", lessonId };
+      const params = new URLSearchParams(rawQuery);
+      const startOver = params.get("restart") === "1";
+      return startOver
+        ? { view: "lesson", lessonId, startOver: true }
+        : { view: "lesson", lessonId };
     }
   }
   return { view: "catalog", level: DEFAULT_LEVEL };
@@ -35,8 +41,10 @@ export function formatHashRoute(route: AppRoute): string {
   switch (route.view) {
     case "catalog":
       return `#/level/${route.level}`;
-    case "lesson":
-      return `#/lesson/${encodeURIComponent(route.lessonId)}`;
+    case "lesson": {
+      const base = `#/lesson/${encodeURIComponent(route.lessonId)}`;
+      return route.startOver ? `${base}?restart=1` : base;
+    }
     case "gallery":
       return "#/gallery";
   }

@@ -8,17 +8,44 @@
 import { z } from "zod";
 
 import {
+  AudioChoicesUpdateSchema,
+  AudioSettingsSchema,
   ExerciseCheckRequestSchema,
   ExerciseCheckResponseSchema,
   LessonBundleSchema,
+  LessonProgressDetailSchema,
+  LessonProgressSummarySchema,
   LessonSummaryListSchema,
+  LevelProgressSummarySchema,
+  LexiconSchema,
+  SlideProgressRequestSchema,
+  SpeechRequestSchema,
+  SttResponseSchema,
+  TtsUsageSummarySchema,
+  TutorAskRequestSchema,
+  TutorAskResponseSchema,
+  type AudioChoicesUpdate,
+  type AudioSettings,
   type CefrLevel,
   type ExerciseCheckResponse,
   type LessonBundle,
+  type LessonProgressDetail,
+  type LessonProgressSummary,
   type LessonSummary,
+  type LevelProgressSummary,
+  type Lexicon,
+  type SttResponse,
+  type TtsUsageSummary,
+  type TutorAskRequest,
+  type TutorAskResponse,
 } from "../domain/schemas";
+import type { SpeechLanguage } from "../domain/speechMarkup";
 
 export const DEFAULT_REQUEST_TIMEOUT_MS = 10_000;
+export const SPEECH_REQUEST_TIMEOUT_MS = 30_000;
+export const TUTOR_REQUEST_TIMEOUT_MS = 95_000;
+// Switching speech model loads it from disk, which can take a while on a slow laptop.
+export const AUDIO_SWITCH_TIMEOUT_MS = 120_000;
 
 export type ApiErrorKind = "network" | "timeout" | "http" | "validation";
 
@@ -42,12 +69,29 @@ export class ApiError extends Error {
 
 export interface ApiClient {
   listLessons(level: CefrLevel, signal?: AbortSignal): Promise<readonly LessonSummary[]>;
+  getLevelProgress(level: CefrLevel, signal?: AbortSignal): Promise<LevelProgressSummary>;
   getLesson(lessonId: string, signal?: AbortSignal): Promise<LessonBundle>;
+  getLessonProgress(lessonId: string, signal?: AbortSignal): Promise<LessonProgressDetail>;
+  recordSlideSeen(
+    lessonId: string,
+    slideIndex: number,
+    signal?: AbortSignal,
+  ): Promise<LessonProgressSummary>;
   checkExercise(
     exerciseId: string,
     answer: string,
     signal?: AbortSignal,
   ): Promise<ExerciseCheckResponse>;
+  askTutor(request: TutorAskRequest, signal?: AbortSignal): Promise<TutorAskResponse>;
+  synthesizeSpeech(markup: string, signal?: AbortSignal): Promise<Blob>;
+  transcribeSpeech(wavBlob: Blob, signal?: AbortSignal): Promise<SttResponse>;
+  getLexicon(signal?: AbortSignal): Promise<Lexicon>;
+  getAudioSettings(signal?: AbortSignal): Promise<AudioSettings>;
+  updateAudioSettings(update: AudioChoicesUpdate, signal?: AbortSignal): Promise<AudioSettings>;
+  getSpeechUsage(signal?: AbortSignal): Promise<TtsUsageSummary>;
+  sayAudioUrl(lang: SpeechLanguage, text: string): string;
+  fetchSayAudio(lang: SpeechLanguage, text: string, signal?: AbortSignal): Promise<Blob>;
+  fetchAudioUrl(url: string, signal?: AbortSignal): Promise<Blob>;
   narrationStepAudioUrl(lessonId: string, slideIndex: number, stepIndex: number): string;
   narrationCheckAudioUrl(lessonId: string, slideIndex: number, checkIndex: number): string;
   pictureUrl(pictureId: string): string;
@@ -76,6 +120,28 @@ function normalizeBaseUrl(baseUrl: string): string {
   return baseUrl.endsWith("/") ? baseUrl.slice(0, -1) : baseUrl;
 }
 
+async function readErrorDetail(response: Response): Promise<string | null> {
+  try {
+    const contentType = response.headers.get("content-type") ?? "";
+    if (!contentType.includes("application/json")) {
+      return null;
+    }
+    const body: unknown = await response.json();
+    if (
+      body !== null &&
+      typeof body === "object" &&
+      "detail" in body &&
+      typeof body.detail === "string" &&
+      body.detail.trim().length > 0
+    ) {
+      return body.detail;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
 export function pictureUrl(pictureId: string): string {
   return `/pictures/${encodeURIComponent(pictureId)}.svg`;
 }
@@ -83,14 +149,15 @@ export function pictureUrl(pictureId: string): string {
 export function createApiClient(options: ApiClientOptions = {}): ApiClient {
   const baseUrl = normalizeBaseUrl(options.baseUrl ?? "");
   const fetchImpl = options.fetchImpl ?? globalThis.fetch.bind(globalThis);
-  const timeoutMs = options.timeoutMs ?? DEFAULT_REQUEST_TIMEOUT_MS;
+  const defaultTimeoutMs = options.timeoutMs ?? DEFAULT_REQUEST_TIMEOUT_MS;
 
-  async function requestJson<TSchema extends z.ZodType>(
+  async function executeFetch(
     path: string,
-    schema: TSchema,
     init: RequestInit,
     callerSignal?: AbortSignal,
-  ): Promise<z.infer<TSchema>> {
+    overrideTimeoutMs?: number,
+  ): Promise<Response> {
+    const timeoutMs = overrideTimeoutMs ?? defaultTimeoutMs;
     const controller = new AbortController();
     const timeoutState = { timedOut: false };
 
@@ -134,12 +201,26 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
     }
 
     if (!response.ok) {
+      const detail = await readErrorDetail(response);
       throw new ApiError(
         "http",
-        `Server returned HTTP ${String(response.status)} ${response.statusText || "Error"}`,
+        detail ??
+          `Server returned HTTP ${String(response.status)} ${response.statusText || "Error"}`,
         { status: response.status, details: path },
       );
     }
+
+    return response;
+  }
+
+  async function requestJson<TSchema extends z.ZodType>(
+    path: string,
+    schema: TSchema,
+    init: RequestInit,
+    callerSignal?: AbortSignal,
+    overrideTimeoutMs?: number,
+  ): Promise<z.infer<TSchema>> {
+    const response = await executeFetch(path, init, callerSignal, overrideTimeoutMs);
 
     let rawData: unknown;
     try {
@@ -173,11 +254,50 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
       );
     },
 
+    getLevelProgress(level: CefrLevel, signal?: AbortSignal): Promise<LevelProgressSummary> {
+      return requestJson(
+        `/api/levels/${encodeURIComponent(level)}/progress`,
+        LevelProgressSummarySchema,
+        { method: "GET", headers: { Accept: "application/json" } },
+        signal,
+      );
+    },
+
     getLesson(lessonId: string, signal?: AbortSignal): Promise<LessonBundle> {
       return requestJson(
         `/api/lessons/${encodeURIComponent(lessonId)}`,
         LessonBundleSchema,
         { method: "GET", headers: { Accept: "application/json" } },
+        signal,
+      );
+    },
+
+    getLessonProgress(lessonId: string, signal?: AbortSignal): Promise<LessonProgressDetail> {
+      return requestJson(
+        `/api/lessons/${encodeURIComponent(lessonId)}/progress`,
+        LessonProgressDetailSchema,
+        { method: "GET", headers: { Accept: "application/json" } },
+        signal,
+      );
+    },
+
+    recordSlideSeen(
+      lessonId: string,
+      slideIndex: number,
+      signal?: AbortSignal,
+    ): Promise<LessonProgressSummary> {
+      const payload = SlideProgressRequestSchema.parse({ slide_index: slideIndex });
+      return requestJson(
+        `/api/progress/${encodeURIComponent(lessonId)}/slide`,
+        LessonProgressSummarySchema,
+        {
+          method: "POST",
+          headers: {
+            Accept: "application/json",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(payload),
+        },
         signal,
       );
     },
@@ -201,6 +321,127 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
         },
         signal,
       );
+    },
+
+    askTutor(request: TutorAskRequest, signal?: AbortSignal): Promise<TutorAskResponse> {
+      const payload = TutorAskRequestSchema.parse(request);
+      return requestJson(
+        "/api/tutor/ask",
+        TutorAskResponseSchema,
+        {
+          method: "POST",
+          headers: {
+            Accept: "application/json",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(payload),
+        },
+        signal,
+        options.timeoutMs ?? TUTOR_REQUEST_TIMEOUT_MS,
+      );
+    },
+
+    async synthesizeSpeech(markup: string, signal?: AbortSignal): Promise<Blob> {
+      const payload = SpeechRequestSchema.parse({ markup });
+      const response = await executeFetch(
+        "/api/speech",
+        {
+          method: "POST",
+          headers: {
+            Accept: "audio/wav",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(payload),
+        },
+        signal,
+        options.timeoutMs ?? SPEECH_REQUEST_TIMEOUT_MS,
+      );
+      return response.blob();
+    },
+
+    transcribeSpeech(wavBlob: Blob, signal?: AbortSignal): Promise<SttResponse> {
+      const formData = new FormData();
+      formData.append("file", wavBlob, "speech.wav");
+      return requestJson(
+        "/api/stt",
+        SttResponseSchema,
+        {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: formData,
+        },
+        signal,
+        options.timeoutMs ?? SPEECH_REQUEST_TIMEOUT_MS,
+      );
+    },
+
+    getAudioSettings(signal?: AbortSignal): Promise<AudioSettings> {
+      return requestJson(
+        "/api/audio-settings",
+        AudioSettingsSchema,
+        { method: "GET", headers: { Accept: "application/json" } },
+        signal,
+      );
+    },
+
+    updateAudioSettings(update: AudioChoicesUpdate, signal?: AbortSignal): Promise<AudioSettings> {
+      const payload = AudioChoicesUpdateSchema.parse(update);
+      return requestJson(
+        "/api/audio-settings",
+        AudioSettingsSchema,
+        {
+          method: "PUT",
+          headers: { Accept: "application/json", "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        },
+        signal,
+        options.timeoutMs ?? AUDIO_SWITCH_TIMEOUT_MS,
+      );
+    },
+
+    getLexicon(signal?: AbortSignal): Promise<Lexicon> {
+      return requestJson(
+        "/api/lexicon",
+        LexiconSchema,
+        { method: "GET", headers: { Accept: "application/json" } },
+        signal,
+      );
+    },
+
+    getSpeechUsage(signal?: AbortSignal): Promise<TtsUsageSummary> {
+      return requestJson(
+        "/api/speech/usage",
+        TtsUsageSummarySchema,
+        { method: "GET", headers: { Accept: "application/json" } },
+        signal,
+      );
+    },
+
+    sayAudioUrl(lang: SpeechLanguage, text: string): string {
+      const query = new URLSearchParams({ lang, text: text.trim().replace(/\s+/g, " ") });
+      return `${baseUrl}/api/say?${query.toString()}`;
+    },
+
+    async fetchSayAudio(lang: SpeechLanguage, text: string, signal?: AbortSignal): Promise<Blob> {
+      const query = new URLSearchParams({ lang, text: text.trim().replace(/\s+/g, " ") });
+      const response = await executeFetch(
+        `/api/say?${query.toString()}`,
+        { method: "GET", headers: { Accept: "audio/wav" } },
+        signal,
+        options.timeoutMs ?? SPEECH_REQUEST_TIMEOUT_MS,
+      );
+      return response.blob();
+    },
+
+    async fetchAudioUrl(url: string, signal?: AbortSignal): Promise<Blob> {
+      const path = baseUrl.length > 0 && url.startsWith(baseUrl) ? url.slice(baseUrl.length) : url;
+      const response = await executeFetch(
+        path,
+        { method: "GET", headers: { Accept: "audio/wav" } },
+        signal,
+        options.timeoutMs ?? SPEECH_REQUEST_TIMEOUT_MS,
+      );
+      return response.blob();
     },
 
     narrationStepAudioUrl(lessonId: string, slideIndex: number, stepIndex: number): string {

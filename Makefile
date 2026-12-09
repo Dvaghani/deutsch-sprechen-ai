@@ -12,7 +12,7 @@ export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
 	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency migrate \
-	speak content-check content-load blocks-catalog pictures-manifest pictures
+	speak content-check content-load blocks-catalog pictures-manifest pictures app narration-audio lexicon-forms
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -51,7 +51,19 @@ dev-backend:
 dev-frontend:
 	cd "$(ROOT)/frontend" && npm run dev
 
+# Production mode: build the front end, then serve it and the API from one process.
+app:
+	cd "$(ROOT)/frontend" && npm run build
+	cd "$(ROOT)" && uv run uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+# Pre-generate narration audio (warm the cache). Google voices cost money, so --all is explicit.
+# Example: make narration-audio ARGS="--lesson A1-akk-01"
+narration-audio:
+	cd "$(ROOT)" && uv run python backend/scripts/narration_audio.py $(ARGS)
+
 # Speech test (Phase 1). Extra arguments: make roundtrip ARGS="--stt whisper --once"
+# make models downloads only faster-whisper small and the phoneme CTC model.
+# roundtrip and speak call Google text-to-speech: they are billed.
 models:
 	cd "$(ROOT)" && uv run python backend/scripts/download_models.py
 
@@ -92,6 +104,11 @@ content-check:
 
 content-load:
 	cd "$(ROOT)" && uv run python backend/scripts/content_load.py $(ARGS)
+
+# Learner dictionary (content/lexicon/): list German words without an entry (--missing, --stats,
+# --lesson ID, --format).
+lexicon-forms:
+	cd "$(ROOT)" && uv run python backend/scripts/lexicon.py $(ARGS)
 
 # Block catalog for the lesson-generating AI: content/BLOCKS.md and content/schema/*.json.
 blocks-catalog:

@@ -1,7 +1,10 @@
+import { ArrowDown } from "lucide-react";
 import { useState } from "react";
 
 import { computeSentenceDiff } from "../../domain/grammar";
 import type { TransformBlock as TransformBlockData } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
+import { SpeakButton } from "../SpeakButton";
 
 export interface TransformBlockProps {
   readonly block: TransformBlockData;
@@ -39,16 +42,18 @@ export function TransformBlock({ block, active = false }: TransformBlockProps) {
             {beforeParts.map((part, index) => (
               <span key={index}>
                 {index > 0 ? " " : null}
-                <span className={part.kind === "removed" ? "diff-removed" : "diff-same"}>
-                  {part.text}
-                </span>
+                <GermanWords
+                  text={part.text}
+                  wordClassName={part.kind === "removed" ? "diff-removed" : "diff-same"}
+                />
               </span>
             ))}
           </p>
+          <SpeakButton text={block.before} size="xs" />
         </div>
 
         <div className="block-transform__arrow" aria-hidden="true">
-          ↓
+          <ArrowDown size={15} />
         </div>
 
         <div className="transform-row transform-row--after">
@@ -57,12 +62,14 @@ export function TransformBlock({ block, active = false }: TransformBlockProps) {
             {afterParts.map((part, index) => (
               <span key={index}>
                 {index > 0 ? " " : null}
-                <span className={part.kind === "added" ? "diff-added" : "diff-same"}>
-                  {part.text}
-                </span>
+                <GermanWords
+                  text={part.text}
+                  wordClassName={part.kind === "added" ? "diff-added" : "diff-same"}
+                />
               </span>
             ))}
           </p>
+          <SpeakButton text={block.after} size="xs" />
         </div>
       </div>
     </section>

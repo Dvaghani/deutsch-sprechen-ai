@@ -1,0 +1,93 @@
+"""Shared request dependencies: things built once at startup and kept on ``app.state``."""
+
+from collections.abc import Iterator
+from datetime import UTC, datetime
+from typing import Annotated
+
+from fastapi import Depends, Request
+from sqlalchemy.orm import Session
+
+from app.adapters.audio.runtime import AudioRuntime
+from app.adapters.db.engine import SessionFactory, session_scope
+from app.adapters.db.repositories import SqlLearnerRepository
+from app.adapters.tts.audio_cache import AudioCache
+from app.adapters.tts.usage_log import TtsUsageLog
+from app.domain.schemas import Learner
+from app.ports.llm import LLMClient
+from app.ports.repositories import AlreadyExistsError, NotFoundError
+from app.ports.speech import MultilingualSpeaker, SpeechToText
+
+DEFAULT_NATIVE_LANGUAGE = "en"
+
+
+def get_session_factory(request: Request) -> SessionFactory:
+    factory: SessionFactory = request.app.state.session_factory
+    return factory
+
+
+def get_session(request: Request) -> Iterator[Session]:
+    """One transaction per request (runs in the thread pool, like the endpoints using it)."""
+    factory: SessionFactory = request.app.state.session_factory
+    with session_scope(factory) as session:
+        yield session
+
+
+def get_learner_id(request: Request) -> str:
+    learner_id: str = request.app.state.learner_id
+    return learner_id
+
+
+def ensure_learner(session: Session, learner_id: str, now: datetime | None = None) -> Learner:
+    """Return the learner row, creating it on first use when sign-in is not yet wired."""
+    repo = SqlLearnerRepository(session)
+    try:
+        return repo.get(learner_id)
+    except NotFoundError:
+        learner = Learner(learner_id=learner_id, native_language=DEFAULT_NATIVE_LANGUAGE)
+        try:
+            repo.create(learner, now or datetime.now(UTC))
+        except AlreadyExistsError:
+            return repo.get(learner_id)
+        return learner
+
+
+def get_audio_runtime(request: Request) -> AudioRuntime:
+    runtime: AudioRuntime = request.app.state.audio_runtime
+    return runtime
+
+
+def get_audio_cache(request: Request) -> AudioCache:
+    """The cache of the current voices; replaced when the voice choice changes."""
+    return get_audio_runtime(request).state.cache
+
+
+def get_tts_usage_log(request: Request) -> TtsUsageLog:
+    usage_log: TtsUsageLog = request.app.state.tts_usage_log
+    return usage_log
+
+
+def get_speaker(request: Request) -> MultilingualSpeaker | None:
+    """The speaker built at startup, or ``None`` when it could not be built."""
+    return get_audio_runtime(request).state.speaker
+
+
+def get_stt(request: Request) -> SpeechToText | None:
+    """The speech-to-text model built at startup, or ``None`` when it could not be built."""
+    return get_audio_runtime(request).state.stt
+
+
+def get_llm(request: Request) -> LLMClient | None:
+    """The LLM client built at startup, or ``None`` when it could not be built."""
+    llm: LLMClient | None = request.app.state.llm
+    return llm
+
+
+AudioRuntimeDep = Annotated[AudioRuntime, Depends(get_audio_runtime)]
+SessionFactoryDep = Annotated[SessionFactory, Depends(get_session_factory)]
+SessionDep = Annotated[Session, Depends(get_session)]
+LearnerIdDep = Annotated[str, Depends(get_learner_id)]
+AudioCacheDep = Annotated[AudioCache, Depends(get_audio_cache)]
+TtsUsageLogDep = Annotated[TtsUsageLog, Depends(get_tts_usage_log)]
+SpeakerDep = Annotated[MultilingualSpeaker | None, Depends(get_speaker)]
+SttDep = Annotated[SpeechToText | None, Depends(get_stt)]
+LLMDep = Annotated[LLMClient | None, Depends(get_llm)]

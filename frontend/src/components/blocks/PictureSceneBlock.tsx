@@ -1,5 +1,6 @@
 import { pictureUrl } from "../../api/client";
 import type { PictureSceneBlock as PictureSceneBlockData } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
 
 export interface PictureSceneBlockProps {
   readonly block: PictureSceneBlockData;
@@ -29,7 +30,7 @@ export function PictureSceneBlock({ block, active = false }: PictureSceneBlockPr
             />
             {item.label_de !== null ? (
               <span lang="de" className="picture-scene__label">
-                {item.label_de}
+                <GermanWords text={item.label_de} />
               </span>
             ) : null}
           </div>

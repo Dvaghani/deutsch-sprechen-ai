@@ -104,9 +104,17 @@ describe("Zod schema validation", () => {
         skill_ids: ["grammar.accusative.articles"],
         slide_count: 6,
         exercise_count: 20,
+        progress: {
+          slides_seen: 2,
+          exercises_done: 5,
+          exercises_correct: 4,
+          percent: 27,
+          status: "in_progress",
+        },
       },
     ]);
     expect(summaries).toHaveLength(1);
+    expect(summaries[0]?.progress.status).toBe("in_progress");
 
     const check = ExerciseCheckResponseSchema.parse({
       correct: false,

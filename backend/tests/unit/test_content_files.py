@@ -190,10 +190,11 @@ def test_cross_file_errors_surface_through_the_reader(tmp_path: Path) -> None:
     assert any("at least 20" in m for m in messages(read_content_dir(tmp_path)))
 
 
-def test_the_real_content_folder_validates_with_only_warnings() -> None:
-    # Narration scripts are still being written (Phase 4b); every other rule must already pass.
-    report = read_content_dir(REPO_ROOT / "content", require_narration=False)
+def test_the_real_content_folder_validates_with_no_errors_or_warnings() -> None:
+    # Every slide is narrated and every German word has a lexicon entry, so all rules apply.
+    report = read_content_dir(REPO_ROOT / "content")
     assert report.errors == ()
+    assert report.warnings == ()
     assert {s.item.skill_id for s in report.skills} >= {
         "grammar.articles.nominative",
         "grammar.accusative.articles",

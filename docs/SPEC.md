@@ -59,7 +59,7 @@ A spoken turn must feel like talking to a teacher: the tutor should start answer
 | VAD end-of-turn | 0.6–1.2 s silence | Silero VAD, in the browser |
 | STT | under 1 s after end of turn (measured RTF 0.32: about 0.6 s for a 2 s answer) | faster-whisper small int8, German forced, local (Google Chirp 3 optional: about 0.76 s per clip); drills check the answer with a phoneme scorer |
 | Mistake engine + tutor LLM first token | under 600 ms | Claude (`claude -p`) or Gemini/Claude through Antigravity (`agy -p`); code-based comparison first in drills |
-| TTS first audio | under 300 ms | Piper locally (Mike for English, Thorsten for German), or Google Chirp 3 HD Charon (about 0.55 s per sentence, so narration audio is generated once and cached) |
+| TTS first audio | under 300 ms | Google Chirp 3 HD, persona Charon in both languages (about 0.55 s per sentence, so narration audio is generated once and cached) |
  
 Two paths keep latency down. Conversation practice can send the reply first and run the mistake engine on the transcript in the background; feedback then arrives at the end of the exchange. Drills use the full pipeline, because there feedback is the point.
  
@@ -275,21 +275,19 @@ Build the brain and the speaking loop first; the avatar comes last because it ad
 - **Web app first**; mobile comes later.
 - **The learner picks their level** (A1 to B2) at sign-up and can change it any time; the scheduler starts from the chosen level's curriculum items. Content is written for the creator's own level first, other levels after.
 - **Self-use first, then sold as a product.** Sign-in, per-user data and per-user API cost tracking are built from the start, so selling later is not a rewrite.
-- **Speech runs locally by default:** Piper for text-to-speech, faster-whisper small for open speech-to-text, and a phoneme CTC model to check drill answers (see Next steps for why). Google Cloud text-to-speech and speech-to-text are optional backends chosen in settings; the drill checker always stays local.
+- **Speech-to-text and drill checking run locally, text-to-speech runs in the cloud:** faster-whisper small for open speech-to-text and a phoneme CTC model to check drill answers (see Next steps for why); Google Cloud Chirp 3 HD for text-to-speech, with no local voice (ADR 0005 in `docs/adr/`). Google Cloud speech-to-text is an optional backend chosen in settings; the drill checker always stays local.
 - **Claude through the Pro subscription while it is self-use only** (or Gemini/Claude through the Antigravity CLI, chosen in settings), switching to an API key before anyone else uses the app.
  
 ## Next steps
  
-By default everything except the LLM runs on the laptop's CPU, with no GPU needed: faster-whisper small needs about 1 GB of RAM, the phoneme drill checker about 2 GB, and Piper far less. Google Cloud speech is optional and billed to the GCP project. Claude runs through the Pro subscription (or a model through the Antigravity plan) while the app is self-use only.
+Everything except the LLM and text-to-speech runs on the laptop's CPU, with no GPU needed: faster-whisper small needs about 1 GB of RAM and the phoneme drill checker about 2 GB. Text-to-speech runs on Google Cloud and is billed to the GCP project (kept small by caching each segment once and never prefetching); Google speech-to-text is optional. Claude runs through the Pro subscription (or a model through the Antigravity plan) while the app is self-use only.
  
 | Part | Runs where | Choice | Why |
 | --- | --- | --- | --- |
-| Speech-to-text | Laptop CPU | faster-whisper small, int8, language forced to German | Measured on 30 verified learner clips (`docs/adr/0003-whisper-open-transcription-verified-clips.md`): kept 11 of 30 mistakes against Parakeet's 8, lower word error rate, and never drifted to another language (Parakeet did on 5 clips). About 1.7 s per 5–7 s clip on this laptop. MIT licence |
+| Speech-to-text | Laptop CPU | faster-whisper small, int8, language forced to German | Measured on 30 verified learner clips (`docs/adr/0003-whisper-open-transcription-verified-clips.md`): kept more mistakes than the model it was compared with, had a lower word error rate, and never drifted to another language. About 1.7 s per 5–7 s clip on this laptop. MIT licence |
 | Drill answer check | Laptop CPU | Phoneme CTC `wav2vec2-lv-60-espeak-cv-ft` (ONNX), candidates phonemized with espeak-ng | Has no language model, so it does not correct the learner. It scores the expected answer and the known wrong answers against the audio: 93% on mistake clips, 77% on correct clips. It is weak on hard-to-hear pairs (-e/-er, umlauts, final -e/-n), so feedback there is soft ("did you mean ...?"). Apache-2.0 |
-| Speech-to-text comparison | Laptop CPU | Parakeet TDT 0.6B v3, int8 ONNX, through onnx-asr | Faster (about 0.3 s per clip) but cannot force German and corrected as many mistakes; kept only for comparison runs |
 | Speech-to-text (optional) | Google Cloud | Speech-to-Text v2, `chirp_3`, `de-DE`, EU region | On the same 30 clips: kept the same 11 mistakes as Whisper, lower word error rate (0.17 against 0.26), about 0.76 s per clip. Audio leaves the laptop and is billed (`docs/adr/0004-optional-google-cloud-speech.md`) |
-| Text-to-speech | Laptop CPU | Piper, one voice per language: Thorsten (`de_DE-thorsten-medium`) for German, Mike (`en_US-mike-medium`) for English, or Thorsten with a German accent for English | Runs offline on weak hardware. Both voices are CC0, so they are safe to sell; many other Piper voices are non-commercial, so check each voice's licence. Narration hands over between the English and German voice only at sentence boundaries; a German word inside an English sentence sounds like two people interrupting each other |
-| Text-to-speech (optional) | Google Cloud | Chirp 3 HD, the Charon voice in both `de-DE` and `en-US` | One speaker in both languages, more natural; about 0.55 s per sentence, billed. Signed in with `gcloud auth application-default login` (service-account keys are blocked by the organisation policy) |
+| Text-to-speech | Google Cloud | Chirp 3 HD, one persona (default Charon) in both `de-DE` and `en-US`, chosen in the Audio & voice settings | One speaker in both languages and better sound than the local voices tried; about 0.55 s per sentence, billed, needs internet (no offline voice). Narration hands over between the English and German parts only at sentence boundaries; a German word inside an English sentence sounds like two people interrupting each other. Check each voice's licence before selling (Chirp 3 HD is a paid Google service) |
 | End of turn | Browser | Silero VAD, web build | Detects when the learner stops speaking before audio is sent |
 | LLM | Anthropic, through Pro | `claude -p`, signed in with the Pro plan (default) | Uses Pro usage limits, shared with normal Claude and Claude Code use. Not allowed for other people's requests, so switch to an API key before selling. About 2.3 s per call |
 | LLM (alternative) | Google Antigravity | `agy -p` with a Gemini or Claude model, signed in with the Antigravity plan | Chosen by `TUTOR_LLM_BACKEND=agy`. About 7.7 s per call with `gemini-4-neon-low`, so better for slower tasks (session summaries) than live conversation |
@@ -305,7 +303,7 @@ By default everything except the LLM runs on the laptop's CPU, with no GPU neede
  
 **The speech-to-text risk**
  
-Faithfulness matters more than speed. *Ein Hund* and *einen Hund* differ by one short syllable, and models trained on correct German tend to hear what a native would say. A study of non-native English speech found that all three systems tested corrected wrong verb and noun forms, Whisper most of all. The error test on verified clips confirmed it: Whisper small and Parakeet each turned about a third of the deliberate mistakes into correct German. Three defences:
+Faithfulness matters more than speed. *Ein Hund* and *einen Hund* differ by one short syllable, and models trained on correct German tend to hear what a native would say. A study of non-native English speech found that all three systems tested corrected wrong verb and noun forms, Whisper most of all. The error test on verified clips confirmed it: both models tested turned about a third of the deliberate mistakes into correct German. Three defences:
  
 - Show the learner what the tutor heard ("I heard: *Ich habe ein Hund*") before correcting, so a transcription slip is not blamed on them.
 - In drills the expected answer is known, so a phoneme model with no language model scores the expected answer and the known wrong answers against the audio instead of trusting the transcript.
@@ -314,7 +312,7 @@ Faithfulness matters more than speed. *Ein Hund* and *einen Hund* differ by one 
 **First steps, in order**
  
 1. **Check the laptop:** RAM and CPU model. About 8 GB of RAM is comfortable; with 4 GB, run only the speech-to-text model and close the browser's other tabs.
-2. **Speech test (one evening):** install a local speech-to-text model and Piper with the Thorsten voice, then write a script that records, transcribes and speaks the text back. Measure seconds per sentence.
+2. **Speech test (one evening):** install a local speech-to-text model and set up Google Cloud text-to-speech, then write a script that records, transcribes and speaks the text back. Measure seconds per sentence.
 3. **Error test:** record 30 sentences with deliberate case and ending mistakes and count how many survive transcription with each model. This picks the speech-to-text model.
 4. **Claude test:** call `claude -p` from Python with one lesson prompt and JSON output; measure the delay per call.
 5. **Hand-write the first 10 skill items** for your own level: rule text, 3–5 example sentences, prerequisites.
@@ -329,5 +327,5 @@ Faithfulness matters more than speed. *Ein Hund* and *einen Hund* differ by one 
 - Switch the LLM backend to an Anthropic API key and log cost per user.
 - Move speech-to-text and text-to-speech to a server. Both run on CPUs, so start with a CPU server and measure how many learners it serves at once before paying for more.
 - Voice recordings count as personal data under GDPR. Processing speech on your own server helps, because audio never goes to a third party; the optional Google Cloud speech backends send audio to Google, so they need a data processing agreement and an EU region before other people use them. Still plan for consent at sign-up, EU hosting, a delete-my-data button, and keeping raw audio only as long as the analysis needs it.
-- Licences: faster-whisper and the Whisper weights are MIT; the phoneme CTC model is Apache-2.0; the Thorsten and Mike voices are CC0; Parakeet (CC BY 4.0, comparison only) needs attribution if it ships. espeak-ng is GPL-3.0, so check before bundling it in a downloadable app. The current piper-tts Python package is GPL, which is fine for running on your own server; check before shipping it inside a downloadable app.
+- Licences: faster-whisper and the Whisper weights are MIT; the phoneme CTC model is Apache-2.0; Google Cloud text-to-speech output is used under Google's terms. espeak-ng is GPL-3.0, so check before bundling it in a downloadable app.
  

@@ -61,6 +61,48 @@ export interface TextSpan {
   readonly highlighted: boolean;
 }
 
+export interface TextTokenChunk {
+  readonly text: string;
+  readonly isWord: boolean;
+  readonly key: string | null;
+}
+
+const HAS_LETTER_PATTERN = /\p{L}/u;
+
+/**
+ * Split German text into alternating plain chunks and clickable word tokens.
+ * Each word token's `key` matches `tokenize()` (NFC + caseFold, including ß -> ss).
+ * Pure numeric tokens (e.g. "14") are left non-clickable.
+ */
+export function splitClickableTokens(text: string): readonly TextTokenChunk[] {
+  if (text.length === 0) {
+    return [];
+  }
+  const normalized = text.normalize("NFC");
+  const chunks: TextTokenChunk[] = [];
+  let cursor = 0;
+
+  for (const match of normalized.matchAll(TOKEN_PATTERN)) {
+    const start = match.index;
+    const raw = match[0];
+    if (start > cursor) {
+      chunks.push({ text: normalized.slice(cursor, start), isWord: false, key: null });
+    }
+    const isWord = HAS_LETTER_PATTERN.test(raw);
+    chunks.push({
+      text: raw,
+      isWord,
+      key: isWord ? caseFold(raw) : null,
+    });
+    cursor = start + raw.length;
+  }
+
+  if (cursor < normalized.length) {
+    chunks.push({ text: normalized.slice(cursor), isWord: false, key: null });
+  }
+  return chunks;
+}
+
 interface TokenMatch {
   readonly start: number;
   readonly end: number;
@@ -148,4 +190,75 @@ export function splitHighlightedText(
     spans.push({ text: normalizedSentence.slice(cursor), highlighted: false });
   }
   return spans;
+}
+
+export interface SpokenWordSpan {
+  readonly text: string;
+  readonly differs: boolean;
+}
+
+/**
+ * Compare a spoken transcript (`heard`) against the closest `expected` sentence word-by-word
+ * (using the same caseFold/tokenize normalization as `normalizeAnswer`), returning display
+ * chunks of `heard` with differing words marked gently for soft learner feedback.
+ */
+export function diffSpokenWords(heard: string, expected: string): readonly SpokenWordSpan[] {
+  const chunks = splitClickableTokens(heard);
+  if (chunks.length === 0) {
+    return [];
+  }
+  const expectedTokens = tokenize(expected);
+  const heardWordIndices: number[] = [];
+  const heardTokens: string[] = [];
+
+  chunks.forEach((chunk, index) => {
+    if (chunk.isWord && chunk.key !== null) {
+      heardWordIndices.push(index);
+      heardTokens.push(chunk.key);
+    }
+  });
+
+  // Compute LCS table between heardTokens and expectedTokens to identify matching positions.
+  const rows = heardTokens.length;
+  const cols = expectedTokens.length;
+  const dp: number[][] = Array.from({ length: rows + 1 }, () =>
+    new Array<number>(cols + 1).fill(0),
+  );
+  for (let i = rows - 1; i >= 0; i -= 1) {
+    const row = dp[i];
+    const nextRow = dp[i + 1];
+    if (row === undefined || nextRow === undefined) {
+      continue;
+    }
+    for (let j = cols - 1; j >= 0; j -= 1) {
+      if (heardTokens[i] === expectedTokens[j]) {
+        row[j] = (nextRow[j + 1] ?? 0) + 1;
+      } else {
+        row[j] = Math.max(nextRow[j] ?? 0, row[j + 1] ?? 0);
+      }
+    }
+  }
+
+  const matchedHeardPos = new Set<number>();
+  let i = 0;
+  let j = 0;
+  while (i < rows && j < cols) {
+    if (heardTokens[i] === expectedTokens[j]) {
+      const chunkIndex = heardWordIndices[i];
+      if (chunkIndex !== undefined) {
+        matchedHeardPos.add(chunkIndex);
+      }
+      i += 1;
+      j += 1;
+    } else if ((dp[i + 1]?.[j] ?? 0) >= (dp[i]?.[j + 1] ?? 0)) {
+      i += 1;
+    } else {
+      j += 1;
+    }
+  }
+
+  return chunks.map((chunk, index) => ({
+    text: chunk.text,
+    differs: chunk.isWord && !matchedHeardPos.has(index),
+  }));
 }

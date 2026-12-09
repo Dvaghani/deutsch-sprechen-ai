@@ -24,18 +24,20 @@ describe("Block component library (all 12 types)", () => {
     expect(root).toHaveClass("gender-der", "block--active");
   });
 
-  it("renders vocab_grid with title and all vocab cards", () => {
-    render(<BlockRenderer block={getFixtureBlock("vocab_grid")} />);
+  it("renders vocab_grid with title, clickable vocab cards, and speak buttons", () => {
+    const { container } = render(<BlockRenderer block={getFixtureBlock("vocab_grid")} />);
     expect(screen.getByText("Everyday nouns")).toBeInTheDocument();
-    expect(screen.getByText("der Hund")).toBeInTheDocument();
-    expect(screen.getByText("die Katze")).toBeInTheDocument();
-    expect(screen.getByText("das Haus")).toBeInTheDocument();
+    expect(container).toHaveTextContent("der Hund");
+    expect(container).toHaveTextContent("die Katze");
+    expect(container).toHaveTextContent("das Haus");
+    expect(screen.getByRole("button", { name: "Play: der Hund" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Play: die Katze" })).toBeInTheDocument();
   });
 
   it("renders picture_scene with images, labels and caption", () => {
-    render(<BlockRenderer block={getFixtureBlock("picture_scene")} />);
-    expect(screen.getByText("der Hund")).toBeInTheDocument();
-    expect(screen.getByText("der Apfel")).toBeInTheDocument();
+    const { container } = render(<BlockRenderer block={getFixtureBlock("picture_scene")} />);
+    expect(container).toHaveTextContent("der Hund");
+    expect(container).toHaveTextContent("der Apfel");
     expect(screen.getByText("Describe who is at the house and what you see.")).toBeInTheDocument();
   });
 
@@ -65,16 +67,16 @@ describe("Block component library (all 12 types)", () => {
     const { container } = render(<BlockRenderer block={getFixtureBlock("word_order")} active />);
     expect(screen.getByText("Morgen")).toBeInTheDocument();
     expect(screen.getByText("fahre")).toBeInTheDocument();
-    expect(screen.getByText("nach Berlin")).toBeInTheDocument();
+    expect(container).toHaveTextContent("nach Berlin");
     const highlightedSlots = container.querySelectorAll('[data-highlighted="true"]');
     expect(highlightedSlots).toHaveLength(1);
     expect(highlightedSlots[0]).toHaveTextContent("fahre");
   });
 
   it("renders separable_verb with infinitive prefix/stem and split sentence", () => {
-    render(<BlockRenderer block={getFixtureBlock("separable_verb")} />);
+    const { container } = render(<BlockRenderer block={getFixtureBlock("separable_verb")} />);
     expect(screen.getByText("stehen")).toBeInTheDocument();
-    expect(screen.getByText(/Ich stehe um sieben Uhr/)).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Ich stehe um sieben Uhr/);
     const toggle = screen.getByRole("button", { name: "Join verb" });
     fireEvent.click(toggle);
     expect(screen.getByRole("button", { name: "Split verb" })).toBeInTheDocument();
@@ -91,29 +93,35 @@ describe("Block component library (all 12 types)", () => {
     expect(container.querySelectorAll('tr[data-highlighted="true"]')).toHaveLength(2);
   });
 
-  it("renders contrast_pair with wrong sentence, right sentence and note", () => {
-    render(<BlockRenderer block={getFixtureBlock("contrast_pair")} />);
-    expect(screen.getByText("Ich habe ein Hund.")).toBeInTheDocument();
-    expect(screen.getByText("Ich habe einen Hund.")).toBeInTheDocument();
+  it("renders contrast_pair with wrong sentence, right sentence, speak buttons and note", () => {
+    const { container } = render(<BlockRenderer block={getFixtureBlock("contrast_pair")} />);
+    expect(container).toHaveTextContent("Ich habe ein Hund.");
+    expect(container).toHaveTextContent("Ich habe einen Hund.");
+    expect(screen.getByRole("button", { name: "Play: Ich habe ein Hund." })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Play: Ich habe einen Hund." })).toBeInTheDocument();
     expect(
       screen.getByText("Hund is masculine, so the accusative object takes einen."),
     ).toBeInTheDocument();
   });
 
-  it("renders dialogue with speakers, German lines, translations and highlights", () => {
-    render(<BlockRenderer block={getFixtureBlock("dialogue")} />);
+  it("renders dialogue with speakers, German lines, enabled speak buttons, translations and highlights", () => {
+    const { container } = render(<BlockRenderer block={getFixtureBlock("dialogue")} />);
     expect(screen.getByText("At the café")).toBeInTheDocument();
     expect(screen.getByText("Anna")).toBeInTheDocument();
     expect(screen.getByText("Tom")).toBeInTheDocument();
-    expect(screen.getByText("einen Kaffee")).toHaveClass("de-highlight");
+    const mark = container.querySelector("mark.de-highlight");
+    expect(mark).toHaveTextContent("einen Kaffee");
     expect(screen.getByText("I would like a coffee.")).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: "Play: Ich hätte gern einen Kaffee." }),
+    ).toBeEnabled();
   });
 
   it("renders clock with 24h digital time, formal and informal readings, and SVG face", () => {
-    render(<BlockRenderer block={getFixtureBlock("clock")} />);
+    const { container } = render(<BlockRenderer block={getFixtureBlock("clock")} />);
     expect(screen.getByText("14:30")).toBeInTheDocument();
-    expect(screen.getByText("vierzehn Uhr dreißig")).toBeInTheDocument();
-    expect(screen.getByText("halb drei")).toBeInTheDocument();
+    expect(container).toHaveTextContent("vierzehn Uhr dreißig");
+    expect(container).toHaveTextContent("halb drei");
     expect(screen.getByRole("img", { name: "Analogue clock showing 14:30" })).toBeInTheDocument();
   });
 

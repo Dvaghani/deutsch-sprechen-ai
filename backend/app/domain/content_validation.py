@@ -21,6 +21,9 @@ from app.domain.content import (
     missing_highlights,
     skill_picture_refs,
 )
+from app.domain.lexicon import Lexicon
+from app.domain.lexicon_rules import check_lexicon
+from app.domain.lexicon_usage import german_texts
 from app.domain.schemas import CEFR_ORDER, Exercise, Slide
 from app.domain.speech_markup import SpeechMarkupError, narration_style_issues, parse_speech_markup
 from app.domain.text import normalize_answer, tokenize
@@ -506,12 +509,34 @@ def _check_pictures(
     ]
 
 
+def _check_lexicon(
+    lexicon: Lexicon,
+    skills: Sequence[Sourced[SkillItemSpec]],
+    bundles: Sequence[Sourced[LessonBundle]],
+    *,
+    require_coverage: bool,
+) -> list[ContentIssue]:
+    unit_sources = {b.item.lesson.lesson_id: b.source for b in bundles}
+    unit_sources.update({f"skill:{s.item.skill_id}": s.source for s in skills})
+    problems = check_lexicon(
+        lexicon,
+        skills,
+        bundles,
+        german_texts(skills, bundles),
+        unit_sources,
+        require_coverage=require_coverage,
+    )
+    return [ContentIssue(p.severity, p.source, p.field, p.message) for p in problems]
+
+
 def validate_content(
     skills: Sequence[Sourced[SkillItemSpec]],
     bundles: Sequence[Sourced[LessonBundle]],
     picture_ids: AbstractSet[str] | None,
     *,
     require_narration: bool = True,
+    lexicon: Lexicon | None = None,
+    require_lexicon: bool = True,
 ) -> tuple[ContentIssue, ...]:
     """Check everything that spans items. Per-item format errors are caught when parsing.
 
@@ -519,6 +544,9 @@ def validate_content(
     read (reported by the caller), so picture ids are not checked. ``require_narration=False``
     stops a slide without narration from being an error (the other narration rules still run);
     it exists for the period while lessons are being narrated and for tests of other rules.
+    ``lexicon`` is the parsed dictionary (``None``: the content has none, nothing is checked);
+    ``require_lexicon=False`` stops a German word without a form link from being an error (the
+    other lexicon rules still run), for the period while the dictionary is being written.
     """
     issues = [*_check_unique_skills(skills), *_check_prerequisites(skills)]
     issues.extend(_check_lesson_ids(bundles))
@@ -527,6 +555,8 @@ def validate_content(
     skills_by_id = {s.item.skill_id: s.item for s in skills}
     for entry in bundles:
         issues.extend(_check_bundle(entry, skills_by_id, require_narration=require_narration))
+    if lexicon is not None:
+        issues.extend(_check_lexicon(lexicon, skills, bundles, require_coverage=require_lexicon))
     taught = {sid for b in bundles for sid in b.item.lesson.skill_ids}
     issues.extend(
         warning(s.source, "skill_id", f"skill {s.item.skill_id!r} has no lesson yet")

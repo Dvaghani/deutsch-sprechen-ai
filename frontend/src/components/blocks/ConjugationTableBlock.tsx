@@ -3,6 +3,7 @@ import type {
   ConjugationTableBlock as ConjugationTableBlockData,
   Tense,
 } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
 
 export interface ConjugationTableBlockProps {
   readonly block: ConjugationTableBlockData;
@@ -37,7 +38,7 @@ export function ConjugationTableBlock({ block, active = false }: ConjugationTabl
       <div className="block-conjugation__header">
         <div>
           <h4 className="block__heading" lang="de">
-            {block.verb}
+            <GermanWords text={block.verb} />
           </h4>
           <p className="block-conjugation__en">{block.en}</p>
         </div>
@@ -61,9 +62,11 @@ export function ConjugationTableBlock({ block, active = false }: ConjugationTabl
                 data-highlighted={isHighlighted ? "true" : "false"}
               >
                 <th scope="row" lang="de">
-                  {label}
+                  <GermanWords text={label} />
                 </th>
-                <td lang="de">{block.forms[key]}</td>
+                <td lang="de">
+                  <GermanWords text={block.forms[key]} />
+                </td>
               </tr>
             );
           })}

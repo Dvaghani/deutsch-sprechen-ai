@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 
 import type { WordOrderBlock as WordOrderBlockData, WordRole } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
 
 export interface WordOrderBlockProps {
   readonly block: WordOrderBlockData;
@@ -44,7 +45,7 @@ export function WordOrderBlock({ block, active = false }: WordOrderBlockProps) {
                 {slotNumber}
               </span>
               <span lang="de" className="word-slot__text">
-                {token.text}
+                <GermanWords text={token.text} />
               </span>
               <span className="word-slot__role">{ROLE_LABELS[token.role]}</span>
             </li>

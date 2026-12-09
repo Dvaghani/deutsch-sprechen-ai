@@ -1,8 +1,12 @@
-"""Real-model tests: Piper speaks a German sentence, each STT backend must read it back."""
+"""Real-model tests on the learner's own corrected recordings (``eval/stt_errors/NN-correct.wav``):
+the local speech-to-text must read one back, and the phoneme CTC scorer must prefer the
+sentence that was said over the sentence with the deliberate mistake."""
 
 import pytest
 
+from app.adapters.audio.clips import Clip, discover
 from app.adapters.audio.resample import resample_linear
+from app.adapters.audio.wav import read_wav
 from app.adapters.stt.ctc import CtcCandidateScorer
 from app.adapters.stt.ctc_models import create_phoneme_scorer
 from app.adapters.stt.factory import (
@@ -11,16 +15,15 @@ from app.adapters.stt.factory import (
     create_stt,
     model_dir_for,
 )
-from app.adapters.tts.factory import create_speaker, create_tts
-from app.domain.speech_markup import parse_speech_markup
+from app.domain.candidate_eval import corrected_sentence
 from app.domain.text_compare import normalize_words, word_error_rate
 from app.ports.speech import STT_SAMPLE_RATE, AudioClip
-from app.settings import Settings, get_settings
+from app.settings import REPO_ROOT, Settings, get_settings
 
 pytestmark = pytest.mark.integration
 
-SENTENCE = "Ich habe einen Hund und wir gehen heute in den Park."
-MAX_WER = 0.2  # synthetic speech is clean; anything above this means a broken adapter
+CLIPS_DIR = REPO_ROOT / "eval" / "stt_errors"
+MAX_WER = 0.35  # one speaker, real microphone; anything above this means a broken adapter
 
 
 @pytest.fixture(scope="module")
@@ -29,36 +32,34 @@ def settings() -> Settings:
 
 
 @pytest.fixture(scope="module")
-def synthesized_16k(settings: Settings) -> AudioClip:
-    if not settings.piper_model_path(settings.tts_voice_de).is_file():
-        pytest.skip("Piper voice missing; run `make models`")
-    speech = create_tts("de", settings).synthesize(SENTENCE)
-    assert speech.audio.sample_rate > 0
-    assert speech.audio.duration_s > 1.0
-    return resample_linear(speech.audio, STT_SAMPLE_RATE)
+def correct_clip() -> Clip:
+    clips, _ = discover(CLIPS_DIR)
+    recorded = [clip for clip in clips if clip.correct_wav is not None]
+    if not recorded:
+        pytest.skip("no NN-correct.wav clips recorded in eval/stt_errors")
+    return recorded[0]
+
+
+@pytest.fixture(scope="module")
+def correct_audio_16k(correct_clip: Clip) -> AudioClip:
+    assert correct_clip.correct_wav is not None
+    return resample_linear(read_wav(correct_clip.correct_wav), STT_SAMPLE_RATE)
 
 
 @pytest.mark.parametrize("backend", LOCAL_STT_BACKENDS)
-def test_stt_backend_reads_back_synthesised_german(
-    backend: LocalSttBackend, settings: Settings, synthesized_16k: AudioClip
+def test_stt_backend_reads_back_the_corrected_clip(
+    backend: LocalSttBackend, settings: Settings, correct_clip: Clip, correct_audio_16k: AudioClip
 ) -> None:
     model_dir = model_dir_for(backend, settings)
     if not model_dir.is_dir():
         pytest.skip(f"{backend} model missing at {model_dir}; run `make models`")
-    transcript = create_stt(backend, settings).transcribe(synthesized_16k)
-    wer = word_error_rate(normalize_words(SENTENCE), normalize_words(transcript.text))
+    transcript = create_stt(backend, settings).transcribe(correct_audio_16k)
+    expected = corrected_sentence(correct_clip.spec)
+    wer = word_error_rate(normalize_words(expected), normalize_words(transcript.text))
     assert wer <= MAX_WER, transcript.text
     assert transcript.backend == backend
     assert transcript.inference_s > 0
     assert transcript.words
-
-
-DEN_DEM_PAIR = "Ich habe einen Hund und wir gehen heute in dem Park."
-MINIMAL_PAIRS = [
-    "Ich habe einen Hut und wir gehen heute in den Park.",
-    "Ich habe einem Hund und wir gehen heute in den Park.",
-    DEN_DEM_PAIR,
-]
 
 
 @pytest.fixture(scope="module")
@@ -68,41 +69,11 @@ def ctc_scorer(settings: Settings) -> CtcCandidateScorer:
     return create_phoneme_scorer(settings)
 
 
-@pytest.mark.parametrize("minimal_pair", MINIMAL_PAIRS)
-def test_ctc_scorer_prefers_the_sentence_piper_said_over_a_minimal_pair(
-    request: pytest.FixtureRequest,
-    ctc_scorer: CtcCandidateScorer,
-    synthesized_16k: AudioClip,
-    minimal_pair: str,
+def test_ctc_scorer_prefers_the_corrected_sentence_the_learner_said(
+    ctc_scorer: CtcCandidateScorer, correct_clip: Clip, correct_audio_16k: AudioClip
 ) -> None:
-    if minimal_pair == DEN_DEM_PAIR:
-        # Known limit: final m versus n is a weak acoustic cue for the phoneme model (it picks
-        # "dem" over "den" on some Piper renderings); xfail keeps the pair measured, not hidden.
-        request.applymarker(pytest.mark.xfail(strict=False, reason="den/dem: m vs n is weak"))
-    scores = ctc_scorer.score(synthesized_16k, [minimal_pair, SENTENCE])
+    candidates = [correct_clip.spec.text, corrected_sentence(correct_clip.spec)]
+    scores = ctc_scorer.score(correct_audio_16k, candidates)
     assert scores.best_index == 1, scores.log_likelihoods
-    assert scores.margin > 1.0
+    assert scores.margin > 0
     assert 0 < scores.encoder_s <= scores.inference_s
-
-
-def test_mixed_english_and_german_sentence_is_spoken_in_one_clip(settings: Settings) -> None:
-    for voice in (settings.tts_voice_de, settings.tts_voice_en):
-        if not settings.piper_model_path(voice).is_file():
-            pytest.skip(f"Piper voice {voice} missing; run `make models`")
-    markup = "Hund is masculine, so {de:der} becomes {de:den}. Listen: {de:Ich sehe den Hund.}"
-    speech = create_speaker(settings).speak(parse_speech_markup(markup))
-    assert speech.audio.duration_s > 4.0
-    assert speech.inference_s > 0
-    assert float(abs(speech.audio.samples).max()) > 0.05
-
-
-def test_accented_english_is_spoken_by_the_german_voice(settings: Settings) -> None:
-    for voice in (settings.tts_voice_de, settings.tts_accent_phonemizer):
-        if not settings.piper_model_path(voice).is_file():
-            pytest.skip(f"Piper voice {voice} missing; run `make models`")
-    accented = settings.model_copy(
-        update={"tts_backend_en": "piper_accented", "tts_voice_en": settings.tts_voice_de}
-    )
-    speech = create_tts("en", accented).synthesize("The weather is nice today.")
-    assert speech.audio.duration_s > 1.0
-    assert float(abs(speech.audio.samples).max()) > 0.05

@@ -6,17 +6,13 @@ from dataclasses import dataclass
 from app.domain.candidate_eval import ScoredClip, balanced_accuracy, summarize
 
 SET_A = "A real"
-SET_B = "B piper corrected"
-SET_B_REAL = "B real corrected"
-SET_C = "C piper spoken"
+SET_B = "B real"
 
 
-def balanced_for(sets: Mapping[str, Sequence[ScoredClip]]) -> tuple[float, str]:
-    """Balanced accuracy and its basis: A with the learner's real corrected clips (B-real) when
-    any exist, otherwise A with the Piper corrected control."""
-    if sets.get(SET_B_REAL):
-        return balanced_accuracy(sets[SET_A], sets[SET_B_REAL]), "A+B-real"
-    return balanced_accuracy(sets[SET_A], sets[SET_B]), "A+B-piper"
+def balanced_for(sets: Mapping[str, Sequence[ScoredClip]]) -> float:
+    """Balanced accuracy: the mean of set A (the learner's mistake clips, spoken form expected)
+    and set B (the learner's corrected clips, corrected form expected)."""
+    return balanced_accuracy(sets[SET_A], sets[SET_B])
 
 
 @dataclass(frozen=True)
@@ -44,27 +40,19 @@ class ScorerRun:
 
 
 def comparison_table(runs: Sequence[ScorerRun]) -> str:
-    """Fixed-width table: accuracy per set, balanced accuracy, margin, timing, memory.
-
-    ``B real`` shows ``n/a`` until corrected clips are recorded; the last line says which sets the
-    balanced column used.
-    """
+    """Fixed-width table: accuracy per set, balanced accuracy, margin, timing, memory."""
     header = (
-        f"{'scorer':<10}{'A real':>8}{'B piper':>9}{'B real':>8}{'C piper':>9}{'balanced':>10}"
+        f"{'scorer':<10}{'A real':>8}{'B real':>8}{'balanced':>10}"
         f"{'A margin':>10}{'fwd s':>8}{'score s':>9}{'peak MB':>9}"
     )
     lines = [header, "-" * len(header)]
     for run in runs:
-        a, b, c = (summarize(run.sets[key]) for key in (SET_A, SET_B, SET_C))
-        balanced, basis = balanced_for(run.sets)
-        b_real = (
-            f"{summarize(run.sets[SET_B_REAL]).accuracy:.1%}" if run.sets.get(SET_B_REAL) else "n/a"
-        )
+        a, b = (summarize(run.sets[key]) for key in (SET_A, SET_B))
         rss = "n/a" if run.peak_rss_mb is None else f"{run.peak_rss_mb:.0f}"
         lines.append(
-            f"{run.name:<10}{a.accuracy:>8.1%}{b.accuracy:>9.1%}{b_real:>8}{c.accuracy:>9.1%}"
-            f"{balanced:>10.1%}{a.mean_margin:>10.2f}{run.forward_s:>8.2f}"
+            f"{run.name:<10}{a.accuracy:>8.1%}{b.accuracy:>8.1%}"
+            f"{balanced_for(run.sets):>10.1%}{a.mean_margin:>10.2f}{run.forward_s:>8.2f}"
             f"{run.scoring_s:>9.3f}{rss:>9}"
         )
-    lines.append(f"balanced = mean of {basis}")
+    lines.append("balanced = mean of A real and B real")
     return "\n".join(lines)

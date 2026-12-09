@@ -57,7 +57,7 @@ describe("App shell", () => {
     window.location.hash = "";
   });
 
-  it("renders level picker, A1 lesson list, A2 empty state, two-pane lesson view and block gallery", async () => {
+  it("renders level picker, progress bars, slides-then-exercises workspace, tutor panel, and block gallery", async () => {
     const fetchMock = vi.fn<typeof fetch>((input) => {
       const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
       if (url === "/api/lessons?level=A1") {
@@ -69,15 +69,73 @@ describe("App shell", () => {
               skill_ids: ["grammar.accusative.articles"],
               slide_count: 1,
               exercise_count: 1,
+              progress: {
+                slides_seen: 0,
+                exercises_done: 0,
+                exercises_correct: 0,
+                percent: 0,
+                status: "not_started",
+              },
             },
           ]),
+        );
+      }
+      if (url === "/api/levels/A1/progress") {
+        return Promise.resolve(
+          jsonResponse({
+            level: "A1",
+            lesson_count: 1,
+            lessons_done: 0,
+            lessons_in_progress: 0,
+            percent: 0,
+          }),
         );
       }
       if (url === "/api/lessons?level=A2") {
         return Promise.resolve(jsonResponse([]));
       }
+      if (url === "/api/levels/A2/progress") {
+        return Promise.resolve(
+          jsonResponse({
+            level: "A2",
+            lesson_count: 0,
+            lessons_done: 0,
+            lessons_in_progress: 0,
+            percent: 0,
+          }),
+        );
+      }
       if (url === "/api/lessons/A1-akk-01") {
         return Promise.resolve(jsonResponse(SAMPLE_BUNDLE));
+      }
+      if (url === "/api/lessons/A1-akk-01/progress") {
+        return Promise.resolve(
+          jsonResponse({
+            lesson_id: "A1-akk-01",
+            slide_count: 1,
+            max_slide_seen: null,
+            slides_seen: 0,
+            exercise_count: 1,
+            exercises_attempted: 0,
+            exercises_correct_first_try: 0,
+            exercises_correct: 0,
+            percent: 0,
+            status: "not_started",
+            completed_at: null,
+            mistakes: [],
+          }),
+        );
+      }
+      if (url === "/api/progress/A1-akk-01/slide") {
+        return Promise.resolve(
+          jsonResponse({
+            slides_seen: 1,
+            exercises_done: 0,
+            exercises_correct: 0,
+            percent: 50,
+            status: "in_progress",
+          }),
+        );
       }
       return Promise.resolve(jsonResponse({}, 404));
     });
@@ -85,25 +143,35 @@ describe("App shell", () => {
     const apiClient = createApiClient({ fetchImpl: fetchMock });
     render(<App apiClient={apiClient} />);
 
-    // A1 lessons load.
+    // A1 lessons and level progress bar load.
     expect(
       await screen.findByText("Use den/einen/keinen for masculine direct objects"),
     ).toBeInTheDocument();
+    expect(screen.getByTestId("level-progress-card")).toBeInTheDocument();
 
     // Switching to A2 shows an empty state.
     fireEvent.click(screen.getByRole("tab", { name: "A2" }));
     expect(await screen.findByText("No A2 lessons yet")).toBeInTheDocument();
 
-    // Switching back to A1 and opening the lesson shows the two-pane workspace.
+    // Opening the lesson shows Slides first + Transcript & Tutor panel (exercises come after).
     fireEvent.click(screen.getByRole("tab", { name: "A1" }));
-    fireEvent.click(await screen.findByRole("button", { name: "Open lesson" }));
+    fireEvent.click(await screen.findByRole("button", { name: "Start" }));
     expect(
       await screen.findByRole("heading", { name: "Who does what to whom" }),
     ).toBeInTheDocument();
-    expect(screen.getByText("Translate: I see the dog.")).toBeInTheDocument();
+    expect(screen.getByTestId("transcript-panel")).toBeInTheDocument();
+    expect(screen.getByTestId("tutor-context-line")).toHaveTextContent(
+      "Slide 1 – Who does what to whom",
+    );
+    expect(screen.queryByText("Translate: I see the dog.")).not.toBeInTheDocument();
 
-    // Navigating to Block Gallery renders all 12 blocks.
-    fireEvent.click(screen.getByRole("link", { name: "Block Gallery" }));
+    // Moving to Exercises stage reveals the centered exercise card.
+    fireEvent.click(screen.getByRole("button", { name: "Start exercises" }));
+    expect(await screen.findByText("Translate: I see the dog.")).toBeInTheDocument();
+
+    // Return to catalog, then navigate to Block Gallery to render all 12 blocks.
+    fireEvent.click(screen.getByRole("button", { name: "Lessons" }));
+    fireEvent.click(await screen.findByRole("link", { name: "Block Gallery" }));
     expect(
       await screen.findByRole("heading", { name: "Lesson Block Gallery" }),
     ).toBeInTheDocument();

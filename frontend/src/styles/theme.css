@@ -1,221 +1,230 @@
-/* Design tokens: light mode default, automatic dark mode, and manual override via data-theme. */
+/* Design tokens: calm, refined light & dark themes with self-hosted Inter Variable. */
 
 :root {
   color-scheme: light dark;
 
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sans:
+    "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  --bg-page: #f6f7f9;
+  --bg-page: #f7f8fa;
   --bg-surface: #ffffff;
-  --bg-surface-alt: #eef1f6;
+  --bg-surface-alt: #f2f4f8;
   --bg-elevated: #ffffff;
 
-  --text-primary: #17202e;
-  --text-secondary: #4a5568;
-  --text-muted: #5c687a;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
 
-  --border-subtle: #d8dee8;
-  --border-strong: #b4c0d2;
+  --border-subtle: rgba(15, 23, 42, 0.085);
+  --border-strong: rgba(15, 23, 42, 0.16);
 
-  --accent: #2557d6;
-  --accent-hover: #1d44ad;
-  --accent-soft: #e7efff;
+  /* Single refined accent: calm sapphire-indigo */
+  --accent: #3652d9;
+  --accent-hover: #2a42b8;
+  --accent-soft: #eef2ff;
+  --accent-ring: rgba(54, 82, 217, 0.22);
   --accent-text: #ffffff;
 
-  --cue-ring: #2557d6;
-  --cue-bg: #eef4ff;
+  --cue-ring: #3652d9;
+  --cue-bg: #f4f6ff;
 
-  --highlight-bg: #fff1b8;
-  --highlight-text: #4a3200;
+  --highlight-bg: #fef3c7;
+  --highlight-text: #78350f;
 
-  --good-bg: #eaf8ef;
-  --good-border: #3a9a5c;
-  --good-text: #15532c;
+  --good-bg: #eefaf3;
+  --good-border: rgba(22, 138, 76, 0.26);
+  --good-text: #14532d;
 
-  --soft-bg: #fff5e6;
-  --soft-border: #d9822b;
-  --soft-text: #6a3805;
+  --soft-bg: #fef7ec;
+  --soft-border: rgba(202, 122, 28, 0.28);
+  --soft-text: #744210;
 
-  --error-bg: #fdeeee;
-  --error-border: #c93b3b;
-  --error-text: #7b1d1d;
+  --error-bg: #fef2f2;
+  --error-border: rgba(197, 48, 48, 0.25);
+  --error-text: #8b2020;
 
-  /* Consistent German gender colours across all blocks (WCAG AA contrast in light mode) */
-  --gender-der: #1b56b8;
-  --gender-der-bg: #e8f1ff;
-  --gender-der-border: #8ab4f8;
+  /* Softer German gender tones: tinted ink + subtle dot/wash, never loud boxes */
+  --gender-der: #275db0;
+  --gender-der-bg: rgba(39, 93, 176, 0.075);
+  --gender-der-border: rgba(39, 93, 176, 0.18);
 
-  --gender-die: #b42336;
-  --gender-die-bg: #ffecef;
-  --gender-die-border: #f39aa7;
+  --gender-die: #b83254;
+  --gender-die-bg: rgba(184, 50, 84, 0.075);
+  --gender-die-border: rgba(184, 50, 84, 0.18);
 
-  --gender-das: #1b6e42;
-  --gender-das-bg: #e7f7ee;
-  --gender-das-border: #7fd0a3;
+  --gender-das: #1e7a52;
+  --gender-das-bg: rgba(30, 122, 82, 0.075);
+  --gender-das-border: rgba(30, 122, 82, 0.18);
 
-  --gender-plural: #6c46a8;
-  --gender-plural-bg: #f2ecff;
-  --gender-plural-border: #bfa3f0;
+  --gender-plural: #6a44b5;
+  --gender-plural-bg: rgba(106, 68, 181, 0.075);
+  --gender-plural-border: rgba(106, 68, 181, 0.18);
 
-  /* Word-order role accents */
-  --role-verb-bg: #ffefe2;
-  --role-verb-border: #d97724;
-  --role-subject-bg: #e8f1ff;
-  --role-subject-border: #3b7be0;
-  --role-object-bg: #e7f7ee;
-  --role-object-border: #2f9660;
-  --role-time-bg: #f3ecff;
-  --role-time-border: #8258c9;
-  --role-other-bg: #eef1f6;
-  --role-other-border: #94a3b8;
+  /* Softer word-order role washes */
+  --role-verb-bg: rgba(217, 119, 36, 0.09);
+  --role-verb-border: rgba(217, 119, 36, 0.36);
+  --role-subject-bg: rgba(39, 93, 176, 0.08);
+  --role-subject-border: rgba(39, 93, 176, 0.34);
+  --role-object-bg: rgba(30, 122, 82, 0.08);
+  --role-object-border: rgba(30, 122, 82, 0.34);
+  --role-time-bg: rgba(106, 68, 181, 0.08);
+  --role-time-border: rgba(106, 68, 181, 0.34);
+  --role-other-bg: #f2f4f8;
+  --role-other-border: rgba(15, 23, 42, 0.15);
 
-  --radius-sm: 6px;
+  --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
-  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
-  --focus-outline: 3px solid var(--accent);
-  --transition-fast: 160ms ease;
-  --transition-medium: 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.025);
+  --shadow-md: 0 8px 24px -4px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-pill: 0 10px 28px -6px rgba(15, 23, 42, 0.12), 0 2px 8px rgba(15, 23, 42, 0.05);
+  --focus-outline: 2px solid var(--accent);
+  --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-medium: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg-page: #0f141d;
-    --bg-surface: #171e2b;
-    --bg-surface-alt: #20293a;
-    --bg-elevated: #1e2738;
+    --bg-page: #0c1017;
+    --bg-surface: #131924;
+    --bg-surface-alt: #1b2230;
+    --bg-elevated: #1e2636;
 
-    --text-primary: #edf2f8;
-    --text-secondary: #bcc7d8;
-    --text-muted: #94a3b8;
+    --text-primary: #f1f5f9;
+    --text-secondary: #a8b3c4;
+    --text-muted: #7c899d;
 
-    --border-subtle: #2c384e;
-    --border-strong: #445573;
+    --border-subtle: rgba(226, 232, 240, 0.09);
+    --border-strong: rgba(226, 232, 240, 0.18);
 
-    --accent: #6ea0ff;
-    --accent-hover: #8cb4ff;
-    --accent-soft: #1a2d52;
-    --accent-text: #0b1220;
+    --accent: #748ffc;
+    --accent-hover: #91a7ff;
+    --accent-soft: rgba(116, 143, 252, 0.14);
+    --accent-ring: rgba(116, 143, 252, 0.28);
+    --accent-text: #0b1120;
 
-    --cue-ring: #6ea0ff;
-    --cue-bg: #172744;
+    --cue-ring: #748ffc;
+    --cue-bg: rgba(116, 143, 252, 0.11);
 
-    --highlight-bg: #4d3b0b;
-    --highlight-text: #ffe999;
+    --highlight-bg: rgba(245, 194, 66, 0.2);
+    --highlight-text: #fde68a;
 
-    --good-bg: #133122;
-    --good-border: #4bc178;
-    --good-text: #b7f2cc;
+    --good-bg: rgba(52, 211, 153, 0.1);
+    --good-border: rgba(52, 211, 153, 0.28);
+    --good-text: #a7f3d0;
 
-    --soft-bg: #362512;
-    --soft-border: #e59a45;
-    --soft-text: #ffd9a8;
+    --soft-bg: rgba(251, 191, 36, 0.11);
+    --soft-border: rgba(251, 191, 36, 0.28);
+    --soft-text: #fde68a;
 
-    --error-bg: #3a191b;
-    --error-border: #e46c6c;
-    --error-text: #ffc5c5;
+    --error-bg: rgba(248, 113, 113, 0.12);
+    --error-border: rgba(248, 113, 113, 0.3);
+    --error-text: #fecaca;
 
-    /* Consistent German gender colours tuned for readability on dark surfaces */
     --gender-der: #8ab8ff;
-    --gender-der-bg: #162847;
-    --gender-der-border: #3d6cb8;
+    --gender-der-bg: rgba(138, 184, 255, 0.11);
+    --gender-der-border: rgba(138, 184, 255, 0.24);
 
-    --gender-die: #ff94a2;
-    --gender-die-bg: #3d1820;
-    --gender-die-border: #b34758;
+    --gender-die: #f79ab0;
+    --gender-die-bg: rgba(247, 154, 176, 0.11);
+    --gender-die-border: rgba(247, 154, 176, 0.24);
 
-    --gender-das: #7be0a8;
-    --gender-das-bg: #143323;
-    --gender-das-border: #358a5c;
+    --gender-das: #7be0ad;
+    --gender-das-bg: rgba(123, 224, 173, 0.11);
+    --gender-das-border: rgba(123, 224, 173, 0.24);
 
-    --gender-plural: #c9b0ff;
-    --gender-plural-bg: #2a1f45;
-    --gender-plural-border: #7656b8;
+    --gender-plural: #c6b0ff;
+    --gender-plural-bg: rgba(198, 176, 255, 0.11);
+    --gender-plural-border: rgba(198, 176, 255, 0.24);
 
-    --role-verb-bg: #3b2412;
-    --role-verb-border: #e59044;
-    --role-subject-bg: #162847;
-    --role-subject-border: #6298f0;
-    --role-object-bg: #143323;
-    --role-object-border: #4ab67b;
-    --role-time-bg: #2a1f45;
-    --role-time-border: #a580eb;
-    --role-other-bg: #20293a;
-    --role-other-border: #556682;
+    --role-verb-bg: rgba(245, 158, 72, 0.13);
+    --role-verb-border: rgba(245, 158, 72, 0.36);
+    --role-subject-bg: rgba(138, 184, 255, 0.12);
+    --role-subject-border: rgba(138, 184, 255, 0.34);
+    --role-object-bg: rgba(123, 224, 173, 0.12);
+    --role-object-border: rgba(123, 224, 173, 0.34);
+    --role-time-bg: rgba(198, 176, 255, 0.12);
+    --role-time-border: rgba(198, 176, 255, 0.34);
+    --role-other-bg: #1b2230;
+    --role-other-border: rgba(226, 232, 240, 0.16);
 
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
-    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+    --shadow-md: 0 12px 30px -6px rgba(0, 0, 0, 0.45);
+    --shadow-pill: 0 14px 34px -8px rgba(0, 0, 0, 0.55);
   }
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg-page: #0f141d;
-  --bg-surface: #171e2b;
-  --bg-surface-alt: #20293a;
-  --bg-elevated: #1e2738;
 
-  --text-primary: #edf2f8;
-  --text-secondary: #bcc7d8;
-  --text-muted: #94a3b8;
+  --bg-page: #0c1017;
+  --bg-surface: #131924;
+  --bg-surface-alt: #1b2230;
+  --bg-elevated: #1e2636;
 
-  --border-subtle: #2c384e;
-  --border-strong: #445573;
+  --text-primary: #f1f5f9;
+  --text-secondary: #a8b3c4;
+  --text-muted: #7c899d;
 
-  --accent: #6ea0ff;
-  --accent-hover: #8cb4ff;
-  --accent-soft: #1a2d52;
-  --accent-text: #0b1220;
+  --border-subtle: rgba(226, 232, 240, 0.09);
+  --border-strong: rgba(226, 232, 240, 0.18);
 
-  --cue-ring: #6ea0ff;
-  --cue-bg: #172744;
+  --accent: #748ffc;
+  --accent-hover: #91a7ff;
+  --accent-soft: rgba(116, 143, 252, 0.14);
+  --accent-ring: rgba(116, 143, 252, 0.28);
+  --accent-text: #0b1120;
 
-  --highlight-bg: #4d3b0b;
-  --highlight-text: #ffe999;
+  --cue-ring: #748ffc;
+  --cue-bg: rgba(116, 143, 252, 0.11);
 
-  --good-bg: #133122;
-  --good-border: #4bc178;
-  --good-text: #b7f2cc;
+  --highlight-bg: rgba(245, 194, 66, 0.2);
+  --highlight-text: #fde68a;
 
-  --soft-bg: #362512;
-  --soft-border: #e59a45;
-  --soft-text: #ffd9a8;
+  --good-bg: rgba(52, 211, 153, 0.1);
+  --good-border: rgba(52, 211, 153, 0.28);
+  --good-text: #a7f3d0;
 
-  --error-bg: #3a191b;
-  --error-border: #e46c6c;
-  --error-text: #ffc5c5;
+  --soft-bg: rgba(251, 191, 36, 0.11);
+  --soft-border: rgba(251, 191, 36, 0.28);
+  --soft-text: #fde68a;
+
+  --error-bg: rgba(248, 113, 113, 0.12);
+  --error-border: rgba(248, 113, 113, 0.3);
+  --error-text: #fecaca;
 
   --gender-der: #8ab8ff;
-  --gender-der-bg: #162847;
-  --gender-der-border: #3d6cb8;
+  --gender-der-bg: rgba(138, 184, 255, 0.11);
+  --gender-der-border: rgba(138, 184, 255, 0.24);
 
-  --gender-die: #ff94a2;
-  --gender-die-bg: #3d1820;
-  --gender-die-border: #b34758;
+  --gender-die: #f79ab0;
+  --gender-die-bg: rgba(247, 154, 176, 0.11);
+  --gender-die-border: rgba(247, 154, 176, 0.24);
 
-  --gender-das: #7be0a8;
-  --gender-das-bg: #143323;
-  --gender-das-border: #358a5c;
+  --gender-das: #7be0ad;
+  --gender-das-bg: rgba(123, 224, 173, 0.11);
+  --gender-das-border: rgba(123, 224, 173, 0.24);
 
-  --gender-plural: #c9b0ff;
-  --gender-plural-bg: #2a1f45;
-  --gender-plural-border: #7656b8;
+  --gender-plural: #c6b0ff;
+  --gender-plural-bg: rgba(198, 176, 255, 0.11);
+  --gender-plural-border: rgba(198, 176, 255, 0.24);
 
-  --role-verb-bg: #3b2412;
-  --role-verb-border: #e59044;
-  --role-subject-bg: #162847;
-  --role-subject-border: #6298f0;
-  --role-object-bg: #143323;
-  --role-object-border: #4ab67b;
-  --role-time-bg: #2a1f45;
-  --role-time-border: #a580eb;
-  --role-other-bg: #20293a;
-  --role-other-border: #556682;
+  --role-verb-bg: rgba(245, 158, 72, 0.13);
+  --role-verb-border: rgba(245, 158, 72, 0.36);
+  --role-subject-bg: rgba(138, 184, 255, 0.12);
+  --role-subject-border: rgba(138, 184, 255, 0.34);
+  --role-object-bg: rgba(123, 224, 173, 0.12);
+  --role-object-border: rgba(123, 224, 173, 0.34);
+  --role-time-bg: rgba(198, 176, 255, 0.12);
+  --role-time-border: rgba(198, 176, 255, 0.34);
+  --role-other-bg: #1b2230;
+  --role-other-border: rgba(226, 232, 240, 0.16);
 
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 30px -6px rgba(0, 0, 0, 0.45);
+  --shadow-pill: 0 14px 34px -8px rgba(0, 0, 0, 0.55);
 }
 
 :root[data-theme="light"] {
@@ -231,10 +240,17 @@
 body {
   margin: 0;
   font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   background: var(--bg-page);
   color: var(--text-primary);
-  line-height: 1.55;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.is-resizing-panel {
+  cursor: col-resize;
+  user-select: none;
 }
 
 a {
@@ -261,6 +277,10 @@ input {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
+}
+
+.icon-spin {
+  animation: spin 800ms linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,4 +1,5 @@
 import { splitHighlightedText } from "../domain/text";
+import { GermanWords } from "./GermanWords";
 
 export interface HighlightedGermanProps {
   readonly text: string;
@@ -13,10 +14,12 @@ export function HighlightedGerman({ text, highlight = [], className }: Highlight
       {spans.map((span, index) =>
         span.highlighted ? (
           <mark key={index} className="de-highlight">
-            {span.text}
+            <GermanWords text={span.text} />
           </mark>
         ) : (
-          <span key={index}>{span.text}</span>
+          <span key={index}>
+            <GermanWords text={span.text} />
+          </span>
         ),
       )}
     </span>

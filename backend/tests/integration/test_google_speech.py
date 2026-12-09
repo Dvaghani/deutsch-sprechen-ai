@@ -30,16 +30,14 @@ def settings() -> Settings:
 
 @pytest.mark.parametrize("language", ["de", "en"])
 def test_google_tts_speaks_in_both_languages(settings: Settings, language: str) -> None:
-    google = settings.model_copy(update={"tts_backend_de": "google", "tts_backend_en": "google"})
     text = SENTENCE if language == "de" else "The dog is the object of this sentence."
-    speech = create_tts(language, google).synthesize(text)  # type: ignore[arg-type]
+    speech = create_tts(language, settings).synthesize(text)  # type: ignore[arg-type]
     assert speech.audio.duration_s > 1.0
     assert speech.inference_s > 0
 
 
 def test_google_stt_reads_back_google_tts_german(settings: Settings) -> None:
-    google = settings.model_copy(update={"tts_backend_de": "google"})
-    audio = create_tts("de", google).synthesize(SENTENCE).audio
+    audio = create_tts("de", settings).synthesize(SENTENCE).audio
     transcript = create_stt("google", settings).transcribe(resample_linear(audio, STT_SAMPLE_RATE))
     wer = word_error_rate(normalize_words(SENTENCE), normalize_words(transcript.text))
     assert wer <= MAX_WER, transcript.text

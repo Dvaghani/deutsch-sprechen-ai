@@ -5,12 +5,14 @@ learner can only ever see their own rows. Implementations are synchronous; an as
 run them in a thread (FastAPI does this for plain ``def`` endpoints).
 """
 
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from datetime import datetime
 from typing import Protocol
 
 from app.domain.content import ContentSyncResult, LessonBundle, SkillItemSpec
+from app.domain.progress import ExerciseResult, LessonProgressRecord
 from app.domain.schemas import (
+    CefrLevel,
     ErrorRecord,
     Exercise,
     Learner,
@@ -99,6 +101,32 @@ class FactRepository(Protocol):
         ...
 
 
+class ProgressRepository(Protocol):
+    """Per-learner lesson progress and per-exercise attempt outcomes."""
+
+    def get_lesson_progress(
+        self, learner_id: str, lesson_id: str
+    ) -> LessonProgressRecord | None: ...
+
+    def list_lesson_progress(self, learner_id: str) -> Mapping[str, LessonProgressRecord]:
+        """Map ``lesson_id`` to its stored progress record for ``learner_id``."""
+        ...
+
+    def save_lesson_progress(self, learner_id: str, progress: LessonProgressRecord) -> None:
+        """Insert or update. Raise ``NotFoundError`` for an unknown learner."""
+        ...
+
+    def get_exercise_result(self, learner_id: str, exercise_id: str) -> ExerciseResult | None: ...
+
+    def list_exercise_results(
+        self, learner_id: str, lesson_id: str
+    ) -> Sequence[ExerciseResult]: ...
+
+    def save_exercise_result(self, learner_id: str, result: ExerciseResult) -> None:
+        """Insert or update. Raise ``NotFoundError`` for an unknown learner."""
+        ...
+
+
 class ContentRepository(Protocol):
     """The shared curriculum (no ``learner_id``): skill items, lessons and exercises."""
 
@@ -116,6 +144,19 @@ class ContentRepository(Protocol):
 
     def list_exercises(self, lesson_id: str) -> tuple[Exercise, ...]:
         """Exercises of a lesson, easiest first (ties by exercise id); empty if none."""
+        ...
+
+    def get_exercise(self, exercise_id: str) -> Exercise:
+        """Raise ``NotFoundError`` for an unknown exercise."""
+        ...
+
+    def list_lessons(self, level: CefrLevel) -> tuple[Lesson, ...]:
+        """Lessons of a level in curriculum order: by the lowest ``order`` among the lesson's
+        skill items, ties by lesson id. Empty if the level has no lessons."""
+        ...
+
+    def count_exercises(self) -> Mapping[str, int]:
+        """Number of exercises per lesson id (lessons without exercises are absent)."""
         ...
 
     def replace_all(

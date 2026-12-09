@@ -43,6 +43,33 @@ make dev-backend    # FastAPI on http://127.0.0.1:8000 (health: /api/health)
 make dev-frontend   # Vite on http://localhost:5173, proxies /api to the backend
 ```
 
+### Use the app (production mode)
+
+```bash
+make migrate && make content-load   # once, and after content changes
+make app                            # builds the front end, serves it and the API on http://127.0.0.1:8000
+make narration-audio ARGS="--lesson A1-akk-01"   # optional: pre-generate one lesson's narration (--all for every lesson)
+```
+
+Open http://127.0.0.1:8000, pick a level, follow a narrated lesson with the interactive side transcript, practise speaking aloud (via browser Silero VAD and `POST /api/stt`), ask the AI tutor questions by voice or text, and answer exercises. Lessons and exercises are read from the database (`make content-load` fills it); per-learner progress (`lesson_progress`, `exercise_results`) is stored under `TUTOR_LEARNER_ID` (default `"me"`).
+Speech-to-text is selected by `TUTOR_STT_BACKEND` (default `whisper`, local `faster-whisper` small int8, loaded once at startup; `google` optional and billed). If the STT model cannot load, the app still starts and `/api/stt` returns 503 while typing stays available everywhere.
+Narration and tutor reply audio is generated on first request by Google Cloud Text-to-Speech (Chirp 3 HD,
+billed per segment) and cached in `data/audio-cache/` (`TUTOR_AUDIO_CACHE_DIR`); the cache key includes the
+text and the voice, so changing the voice regenerates, and nothing is prefetched. Without Google credentials
+the app still starts: speech endpoints answer 503 with a clear message and the lesson shows captions instead. FastAPI serves
+`frontend/dist` only when it exists (`TUTOR_FRONTEND_DIST_DIR`).
+
+The gear icon in the header opens **Audio & voice settings**: output device and a test tone, microphone
+(level meter, record-and-play-back, transcribe test), the Google voice (one Chirp 3 HD persona for both
+languages, default Charon) and the speech-recognition engine (`whisper`, `google`). Options whose
+models or Google credentials are missing are shown disabled with the reason. A saved settings file
+that names a removed local engine loads anyway: the invalid value
+falls back to the default and a line is logged. Voice and engine choices are saved the moment you change them
+(`GET`/`PUT /api/audio-settings`) to `data/audio-settings.json` (`TUTOR_AUDIO_SETTINGS_PATH`, gitignored),
+overriding the env defaults; devices stay in this browser (localStorage). Switching engine loads the new
+model in a worker thread while the old one keeps serving, then drops the old one, so one model stays in
+memory. Google options are billed and only called when you press Test or use the app.
+
 ## Test and check
 
 ```bash
@@ -97,35 +124,29 @@ use `HF_HOME=<repo>/.cache/huggingface` (set by the Makefile and `scripts/env.sh
 lands on the internal disk.
 
 ```bash
-make models        # idempotent; downloads Parakeet int8 (~670 MB), faster-whisper small (~490 MB), Piper voices Thorsten and Mike (~63 MB each), wav2vec2 espeak-phoneme CTC (~635 MB)
-make roundtrip                                      # mic -> STT -> Piper -> speakers, seconds per stage
-make roundtrip ARGS="--stt parakeet --once"          # comparison backend (default whisper), one turn
+make models        # idempotent; downloads faster-whisper small (~490 MB) and the wav2vec2 espeak-phoneme CTC (~635 MB)
+make roundtrip                                      # mic -> STT -> Google TTS -> speakers, seconds per stage (bills Google)
+make roundtrip ARGS="--stt google --once"           # Google speech-to-text too (default whisper), one turn
 make roundtrip ARGS="--input-wav some.wav --once --no-playback"   # measure latency without speaking
-make speak ARGS='"Hund is masculine, so {de:der} becomes {de:den}."'   # mixed English and German, two voices
+make speak ARGS='"Hund is masculine, so {de:der} becomes {de:den}."'   # mixed English and German (bills Google)
 make test-integration                               # slow tests with the real models
 ```
 
 ### Voices
 
-Text-to-speech uses one Piper voice per language behind the `TextToSpeech` port: German
-`de_DE-thorsten-medium`, English `en_US-mike-medium`. A `MultilingualSpeaker` reads text where
-English is the default and German parts sit inside `{de:...}`, joining the pieces into one clip
-with a short pause where the language changes. Change a voice with `TUTOR_TTS_VOICE_DE` /
-`TUTOR_TTS_VOICE_EN` (a Piper model name under `models/piper/`); another engine is added by a new
-value in `TtsBackend` / `TtsBackendEn` (settings) and a branch in `adapters/tts/factory.py`.
+Text-to-speech is Google Cloud Chirp 3 HD behind the `TextToSpeech` port; there is no local voice.
+A `MultilingualSpeaker` reads text where English is the default and German parts sit inside
+`{de:...}`, joining the pieces into one clip with a short pause where the language changes. One
+persona speaks both languages (default Charon; pick another in the Audio & voice settings, or set
+`TUTOR_GOOGLE_TTS_VOICE_DE` / `_EN`). Another engine is added by a new value in `TtsBackend`
+(settings) and a branch in `adapters/tts/factory.py`.
 
-English can also be spoken by Thorsten with a German accent: `TUTOR_TTS_BACKEND_EN=piper_accented`,
-`TUTOR_TTS_VOICE_EN=de_DE-thorsten-medium` (the model that speaks), and
-`TUTOR_TTS_ACCENT_PHONEMIZER=en_US-mike-medium` (used only to turn English text into phonemes,
-which are then mapped onto sounds German has). This is a style option and is less intelligible than
-Mike. Try it for one run with `make speak ARGS='--en-backend piper_accented "..."'`.
+### Google Cloud speech
 
-### Google Cloud speech (optional)
-
-Local models stay the default and work offline. Google Cloud Text-to-Speech (Chirp 3 HD voices)
-and Speech-to-Text v2 (`chirp_3`, location `eu`) can replace them, chosen by settings. The
-drill-answer checker (phoneme CTC) always stays local. **Audio and text leave the laptop and are
-billed to your GCP project.**
+Text-to-speech needs Google Cloud Text-to-Speech (Chirp 3 HD voices), so spoken lessons need
+internet and credentials. Speech-to-text defaults to local faster-whisper; Speech-to-Text v2
+(`chirp_3`, location `eu`) is an optional engine. The drill-answer checker (phoneme CTC) always
+stays local. **Text (and audio, for STT) leaves the laptop and is billed to your GCP project.**
 
 1. In the Google Cloud console, create or pick a project with billing on, and enable the
    "Cloud Text-to-Speech API" and "Cloud Speech-to-Text API".
@@ -134,18 +155,19 @@ billed to your GCP project.**
 3. Point the standard variable at it: `export GOOGLE_APPLICATION_CREDENTIALS=/path/to/key.json`
    (or `TUTOR_GOOGLE_CREDENTIALS_FILE` in `.env`). Set `TUTOR_GOOGLE_PROJECT_ID` if the key file
    has no project id. Never commit the key.
-4. Choose backends: `TUTOR_TTS_BACKEND_DE=google` and/or `TUTOR_TTS_BACKEND_EN=google` (voices
-   `TUTOR_GOOGLE_TTS_VOICE_DE` / `_EN`, default `de-DE-Chirp3-HD-Charon` / `en-US-Chirp3-HD-Charon`,
-   speed `TUTOR_GOOGLE_TTS_SPEAKING_RATE`); speech-to-text with `--stt google` in
+4. Voices: `TUTOR_GOOGLE_TTS_VOICE_DE` / `_EN` (default `de-DE-Chirp3-HD-Charon` /
+   `en-US-Chirp3-HD-Charon`, speed `TUTOR_GOOGLE_TTS_SPEAKING_RATE`); optional speech-to-text with `--stt google` in
    `make roundtrip`, or `make stt-eval ARGS="--backends google"` (never part of the default
    comparison). Model and location: `TUTOR_GOOGLE_STT_MODEL`, `TUTOR_GOOGLE_STT_LOCATION`.
-5. Try it: `make speak ARGS='--de-backend google --en-backend google "Listen. {de:Guten Tag.}"'`
-   and `make test-integration` (the Google tests run only when credentials are set).
+5. Try it: `make speak ARGS='"Listen. {de:Guten Tag.}"'`
+   and `make test-integration` (the Google tests run only when credentials are set; they bill).
 
 Missing credentials, rejected credentials, quota and network problems each raise a clear error.
 Narration style: English narration and German examples hand over only at sentence boundaries
-(see `narration_style_issues`); the handover pause is 0.45 s. See
-[docs/adr/0004-optional-google-cloud-speech.md](docs/adr/0004-optional-google-cloud-speech.md).
+(see `narration_style_issues`); the handover pause is 0.45 s. Usage stays small: segments are cached
+one by one, nothing is prefetched, and `GET /api/speech/usage` counts the characters sent. See
+[docs/adr/0004-optional-google-cloud-speech.md](docs/adr/0004-optional-google-cloud-speech.md) and
+ADR 0005 (`docs/adr/`).
 
 The STT error test measures whether deliberate learner mistakes survive transcription:
 
@@ -160,8 +182,9 @@ The STT error test measures whether deliberate learner mistakes survive transcri
    (keep / redo) and marks kept takes verified; `ARGS=--no-playback` skips that.
 4. `make stt-eval` reports per clip and in total: survived / corrected / other, WER and
    real-time factor per backend, then one comparison table (with a count of transcripts that
-   drifted into another language). The two backends (`parakeet`, `whisper`) are loaded
-   one after the other, never together. Pick one with `make stt-eval ARGS="--backends parakeet"`.
+   drifted into another language). Backends are loaded one after the other, never together.
+   The default is `whisper`; pick others with `make stt-eval ARGS="--backends whisper google"`
+   (`google` is billed).
 
 ### Drill-answer verification (candidate scoring)
 
@@ -169,12 +192,11 @@ Open transcription changes what a learner said toward correct German, so a drill
 checked differently: `make stt-candidates` scores a short list of candidate sentences
 (`[spoken, corrected]`, built from each clip's `mistakes[0]`) as log P(candidate | audio) with a
 wav2vec2 CTC phoneme model that has no language model, and the highest wins. Candidates are
-phonemized with the `espeak-ng` command line. Why this model and not Parakeet or a character
+phonemized with the `espeak-ng` command line. Why this model and not a character
 model: [docs/adr/0002-stt-and-drill-verification.md](docs/adr/0002-stt-and-drill-verification.md); results on verified clips and the current decision: [docs/adr/0003-whisper-open-transcription-verified-clips.md](docs/adr/0003-whisper-open-transcription-verified-clips.md).
 
-Sets: **A** your real clips (the sentence with the mistake: expect "spoken"); **B-real** your
-`NN-correct.wav` clips (expect "corrected"); **B** Piper saying the corrected sentence and **C**
-Piper saying the wrong one, as deterministic controls. Piper audio stays in memory.
+Sets: **A** your real clips (the sentence with the mistake: expect "spoken"); **B** your
+`NN-correct.wav` clips (expect "corrected"), the control against a bias toward wrong forms.
 
 Record the corrected versions after the mistake clips, one by one:
 
@@ -184,11 +206,10 @@ make record-clip N=01 ARGS=--correct   # shows the corrected sentence; writes ev
 
 Read the corrected sentence naturally, as you would say it in a conversation. Existing files need
 `ARGS="--correct --force"`. Missing correct clips are listed as "not recorded yet" and skipped.
-Balanced accuracy is mean(A, B-real) when any correct clips exist, otherwise mean(A, B), and the
-output says which. Options go through `ARGS`: `--margin 0 1 2 4` (unsure thresholds in nats),
+Balanced accuracy is mean(A, B); the run stops with an error when no corrected clip is recorded. Options go through `ARGS`: `--margin 0 1 2 4` (unsure thresholds in nats),
 `--phoneme-model FILE` (another ONNX file in the model folder), `--verbose`.
 
-Settings (env prefix `TUTOR_`, see `.env.example`): `TUTOR_MODELS_DIR`, `TUTOR_STT_THREADS`.
+Settings (env prefix `TUTOR_`, see `.env.example`): `TUTOR_MODELS_DIR`, `TUTOR_STT_BACKEND`, `TUTOR_STT_THREADS`.
 
 ## LLM adapter (Phase 2)
 
@@ -203,17 +224,11 @@ Settings: `TUTOR_LLM_BACKEND`, `TUTOR_LLM_COMMAND`, `TUTOR_LLM_MODEL`, `TUTOR_LL
 
 ## Attribution and licences
 
-- **Parakeet TDT 0.6B v3** speech-to-text model by NVIDIA, licensed CC BY 4.0
-  (ONNX conversion by istupakov, `istupakov/parakeet-tdt-0.6b-v3-onnx`).
-- **Thorsten voice** (`de_DE-thorsten-medium`, Thorsten Mueller) for Piper, CC0.
-- **Mike voice** (`en_US-mike-medium`) for Piper, CC0: OHF-Voice voice-datasets
-  (`github.com/OHF-Voice/voice-datasets`), packaged in `rhasspy/piper-voices`.
 - **wav2vec2-lv-60-espeak-cv-ft** (phoneme model) by Meta AI, Apache-2.0; ONNX export
   (`sadda-speech/wav2vec2-espeak-ctc`) by sadda-speech.
-- **faster-whisper `small`** (Systran conversions of OpenAI Whisper), MIT; used for comparison only.
-- **piper-tts** (the Python package) is GPL-3.0. That is fine for running on your own machine
-  or server; check before shipping it inside a downloadable app.
-- `onnx-asr` and `sounddevice` are MIT licensed.
+- **faster-whisper `small`** (Systran conversions of OpenAI Whisper), MIT; open transcription.
+- **Google Cloud Text-to-Speech** (Chirp 3 HD voices): a billed cloud service, used under Google's terms.
+- `onnxruntime` and `sounddevice` are MIT licensed.
 - **Fluent Emoji** (flat style SVGs in `frontend/public/pictures/`) by Microsoft Corporation,
   MIT, from `github.com/microsoft/fluentui-emoji`; the licence text ships next to the pictures
   (`LICENSE-fluentui-emoji.txt`).

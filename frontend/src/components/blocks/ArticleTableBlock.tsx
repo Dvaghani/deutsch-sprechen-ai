@@ -5,6 +5,7 @@ import {
   GENDER_LABELS,
 } from "../../domain/grammar";
 import type { ArticleTableBlock as ArticleTableBlockData, Gender } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
 
 export interface ArticleTableBlockProps {
   readonly block: ArticleTableBlockData;
@@ -66,10 +67,12 @@ export function ArticleTableBlock({ block, active = false }: ArticleTableBlockPr
                       className={`${GENDER_CLASS[gender]}${changed ? " grammar-table__cell--changed" : ""}`}
                       data-changed={changed ? "true" : "false"}
                     >
-                      <span className="grammar-table__value">{value}</span>
+                      <span className="grammar-table__value">
+                        <GermanWords text={value} />
+                      </span>
                       {changed ? (
                         <span className="grammar-table__prev" aria-label={`was ${previousValue}`}>
-                          {previousValue} →
+                          <GermanWords text={previousValue} /> →
                         </span>
                       ) : null}
                     </td>

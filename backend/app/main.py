@@ -1,13 +1,36 @@
 """FastAPI application factory."""
 
 import logging
-from collections.abc import AsyncIterator
+from collections.abc import AsyncIterator, Callable
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
+from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api import health
+from app.adapters.audio.runtime import AudioRuntime
+from app.adapters.audio.settings_file import AudioChoicesStore
+from app.adapters.db.engine import create_db_engine, create_session_factory
+from app.adapters.llm.factory import create_llm
+from app.adapters.stt.factory import create_stt
+from app.adapters.tts.factory import CachingSpeakerFactory
+from app.adapters.tts.usage_log import TtsUsageLog
+from app.api import (
+    audio_settings,
+    exercises,
+    health,
+    lessons,
+    lexicon,
+    narration,
+    progress,
+    speech,
+    stt,
+    tutor,
+)
+from app.api.lexicon import build_lexicon_payload
+from app.api.static import mount_frontend
+from app.ports.llm import LLMClient
+from app.ports.speech import MultilingualSpeaker, SpeechToText
 from app.settings import Settings, get_settings
 
 logger = logging.getLogger(__name__)
@@ -20,24 +43,83 @@ def configure_logging(settings: Settings) -> None:
     )
 
 
-def create_app(settings: Settings | None = None) -> FastAPI:
+SpeakerFactory = Callable[[Settings], MultilingualSpeaker]
+SttFactory = Callable[[Settings], SpeechToText]
+LLMFactory = Callable[[Settings], LLMClient]
+
+
+def _default_stt_factory(settings: Settings) -> SpeechToText:
+    return create_stt(settings.stt_backend, settings)
+
+
+def _build_llm(settings: Settings, factory: LLMFactory) -> LLMClient | None:
+    """Build the LLM client once. If it cannot be built, the app still serves lessons and the
+    tutor endpoint answers 503."""
+    try:
+        return factory(settings)
+    except Exception:  # startup boundary: log it, keep the rest of the app available
+        logger.exception("Could not build the LLM client; AI tutor is disabled")
+        return None
+
+
+def create_app(
+    settings: Settings | None = None,
+    *,
+    speaker_factory: SpeakerFactory | None = None,
+    stt_factory: SttFactory = _default_stt_factory,
+    llm_factory: LLMFactory = create_llm,
+) -> FastAPI:
     settings = settings or get_settings()
+    speaker_factory = speaker_factory or CachingSpeakerFactory()
 
     @asynccontextmanager
-    async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
+    async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         configure_logging(settings)
+        engine = create_db_engine(settings.database_url)
+        app.state.session_factory = create_session_factory(engine)
+        app.state.learner_id = settings.learner_id
+        usage_log = TtsUsageLog(settings.tts_usage_log_path)
+        app.state.tts_usage_log = usage_log
+        # Load the learner dictionary once at startup.
+        app.state.lexicon_payload = await run_in_threadpool(
+            build_lexicon_payload, settings.content_dir
+        )
+        # Heavy models: loaded once here, in a thread so startup does not block the event loop.
+        runtime = AudioRuntime(
+            settings,
+            speaker_factory=speaker_factory,
+            stt_factory=stt_factory,
+            store=AudioChoicesStore(settings.audio_settings_path),
+            usage_log=usage_log,
+        )
+        await run_in_threadpool(runtime.start)
+        app.state.audio_runtime = runtime
+        app.state.llm = _build_llm(settings, llm_factory)
         logger.info("Application started")
         yield
+        engine.dispose()
         logger.info("Application stopped")
 
     app = FastAPI(title="German Tutor Brain", lifespan=lifespan)
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.cors_origins,
-        allow_methods=["GET"],
-        allow_headers=["Content-Type"],
+        allow_methods=["GET", "POST", "PUT"],
+        allow_headers=["Content-Type", "If-None-Match"],
     )
     app.include_router(health.router)
+    app.include_router(audio_settings.router)
+    app.include_router(lessons.router)
+    app.include_router(lexicon.router)
+    app.include_router(narration.router)
+    app.include_router(exercises.router)
+    app.include_router(progress.router)
+    app.include_router(speech.router)
+    app.include_router(speech.say_router)
+    app.include_router(stt.router)
+    app.include_router(tutor.router)
+    # Last, so that the /api routes above take precedence over the catch-all static mount.
+    mount_frontend(app, settings.frontend_dist_dir)
     return app
 
 

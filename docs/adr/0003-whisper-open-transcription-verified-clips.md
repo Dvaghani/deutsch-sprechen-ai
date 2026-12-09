@@ -1,6 +1,6 @@
 # 0003: Whisper for open transcription, phoneme CTC with soft feedback for drills
 
-Status: accepted (supersedes [0002](0002-stt-and-drill-verification.md))
+Status: accepted (supersedes [0002](0002-stt-and-drill-verification.md)); superseded in part by [0005](0005-google-only-tts-drop-parakeet.md): Parakeet and the Piper control sets are gone, Whisper and the phoneme CTC stay
 
 ## Context
 

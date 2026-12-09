@@ -51,7 +51,7 @@ def test_space_separated_phones_and_words_give_the_same_ids_as_unseparated() -> 
 
 
 def test_decomposed_input_matches_precomposed_vocabulary() -> None:
-    assert ids("ç") == (64,)  # c + combining cedilla, as the Piper bridge returns it
+    assert ids("ç") == (64,)  # c + combining cedilla, as a decomposed phonemizer returns it
     assert ids("ɑ̃") == (48,)
 
 

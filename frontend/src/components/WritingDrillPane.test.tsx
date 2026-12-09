@@ -97,32 +97,32 @@ describe("WritingDrillPane", () => {
       <WritingDrillPane lessonId="A1-akk-01" exercises={SAMPLE_EXERCISES} apiClient={apiClient} />,
     );
 
-    // Exercise 1: disabled mic next to text input.
-    expect(screen.getByRole("button", { name: /speak answer/i })).toBeDisabled();
+    // Exercise 1: working mic next to text input.
+    expect(screen.getByRole("button", { name: /speak answer/i })).toBeEnabled();
     const input = screen.getByLabelText("Your German exercise answer");
     fireEvent.change(input, { target: { value: "Ich sehe der Hund." } });
-    fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
+    fireEvent.click(screen.getByRole("button", { name: "Check" }));
 
     // Soft feedback on incorrect answer.
-    expect(await screen.findByText(/Almost there/i)).toBeInTheDocument();
-    expect(screen.getByText("Ich sehe den Hund.")).toBeInTheDocument();
+    const feedback = await screen.findByRole("status");
+    expect(feedback).toHaveTextContent(/Almost there/i);
+    expect(feedback).toHaveTextContent("Ich sehe den Hund.");
 
     // Retry with correct answer.
     fireEvent.click(screen.getByRole("button", { name: "Try again" }));
     fireEvent.change(input, { target: { value: "Ich sehe den Hund." } });
-    fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
-    expect(await screen.findByText(/Great job!/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Check" }));
+    expect(await screen.findByText(/Nice work/i)).toBeInTheDocument();
 
     // Advance to Exercise 2 (multiple choice).
-    fireEvent.click(screen.getByRole("button", { name: "Next exercise →" }));
-    expect(screen.getByText("Exercise 2 of 3")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Next exercise" }));
+    expect(screen.getByText("2 / 3")).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Ich habe einen Hund." }));
-    expect(await screen.findByText(/Great job!/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Nice work/i)).toBeInTheDocument();
 
-    // Advance to Exercise 3 (listen dictation with disabled play button + note).
-    fireEvent.click(screen.getByRole("button", { name: "Next exercise →" }));
-    expect(screen.getByRole("button", { name: /play listening prompt audio/i })).toBeDisabled();
-    expect(screen.getByText(/German TTS in a later phase/i)).toBeInTheDocument();
+    // Advance to Exercise 3 (listen dictation with enabled play button using German TTS).
+    fireEvent.click(screen.getByRole("button", { name: "Next exercise" }));
+    expect(screen.getByRole("button", { name: "Play listening prompt audio" })).toBeEnabled();
   });
 
   it("shows a clear error state when the API response fails Zod validation", async () => {
@@ -140,7 +140,7 @@ describe("WritingDrillPane", () => {
     fireEvent.change(screen.getByLabelText("Your German exercise answer"), {
       target: { value: "Ich sehe den Hund." },
     });
-    fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
+    fireEvent.click(screen.getByRole("button", { name: "Check" }));
 
     expect(await screen.findByRole("alert")).toHaveTextContent(
       /did not match the expected schema/i,

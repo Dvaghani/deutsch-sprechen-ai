@@ -153,6 +153,48 @@ class LearnerFactRow(Base):
     created_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
 
 
+class LessonProgressRow(Base):
+    __tablename__ = "lesson_progress"
+    __table_args__ = (
+        CheckConstraint(
+            "max_slide_seen IS NULL OR max_slide_seen >= 0", name="max_slide_seen_non_negative"
+        ),
+        CheckConstraint("exercises_attempted >= 0", name="exercises_attempted_non_negative"),
+        CheckConstraint(
+            "exercises_correct_first_try >= 0", name="exercises_correct_first_try_non_negative"
+        ),
+        CheckConstraint("exercises_correct >= 0", name="exercises_correct_non_negative"),
+        Index("ix_lesson_progress_learner_id", "learner_id"),
+    )
+
+    learner_id: Mapped[str] = mapped_column(learner_fk(), primary_key=True)
+    lesson_id: Mapped[str] = mapped_column(String(ID_LENGTH), primary_key=True)
+    max_slide_seen: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    exercises_attempted: Mapped[int] = mapped_column(Integer)
+    exercises_correct_first_try: Mapped[int] = mapped_column(Integer)
+    exercises_correct: Mapped[int] = mapped_column(Integer)
+    completed_at: Mapped[dt.datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    updated_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
+
+
+class ExerciseResultRow(Base):
+    __tablename__ = "exercise_results"
+    __table_args__ = (
+        CheckConstraint("attempts >= 1", name="attempts_positive"),
+        Index("ix_exercise_results_learner_id_lesson_id", "learner_id", "lesson_id"),
+    )
+
+    learner_id: Mapped[str] = mapped_column(learner_fk(), primary_key=True)
+    exercise_id: Mapped[str] = mapped_column(String(ID_LENGTH), primary_key=True)
+    lesson_id: Mapped[str] = mapped_column(String(ID_LENGTH))
+    first_try_correct: Mapped[bool] = mapped_column(Boolean)
+    latest_correct: Mapped[bool] = mapped_column(Boolean)
+    latest_answer: Mapped[str] = mapped_column(Text)
+    last_wrong_answer: Mapped[str | None] = mapped_column(Text, nullable=True)
+    attempts: Mapped[int] = mapped_column(Integer)
+    updated_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
+
+
 class SkillItemRow(Base):
     __tablename__ = "skill_items"
     __table_args__ = (UniqueConstraint("order"),)

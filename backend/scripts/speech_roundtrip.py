@@ -1,4 +1,8 @@
-"""Record (or load a WAV), transcribe, and speak the transcript back; print time per stage."""
+"""Record (or load a WAV), transcribe, and speak the transcript back; print time per stage.
+
+The transcript is spoken with the configured text-to-speech (Google Cloud Chirp 3 HD): each turn
+sends text to Google and is billed to the GCP project. ``--stt google`` bills speech-to-text too.
+"""
 
 import argparse
 import logging
@@ -81,7 +85,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Loaded STT {backend} in {time.perf_counter() - started:.2f} s")
         started = time.perf_counter()
         tts = create_tts("de", settings)
-        print(f"Loaded TTS in {time.perf_counter() - started:.2f} s")
+        print(f"Built TTS in {time.perf_counter() - started:.2f} s")
         config = EndpointerConfig(silence_s=args.silence_s)
         while True:
             if args.input_wav is not None:

@@ -1,4 +1,8 @@
+import { Check, X } from "lucide-react";
+
 import type { ContrastPairBlock as ContrastPairBlockData } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
+import { SpeakButton } from "../SpeakButton";
 
 export interface ContrastPairBlockProps {
   readonly block: ContrastPairBlockData;
@@ -15,21 +19,29 @@ export function ContrastPairBlock({ block, active = false }: ContrastPairBlockPr
     >
       <div className="contrast-pair__grid">
         <div className="contrast-card contrast-card--wrong">
-          <div className="contrast-card__badge" aria-label="Not recommended">
-            <span aria-hidden="true">✗</span> Avoid
+          <div className="contrast-card__top">
+            <div className="contrast-card__badge" aria-label="Not recommended">
+              <X size={13} aria-hidden="true" />
+              <span>Avoid</span>
+            </div>
+            <SpeakButton text={block.wrong.de} size="xs" />
           </div>
           <p lang="de" className="contrast-card__de">
-            {block.wrong.de}
+            <GermanWords text={block.wrong.de} />
           </p>
           {block.wrong.en !== null ? <p className="contrast-card__en">{block.wrong.en}</p> : null}
         </div>
 
         <div className="contrast-card contrast-card--right">
-          <div className="contrast-card__badge" aria-label="Correct form">
-            <span aria-hidden="true">✓</span> Say this
+          <div className="contrast-card__top">
+            <div className="contrast-card__badge" aria-label="Correct form">
+              <Check size={13} aria-hidden="true" />
+              <span>Say this</span>
+            </div>
+            <SpeakButton text={block.right.de} size="xs" />
           </div>
           <p lang="de" className="contrast-card__de">
-            {block.right.de}
+            <GermanWords text={block.right.de} />
           </p>
           <p className="contrast-card__en">{block.right.en}</p>
         </div>

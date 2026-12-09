@@ -538,16 +538,70 @@ export type LessonBundle = z.infer<typeof LessonBundleSchema>;
 
 // --- API Contract Schemas --------------------------------------------------------------------
 
+export const LessonStatusSchema = z.enum(["not_started", "in_progress", "done"]);
+export type LessonStatus = z.infer<typeof LessonStatusSchema>;
+
+export const LessonProgressSummarySchema = z.strictObject({
+  slides_seen: z.number().int().min(0),
+  exercises_done: z.number().int().min(0),
+  exercises_correct: z.number().int().min(0),
+  percent: z.number().int().min(0).max(100),
+  status: LessonStatusSchema,
+});
+export type LessonProgressSummary = z.infer<typeof LessonProgressSummarySchema>;
+
 export const LessonSummarySchema = z.strictObject({
   lesson_id: IdSchema,
   goal: NonEmptyTextSchema,
   skill_ids: z.array(IdSchema).min(1),
   slide_count: z.number().int().min(0),
   exercise_count: z.number().int().min(0),
+  picture: PictureIdSchema.nullable().optional().default(null),
+  progress: LessonProgressSummarySchema,
 });
 export type LessonSummary = z.infer<typeof LessonSummarySchema>;
 
 export const LessonSummaryListSchema = z.array(LessonSummarySchema);
+
+export const LevelProgressSummarySchema = z.strictObject({
+  level: CefrLevelSchema,
+  lesson_count: z.number().int().min(0),
+  lessons_done: z.number().int().min(0),
+  lessons_in_progress: z.number().int().min(0),
+  percent: z.number().int().min(0).max(100),
+});
+export type LevelProgressSummary = z.infer<typeof LevelProgressSummarySchema>;
+
+export const ExerciseMistakeSchema = z.strictObject({
+  exercise_id: IdSchema,
+  prompt_en: NonEmptyTextSchema,
+  prompt_de: NonEmptyTextSchema.nullable().default(null),
+  learner_answer: NonEmptyTextSchema,
+  expected: z.array(NonEmptyTextSchema).default([]),
+  corrected_on_retry: z.boolean(),
+});
+export type ExerciseMistake = z.infer<typeof ExerciseMistakeSchema>;
+
+export const LessonProgressDetailSchema = z.strictObject({
+  lesson_id: IdSchema,
+  slide_count: z.number().int().min(0),
+  max_slide_seen: z.number().int().min(0).nullable(),
+  slides_seen: z.number().int().min(0),
+  exercise_count: z.number().int().min(0),
+  exercises_attempted: z.number().int().min(0),
+  exercises_correct_first_try: z.number().int().min(0),
+  exercises_correct: z.number().int().min(0),
+  percent: z.number().int().min(0).max(100),
+  status: LessonStatusSchema,
+  completed_at: z.string().nullable(),
+  mistakes: z.array(ExerciseMistakeSchema).default([]),
+});
+export type LessonProgressDetail = z.infer<typeof LessonProgressDetailSchema>;
+
+export const SlideProgressRequestSchema = z.strictObject({
+  slide_index: z.number().int().min(0),
+});
+export type SlideProgressRequest = z.infer<typeof SlideProgressRequestSchema>;
 
 export const ExerciseCheckRequestSchema = z.strictObject({
   answer: z.string(),
@@ -561,3 +615,145 @@ export const ExerciseCheckResponseSchema = z.strictObject({
   expected: z.array(z.string()),
 });
 export type ExerciseCheckResponse = z.infer<typeof ExerciseCheckResponseSchema>;
+
+export const TutorRoleSchema = z.enum(["learner", "tutor"]);
+export type TutorRole = z.infer<typeof TutorRoleSchema>;
+
+export const TutorTurnSchema = z.strictObject({
+  role: TutorRoleSchema,
+  text: NonEmptyTextSchema,
+});
+export type TutorTurn = z.infer<typeof TutorTurnSchema>;
+
+export const MAX_TUTOR_QUESTION_CHARS = 500;
+export const MAX_TUTOR_HISTORY_TURNS = 6;
+export const MAX_SPEECH_MARKUP_CHARS = 1500;
+
+export const TutorAskRequestSchema = z.strictObject({
+  lesson_id: IdSchema,
+  slide_index: z.number().int().min(0).nullable(),
+  exercise_id: IdSchema.nullable(),
+  question: z.string().trim().min(1).max(MAX_TUTOR_QUESTION_CHARS),
+  history: z.array(TutorTurnSchema).max(MAX_TUTOR_HISTORY_TURNS),
+});
+export type TutorAskRequest = z.infer<typeof TutorAskRequestSchema>;
+
+export const TutorAskResponseSchema = z.strictObject({
+  reply: NonEmptyTextSchema,
+});
+export type TutorAskResponse = z.infer<typeof TutorAskResponseSchema>;
+
+export const SpeechRequestSchema = z.strictObject({
+  markup: z.string().trim().min(1).max(MAX_SPEECH_MARKUP_CHARS),
+});
+export type SpeechRequest = z.infer<typeof SpeechRequestSchema>;
+
+export const MAX_SAY_TEXT_CHARS = 300;
+
+export const UsageBucketSchema = z.strictObject({
+  total_chars: z.number().int().min(0),
+  by_backend: z.record(z.string(), z.number().int().min(0)),
+});
+export type UsageBucket = z.infer<typeof UsageBucketSchema>;
+
+export const TtsUsageSummarySchema = z.strictObject({
+  today: UsageBucketSchema,
+  month: UsageBucketSchema,
+});
+export type TtsUsageSummary = z.infer<typeof TtsUsageSummarySchema>;
+
+export const SttResponseSchema = z.strictObject({
+  text: z.string(),
+  backend: z.string(),
+  language: NonEmptyTextSchema,
+  duration_s: z.number().min(0),
+  latency_s: z.number().min(0),
+});
+export type SttResponse = z.infer<typeof SttResponseSchema>;
+
+// --- Audio & voice settings (GET/PUT /api/audio-settings) ----------------------------------
+
+export const SttChoiceSchema = z.enum(["whisper", "google"]);
+
+export const AudioChoicesSchema = z.strictObject({
+  stt: SttChoiceSchema,
+  google_persona: NonEmptyTextSchema,
+});
+export type AudioChoices = z.infer<typeof AudioChoicesSchema>;
+export const AudioChoicesUpdateSchema = AudioChoicesSchema.partial();
+export type AudioChoicesUpdate = z.infer<typeof AudioChoicesUpdateSchema>;
+
+export const AudioOptionSchema = z.strictObject({
+  value: NonEmptyTextSchema,
+  label: NonEmptyTextSchema,
+  available: z.boolean(),
+  reason: z.string().nullable(),
+  billed: z.boolean(),
+});
+export type AudioOption = z.infer<typeof AudioOptionSchema>;
+
+export const AudioSettingsSchema = z.strictObject({
+  current: AudioChoicesSchema,
+  options: z.strictObject({
+    stt: z.array(AudioOptionSchema),
+    tts: AudioOptionSchema,
+    google_personas: z.array(
+      z.strictObject({ value: NonEmptyTextSchema, label: NonEmptyTextSchema }),
+    ),
+  }),
+  stt_switching: SttChoiceSchema.nullable(),
+});
+export type AudioSettings = z.infer<typeof AudioSettingsSchema>;
+
+// --- Learner Dictionary (Lexicon) Schemas ----------------------------------------------------
+
+export const LexiconPosSchema = z.enum([
+  "noun",
+  "verb",
+  "adjective",
+  "adverb",
+  "pronoun",
+  "article",
+  "preposition",
+  "conjunction",
+  "numeral",
+  "interjection",
+  "particle",
+  "proper_noun",
+  "phrase",
+]);
+export type LexiconPos = z.infer<typeof LexiconPosSchema>;
+
+export const LexiconGenderSchema = z.enum(["m", "f", "n", "pl_only"]);
+export type LexiconGender = z.infer<typeof LexiconGenderSchema>;
+
+export const LexiconAuxiliarySchema = z.enum(["haben", "sein"]);
+export type LexiconAuxiliary = z.infer<typeof LexiconAuxiliarySchema>;
+
+export const LexiconEntrySchema = z.strictObject({
+  lemma_id: NonEmptyTextSchema,
+  lemma: NonEmptyTextSchema,
+  pos: LexiconPosSchema,
+  gender: LexiconGenderSchema.nullable().optional().default(null),
+  plural: NonEmptyTextSchema.nullable().optional().default(null),
+  genitive: NonEmptyTextSchema.nullable().optional().default(null),
+  separable_prefix: NonEmptyTextSchema.nullable().optional().default(null),
+  perfect_auxiliary: LexiconAuxiliarySchema.nullable().optional().default(null),
+  participle: NonEmptyTextSchema.nullable().optional().default(null),
+  irregular: z.boolean().optional().default(false),
+  en: z.array(NonEmptyTextSchema).min(1).max(3),
+  note_en: NonEmptyTextSchema.nullable().optional().default(null),
+});
+export type LexiconEntry = z.infer<typeof LexiconEntrySchema>;
+
+export const LexiconFormLinkSchema = z.strictObject({
+  lemma_id: NonEmptyTextSchema,
+  note_en: NonEmptyTextSchema.nullable().optional().default(null),
+});
+export type LexiconFormLink = z.infer<typeof LexiconFormLinkSchema>;
+
+export const LexiconSchema = z.strictObject({
+  entries: z.record(z.string(), LexiconEntrySchema),
+  forms: z.record(z.string(), z.array(LexiconFormLinkSchema)),
+});
+export type Lexicon = z.infer<typeof LexiconSchema>;

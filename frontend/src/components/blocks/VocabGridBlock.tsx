@@ -1,6 +1,8 @@
 import { pictureUrl } from "../../api/client";
 import { detectLeadingArticle } from "../../domain/grammar";
 import type { VocabGridBlock as VocabGridBlockData } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
+import { SpeakButton } from "../SpeakButton";
 
 export interface VocabGridBlockProps {
   readonly block: VocabGridBlockData;
@@ -22,6 +24,7 @@ export function VocabGridBlock({ block, active = false }: VocabGridBlockProps) {
           const genderClass = article !== null ? ` gender-${article}` : "";
           return (
             <li key={`${item.de}-${String(index)}`} className={`vocab-card${genderClass}`}>
+              <SpeakButton text={item.de} size="xs" className="vocab-card__speak" />
               {item.picture !== null ? (
                 <img
                   className="vocab-card__img"
@@ -33,7 +36,7 @@ export function VocabGridBlock({ block, active = false }: VocabGridBlockProps) {
                 />
               ) : null}
               <span lang="de" className="vocab-card__de">
-                {item.de}
+                <GermanWords text={item.de} />
               </span>
               <span className="vocab-card__en">{item.en}</span>
             </li>

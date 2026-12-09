@@ -18,9 +18,9 @@ def test_every_backend_has_its_own_model_dir(tmp_path: Path) -> None:
     assert len(dirs) == len(LOCAL_STT_BACKENDS)
 
 
-def test_backends_are_two_local_and_google() -> None:
-    assert LOCAL_STT_BACKENDS == ("parakeet", "whisper")
-    assert STT_BACKENDS == ("parakeet", "whisper", "google")
+def test_backends_are_whisper_locally_and_google() -> None:
+    assert LOCAL_STT_BACKENDS == ("whisper",)
+    assert STT_BACKENDS == ("whisper", "google")
 
 
 @pytest.mark.parametrize("backend", LOCAL_STT_BACKENDS)

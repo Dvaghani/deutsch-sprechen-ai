@@ -1,6 +1,7 @@
 import { pictureUrl } from "../../api/client";
 import type { DialogueBlock as DialogueBlockData } from "../../domain/schemas";
 import { HighlightedGerman } from "../HighlightedGerman";
+import { SpeakButton } from "../SpeakButton";
 
 export interface DialogueBlockProps {
   readonly block: DialogueBlockData;
@@ -45,15 +46,7 @@ export function DialogueBlock({ block, active = false }: DialogueBlockProps) {
               <div className="dialogue-line__bubble">
                 <div className="dialogue-line__meta">
                   <span className="dialogue-line__speaker">{line.speaker}</span>
-                  <button
-                    type="button"
-                    className="btn btn--icon-subtle"
-                    disabled
-                    aria-label={`Play line by ${line.speaker} (audio coming later)`}
-                    title="Dialogue audio comes in a later phase"
-                  >
-                    <span aria-hidden="true">🔊</span>
-                  </button>
+                  <SpeakButton text={line.de} size="xs" />
                 </div>
                 <p className="dialogue-line__de">
                   <HighlightedGerman text={line.de} highlight={line.highlight} />

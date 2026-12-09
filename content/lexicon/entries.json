@@ -1,0 +1,7038 @@
+{
+  "Abend_n": {
+    "lemma_id": "Abend_n",
+    "lemma": "Abend",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Abende",
+    "genitive": "Abends",
+    "en": [
+      "evening"
+    ],
+    "note_en": "'am Abend' = 'in the evening'; 'Guten Abend' = 'good evening'."
+  },
+  "Abendessen_n": {
+    "lemma_id": "Abendessen_n",
+    "lemma": "Abendessen",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Abendessen",
+    "genitive": "Abendessens",
+    "en": [
+      "dinner",
+      "supper"
+    ]
+  },
+  "aber_conj": {
+    "lemma_id": "aber_conj",
+    "lemma": "aber",
+    "pos": "conjunction",
+    "en": [
+      "but"
+    ]
+  },
+  "abholen_v": {
+    "lemma_id": "abholen_v",
+    "lemma": "abholen",
+    "pos": "verb",
+    "separable_prefix": "ab",
+    "perfect_auxiliary": "haben",
+    "participle": "abgeholt",
+    "en": [
+      "to pick up",
+      "to collect"
+    ],
+    "note_en": "Separable: the prefix 'ab' goes to the end of the sentence ('ab' is split off in the present)."
+  },
+  "absagen_v": {
+    "lemma_id": "absagen_v",
+    "lemma": "absagen",
+    "pos": "verb",
+    "separable_prefix": "ab",
+    "perfect_auxiliary": "haben",
+    "participle": "abgesagt",
+    "en": [
+      "to cancel",
+      "to decline"
+    ]
+  },
+  "acht_num": {
+    "lemma_id": "acht_num",
+    "lemma": "acht",
+    "pos": "numeral",
+    "en": [
+      "eight"
+    ]
+  },
+  "achtunddreißig_num": {
+    "lemma_id": "achtunddreißig_num",
+    "lemma": "achtunddreißig",
+    "pos": "numeral",
+    "en": [
+      "thirty-eight"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "achtundneunzig_num": {
+    "lemma_id": "achtundneunzig_num",
+    "lemma": "achtundneunzig",
+    "pos": "numeral",
+    "en": [
+      "ninety-eight"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "achtundvierzig_num": {
+    "lemma_id": "achtundvierzig_num",
+    "lemma": "achtundvierzig",
+    "pos": "numeral",
+    "en": [
+      "forty-eight"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "achtundzwanzig_num": {
+    "lemma_id": "achtundzwanzig_num",
+    "lemma": "achtundzwanzig",
+    "pos": "numeral",
+    "en": [
+      "twenty-eight"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "achtzehn_num": {
+    "lemma_id": "achtzehn_num",
+    "lemma": "achtzehn",
+    "pos": "numeral",
+    "en": [
+      "eighteen"
+    ]
+  },
+  "achtzig_num": {
+    "lemma_id": "achtzig_num",
+    "lemma": "achtzig",
+    "pos": "numeral",
+    "en": [
+      "eighty"
+    ]
+  },
+  "Adresse_n": {
+    "lemma_id": "Adresse_n",
+    "lemma": "Adresse",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Adressen",
+    "en": [
+      "address"
+    ]
+  },
+  "Ali_prop": {
+    "lemma_id": "Ali_prop",
+    "lemma": "Ali",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "allein_adv": {
+    "lemma_id": "allein_adv",
+    "lemma": "allein",
+    "pos": "adverb",
+    "en": [
+      "alone"
+    ]
+  },
+  "alles_pron": {
+    "lemma_id": "alles_pron",
+    "lemma": "alles",
+    "pos": "pronoun",
+    "en": [
+      "everything"
+    ]
+  },
+  "als_conj": {
+    "lemma_id": "als_conj",
+    "lemma": "als",
+    "pos": "conjunction",
+    "en": [
+      "as",
+      "when",
+      "than"
+    ],
+    "note_en": "'als Koch arbeiten' = 'to work as a cook'."
+  },
+  "alt_adj": {
+    "lemma_id": "alt_adj",
+    "lemma": "alt",
+    "pos": "adjective",
+    "en": [
+      "old"
+    ]
+  },
+  "an_prep": {
+    "lemma_id": "an_prep",
+    "lemma": "an",
+    "pos": "preposition",
+    "en": [
+      "at",
+      "on",
+      "to"
+    ],
+    "note_en": "Takes the accusative (movement) or the dative (position). Also the separated prefix of verbs like 'anrufen'."
+  },
+  "Ana_prop": {
+    "lemma_id": "Ana_prop",
+    "lemma": "Ana",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "anfangen_v": {
+    "lemma_id": "anfangen_v",
+    "lemma": "anfangen",
+    "pos": "verb",
+    "separable_prefix": "an",
+    "perfect_auxiliary": "haben",
+    "participle": "angefangen",
+    "irregular": true,
+    "en": [
+      "to begin",
+      "to start"
+    ],
+    "note_en": "Separable: the prefix 'an' goes to the end of the sentence ('an' is split off in the present)."
+  },
+  "Anita_prop": {
+    "lemma_id": "Anita_prop",
+    "lemma": "Anita",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "ankommen_v": {
+    "lemma_id": "ankommen_v",
+    "lemma": "ankommen",
+    "pos": "verb",
+    "separable_prefix": "an",
+    "perfect_auxiliary": "sein",
+    "participle": "angekommen",
+    "irregular": true,
+    "en": [
+      "to arrive"
+    ],
+    "note_en": "Separable: the prefix 'an' goes to the end of the sentence ('an' is split off in the present)."
+  },
+  "Anna_prop": {
+    "lemma_id": "Anna_prop",
+    "lemma": "Anna",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "anprobieren_v": {
+    "lemma_id": "anprobieren_v",
+    "lemma": "anprobieren",
+    "pos": "verb",
+    "separable_prefix": "an",
+    "perfect_auxiliary": "haben",
+    "participle": "anprobiert",
+    "en": [
+      "to try on"
+    ]
+  },
+  "anrufen_v": {
+    "lemma_id": "anrufen_v",
+    "lemma": "anrufen",
+    "pos": "verb",
+    "separable_prefix": "an",
+    "perfect_auxiliary": "haben",
+    "participle": "angerufen",
+    "irregular": true,
+    "en": [
+      "to call",
+      "to phone"
+    ],
+    "note_en": "Separable: the prefix 'an' goes to the end of the sentence ('an' is split off in the present)."
+  },
+  "anstrengend_adj": {
+    "lemma_id": "anstrengend_adj",
+    "lemma": "anstrengend",
+    "pos": "adjective",
+    "en": [
+      "tiring",
+      "exhausting"
+    ]
+  },
+  "Antwort_n": {
+    "lemma_id": "Antwort_n",
+    "lemma": "Antwort",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Antworten",
+    "en": [
+      "answer"
+    ]
+  },
+  "anziehen_v": {
+    "lemma_id": "anziehen_v",
+    "lemma": "anziehen",
+    "pos": "verb",
+    "separable_prefix": "an",
+    "perfect_auxiliary": "haben",
+    "participle": "angezogen",
+    "irregular": true,
+    "en": [
+      "to put on (clothes)",
+      "to dress"
+    ]
+  },
+  "Apfel_n": {
+    "lemma_id": "Apfel_n",
+    "lemma": "Apfel",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Äpfel",
+    "genitive": "Apfels",
+    "en": [
+      "apple"
+    ]
+  },
+  "Apotheke_n": {
+    "lemma_id": "Apotheke_n",
+    "lemma": "Apotheke",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Apotheken",
+    "en": [
+      "pharmacy"
+    ]
+  },
+  "April_n": {
+    "lemma_id": "April_n",
+    "lemma": "April",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Aprils",
+    "en": [
+      "April"
+    ],
+    "note_en": "'im April' = 'in April'."
+  },
+  "Arbeit_n": {
+    "lemma_id": "Arbeit_n",
+    "lemma": "Arbeit",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Arbeiten",
+    "en": [
+      "work",
+      "job"
+    ],
+    "note_en": "Mostly used without a plural."
+  },
+  "arbeiten_v": {
+    "lemma_id": "arbeiten_v",
+    "lemma": "arbeiten",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gearbeitet",
+    "en": [
+      "to work"
+    ],
+    "note_en": "An e is inserted before -st and -t because the stem ends in -t."
+  },
+  "Arjun_prop": {
+    "lemma_id": "Arjun_prop",
+    "lemma": "Arjun",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Arm_n": {
+    "lemma_id": "Arm_n",
+    "lemma": "Arm",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Arme",
+    "genitive": "Arms",
+    "en": [
+      "arm"
+    ]
+  },
+  "Arzt_n": {
+    "lemma_id": "Arzt_n",
+    "lemma": "Arzt",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Ärzte",
+    "genitive": "Arztes",
+    "en": [
+      "doctor (man)"
+    ],
+    "note_en": "Woman: die Ärztin."
+  },
+  "auch_adv": {
+    "lemma_id": "auch_adv",
+    "lemma": "auch",
+    "pos": "adverb",
+    "en": [
+      "also",
+      "too"
+    ]
+  },
+  "auf_prep": {
+    "lemma_id": "auf_prep",
+    "lemma": "auf",
+    "pos": "preposition",
+    "en": [
+      "on",
+      "onto"
+    ],
+    "note_en": "Also the prefix of separable verbs (aufstehen: 'Steh auf!') and in 'Auf Wiedersehen'."
+  },
+  "aufhören_v": {
+    "lemma_id": "aufhören_v",
+    "lemma": "aufhören",
+    "pos": "verb",
+    "separable_prefix": "auf",
+    "perfect_auxiliary": "haben",
+    "participle": "aufgehört",
+    "en": [
+      "to stop",
+      "to finish"
+    ],
+    "note_en": "Separable: the prefix 'auf' goes to the end of the sentence ('auf' is split off in the present)."
+  },
+  "aufmachen_v": {
+    "lemma_id": "aufmachen_v",
+    "lemma": "aufmachen",
+    "pos": "verb",
+    "separable_prefix": "auf",
+    "perfect_auxiliary": "haben",
+    "participle": "aufgemacht",
+    "en": [
+      "to open"
+    ],
+    "note_en": "Separable: the prefix 'auf' goes to the end of the sentence ('auf' is split off in the present)."
+  },
+  "aufräumen_v": {
+    "lemma_id": "aufräumen_v",
+    "lemma": "aufräumen",
+    "pos": "verb",
+    "separable_prefix": "auf",
+    "perfect_auxiliary": "haben",
+    "participle": "aufgeräumt",
+    "en": [
+      "to tidy up"
+    ],
+    "note_en": "Separable: the prefix 'auf' goes to the end of the sentence ('auf' is split off in the present)."
+  },
+  "aufstehen_v": {
+    "lemma_id": "aufstehen_v",
+    "lemma": "aufstehen",
+    "pos": "verb",
+    "separable_prefix": "auf",
+    "perfect_auxiliary": "sein",
+    "participle": "aufgestanden",
+    "irregular": true,
+    "en": [
+      "to get up",
+      "to stand up"
+    ],
+    "note_en": "Separable: the prefix 'auf' goes to the end of the sentence ('auf' is split off in the present)."
+  },
+  "aufwachen_v": {
+    "lemma_id": "aufwachen_v",
+    "lemma": "aufwachen",
+    "pos": "verb",
+    "separable_prefix": "auf",
+    "perfect_auxiliary": "sein",
+    "participle": "aufgewacht",
+    "en": [
+      "to wake up"
+    ]
+  },
+  "Auge_n": {
+    "lemma_id": "Auge_n",
+    "lemma": "Auge",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Augen",
+    "genitive": "Auges",
+    "en": [
+      "eye"
+    ]
+  },
+  "August_n": {
+    "lemma_id": "August_n",
+    "lemma": "August",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Augusts",
+    "en": [
+      "August"
+    ],
+    "note_en": "'im August' = 'in August'."
+  },
+  "aus_prep": {
+    "lemma_id": "aus_prep",
+    "lemma": "aus",
+    "pos": "preposition",
+    "en": [
+      "from",
+      "out of"
+    ],
+    "note_en": "Always with the dative. 'Ich komme aus Indien' = 'I come from India'."
+  },
+  "ausgehen_v": {
+    "lemma_id": "ausgehen_v",
+    "lemma": "ausgehen",
+    "pos": "verb",
+    "separable_prefix": "aus",
+    "perfect_auxiliary": "sein",
+    "participle": "ausgegangen",
+    "irregular": true,
+    "en": [
+      "to go out"
+    ],
+    "note_en": "Separable: the prefix 'aus' goes to the end of the sentence ('aus' is split off in the present)."
+  },
+  "ausziehen_v": {
+    "lemma_id": "ausziehen_v",
+    "lemma": "ausziehen",
+    "pos": "verb",
+    "separable_prefix": "aus",
+    "perfect_auxiliary": "haben",
+    "participle": "ausgezogen",
+    "irregular": true,
+    "en": [
+      "to take off (clothes)"
+    ]
+  },
+  "Auto_n": {
+    "lemma_id": "Auto_n",
+    "lemma": "Auto",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Autos",
+    "genitive": "Autos",
+    "en": [
+      "car"
+    ]
+  },
+  "Ayşe_prop": {
+    "lemma_id": "Ayşe_prop",
+    "lemma": "Ayşe",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Baby_n": {
+    "lemma_id": "Baby_n",
+    "lemma": "Baby",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Babys",
+    "genitive": "Babys",
+    "en": [
+      "baby"
+    ]
+  },
+  "Bad_n": {
+    "lemma_id": "Bad_n",
+    "lemma": "Bad",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Bäder",
+    "genitive": "Bades",
+    "en": [
+      "bathroom",
+      "bath"
+    ]
+  },
+  "Bahn_n": {
+    "lemma_id": "Bahn_n",
+    "lemma": "Bahn",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Bahnen",
+    "en": [
+      "train",
+      "railway"
+    ]
+  },
+  "Bahnhof_n": {
+    "lemma_id": "Bahnhof_n",
+    "lemma": "Bahnhof",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Bahnhöfe",
+    "genitive": "Bahnhofs",
+    "en": [
+      "train station"
+    ]
+  },
+  "Balkon_n": {
+    "lemma_id": "Balkon_n",
+    "lemma": "Balkon",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Balkone",
+    "genitive": "Balkons",
+    "en": [
+      "balcony"
+    ]
+  },
+  "Banane_n": {
+    "lemma_id": "Banane_n",
+    "lemma": "Banane",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Bananen",
+    "en": [
+      "banana"
+    ]
+  },
+  "Bank_n": {
+    "lemma_id": "Bank_n",
+    "lemma": "Bank",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Banken",
+    "en": [
+      "bank"
+    ],
+    "note_en": "The bench you sit on is also 'die Bank', but its plural is 'die Bänke'."
+  },
+  "bar_adv": {
+    "lemma_id": "bar_adv",
+    "lemma": "bar",
+    "pos": "adverb",
+    "en": [
+      "in cash"
+    ],
+    "note_en": "'Bar zahlen' = 'to pay cash'."
+  },
+  "Bauch_n": {
+    "lemma_id": "Bauch_n",
+    "lemma": "Bauch",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Bäuche",
+    "genitive": "Bauchs",
+    "en": [
+      "belly",
+      "stomach"
+    ]
+  },
+  "Bauchschmerzen_n": {
+    "lemma_id": "Bauchschmerzen_n",
+    "lemma": "Bauchschmerzen",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "stomach ache"
+    ],
+    "note_en": "Always plural: 'Ich habe Bauchschmerzen.'"
+  },
+  "Becker_prop": {
+    "lemma_id": "Becker_prop",
+    "lemma": "Becker",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "beginnen_v": {
+    "lemma_id": "beginnen_v",
+    "lemma": "beginnen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "begonnen",
+    "irregular": true,
+    "en": [
+      "to begin",
+      "to start"
+    ]
+  },
+  "bei_prep": {
+    "lemma_id": "bei_prep",
+    "lemma": "bei",
+    "pos": "preposition",
+    "en": [
+      "at",
+      "with",
+      "near"
+    ],
+    "note_en": "Always with the dative. 'bei meiner Oma' = 'at my grandma's'."
+  },
+  "Bein_n": {
+    "lemma_id": "Bein_n",
+    "lemma": "Bein",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Beine",
+    "genitive": "Beines",
+    "en": [
+      "leg"
+    ]
+  },
+  "Ben_prop": {
+    "lemma_id": "Ben_prop",
+    "lemma": "Ben",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Berg_n": {
+    "lemma_id": "Berg_n",
+    "lemma": "Berg",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Berge",
+    "genitive": "Berges",
+    "en": [
+      "mountain"
+    ],
+    "note_en": "'in den Bergen' = 'in the mountains'."
+  },
+  "Berlin_prop": {
+    "lemma_id": "Berlin_prop",
+    "lemma": "Berlin",
+    "pos": "proper_noun",
+    "en": [
+      "Berlin (capital of Germany)"
+    ]
+  },
+  "Beruf_n": {
+    "lemma_id": "Beruf_n",
+    "lemma": "Beruf",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Berufe",
+    "genitive": "Berufs",
+    "en": [
+      "job",
+      "profession"
+    ]
+  },
+  "beruflich_adv": {
+    "lemma_id": "beruflich_adv",
+    "lemma": "beruflich",
+    "pos": "adverb",
+    "en": [
+      "professionally",
+      "job-wise"
+    ],
+    "note_en": "'Was machst du beruflich?' = 'What do you do for a living?'"
+  },
+  "Besserung_n": {
+    "lemma_id": "Besserung_n",
+    "lemma": "Besserung",
+    "pos": "noun",
+    "gender": "f",
+    "en": [
+      "improvement"
+    ],
+    "note_en": "Only used in 'Gute Besserung!' = 'Get well soon!'."
+  },
+  "besuchen_v": {
+    "lemma_id": "besuchen_v",
+    "lemma": "besuchen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "besucht",
+    "en": [
+      "to visit"
+    ]
+  },
+  "Bett_n": {
+    "lemma_id": "Bett_n",
+    "lemma": "Bett",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Betten",
+    "genitive": "Bettes",
+    "en": [
+      "bed"
+    ]
+  },
+  "bewölkt_adj": {
+    "lemma_id": "bewölkt_adj",
+    "lemma": "bewölkt",
+    "pos": "adjective",
+    "en": [
+      "cloudy"
+    ]
+  },
+  "bezahlen_v": {
+    "lemma_id": "bezahlen_v",
+    "lemma": "bezahlen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "bezahlt",
+    "en": [
+      "to pay"
+    ]
+  },
+  "Bier_n": {
+    "lemma_id": "Bier_n",
+    "lemma": "Bier",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Biere",
+    "genitive": "Biers",
+    "en": [
+      "beer"
+    ],
+    "note_en": "'Zwei Bier, bitte' is normal; the plural is rare."
+  },
+  "billig_adj": {
+    "lemma_id": "billig_adj",
+    "lemma": "billig",
+    "pos": "adjective",
+    "en": [
+      "cheap"
+    ]
+  },
+  "bis_prep": {
+    "lemma_id": "bis_prep",
+    "lemma": "bis",
+    "pos": "preposition",
+    "en": [
+      "until",
+      "by"
+    ],
+    "note_en": "In greetings: 'Bis morgen!' = 'See you tomorrow!'."
+  },
+  "bisschen_adv": {
+    "lemma_id": "bisschen_adv",
+    "lemma": "bisschen",
+    "pos": "adverb",
+    "en": [
+      "a little",
+      "a bit"
+    ],
+    "note_en": "Normally written 'ein bisschen'."
+  },
+  "bitte_intj": {
+    "lemma_id": "bitte_intj",
+    "lemma": "bitte",
+    "pos": "interjection",
+    "en": [
+      "please",
+      "you're welcome"
+    ]
+  },
+  "blau_adj": {
+    "lemma_id": "blau_adj",
+    "lemma": "blau",
+    "pos": "adjective",
+    "en": [
+      "blue"
+    ]
+  },
+  "bleiben_v": {
+    "lemma_id": "bleiben_v",
+    "lemma": "bleiben",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "geblieben",
+    "irregular": true,
+    "en": [
+      "to stay",
+      "to remain"
+    ]
+  },
+  "Bonn_prop": {
+    "lemma_id": "Bonn_prop",
+    "lemma": "Bonn",
+    "pos": "proper_noun",
+    "en": [
+      "Bonn (city in Germany)"
+    ]
+  },
+  "brauchen_v": {
+    "lemma_id": "brauchen_v",
+    "lemma": "brauchen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gebraucht",
+    "en": [
+      "to need"
+    ]
+  },
+  "Braun_prop": {
+    "lemma_id": "Braun_prop",
+    "lemma": "Braun",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "Brezel_n": {
+    "lemma_id": "Brezel_n",
+    "lemma": "Brezel",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Brezeln",
+    "en": [
+      "pretzel"
+    ]
+  },
+  "Brille_n": {
+    "lemma_id": "Brille_n",
+    "lemma": "Brille",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Brillen",
+    "en": [
+      "glasses"
+    ],
+    "note_en": "Singular in German: 'die Brille' = one pair of glasses."
+  },
+  "Brot_n": {
+    "lemma_id": "Brot_n",
+    "lemma": "Brot",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Brote",
+    "genitive": "Brotes",
+    "en": [
+      "bread"
+    ]
+  },
+  "Bruder_n": {
+    "lemma_id": "Bruder_n",
+    "lemma": "Bruder",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Brüder",
+    "genitive": "Bruders",
+    "en": [
+      "brother"
+    ]
+  },
+  "Brötchen_n": {
+    "lemma_id": "Brötchen_n",
+    "lemma": "Brötchen",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Brötchen",
+    "genitive": "Brötchens",
+    "en": [
+      "bread roll"
+    ]
+  },
+  "Buch_n": {
+    "lemma_id": "Buch_n",
+    "lemma": "Buch",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Bücher",
+    "genitive": "Buches",
+    "en": [
+      "book"
+    ]
+  },
+  "Bus_n": {
+    "lemma_id": "Bus_n",
+    "lemma": "Bus",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Busse",
+    "genitive": "Busses",
+    "en": [
+      "bus"
+    ]
+  },
+  "Büro_n": {
+    "lemma_id": "Büro_n",
+    "lemma": "Büro",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Büros",
+    "genitive": "Büros",
+    "en": [
+      "office"
+    ]
+  },
+  "Cent_n": {
+    "lemma_id": "Cent_n",
+    "lemma": "Cent",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Cent",
+    "genitive": "Cents",
+    "en": [
+      "cent"
+    ],
+    "note_en": "After a number the plural stays 'Cent': zwei Cent."
+  },
+  "Chef_n": {
+    "lemma_id": "Chef_n",
+    "lemma": "Chef",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Chefs",
+    "genitive": "Chefs",
+    "en": [
+      "boss (man)"
+    ],
+    "note_en": "Woman: die Chefin."
+  },
+  "Chefin_n": {
+    "lemma_id": "Chefin_n",
+    "lemma": "Chefin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Chefinnen",
+    "en": [
+      "boss (woman)"
+    ]
+  },
+  "China_prop": {
+    "lemma_id": "China_prop",
+    "lemma": "China",
+    "pos": "proper_noun",
+    "en": [
+      "China"
+    ]
+  },
+  "Chinesisch_n": {
+    "lemma_id": "Chinesisch_n",
+    "lemma": "Chinesisch",
+    "pos": "noun",
+    "gender": "n",
+    "en": [
+      "Chinese (language)"
+    ]
+  },
+  "Computer_n": {
+    "lemma_id": "Computer_n",
+    "lemma": "Computer",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Computer",
+    "genitive": "Computers",
+    "en": [
+      "computer"
+    ]
+  },
+  "Computerspiel_n": {
+    "lemma_id": "Computerspiel_n",
+    "lemma": "Computerspiel",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Computerspiele",
+    "genitive": "Computerspiels",
+    "en": [
+      "computer game"
+    ]
+  },
+  "Cousin_n": {
+    "lemma_id": "Cousin_n",
+    "lemma": "Cousin",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Cousins",
+    "genitive": "Cousins",
+    "en": [
+      "cousin (male)"
+    ]
+  },
+  "Cousine_n": {
+    "lemma_id": "Cousine_n",
+    "lemma": "Cousine",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Cousinen",
+    "en": [
+      "cousin (female)"
+    ]
+  },
+  "da_adv": {
+    "lemma_id": "da_adv",
+    "lemma": "da",
+    "pos": "adverb",
+    "en": [
+      "there",
+      "here"
+    ],
+    "note_en": "'Tom war nicht da' = 'Tom was not there (not around)'."
+  },
+  "danach_adv": {
+    "lemma_id": "danach_adv",
+    "lemma": "danach",
+    "pos": "adverb",
+    "en": [
+      "afterwards",
+      "after that"
+    ]
+  },
+  "Dank_n": {
+    "lemma_id": "Dank_n",
+    "lemma": "Dank",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Dankes",
+    "en": [
+      "thanks"
+    ],
+    "note_en": "'Vielen Dank' = 'thank you very much'. No plural."
+  },
+  "danke_intj": {
+    "lemma_id": "danke_intj",
+    "lemma": "danke",
+    "pos": "interjection",
+    "en": [
+      "thank you",
+      "thanks"
+    ]
+  },
+  "dann_adv": {
+    "lemma_id": "dann_adv",
+    "lemma": "dann",
+    "pos": "adverb",
+    "en": [
+      "then"
+    ]
+  },
+  "das_pron": {
+    "lemma_id": "das_pron",
+    "lemma": "das",
+    "pos": "pronoun",
+    "en": [
+      "that",
+      "this",
+      "it"
+    ],
+    "note_en": "Demonstrative: 'Das ist ...' means 'That is ...' or 'This is ...'."
+  },
+  "dein_art": {
+    "lemma_id": "dein_art",
+    "lemma": "dein",
+    "pos": "article",
+    "en": [
+      "your"
+    ],
+    "note_en": "Possessive article for du; it takes the same endings as ein."
+  },
+  "Delhi_prop": {
+    "lemma_id": "Delhi_prop",
+    "lemma": "Delhi",
+    "pos": "proper_noun",
+    "en": [
+      "Delhi (city in India)"
+    ]
+  },
+  "denn_part": {
+    "lemma_id": "denn_part",
+    "lemma": "denn",
+    "pos": "particle",
+    "en": [
+      "then"
+    ],
+    "note_en": "In questions it softens the tone ('Was hattest du denn?'). As a conjunction it means 'because'."
+  },
+  "der_art": {
+    "lemma_id": "der_art",
+    "lemma": "der",
+    "pos": "article",
+    "en": [
+      "the"
+    ],
+    "note_en": "The definite article changes with gender, number and case: der, die, das, den, dem, des."
+  },
+  "Deutsch_n": {
+    "lemma_id": "Deutsch_n",
+    "lemma": "Deutsch",
+    "pos": "noun",
+    "gender": "n",
+    "en": [
+      "German (language)"
+    ],
+    "note_en": "Language names are neuter and usually used without an article: 'Ich spreche Deutsch.'"
+  },
+  "Deutschland_prop": {
+    "lemma_id": "Deutschland_prop",
+    "lemma": "Deutschland",
+    "pos": "proper_noun",
+    "en": [
+      "Germany"
+    ]
+  },
+  "Dezember_n": {
+    "lemma_id": "Dezember_n",
+    "lemma": "Dezember",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Dezembers",
+    "en": [
+      "December"
+    ],
+    "note_en": "'im Dezember' = 'in December'."
+  },
+  "Dienstag_n": {
+    "lemma_id": "Dienstag_n",
+    "lemma": "Dienstag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Dienstage",
+    "genitive": "Dienstags",
+    "en": [
+      "Tuesday"
+    ],
+    "note_en": "'am Dienstag' = 'on Tuesday'."
+  },
+  "dieser_art": {
+    "lemma_id": "dieser_art",
+    "lemma": "dieser",
+    "pos": "article",
+    "en": [
+      "this",
+      "these"
+    ],
+    "note_en": "Endings like der: dieser, diese, dieses."
+  },
+  "doch_part": {
+    "lemma_id": "doch_part",
+    "lemma": "doch",
+    "pos": "particle",
+    "en": [
+      "yes (to a negative question)",
+      "but"
+    ],
+    "note_en": "Answers 'yes' to a question with nicht or kein: 'Hast du kein Auto?' - 'Doch!'"
+  },
+  "Doktor_n": {
+    "lemma_id": "Doktor_n",
+    "lemma": "Doktor",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Doktoren",
+    "genitive": "Doktors",
+    "en": [
+      "doctor"
+    ],
+    "note_en": "Often a title: 'Frau Doktor', 'Herr Doktor'."
+  },
+  "Dom_n": {
+    "lemma_id": "Dom_n",
+    "lemma": "Dom",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Dome",
+    "genitive": "Doms",
+    "en": [
+      "cathedral"
+    ],
+    "note_en": "The Kölner Dom is the cathedral in Cologne."
+  },
+  "Donnerstag_n": {
+    "lemma_id": "Donnerstag_n",
+    "lemma": "Donnerstag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Donnerstage",
+    "genitive": "Donnerstags",
+    "en": [
+      "Thursday"
+    ],
+    "note_en": "'am Donnerstag' = 'on Thursday'."
+  },
+  "dort_adv": {
+    "lemma_id": "dort_adv",
+    "lemma": "dort",
+    "pos": "adverb",
+    "en": [
+      "there"
+    ]
+  },
+  "Dr._phr": {
+    "lemma_id": "Dr._phr",
+    "lemma": "Dr.",
+    "pos": "phrase",
+    "en": [
+      "Dr. (title for a doctor)"
+    ],
+    "note_en": "Written short for 'Doktor'."
+  },
+  "drei_num": {
+    "lemma_id": "drei_num",
+    "lemma": "drei",
+    "pos": "numeral",
+    "en": [
+      "three"
+    ]
+  },
+  "dreimal_adv": {
+    "lemma_id": "dreimal_adv",
+    "lemma": "dreimal",
+    "pos": "adverb",
+    "en": [
+      "three times"
+    ]
+  },
+  "dreißig_num": {
+    "lemma_id": "dreißig_num",
+    "lemma": "dreißig",
+    "pos": "numeral",
+    "en": [
+      "thirty"
+    ]
+  },
+  "dreiundzwanzig_num": {
+    "lemma_id": "dreiundzwanzig_num",
+    "lemma": "dreiundzwanzig",
+    "pos": "numeral",
+    "en": [
+      "twenty-three"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "dreizehn_num": {
+    "lemma_id": "dreizehn_num",
+    "lemma": "dreizehn",
+    "pos": "numeral",
+    "en": [
+      "thirteen"
+    ]
+  },
+  "du_pron": {
+    "lemma_id": "du_pron",
+    "lemma": "du",
+    "pos": "pronoun",
+    "en": [
+      "you (informal, one person)"
+    ]
+  },
+  "dunkel_adj": {
+    "lemma_id": "dunkel_adj",
+    "lemma": "dunkel",
+    "pos": "adjective",
+    "en": [
+      "dark"
+    ],
+    "note_en": "The 'e' drops when an ending is added: ein dunkles Zimmer."
+  },
+  "Durst_n": {
+    "lemma_id": "Durst_n",
+    "lemma": "Durst",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Durstes",
+    "en": [
+      "thirst"
+    ],
+    "note_en": "'Ich habe Durst' = 'I am thirsty'."
+  },
+  "Dusche_n": {
+    "lemma_id": "Dusche_n",
+    "lemma": "Dusche",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Duschen",
+    "en": [
+      "shower"
+    ]
+  },
+  "duschen_v": {
+    "lemma_id": "duschen_v",
+    "lemma": "duschen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geduscht",
+    "en": [
+      "to shower",
+      "to have a shower"
+    ],
+    "note_en": "Reflexive use is not needed: 'Ich dusche.'"
+  },
+  "dürfen_v": {
+    "lemma_id": "dürfen_v",
+    "lemma": "dürfen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gedurft",
+    "irregular": true,
+    "en": [
+      "may",
+      "to be allowed to"
+    ],
+    "note_en": "Modal verb: 'nicht dürfen' = 'must not'. No ending in ich and er/sie/es: ich darf, er darf."
+  },
+  "E-Mail_n": {
+    "lemma_id": "E-Mail_n",
+    "lemma": "E-Mail",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "E-Mails",
+    "en": [
+      "email"
+    ]
+  },
+  "Ei_n": {
+    "lemma_id": "Ei_n",
+    "lemma": "Ei",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Eier",
+    "genitive": "Eies",
+    "en": [
+      "egg"
+    ]
+  },
+  "ein_art": {
+    "lemma_id": "ein_art",
+    "lemma": "ein",
+    "pos": "article",
+    "en": [
+      "a",
+      "an"
+    ],
+    "note_en": "Also 'one' in clock times (ein Uhr). There is no plural: use no article or kein."
+  },
+  "einkaufen_v": {
+    "lemma_id": "einkaufen_v",
+    "lemma": "einkaufen",
+    "pos": "verb",
+    "separable_prefix": "ein",
+    "perfect_auxiliary": "haben",
+    "participle": "eingekauft",
+    "en": [
+      "to shop",
+      "to buy"
+    ],
+    "note_en": "Separable: the prefix 'ein' goes to the end of the sentence ('ein' is split off in the present)."
+  },
+  "eins_num": {
+    "lemma_id": "eins_num",
+    "lemma": "eins",
+    "pos": "numeral",
+    "en": [
+      "one"
+    ],
+    "note_en": "The counting form. Before a noun it is ein/eine: 'ein Euro', 'eine Stunde'."
+  },
+  "einschlafen_v": {
+    "lemma_id": "einschlafen_v",
+    "lemma": "einschlafen",
+    "pos": "verb",
+    "separable_prefix": "ein",
+    "perfect_auxiliary": "sein",
+    "participle": "eingeschlafen",
+    "irregular": true,
+    "en": [
+      "to fall asleep"
+    ],
+    "note_en": "du schläfst ein, er schläft ein."
+  },
+  "einundzwanzig_num": {
+    "lemma_id": "einundzwanzig_num",
+    "lemma": "einundzwanzig",
+    "pos": "numeral",
+    "en": [
+      "twenty-one"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "Eis_n": {
+    "lemma_id": "Eis_n",
+    "lemma": "Eis",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Eises",
+    "en": [
+      "ice cream",
+      "ice"
+    ]
+  },
+  "Elefant_n": {
+    "lemma_id": "Elefant_n",
+    "lemma": "Elefant",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Elefanten",
+    "genitive": "Elefanten",
+    "en": [
+      "elephant"
+    ]
+  },
+  "Elena_prop": {
+    "lemma_id": "Elena_prop",
+    "lemma": "Elena",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "elf_num": {
+    "lemma_id": "elf_num",
+    "lemma": "elf",
+    "pos": "numeral",
+    "en": [
+      "eleven"
+    ]
+  },
+  "Eltern_n": {
+    "lemma_id": "Eltern_n",
+    "lemma": "Eltern",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "parents"
+    ],
+    "note_en": "Plural only: 'die Eltern'. One parent: der Vater or die Mutter."
+  },
+  "Emma_prop": {
+    "lemma_id": "Emma_prop",
+    "lemma": "Emma",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Emre_prop": {
+    "lemma_id": "Emre_prop",
+    "lemma": "Emre",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "England_prop": {
+    "lemma_id": "England_prop",
+    "lemma": "England",
+    "pos": "proper_noun",
+    "en": [
+      "England"
+    ]
+  },
+  "Englisch_n": {
+    "lemma_id": "Englisch_n",
+    "lemma": "Englisch",
+    "pos": "noun",
+    "gender": "n",
+    "en": [
+      "English (language)"
+    ]
+  },
+  "entschuldigung_intj": {
+    "lemma_id": "entschuldigung_intj",
+    "lemma": "entschuldigung",
+    "pos": "interjection",
+    "en": [
+      "excuse me",
+      "sorry"
+    ]
+  },
+  "er_pron": {
+    "lemma_id": "er_pron",
+    "lemma": "er",
+    "pos": "pronoun",
+    "en": [
+      "he",
+      "it"
+    ]
+  },
+  "Erkältung_n": {
+    "lemma_id": "Erkältung_n",
+    "lemma": "Erkältung",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Erkältungen",
+    "en": [
+      "cold (illness)"
+    ]
+  },
+  "es_pron": {
+    "lemma_id": "es_pron",
+    "lemma": "es",
+    "pos": "pronoun",
+    "en": [
+      "it"
+    ]
+  },
+  "Essen_n": {
+    "lemma_id": "Essen_n",
+    "lemma": "Essen",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Essen",
+    "genitive": "Essens",
+    "en": [
+      "food"
+    ],
+    "note_en": "The infinitive of essen used as a noun: 'das Essen' = food, meal."
+  },
+  "essen_v": {
+    "lemma_id": "essen_v",
+    "lemma": "essen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gegessen",
+    "irregular": true,
+    "en": [
+      "to eat"
+    ],
+    "note_en": "Vowel change in the du- and er-form: du isst, er isst."
+  },
+  "etwas_pron": {
+    "lemma_id": "etwas_pron",
+    "lemma": "etwas",
+    "pos": "pronoun",
+    "en": [
+      "something"
+    ]
+  },
+  "euer_art": {
+    "lemma_id": "euer_art",
+    "lemma": "euer",
+    "pos": "article",
+    "en": [
+      "your"
+    ],
+    "note_en": "Possessive article for ihr; it takes the same endings as ein. The e before r drops: eure."
+  },
+  "Euro_n": {
+    "lemma_id": "Euro_n",
+    "lemma": "Euro",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Euro",
+    "genitive": "Euros",
+    "en": [
+      "euro"
+    ],
+    "note_en": "After a number the plural is Euro without -s: 'zwei Euro'."
+  },
+  "fahren_v": {
+    "lemma_id": "fahren_v",
+    "lemma": "fahren",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "gefahren",
+    "irregular": true,
+    "en": [
+      "to drive",
+      "to ride",
+      "to go (by vehicle)"
+    ],
+    "note_en": "Vowel change a to ä in the du and er/sie/es forms."
+  },
+  "Fahrrad_n": {
+    "lemma_id": "Fahrrad_n",
+    "lemma": "Fahrrad",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Fahrräder",
+    "genitive": "Fahrrads",
+    "en": [
+      "bicycle"
+    ]
+  },
+  "Familie_n": {
+    "lemma_id": "Familie_n",
+    "lemma": "Familie",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Familien",
+    "en": [
+      "family"
+    ]
+  },
+  "Farbe_n": {
+    "lemma_id": "Farbe_n",
+    "lemma": "Farbe",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Farben",
+    "en": [
+      "colour"
+    ]
+  },
+  "fast_adv": {
+    "lemma_id": "fast_adv",
+    "lemma": "fast",
+    "pos": "adverb",
+    "en": [
+      "almost"
+    ]
+  },
+  "Februar_n": {
+    "lemma_id": "Februar_n",
+    "lemma": "Februar",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Februars",
+    "en": [
+      "February"
+    ],
+    "note_en": "'im Februar' = 'in February'."
+  },
+  "Fenster_n": {
+    "lemma_id": "Fenster_n",
+    "lemma": "Fenster",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Fenster",
+    "genitive": "Fensters",
+    "en": [
+      "window"
+    ]
+  },
+  "fernsehen_v": {
+    "lemma_id": "fernsehen_v",
+    "lemma": "fernsehen",
+    "pos": "verb",
+    "separable_prefix": "fern",
+    "perfect_auxiliary": "haben",
+    "participle": "ferngesehen",
+    "irregular": true,
+    "en": [
+      "to watch TV"
+    ],
+    "note_en": "Separable: the prefix 'fern' goes to the end of the sentence ('fern' is split off in the present)."
+  },
+  "Fernseher_n": {
+    "lemma_id": "Fernseher_n",
+    "lemma": "Fernseher",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Fernseher",
+    "genitive": "Fernsehers",
+    "en": [
+      "television",
+      "TV set"
+    ]
+  },
+  "Fieber_n": {
+    "lemma_id": "Fieber_n",
+    "lemma": "Fieber",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Fiebers",
+    "en": [
+      "fever"
+    ],
+    "note_en": "Used without a plural: 'Ich habe Fieber.'"
+  },
+  "Film_n": {
+    "lemma_id": "Film_n",
+    "lemma": "Film",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Filme",
+    "genitive": "Films",
+    "en": [
+      "film",
+      "movie"
+    ]
+  },
+  "finden_v": {
+    "lemma_id": "finden_v",
+    "lemma": "finden",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gefunden",
+    "irregular": true,
+    "en": [
+      "to find",
+      "to think (of something)"
+    ],
+    "note_en": "'Wie findest du ...?' = 'What do you think of ...?'"
+  },
+  "Firma_n": {
+    "lemma_id": "Firma_n",
+    "lemma": "Firma",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Firmen",
+    "en": [
+      "company",
+      "firm"
+    ]
+  },
+  "Fisch_n": {
+    "lemma_id": "Fisch_n",
+    "lemma": "Fisch",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Fische",
+    "genitive": "Fisches",
+    "en": [
+      "fish"
+    ]
+  },
+  "fit_adj": {
+    "lemma_id": "fit_adj",
+    "lemma": "fit",
+    "pos": "adjective",
+    "en": [
+      "fit",
+      "in good shape"
+    ]
+  },
+  "Fleisch_n": {
+    "lemma_id": "Fleisch_n",
+    "lemma": "Fleisch",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Fleisches",
+    "en": [
+      "meat"
+    ],
+    "note_en": "No plural."
+  },
+  "fliegen_v": {
+    "lemma_id": "fliegen_v",
+    "lemma": "fliegen",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "geflogen",
+    "irregular": true,
+    "en": [
+      "to fly"
+    ]
+  },
+  "Flugzeug_n": {
+    "lemma_id": "Flugzeug_n",
+    "lemma": "Flugzeug",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Flugzeuge",
+    "genitive": "Flugzeuges",
+    "en": [
+      "aeroplane"
+    ]
+  },
+  "Flur_n": {
+    "lemma_id": "Flur_n",
+    "lemma": "Flur",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Flure",
+    "genitive": "Flurs",
+    "en": [
+      "hallway"
+    ]
+  },
+  "Foto_n": {
+    "lemma_id": "Foto_n",
+    "lemma": "Foto",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Fotos",
+    "genitive": "Fotos",
+    "en": [
+      "photo"
+    ]
+  },
+  "fotografieren_v": {
+    "lemma_id": "fotografieren_v",
+    "lemma": "fotografieren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "fotografiert",
+    "en": [
+      "to take photos",
+      "to photograph"
+    ]
+  },
+  "Frage_n": {
+    "lemma_id": "Frage_n",
+    "lemma": "Frage",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Fragen",
+    "en": [
+      "question"
+    ]
+  },
+  "Frankreich_prop": {
+    "lemma_id": "Frankreich_prop",
+    "lemma": "Frankreich",
+    "pos": "proper_noun",
+    "en": [
+      "France"
+    ]
+  },
+  "Französisch_n": {
+    "lemma_id": "Französisch_n",
+    "lemma": "Französisch",
+    "pos": "noun",
+    "gender": "n",
+    "en": [
+      "French (language)"
+    ]
+  },
+  "Frau_n": {
+    "lemma_id": "Frau_n",
+    "lemma": "Frau",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Frauen",
+    "en": [
+      "woman",
+      "Mrs",
+      "Ms"
+    ],
+    "note_en": "Before a family name: 'Frau Weber' = 'Mrs Weber'."
+  },
+  "frei_adj": {
+    "lemma_id": "frei_adj",
+    "lemma": "frei",
+    "pos": "adjective",
+    "en": [
+      "free"
+    ],
+    "note_en": "'Ich habe frei' = 'I have time off'."
+  },
+  "Freitag_n": {
+    "lemma_id": "Freitag_n",
+    "lemma": "Freitag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Freitage",
+    "genitive": "Freitags",
+    "en": [
+      "Friday"
+    ],
+    "note_en": "'am Freitag' = 'on Friday'."
+  },
+  "Freizeit_n": {
+    "lemma_id": "Freizeit_n",
+    "lemma": "Freizeit",
+    "pos": "noun",
+    "gender": "f",
+    "en": [
+      "free time",
+      "leisure"
+    ],
+    "note_en": "No plural."
+  },
+  "freuen_v": {
+    "lemma_id": "freuen_v",
+    "lemma": "freuen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gefreut",
+    "en": [
+      "to please",
+      "to be glad"
+    ],
+    "note_en": "'Freut mich!' is short for 'Es freut mich' = 'Nice to meet you!'."
+  },
+  "Freund_n": {
+    "lemma_id": "Freund_n",
+    "lemma": "Freund",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Freunde",
+    "genitive": "Freundes",
+    "en": [
+      "friend (man)",
+      "boyfriend"
+    ]
+  },
+  "Freundin_n": {
+    "lemma_id": "Freundin_n",
+    "lemma": "Freundin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Freundinnen",
+    "en": [
+      "friend (woman)",
+      "girlfriend"
+    ]
+  },
+  "frisch_adj": {
+    "lemma_id": "frisch_adj",
+    "lemma": "frisch",
+    "pos": "adjective",
+    "en": [
+      "fresh"
+    ]
+  },
+  "früh_adv": {
+    "lemma_id": "früh_adv",
+    "lemma": "früh",
+    "pos": "adverb",
+    "en": [
+      "early"
+    ]
+  },
+  "früher_adv": {
+    "lemma_id": "früher_adv",
+    "lemma": "früher",
+    "pos": "adverb",
+    "en": [
+      "earlier",
+      "formerly",
+      "in the past"
+    ]
+  },
+  "Frühling_n": {
+    "lemma_id": "Frühling_n",
+    "lemma": "Frühling",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Frühlinge",
+    "genitive": "Frühlings",
+    "en": [
+      "spring"
+    ]
+  },
+  "Frühstück_n": {
+    "lemma_id": "Frühstück_n",
+    "lemma": "Frühstück",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Frühstücke",
+    "genitive": "Frühstücks",
+    "en": [
+      "breakfast"
+    ]
+  },
+  "frühstücken_v": {
+    "lemma_id": "frühstücken_v",
+    "lemma": "frühstücken",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gefrühstückt",
+    "en": [
+      "to have breakfast"
+    ]
+  },
+  "Fuß_n": {
+    "lemma_id": "Fuß_n",
+    "lemma": "Fuß",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Füße",
+    "genitive": "Fußes",
+    "en": [
+      "foot"
+    ],
+    "note_en": "'zu Fuß gehen' = 'to walk (go on foot)'."
+  },
+  "Fußball_n": {
+    "lemma_id": "Fußball_n",
+    "lemma": "Fußball",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Fußbälle",
+    "genitive": "Fußballs",
+    "en": [
+      "football",
+      "soccer"
+    ]
+  },
+  "fünf_num": {
+    "lemma_id": "fünf_num",
+    "lemma": "fünf",
+    "pos": "numeral",
+    "en": [
+      "five"
+    ]
+  },
+  "fünfundachtzig_num": {
+    "lemma_id": "fünfundachtzig_num",
+    "lemma": "fünfundachtzig",
+    "pos": "numeral",
+    "en": [
+      "eighty-five"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "fünfundvierzig_num": {
+    "lemma_id": "fünfundvierzig_num",
+    "lemma": "fünfundvierzig",
+    "pos": "numeral",
+    "en": [
+      "forty-five"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "fünfundzwanzig_num": {
+    "lemma_id": "fünfundzwanzig_num",
+    "lemma": "fünfundzwanzig",
+    "pos": "numeral",
+    "en": [
+      "twenty-five"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "fünfzehn_num": {
+    "lemma_id": "fünfzehn_num",
+    "lemma": "fünfzehn",
+    "pos": "numeral",
+    "en": [
+      "fifteen"
+    ]
+  },
+  "fünfzig_num": {
+    "lemma_id": "fünfzig_num",
+    "lemma": "fünfzig",
+    "pos": "numeral",
+    "en": [
+      "fifty"
+    ]
+  },
+  "für_prep": {
+    "lemma_id": "für_prep",
+    "lemma": "für",
+    "pos": "preposition",
+    "en": [
+      "for"
+    ],
+    "note_en": "Takes the accusative."
+  },
+  "Garten_n": {
+    "lemma_id": "Garten_n",
+    "lemma": "Garten",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Gärten",
+    "genitive": "Gartens",
+    "en": [
+      "garden"
+    ]
+  },
+  "Gartenstraße_prop": {
+    "lemma_id": "Gartenstraße_prop",
+    "lemma": "Gartenstraße",
+    "pos": "proper_noun",
+    "gender": "f",
+    "en": [
+      "Gartenstraße (street name)"
+    ],
+    "note_en": "Street names take 'die': 'in der Gartenstraße'."
+  },
+  "geben_v": {
+    "lemma_id": "geben_v",
+    "lemma": "geben",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gegeben",
+    "irregular": true,
+    "en": [
+      "to give"
+    ],
+    "note_en": "'es gibt' = 'there is / there are'."
+  },
+  "Geburtstag_n": {
+    "lemma_id": "Geburtstag_n",
+    "lemma": "Geburtstag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Geburtstage",
+    "genitive": "Geburtstages",
+    "en": [
+      "birthday"
+    ]
+  },
+  "gehen_v": {
+    "lemma_id": "gehen_v",
+    "lemma": "gehen",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "gegangen",
+    "irregular": true,
+    "en": [
+      "to go",
+      "to walk"
+    ],
+    "note_en": "'Wie geht es dir?' = 'How are you?'"
+  },
+  "gelb_adj": {
+    "lemma_id": "gelb_adj",
+    "lemma": "gelb",
+    "pos": "adjective",
+    "en": [
+      "yellow"
+    ]
+  },
+  "Geld_n": {
+    "lemma_id": "Geld_n",
+    "lemma": "Geld",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Geldes",
+    "en": [
+      "money"
+    ],
+    "note_en": "Has no everyday plural."
+  },
+  "gemütlich_adj": {
+    "lemma_id": "gemütlich_adj",
+    "lemma": "gemütlich",
+    "pos": "adjective",
+    "en": [
+      "cosy"
+    ]
+  },
+  "gerade_adv": {
+    "lemma_id": "gerade_adv",
+    "lemma": "gerade",
+    "pos": "adverb",
+    "en": [
+      "at the moment",
+      "just"
+    ]
+  },
+  "geradeaus_adv": {
+    "lemma_id": "geradeaus_adv",
+    "lemma": "geradeaus",
+    "pos": "adverb",
+    "en": [
+      "straight ahead"
+    ]
+  },
+  "gern_adv": {
+    "lemma_id": "gern_adv",
+    "lemma": "gern",
+    "pos": "adverb",
+    "en": [
+      "gladly",
+      "with pleasure"
+    ],
+    "note_en": "Put it after the verb to say you like doing something: 'Ich koche gern.'"
+  },
+  "geschehen_v": {
+    "lemma_id": "geschehen_v",
+    "lemma": "geschehen",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "geschehen",
+    "irregular": true,
+    "en": [
+      "to happen"
+    ],
+    "note_en": "'Gern geschehen!' = 'You're welcome!'"
+  },
+  "Geschenk_n": {
+    "lemma_id": "Geschenk_n",
+    "lemma": "Geschenk",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Geschenke",
+    "genitive": "Geschenkes",
+    "en": [
+      "present",
+      "gift"
+    ]
+  },
+  "Geschwister_n": {
+    "lemma_id": "Geschwister_n",
+    "lemma": "Geschwister",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "brothers and sisters"
+    ],
+    "note_en": "Plural only: 'die Geschwister' means siblings."
+  },
+  "Geschäft_n": {
+    "lemma_id": "Geschäft_n",
+    "lemma": "Geschäft",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Geschäfte",
+    "genitive": "Geschäfts",
+    "en": [
+      "shop",
+      "business"
+    ]
+  },
+  "gestern_adv": {
+    "lemma_id": "gestern_adv",
+    "lemma": "gestern",
+    "pos": "adverb",
+    "en": [
+      "yesterday"
+    ]
+  },
+  "gesund_adj": {
+    "lemma_id": "gesund_adj",
+    "lemma": "gesund",
+    "pos": "adjective",
+    "en": [
+      "healthy"
+    ]
+  },
+  "getrennt_adv": {
+    "lemma_id": "getrennt_adv",
+    "lemma": "getrennt",
+    "pos": "adverb",
+    "en": [
+      "separately"
+    ]
+  },
+  "Gewitter_n": {
+    "lemma_id": "Gewitter_n",
+    "lemma": "Gewitter",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Gewitter",
+    "genitive": "Gewitters",
+    "en": [
+      "thunderstorm"
+    ]
+  },
+  "Gitarre_n": {
+    "lemma_id": "Gitarre_n",
+    "lemma": "Gitarre",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Gitarren",
+    "en": [
+      "guitar"
+    ]
+  },
+  "gleich_adv": {
+    "lemma_id": "gleich_adv",
+    "lemma": "gleich",
+    "pos": "adverb",
+    "en": [
+      "right away",
+      "in a moment"
+    ]
+  },
+  "Glück_n": {
+    "lemma_id": "Glück_n",
+    "lemma": "Glück",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Glücks",
+    "en": [
+      "luck",
+      "happiness"
+    ],
+    "note_en": "'Glück haben' = 'to be lucky'."
+  },
+  "Gott_n": {
+    "lemma_id": "Gott_n",
+    "lemma": "Gott",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Götter",
+    "genitive": "Gottes",
+    "en": [
+      "God"
+    ],
+    "note_en": "'Grüß Gott!' is a greeting in southern Germany and Austria."
+  },
+  "Grad_n": {
+    "lemma_id": "Grad_n",
+    "lemma": "Grad",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Grad",
+    "genitive": "Grades",
+    "en": [
+      "degree"
+    ],
+    "note_en": "After a number it stays the same: 'zehn Grad'."
+  },
+  "groß_adj": {
+    "lemma_id": "groß_adj",
+    "lemma": "groß",
+    "pos": "adjective",
+    "en": [
+      "big",
+      "tall"
+    ]
+  },
+  "Großeltern_n": {
+    "lemma_id": "Großeltern_n",
+    "lemma": "Großeltern",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "grandparents"
+    ],
+    "note_en": "Plural only: 'die Großeltern'."
+  },
+  "Großmutter_n": {
+    "lemma_id": "Großmutter_n",
+    "lemma": "Großmutter",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Großmütter",
+    "en": [
+      "grandmother"
+    ]
+  },
+  "Großvater_n": {
+    "lemma_id": "Großvater_n",
+    "lemma": "Großvater",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Großväter",
+    "genitive": "Großvaters",
+    "en": [
+      "grandfather"
+    ]
+  },
+  "Größe_n": {
+    "lemma_id": "Größe_n",
+    "lemma": "Größe",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Größen",
+    "en": [
+      "size"
+    ],
+    "note_en": "Clothes sizes: 'Größe L'. Also 'height'."
+  },
+  "grüezi_intj": {
+    "lemma_id": "grüezi_intj",
+    "lemma": "grüezi",
+    "pos": "interjection",
+    "en": [
+      "hello (Swiss German)"
+    ],
+    "note_en": "A Swiss greeting."
+  },
+  "grün_adj": {
+    "lemma_id": "grün_adj",
+    "lemma": "grün",
+    "pos": "adjective",
+    "en": [
+      "green"
+    ]
+  },
+  "grüßen_v": {
+    "lemma_id": "grüßen_v",
+    "lemma": "grüßen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gegrüßt",
+    "en": [
+      "to greet"
+    ]
+  },
+  "gut_adj": {
+    "lemma_id": "gut_adj",
+    "lemma": "gut",
+    "pos": "adjective",
+    "en": [
+      "good",
+      "well"
+    ],
+    "note_en": "Also used as an adverb ('Das geht gut')."
+  },
+  "haben_v": {
+    "lemma_id": "haben_v",
+    "lemma": "haben",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gehabt",
+    "irregular": true,
+    "en": [
+      "to have"
+    ],
+    "note_en": "Irregular in the present: habe, hast, hat, haben, habt, haben. 'Ich habe Hunger' = 'I am hungry'."
+  },
+  "halb_adj": {
+    "lemma_id": "halb_adj",
+    "lemma": "halb",
+    "pos": "adjective",
+    "en": [
+      "half"
+    ],
+    "note_en": "'halb acht' = 'half past seven' (half an hour before eight)."
+  },
+  "hallo_intj": {
+    "lemma_id": "hallo_intj",
+    "lemma": "hallo",
+    "pos": "interjection",
+    "en": [
+      "hello",
+      "hi"
+    ],
+    "note_en": "Informal. Use it with friends, family and children."
+  },
+  "Hals_n": {
+    "lemma_id": "Hals_n",
+    "lemma": "Hals",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Hälse",
+    "genitive": "Halses",
+    "en": [
+      "throat",
+      "neck"
+    ]
+  },
+  "Halsschmerzen_n": {
+    "lemma_id": "Halsschmerzen_n",
+    "lemma": "Halsschmerzen",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "sore throat"
+    ],
+    "note_en": "Always plural: 'Ich habe Halsschmerzen.'"
+  },
+  "Haltestelle_n": {
+    "lemma_id": "Haltestelle_n",
+    "lemma": "Haltestelle",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Haltestellen",
+    "en": [
+      "stop",
+      "bus stop"
+    ]
+  },
+  "Hamburg_prop": {
+    "lemma_id": "Hamburg_prop",
+    "lemma": "Hamburg",
+    "pos": "proper_noun",
+    "en": [
+      "Hamburg (city in Germany)"
+    ]
+  },
+  "Hand_n": {
+    "lemma_id": "Hand_n",
+    "lemma": "Hand",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Hände",
+    "en": [
+      "hand"
+    ]
+  },
+  "Handschuh_n": {
+    "lemma_id": "Handschuh_n",
+    "lemma": "Handschuh",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Handschuhe",
+    "genitive": "Handschuhs",
+    "en": [
+      "glove"
+    ],
+    "note_en": "Usually used in the plural: die Handschuhe."
+  },
+  "Handy_n": {
+    "lemma_id": "Handy_n",
+    "lemma": "Handy",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Handys",
+    "genitive": "Handys",
+    "en": [
+      "mobile phone"
+    ]
+  },
+  "Haus_n": {
+    "lemma_id": "Haus_n",
+    "lemma": "Haus",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Häuser",
+    "genitive": "Hauses",
+    "en": [
+      "house"
+    ]
+  },
+  "Hausaufgaben_n": {
+    "lemma_id": "Hausaufgaben_n",
+    "lemma": "Hausaufgaben",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "homework"
+    ],
+    "note_en": "Always plural in German: 'die Hausaufgaben'."
+  },
+  "Hausnummer_n": {
+    "lemma_id": "Hausnummer_n",
+    "lemma": "Hausnummer",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Hausnummern",
+    "en": [
+      "house number"
+    ]
+  },
+  "Haustier_n": {
+    "lemma_id": "Haustier_n",
+    "lemma": "Haustier",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Haustiere",
+    "genitive": "Haustiers",
+    "en": [
+      "pet"
+    ]
+  },
+  "heiß_adj": {
+    "lemma_id": "heiß_adj",
+    "lemma": "heiß",
+    "pos": "adjective",
+    "en": [
+      "hot"
+    ]
+  },
+  "heißen_v": {
+    "lemma_id": "heißen_v",
+    "lemma": "heißen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geheißen",
+    "irregular": true,
+    "en": [
+      "to be called"
+    ],
+    "note_en": "'Ich heiße Anna' = 'My name is Anna'."
+  },
+  "helfen_v": {
+    "lemma_id": "helfen_v",
+    "lemma": "helfen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geholfen",
+    "irregular": true,
+    "en": [
+      "to help"
+    ],
+    "note_en": "Takes the dative: 'Ich helfe dir.' Vowel change e to i in the du and er/sie/es forms."
+  },
+  "hell_adj": {
+    "lemma_id": "hell_adj",
+    "lemma": "hell",
+    "pos": "adjective",
+    "en": [
+      "bright",
+      "light"
+    ]
+  },
+  "Hemd_n": {
+    "lemma_id": "Hemd_n",
+    "lemma": "Hemd",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Hemden",
+    "genitive": "Hemdes",
+    "en": [
+      "shirt"
+    ]
+  },
+  "Herbst_n": {
+    "lemma_id": "Herbst_n",
+    "lemma": "Herbst",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Herbste",
+    "genitive": "Herbsts",
+    "en": [
+      "autumn",
+      "fall"
+    ]
+  },
+  "Herd_n": {
+    "lemma_id": "Herd_n",
+    "lemma": "Herd",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Herde",
+    "genitive": "Herdes",
+    "en": [
+      "stove"
+    ],
+    "note_en": "cooker"
+  },
+  "herein_adv": {
+    "lemma_id": "herein_adv",
+    "lemma": "herein",
+    "pos": "adverb",
+    "en": [
+      "in",
+      "inside"
+    ],
+    "note_en": "Used with kommen: 'Kommt herein!' = 'Come in!'"
+  },
+  "hereinkommen_v": {
+    "lemma_id": "hereinkommen_v",
+    "lemma": "hereinkommen",
+    "pos": "verb",
+    "separable_prefix": "herein",
+    "perfect_auxiliary": "sein",
+    "participle": "hereingekommen",
+    "irregular": true,
+    "en": [
+      "to come in"
+    ]
+  },
+  "Herr_n": {
+    "lemma_id": "Herr_n",
+    "lemma": "Herr",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Herren",
+    "genitive": "Herrn",
+    "en": [
+      "gentleman",
+      "Mr"
+    ],
+    "note_en": "Before a family name: 'Herr Braun' = 'Mr Braun'. It adds -n in every case except the nominative."
+  },
+  "heute_adv": {
+    "lemma_id": "heute_adv",
+    "lemma": "heute",
+    "pos": "adverb",
+    "en": [
+      "today"
+    ]
+  },
+  "hier_adv": {
+    "lemma_id": "hier_adv",
+    "lemma": "hier",
+    "pos": "adverb",
+    "en": [
+      "here"
+    ]
+  },
+  "Hindi_n": {
+    "lemma_id": "Hindi_n",
+    "lemma": "Hindi",
+    "pos": "noun",
+    "gender": "n",
+    "en": [
+      "Hindi (language)"
+    ]
+  },
+  "hm_intj": {
+    "lemma_id": "hm_intj",
+    "lemma": "hm",
+    "pos": "interjection",
+    "en": [
+      "hm",
+      "well"
+    ],
+    "note_en": "A sound of thinking or hesitating."
+  },
+  "Hobby_n": {
+    "lemma_id": "Hobby_n",
+    "lemma": "Hobby",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Hobbys",
+    "genitive": "Hobbys",
+    "en": [
+      "hobby"
+    ]
+  },
+  "Hose_n": {
+    "lemma_id": "Hose_n",
+    "lemma": "Hose",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Hosen",
+    "en": [
+      "trousers",
+      "pants"
+    ],
+    "note_en": "German uses the singular for one pair: 'eine Hose'."
+  },
+  "Hotel_n": {
+    "lemma_id": "Hotel_n",
+    "lemma": "Hotel",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Hotels",
+    "genitive": "Hotels",
+    "en": [
+      "hotel"
+    ]
+  },
+  "Hund_n": {
+    "lemma_id": "Hund_n",
+    "lemma": "Hund",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Hunde",
+    "genitive": "Hundes",
+    "en": [
+      "dog"
+    ]
+  },
+  "hundert_num": {
+    "lemma_id": "hundert_num",
+    "lemma": "hundert",
+    "pos": "numeral",
+    "en": [
+      "one hundred"
+    ],
+    "note_en": "Also 'einhundert'."
+  },
+  "Hunger_n": {
+    "lemma_id": "Hunger_n",
+    "lemma": "Hunger",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Hungers",
+    "en": [
+      "hunger"
+    ],
+    "note_en": "'Ich habe Hunger' = 'I am hungry'. No plural."
+  },
+  "Husten_n": {
+    "lemma_id": "Husten_n",
+    "lemma": "Husten",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Hustens",
+    "en": [
+      "cough"
+    ]
+  },
+  "Hut_n": {
+    "lemma_id": "Hut_n",
+    "lemma": "Hut",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Hüte",
+    "genitive": "Hutes",
+    "en": [
+      "hat"
+    ]
+  },
+  "hässlich_adj": {
+    "lemma_id": "hässlich_adj",
+    "lemma": "hässlich",
+    "pos": "adjective",
+    "en": [
+      "ugly"
+    ]
+  },
+  "hören_v": {
+    "lemma_id": "hören_v",
+    "lemma": "hören",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gehört",
+    "en": [
+      "to hear",
+      "to listen to"
+    ]
+  },
+  "hübsch_adj": {
+    "lemma_id": "hübsch_adj",
+    "lemma": "hübsch",
+    "pos": "adjective",
+    "en": [
+      "pretty",
+      "nice-looking"
+    ]
+  },
+  "ich_pron": {
+    "lemma_id": "ich_pron",
+    "lemma": "ich",
+    "pos": "pronoun",
+    "en": [
+      "I"
+    ]
+  },
+  "Idee_n": {
+    "lemma_id": "Idee_n",
+    "lemma": "Idee",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Ideen",
+    "en": [
+      "idea"
+    ]
+  },
+  "ihr_art": {
+    "lemma_id": "ihr_art",
+    "lemma": "ihr",
+    "pos": "article",
+    "en": [
+      "her",
+      "their",
+      "your (formal Ihr)"
+    ],
+    "note_en": "Possessive article. Written Ihr with a capital letter it means 'your' when you address someone with Sie."
+  },
+  "ihr_pron": {
+    "lemma_id": "ihr_pron",
+    "lemma": "ihr",
+    "pos": "pronoun",
+    "en": [
+      "you (informal, two or more people)"
+    ]
+  },
+  "in_prep": {
+    "lemma_id": "in_prep",
+    "lemma": "in",
+    "pos": "preposition",
+    "en": [
+      "in",
+      "into"
+    ],
+    "note_en": "With the dative it says where (in der Küche); with the accusative, where to."
+  },
+  "Indien_prop": {
+    "lemma_id": "Indien_prop",
+    "lemma": "Indien",
+    "pos": "proper_noun",
+    "en": [
+      "India"
+    ]
+  },
+  "Informatik_n": {
+    "lemma_id": "Informatik_n",
+    "lemma": "Informatik",
+    "pos": "noun",
+    "gender": "f",
+    "en": [
+      "computer science",
+      "IT"
+    ],
+    "note_en": "No plural."
+  },
+  "Ingenieur_n": {
+    "lemma_id": "Ingenieur_n",
+    "lemma": "Ingenieur",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Ingenieure",
+    "genitive": "Ingenieurs",
+    "en": [
+      "engineer (man)"
+    ],
+    "note_en": "Woman: die Ingenieurin."
+  },
+  "Ingenieurin_n": {
+    "lemma_id": "Ingenieurin_n",
+    "lemma": "Ingenieurin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Ingenieurinnen",
+    "en": [
+      "engineer (woman)"
+    ]
+  },
+  "interessant_adj": {
+    "lemma_id": "interessant_adj",
+    "lemma": "interessant",
+    "pos": "adjective",
+    "en": [
+      "interesting"
+    ]
+  },
+  "Italien_prop": {
+    "lemma_id": "Italien_prop",
+    "lemma": "Italien",
+    "pos": "proper_noun",
+    "en": [
+      "Italy"
+    ]
+  },
+  "Italienisch_n": {
+    "lemma_id": "Italienisch_n",
+    "lemma": "Italienisch",
+    "pos": "noun",
+    "gender": "n",
+    "en": [
+      "Italian (language)"
+    ]
+  },
+  "ja_part": {
+    "lemma_id": "ja_part",
+    "lemma": "ja",
+    "pos": "particle",
+    "en": [
+      "yes"
+    ]
+  },
+  "Jacke_n": {
+    "lemma_id": "Jacke_n",
+    "lemma": "Jacke",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Jacken",
+    "en": [
+      "jacket"
+    ]
+  },
+  "Jahr_n": {
+    "lemma_id": "Jahr_n",
+    "lemma": "Jahr",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Jahre",
+    "genitive": "Jahres",
+    "en": [
+      "year"
+    ],
+    "note_en": "Age: 'Ich bin 20 Jahre alt.'"
+  },
+  "Jan_prop": {
+    "lemma_id": "Jan_prop",
+    "lemma": "Jan",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Jana_prop": {
+    "lemma_id": "Jana_prop",
+    "lemma": "Jana",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Januar_n": {
+    "lemma_id": "Januar_n",
+    "lemma": "Januar",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Januars",
+    "en": [
+      "January"
+    ],
+    "note_en": "'im Januar' = 'in January'."
+  },
+  "Jeans_n": {
+    "lemma_id": "Jeans_n",
+    "lemma": "Jeans",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Jeans",
+    "en": [
+      "jeans"
+    ],
+    "note_en": "In these lessons: 'eine Jeans' (one pair); 'die Jeans' is also the plural."
+  },
+  "jeder_art": {
+    "lemma_id": "jeder_art",
+    "lemma": "jeder",
+    "pos": "article",
+    "en": [
+      "every",
+      "each"
+    ],
+    "note_en": "'jeden Samstag' = 'every Saturday'."
+  },
+  "jetzt_adv": {
+    "lemma_id": "jetzt_adv",
+    "lemma": "jetzt",
+    "pos": "adverb",
+    "en": [
+      "now"
+    ]
+  },
+  "joggen_v": {
+    "lemma_id": "joggen_v",
+    "lemma": "joggen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gejoggt",
+    "en": [
+      "to jog"
+    ],
+    "note_en": "The perfect is also heard with sein ('ist gejoggt')."
+  },
+  "Jonas_prop": {
+    "lemma_id": "Jonas_prop",
+    "lemma": "Jonas",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Juli_n": {
+    "lemma_id": "Juli_n",
+    "lemma": "Juli",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Julis",
+    "en": [
+      "July"
+    ],
+    "note_en": "'im Juli' = 'in July'."
+  },
+  "Julia_prop": {
+    "lemma_id": "Julia_prop",
+    "lemma": "Julia",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "jung_adj": {
+    "lemma_id": "jung_adj",
+    "lemma": "jung",
+    "pos": "adjective",
+    "en": [
+      "young"
+    ]
+  },
+  "Junge_n": {
+    "lemma_id": "Junge_n",
+    "lemma": "Junge",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Jungen",
+    "genitive": "Jungen",
+    "en": [
+      "boy"
+    ],
+    "note_en": "Weak noun: it ends in -n in every case except the nominative."
+  },
+  "Juni_n": {
+    "lemma_id": "Juni_n",
+    "lemma": "Juni",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Junis",
+    "en": [
+      "June"
+    ],
+    "note_en": "'im Juni' = 'in June'."
+  },
+  "Kaffee_n": {
+    "lemma_id": "Kaffee_n",
+    "lemma": "Kaffee",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Kaffees",
+    "genitive": "Kaffees",
+    "en": [
+      "coffee"
+    ]
+  },
+  "Kakao_n": {
+    "lemma_id": "Kakao_n",
+    "lemma": "Kakao",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Kakaos",
+    "en": [
+      "cocoa",
+      "hot chocolate"
+    ]
+  },
+  "Kalender_n": {
+    "lemma_id": "Kalender_n",
+    "lemma": "Kalender",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Kalender",
+    "genitive": "Kalenders",
+    "en": [
+      "calendar",
+      "diary"
+    ]
+  },
+  "kalt_adj": {
+    "lemma_id": "kalt_adj",
+    "lemma": "kalt",
+    "pos": "adjective",
+    "en": [
+      "cold"
+    ]
+  },
+  "Kamala_prop": {
+    "lemma_id": "Kamala_prop",
+    "lemma": "Kamala",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "kaputt_adj": {
+    "lemma_id": "kaputt_adj",
+    "lemma": "kaputt",
+    "pos": "adjective",
+    "en": [
+      "broken"
+    ]
+  },
+  "Karte_n": {
+    "lemma_id": "Karte_n",
+    "lemma": "Karte",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Karten",
+    "en": [
+      "card",
+      "ticket"
+    ],
+    "note_en": "'Mit Karte' = 'by card'."
+  },
+  "Kartoffel_n": {
+    "lemma_id": "Kartoffel_n",
+    "lemma": "Kartoffel",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Kartoffeln",
+    "en": [
+      "potato"
+    ]
+  },
+  "Katze_n": {
+    "lemma_id": "Katze_n",
+    "lemma": "Katze",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Katzen",
+    "en": [
+      "cat"
+    ]
+  },
+  "kaufen_v": {
+    "lemma_id": "kaufen_v",
+    "lemma": "kaufen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gekauft",
+    "en": [
+      "to buy"
+    ]
+  },
+  "Kaya_prop": {
+    "lemma_id": "Kaya_prop",
+    "lemma": "Kaya",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "kein_art": {
+    "lemma_id": "kein_art",
+    "lemma": "kein",
+    "pos": "article",
+    "en": [
+      "no"
+    ],
+    "note_en": "Negative article; it takes the same endings as ein. Used instead of nicht before a noun."
+  },
+  "Kellner_n": {
+    "lemma_id": "Kellner_n",
+    "lemma": "Kellner",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Kellner",
+    "genitive": "Kellners",
+    "en": [
+      "waiter"
+    ],
+    "note_en": "Woman: die Kellnerin."
+  },
+  "Kellnerin_n": {
+    "lemma_id": "Kellnerin_n",
+    "lemma": "Kellnerin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Kellnerinnen",
+    "en": [
+      "waitress"
+    ]
+  },
+  "Kilo_n": {
+    "lemma_id": "Kilo_n",
+    "lemma": "Kilo",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Kilos",
+    "genitive": "Kilos",
+    "en": [
+      "kilo"
+    ],
+    "note_en": "After a number it stays 'Kilo': zwei Kilo Äpfel."
+  },
+  "Kind_n": {
+    "lemma_id": "Kind_n",
+    "lemma": "Kind",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Kinder",
+    "genitive": "Kindes",
+    "en": [
+      "child"
+    ]
+  },
+  "Kinderzimmer_n": {
+    "lemma_id": "Kinderzimmer_n",
+    "lemma": "Kinderzimmer",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Kinderzimmer",
+    "genitive": "Kinderzimmers",
+    "en": [
+      "children's room"
+    ],
+    "note_en": "nursery"
+  },
+  "Kino_n": {
+    "lemma_id": "Kino_n",
+    "lemma": "Kino",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Kinos",
+    "genitive": "Kinos",
+    "en": [
+      "cinema"
+    ],
+    "note_en": "'ins Kino gehen' = 'to go to the cinema'."
+  },
+  "Kirche_n": {
+    "lemma_id": "Kirche_n",
+    "lemma": "Kirche",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Kirchen",
+    "en": [
+      "church"
+    ]
+  },
+  "Klavier_n": {
+    "lemma_id": "Klavier_n",
+    "lemma": "Klavier",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Klaviere",
+    "genitive": "Klaviers",
+    "en": [
+      "piano"
+    ],
+    "note_en": "'Klavier spielen' = 'to play the piano'."
+  },
+  "Kleid_n": {
+    "lemma_id": "Kleid_n",
+    "lemma": "Kleid",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Kleider",
+    "genitive": "Kleides",
+    "en": [
+      "dress"
+    ],
+    "note_en": "The plural 'Kleider' also means 'clothes'."
+  },
+  "Kleidung_n": {
+    "lemma_id": "Kleidung_n",
+    "lemma": "Kleidung",
+    "pos": "noun",
+    "gender": "f",
+    "en": [
+      "clothing",
+      "clothes"
+    ],
+    "note_en": "No plural; it is a collective word."
+  },
+  "klein_adj": {
+    "lemma_id": "klein_adj",
+    "lemma": "klein",
+    "pos": "adjective",
+    "en": [
+      "small",
+      "short"
+    ]
+  },
+  "Koch_n": {
+    "lemma_id": "Koch_n",
+    "lemma": "Koch",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Köche",
+    "genitive": "Kochs",
+    "en": [
+      "cook (man)"
+    ],
+    "note_en": "Woman: die Köchin."
+  },
+  "kochen_v": {
+    "lemma_id": "kochen_v",
+    "lemma": "kochen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gekocht",
+    "en": [
+      "to cook"
+    ]
+  },
+  "Kollege_n": {
+    "lemma_id": "Kollege_n",
+    "lemma": "Kollege",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Kollegen",
+    "genitive": "Kollegen",
+    "en": [
+      "colleague (man)"
+    ],
+    "note_en": "Woman: die Kollegin. Like 'Junge', it adds -n in all cases except the nominative singular."
+  },
+  "Kollegin_n": {
+    "lemma_id": "Kollegin_n",
+    "lemma": "Kollegin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Kolleginnen",
+    "en": [
+      "colleague (woman)"
+    ]
+  },
+  "kommen_v": {
+    "lemma_id": "kommen_v",
+    "lemma": "kommen",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "gekommen",
+    "irregular": true,
+    "en": [
+      "to come"
+    ]
+  },
+  "Konzert_n": {
+    "lemma_id": "Konzert_n",
+    "lemma": "Konzert",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Konzerte",
+    "genitive": "Konzerts",
+    "en": [
+      "concert"
+    ]
+  },
+  "Kopf_n": {
+    "lemma_id": "Kopf_n",
+    "lemma": "Kopf",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Köpfe",
+    "genitive": "Kopfes",
+    "en": [
+      "head"
+    ]
+  },
+  "Kopfschmerzen_n": {
+    "lemma_id": "Kopfschmerzen_n",
+    "lemma": "Kopfschmerzen",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "headache"
+    ],
+    "note_en": "Always plural: 'Ich habe Kopfschmerzen.'"
+  },
+  "kosten_v": {
+    "lemma_id": "kosten_v",
+    "lemma": "kosten",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gekostet",
+    "en": [
+      "to cost"
+    ],
+    "note_en": "'Was kostet das?' = 'How much is that?'"
+  },
+  "krank_adj": {
+    "lemma_id": "krank_adj",
+    "lemma": "krank",
+    "pos": "adjective",
+    "en": [
+      "ill",
+      "sick"
+    ]
+  },
+  "Krankenhaus_n": {
+    "lemma_id": "Krankenhaus_n",
+    "lemma": "Krankenhaus",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Krankenhäuser",
+    "genitive": "Krankenhauses",
+    "en": [
+      "hospital"
+    ]
+  },
+  "Krimi_n": {
+    "lemma_id": "Krimi_n",
+    "lemma": "Krimi",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Krimis",
+    "genitive": "Krimis",
+    "en": [
+      "crime story",
+      "detective film"
+    ]
+  },
+  "Kuchen_n": {
+    "lemma_id": "Kuchen_n",
+    "lemma": "Kuchen",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Kuchen",
+    "genitive": "Kuchens",
+    "en": [
+      "cake"
+    ]
+  },
+  "Kumar_prop": {
+    "lemma_id": "Kumar_prop",
+    "lemma": "Kumar",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Kurs_n": {
+    "lemma_id": "Kurs_n",
+    "lemma": "Kurs",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Kurse",
+    "genitive": "Kurses",
+    "en": [
+      "course",
+      "class"
+    ]
+  },
+  "Käse_n": {
+    "lemma_id": "Käse_n",
+    "lemma": "Käse",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Käses",
+    "en": [
+      "cheese"
+    ],
+    "note_en": "Mostly used without a plural."
+  },
+  "Köchin_n": {
+    "lemma_id": "Köchin_n",
+    "lemma": "Köchin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Köchinnen",
+    "en": [
+      "cook (woman)"
+    ]
+  },
+  "Köln_prop": {
+    "lemma_id": "Köln_prop",
+    "lemma": "Köln",
+    "pos": "proper_noun",
+    "en": [
+      "Cologne (city in Germany)"
+    ]
+  },
+  "können_v": {
+    "lemma_id": "können_v",
+    "lemma": "können",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gekonnt",
+    "irregular": true,
+    "en": [
+      "can",
+      "to be able to"
+    ],
+    "note_en": "Modal verb: the second verb goes to the end as an infinitive. No ending in ich and er/sie/es: ich kann, er kann."
+  },
+  "Küche_n": {
+    "lemma_id": "Küche_n",
+    "lemma": "Küche",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Küchen",
+    "en": [
+      "kitchen"
+    ]
+  },
+  "kühl_adj": {
+    "lemma_id": "kühl_adj",
+    "lemma": "kühl",
+    "pos": "adjective",
+    "en": [
+      "cool"
+    ]
+  },
+  "Kühlschrank_n": {
+    "lemma_id": "Kühlschrank_n",
+    "lemma": "Kühlschrank",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Kühlschränke",
+    "genitive": "Kühlschranks",
+    "en": [
+      "fridge"
+    ]
+  },
+  "L_phr": {
+    "lemma_id": "L_phr",
+    "lemma": "L",
+    "pos": "phrase",
+    "en": [
+      "size L",
+      "large"
+    ],
+    "note_en": "Clothes size: S, M, L (small, medium, large)."
+  },
+  "Lampe_n": {
+    "lemma_id": "Lampe_n",
+    "lemma": "Lampe",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Lampen",
+    "en": [
+      "lamp"
+    ]
+  },
+  "Land_n": {
+    "lemma_id": "Land_n",
+    "lemma": "Land",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Länder",
+    "genitive": "Landes",
+    "en": [
+      "country"
+    ]
+  },
+  "lang_adj": {
+    "lemma_id": "lang_adj",
+    "lemma": "lang",
+    "pos": "adjective",
+    "en": [
+      "long"
+    ]
+  },
+  "lange_adv": {
+    "lemma_id": "lange_adv",
+    "lemma": "lange",
+    "pos": "adverb",
+    "en": [
+      "for a long time",
+      "long"
+    ]
+  },
+  "langsam_adj": {
+    "lemma_id": "langsam_adj",
+    "lemma": "langsam",
+    "pos": "adjective",
+    "en": [
+      "slow",
+      "slowly"
+    ]
+  },
+  "langweilig_adj": {
+    "lemma_id": "langweilig_adj",
+    "lemma": "langweilig",
+    "pos": "adjective",
+    "en": [
+      "boring"
+    ]
+  },
+  "laufen_v": {
+    "lemma_id": "laufen_v",
+    "lemma": "laufen",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "gelaufen",
+    "irregular": true,
+    "en": [
+      "to run",
+      "to walk"
+    ],
+    "note_en": "The stem vowel changes au to äu: du läufst, er läuft."
+  },
+  "Laura_prop": {
+    "lemma_id": "Laura_prop",
+    "lemma": "Laura",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "laut_adj": {
+    "lemma_id": "laut_adj",
+    "lemma": "laut",
+    "pos": "adjective",
+    "en": [
+      "loud",
+      "noisy"
+    ]
+  },
+  "lecker_adj": {
+    "lemma_id": "lecker_adj",
+    "lemma": "lecker",
+    "pos": "adjective",
+    "en": [
+      "tasty"
+    ]
+  },
+  "Lehrer_n": {
+    "lemma_id": "Lehrer_n",
+    "lemma": "Lehrer",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Lehrer",
+    "genitive": "Lehrers",
+    "en": [
+      "teacher (man)"
+    ],
+    "note_en": "Woman: die Lehrerin."
+  },
+  "Lehrerin_n": {
+    "lemma_id": "Lehrerin_n",
+    "lemma": "Lehrerin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Lehrerinnen",
+    "en": [
+      "teacher (woman)"
+    ]
+  },
+  "leider_adv": {
+    "lemma_id": "leider_adv",
+    "lemma": "leider",
+    "pos": "adverb",
+    "en": [
+      "unfortunately"
+    ]
+  },
+  "leise_adj": {
+    "lemma_id": "leise_adj",
+    "lemma": "leise",
+    "pos": "adjective",
+    "en": [
+      "quiet",
+      "soft"
+    ]
+  },
+  "Lena_prop": {
+    "lemma_id": "Lena_prop",
+    "lemma": "Lena",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Leon_prop": {
+    "lemma_id": "Leon_prop",
+    "lemma": "Leon",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "lernen_v": {
+    "lemma_id": "lernen_v",
+    "lemma": "lernen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gelernt",
+    "en": [
+      "to learn"
+    ]
+  },
+  "lesen_v": {
+    "lemma_id": "lesen_v",
+    "lemma": "lesen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gelesen",
+    "irregular": true,
+    "en": [
+      "to read"
+    ],
+    "note_en": "Vowel change in the du- and er-form: du liest, er liest."
+  },
+  "links_adv": {
+    "lemma_id": "links_adv",
+    "lemma": "links",
+    "pos": "adverb",
+    "en": [
+      "on the left",
+      "left"
+    ]
+  },
+  "Lisa_prop": {
+    "lemma_id": "Lisa_prop",
+    "lemma": "Lisa",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "London_prop": {
+    "lemma_id": "London_prop",
+    "lemma": "London",
+    "pos": "proper_noun",
+    "en": [
+      "London (city in England)"
+    ]
+  },
+  "Lukas_prop": {
+    "lemma_id": "Lukas_prop",
+    "lemma": "Lukas",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "lustig_adj": {
+    "lemma_id": "lustig_adj",
+    "lemma": "lustig",
+    "pos": "adjective",
+    "en": [
+      "funny"
+    ]
+  },
+  "machen_v": {
+    "lemma_id": "machen_v",
+    "lemma": "machen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gemacht",
+    "en": [
+      "to do",
+      "to make"
+    ]
+  },
+  "Mai_n": {
+    "lemma_id": "Mai_n",
+    "lemma": "Mai",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Mais",
+    "en": [
+      "May"
+    ],
+    "note_en": "'im Mai' = 'in May'."
+  },
+  "malen_v": {
+    "lemma_id": "malen_v",
+    "lemma": "malen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gemalt",
+    "en": [
+      "to paint",
+      "to draw"
+    ]
+  },
+  "Mama_n": {
+    "lemma_id": "Mama_n",
+    "lemma": "Mama",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Mamas",
+    "genitive": "Mama",
+    "en": [
+      "mum",
+      "mom"
+    ],
+    "note_en": "Informal for 'Mutter'."
+  },
+  "man_pron": {
+    "lemma_id": "man_pron",
+    "lemma": "man",
+    "pos": "pronoun",
+    "en": [
+      "one",
+      "you (in general)",
+      "people"
+    ],
+    "note_en": "Used like English 'you' or 'one': 'Man spricht Deutsch.'"
+  },
+  "manchmal_adv": {
+    "lemma_id": "manchmal_adv",
+    "lemma": "manchmal",
+    "pos": "adverb",
+    "en": [
+      "sometimes"
+    ]
+  },
+  "Mann_n": {
+    "lemma_id": "Mann_n",
+    "lemma": "Mann",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Männer",
+    "genitive": "Mannes",
+    "en": [
+      "man"
+    ],
+    "note_en": "Also 'husband'."
+  },
+  "Mantel_n": {
+    "lemma_id": "Mantel_n",
+    "lemma": "Mantel",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Mäntel",
+    "genitive": "Mantels",
+    "en": [
+      "coat"
+    ]
+  },
+  "Maria_prop": {
+    "lemma_id": "Maria_prop",
+    "lemma": "Maria",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Mark_prop": {
+    "lemma_id": "Mark_prop",
+    "lemma": "Mark",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Maus_n": {
+    "lemma_id": "Maus_n",
+    "lemma": "Maus",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Mäuse",
+    "en": [
+      "mouse"
+    ]
+  },
+  "Max_prop": {
+    "lemma_id": "Max_prop",
+    "lemma": "Max",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "mein_art": {
+    "lemma_id": "mein_art",
+    "lemma": "mein",
+    "pos": "article",
+    "en": [
+      "my"
+    ],
+    "note_en": "Possessive article; it takes the same endings as ein."
+  },
+  "Mia_prop": {
+    "lemma_id": "Mia_prop",
+    "lemma": "Mia",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Miete_n": {
+    "lemma_id": "Miete_n",
+    "lemma": "Miete",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Mieten",
+    "en": [
+      "rent"
+    ]
+  },
+  "Milch_n": {
+    "lemma_id": "Milch_n",
+    "lemma": "Milch",
+    "pos": "noun",
+    "gender": "f",
+    "en": [
+      "milk"
+    ],
+    "note_en": "No plural."
+  },
+  "minus_adv": {
+    "lemma_id": "minus_adv",
+    "lemma": "minus",
+    "pos": "adverb",
+    "en": [
+      "minus",
+      "below zero"
+    ]
+  },
+  "Minute_n": {
+    "lemma_id": "Minute_n",
+    "lemma": "Minute",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Minuten",
+    "en": [
+      "minute"
+    ]
+  },
+  "mit_prep": {
+    "lemma_id": "mit_prep",
+    "lemma": "mit",
+    "pos": "preposition",
+    "en": [
+      "with"
+    ],
+    "note_en": "Always with the dative."
+  },
+  "mitkommen_v": {
+    "lemma_id": "mitkommen_v",
+    "lemma": "mitkommen",
+    "pos": "verb",
+    "separable_prefix": "mit",
+    "perfect_auxiliary": "sein",
+    "participle": "mitgekommen",
+    "irregular": true,
+    "en": [
+      "to come along"
+    ],
+    "note_en": "Separable: the prefix 'mit' goes to the end of the sentence ('mit' is split off in the present)."
+  },
+  "Mittag_n": {
+    "lemma_id": "Mittag_n",
+    "lemma": "Mittag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Mittage",
+    "genitive": "Mittags",
+    "en": [
+      "midday",
+      "noon"
+    ],
+    "note_en": "'am Mittag' = 'at noon'."
+  },
+  "Mittagessen_n": {
+    "lemma_id": "Mittagessen_n",
+    "lemma": "Mittagessen",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Mittagessen",
+    "genitive": "Mittagessens",
+    "en": [
+      "lunch"
+    ]
+  },
+  "Mittwoch_n": {
+    "lemma_id": "Mittwoch_n",
+    "lemma": "Mittwoch",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Mittwoche",
+    "genitive": "Mittwochs",
+    "en": [
+      "Wednesday"
+    ],
+    "note_en": "'am Mittwoch' = 'on Wednesday'."
+  },
+  "modern_adj": {
+    "lemma_id": "modern_adj",
+    "lemma": "modern",
+    "pos": "adjective",
+    "en": [
+      "modern"
+    ]
+  },
+  "Monat_n": {
+    "lemma_id": "Monat_n",
+    "lemma": "Monat",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Monate",
+    "genitive": "Monats",
+    "en": [
+      "month"
+    ]
+  },
+  "Montag_n": {
+    "lemma_id": "Montag_n",
+    "lemma": "Montag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Montage",
+    "genitive": "Montags",
+    "en": [
+      "Monday"
+    ],
+    "note_en": "'am Montag' = 'on Monday'."
+  },
+  "morgen_adv": {
+    "lemma_id": "morgen_adv",
+    "lemma": "morgen",
+    "pos": "adverb",
+    "en": [
+      "tomorrow"
+    ],
+    "note_en": "Lower case 'morgen' is 'tomorrow'; the noun Morgen (capital M) is 'morning'."
+  },
+  "Morgen_n": {
+    "lemma_id": "Morgen_n",
+    "lemma": "Morgen",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Morgen",
+    "genitive": "Morgens",
+    "en": [
+      "morning"
+    ],
+    "note_en": "'Guten Morgen' = 'good morning'. Lower case morgen is 'tomorrow'."
+  },
+  "Mumbai_prop": {
+    "lemma_id": "Mumbai_prop",
+    "lemma": "Mumbai",
+    "pos": "proper_noun",
+    "en": [
+      "Mumbai (city in India)"
+    ]
+  },
+  "Mund_n": {
+    "lemma_id": "Mund_n",
+    "lemma": "Mund",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Münder",
+    "genitive": "Mundes",
+    "en": [
+      "mouth"
+    ]
+  },
+  "Museum_n": {
+    "lemma_id": "Museum_n",
+    "lemma": "Museum",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Museen",
+    "genitive": "Museums",
+    "en": [
+      "museum"
+    ]
+  },
+  "Musik_n": {
+    "lemma_id": "Musik_n",
+    "lemma": "Musik",
+    "pos": "noun",
+    "gender": "f",
+    "en": [
+      "music"
+    ]
+  },
+  "Mutter_n": {
+    "lemma_id": "Mutter_n",
+    "lemma": "Mutter",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Mütter",
+    "en": [
+      "mother"
+    ]
+  },
+  "Mädchen_n": {
+    "lemma_id": "Mädchen_n",
+    "lemma": "Mädchen",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Mädchen",
+    "genitive": "Mädchens",
+    "en": [
+      "girl"
+    ],
+    "note_en": "Always das, although it means a girl: the ending -chen makes a noun neuter."
+  },
+  "März_n": {
+    "lemma_id": "März_n",
+    "lemma": "März",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "März",
+    "en": [
+      "March"
+    ],
+    "note_en": "'im März' = 'in March'."
+  },
+  "möchten_v": {
+    "lemma_id": "möchten_v",
+    "lemma": "möchten",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gemocht",
+    "irregular": true,
+    "en": [
+      "would like to",
+      "to want to"
+    ],
+    "note_en": "Polite 'would like'. Grammatically the Konjunktiv II of mögen; A1 learners use it like a modal verb: ich möchte, du möchtest, wir möchten."
+  },
+  "müde_adj": {
+    "lemma_id": "müde_adj",
+    "lemma": "müde",
+    "pos": "adjective",
+    "en": [
+      "tired"
+    ]
+  },
+  "Müller_prop": {
+    "lemma_id": "Müller_prop",
+    "lemma": "Müller",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "München_prop": {
+    "lemma_id": "München_prop",
+    "lemma": "München",
+    "pos": "proper_noun",
+    "en": [
+      "Munich (city in Germany)"
+    ]
+  },
+  "müssen_v": {
+    "lemma_id": "müssen_v",
+    "lemma": "müssen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gemusst",
+    "irregular": true,
+    "en": [
+      "must",
+      "to have to"
+    ],
+    "note_en": "Modal verb: the second verb goes to the end as an infinitive. No ending in ich and er/sie/es: ich muss, er muss."
+  },
+  "Mütze_n": {
+    "lemma_id": "Mütze_n",
+    "lemma": "Mütze",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Mützen",
+    "en": [
+      "cap",
+      "woolly hat"
+    ]
+  },
+  "nach_prep": {
+    "lemma_id": "nach_prep",
+    "lemma": "nach",
+    "pos": "preposition",
+    "en": [
+      "to (a city or country)",
+      "after"
+    ],
+    "note_en": "Always with the dative. 'nach Hause' = 'home (going home)'."
+  },
+  "Nachmittag_n": {
+    "lemma_id": "Nachmittag_n",
+    "lemma": "Nachmittag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Nachmittage",
+    "genitive": "Nachmittags",
+    "en": [
+      "afternoon"
+    ],
+    "note_en": "'am Nachmittag' = 'in the afternoon'."
+  },
+  "Nacht_n": {
+    "lemma_id": "Nacht_n",
+    "lemma": "Nacht",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Nächte",
+    "en": [
+      "night"
+    ]
+  },
+  "Name_n": {
+    "lemma_id": "Name_n",
+    "lemma": "Name",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Namen",
+    "genitive": "Namens",
+    "en": [
+      "name"
+    ]
+  },
+  "Nase_n": {
+    "lemma_id": "Nase_n",
+    "lemma": "Nase",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Nasen",
+    "en": [
+      "nose"
+    ]
+  },
+  "natürlich_adv": {
+    "lemma_id": "natürlich_adv",
+    "lemma": "natürlich",
+    "pos": "adverb",
+    "en": [
+      "of course",
+      "naturally"
+    ]
+  },
+  "Nebel_n": {
+    "lemma_id": "Nebel_n",
+    "lemma": "Nebel",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Nebels",
+    "en": [
+      "fog"
+    ]
+  },
+  "nehmen_v": {
+    "lemma_id": "nehmen_v",
+    "lemma": "nehmen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "genommen",
+    "irregular": true,
+    "en": [
+      "to take"
+    ],
+    "note_en": "Vowel change in the du- and er-form: du nimmst, er nimmt."
+  },
+  "nein_part": {
+    "lemma_id": "nein_part",
+    "lemma": "nein",
+    "pos": "particle",
+    "en": [
+      "no"
+    ]
+  },
+  "nett_adj": {
+    "lemma_id": "nett_adj",
+    "lemma": "nett",
+    "pos": "adjective",
+    "en": [
+      "nice",
+      "kind"
+    ]
+  },
+  "neu_adj": {
+    "lemma_id": "neu_adj",
+    "lemma": "neu",
+    "pos": "adjective",
+    "en": [
+      "new"
+    ]
+  },
+  "neun_num": {
+    "lemma_id": "neun_num",
+    "lemma": "neun",
+    "pos": "numeral",
+    "en": [
+      "nine"
+    ]
+  },
+  "neunundneunzig_num": {
+    "lemma_id": "neunundneunzig_num",
+    "lemma": "neunundneunzig",
+    "pos": "numeral",
+    "en": [
+      "ninety-nine"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "neunzehn_num": {
+    "lemma_id": "neunzehn_num",
+    "lemma": "neunzehn",
+    "pos": "numeral",
+    "en": [
+      "nineteen"
+    ]
+  },
+  "neunzig_num": {
+    "lemma_id": "neunzig_num",
+    "lemma": "neunzig",
+    "pos": "numeral",
+    "en": [
+      "ninety"
+    ]
+  },
+  "nicht_part": {
+    "lemma_id": "nicht_part",
+    "lemma": "nicht",
+    "pos": "particle",
+    "en": [
+      "not"
+    ]
+  },
+  "nie_adv": {
+    "lemma_id": "nie_adv",
+    "lemma": "nie",
+    "pos": "adverb",
+    "en": [
+      "never"
+    ]
+  },
+  "Nina_prop": {
+    "lemma_id": "Nina_prop",
+    "lemma": "Nina",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "noch_adv": {
+    "lemma_id": "noch_adv",
+    "lemma": "noch",
+    "pos": "adverb",
+    "en": [
+      "still",
+      "else"
+    ],
+    "note_en": "'Sonst noch etwas?' = 'Anything else?'"
+  },
+  "Novak_prop": {
+    "lemma_id": "Novak_prop",
+    "lemma": "Novak",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "November_n": {
+    "lemma_id": "November_n",
+    "lemma": "November",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Novembers",
+    "en": [
+      "November"
+    ],
+    "note_en": "'im November' = 'in November'."
+  },
+  "null_num": {
+    "lemma_id": "null_num",
+    "lemma": "null",
+    "pos": "numeral",
+    "en": [
+      "zero"
+    ]
+  },
+  "Nummer_n": {
+    "lemma_id": "Nummer_n",
+    "lemma": "Nummer",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Nummern",
+    "en": [
+      "number"
+    ]
+  },
+  "nur_adv": {
+    "lemma_id": "nur_adv",
+    "lemma": "nur",
+    "pos": "adverb",
+    "en": [
+      "only",
+      "just"
+    ]
+  },
+  "oder_conj": {
+    "lemma_id": "oder_conj",
+    "lemma": "oder",
+    "pos": "conjunction",
+    "en": [
+      "or"
+    ]
+  },
+  "oft_adv": {
+    "lemma_id": "oft_adv",
+    "lemma": "oft",
+    "pos": "adverb",
+    "en": [
+      "often"
+    ]
+  },
+  "oh_intj": {
+    "lemma_id": "oh_intj",
+    "lemma": "oh",
+    "pos": "interjection",
+    "en": [
+      "oh"
+    ]
+  },
+  "Ohr_n": {
+    "lemma_id": "Ohr_n",
+    "lemma": "Ohr",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Ohren",
+    "genitive": "Ohrs",
+    "en": [
+      "ear"
+    ]
+  },
+  "okay_intj": {
+    "lemma_id": "okay_intj",
+    "lemma": "okay",
+    "pos": "interjection",
+    "en": [
+      "okay"
+    ]
+  },
+  "Oktober_n": {
+    "lemma_id": "Oktober_n",
+    "lemma": "Oktober",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Oktobers",
+    "en": [
+      "October"
+    ],
+    "note_en": "'im Oktober' = 'in October'."
+  },
+  "Oma_n": {
+    "lemma_id": "Oma_n",
+    "lemma": "Oma",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Omas",
+    "en": [
+      "grandma"
+    ]
+  },
+  "Onkel_n": {
+    "lemma_id": "Onkel_n",
+    "lemma": "Onkel",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Onkel",
+    "genitive": "Onkels",
+    "en": [
+      "uncle"
+    ]
+  },
+  "Opa_n": {
+    "lemma_id": "Opa_n",
+    "lemma": "Opa",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Opas",
+    "genitive": "Opas",
+    "en": [
+      "grandpa"
+    ]
+  },
+  "Papa_n": {
+    "lemma_id": "Papa_n",
+    "lemma": "Papa",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Papas",
+    "genitive": "Papas",
+    "en": [
+      "dad"
+    ],
+    "note_en": "Informal for 'Vater'."
+  },
+  "Park_n": {
+    "lemma_id": "Park_n",
+    "lemma": "Park",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Parks",
+    "genitive": "Parks",
+    "en": [
+      "park"
+    ]
+  },
+  "parken_v": {
+    "lemma_id": "parken_v",
+    "lemma": "parken",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geparkt",
+    "en": [
+      "to park"
+    ]
+  },
+  "Party_n": {
+    "lemma_id": "Party_n",
+    "lemma": "Party",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Partys",
+    "genitive": "Party",
+    "en": [
+      "party"
+    ]
+  },
+  "passen_v": {
+    "lemma_id": "passen_v",
+    "lemma": "passen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gepasst",
+    "en": [
+      "to fit",
+      "to suit"
+    ],
+    "note_en": "Takes the dative: 'Das passt mir.'"
+  },
+  "Pasta_n": {
+    "lemma_id": "Pasta_n",
+    "lemma": "Pasta",
+    "pos": "noun",
+    "gender": "f",
+    "en": [
+      "pasta"
+    ],
+    "note_en": "No plural."
+  },
+  "Paul_prop": {
+    "lemma_id": "Paul_prop",
+    "lemma": "Paul",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Pause_n": {
+    "lemma_id": "Pause_n",
+    "lemma": "Pause",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Pausen",
+    "en": [
+      "break",
+      "pause"
+    ]
+  },
+  "Peter_prop": {
+    "lemma_id": "Peter_prop",
+    "lemma": "Peter",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Pizza_n": {
+    "lemma_id": "Pizza_n",
+    "lemma": "Pizza",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Pizzen",
+    "en": [
+      "pizza"
+    ],
+    "note_en": "The plural Pizzas is also common."
+  },
+  "Pl._phr": {
+    "lemma_id": "Pl._phr",
+    "lemma": "Pl.",
+    "pos": "phrase",
+    "en": [
+      "plural"
+    ],
+    "note_en": "Short for 'Plural'; dictionaries mark plural-only nouns this way."
+  },
+  "Polizist_n": {
+    "lemma_id": "Polizist_n",
+    "lemma": "Polizist",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Polizisten",
+    "genitive": "Polizisten",
+    "en": [
+      "police officer (man)"
+    ],
+    "note_en": "Woman: die Polizistin. It adds -en in all cases except the nominative singular."
+  },
+  "Polizistin_n": {
+    "lemma_id": "Polizistin_n",
+    "lemma": "Polizistin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Polizistinnen",
+    "en": [
+      "police officer (woman)"
+    ]
+  },
+  "Post_n": {
+    "lemma_id": "Post_n",
+    "lemma": "Post",
+    "pos": "noun",
+    "gender": "f",
+    "en": [
+      "post office",
+      "mail"
+    ],
+    "note_en": "Mostly used without a plural."
+  },
+  "Potsdam_prop": {
+    "lemma_id": "Potsdam_prop",
+    "lemma": "Potsdam",
+    "pos": "proper_noun",
+    "en": [
+      "Potsdam (city in Germany)"
+    ]
+  },
+  "Praxis_n": {
+    "lemma_id": "Praxis_n",
+    "lemma": "Praxis",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Praxen",
+    "en": [
+      "doctor's practice",
+      "surgery"
+    ]
+  },
+  "prima_intj": {
+    "lemma_id": "prima_intj",
+    "lemma": "prima",
+    "pos": "interjection",
+    "en": [
+      "great"
+    ]
+  },
+  "Priya_prop": {
+    "lemma_id": "Priya_prop",
+    "lemma": "Priya",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Problem_n": {
+    "lemma_id": "Problem_n",
+    "lemma": "Problem",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Probleme",
+    "genitive": "Problems",
+    "en": [
+      "problem"
+    ]
+  },
+  "Pullover_n": {
+    "lemma_id": "Pullover_n",
+    "lemma": "Pullover",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Pullover",
+    "genitive": "Pullovers",
+    "en": [
+      "pullover",
+      "jumper"
+    ]
+  },
+  "putzen_v": {
+    "lemma_id": "putzen_v",
+    "lemma": "putzen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geputzt",
+    "en": [
+      "to clean"
+    ],
+    "note_en": "'Zähne putzen' = 'to brush your teeth'."
+  },
+  "pünktlich_adj": {
+    "lemma_id": "pünktlich_adj",
+    "lemma": "pünktlich",
+    "pos": "adjective",
+    "en": [
+      "on time",
+      "punctual"
+    ]
+  },
+  "Rad_n": {
+    "lemma_id": "Rad_n",
+    "lemma": "Rad",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Räder",
+    "genitive": "Rades",
+    "en": [
+      "wheel",
+      "bike"
+    ],
+    "note_en": "'Rad fahren' = 'to ride a bike'."
+  },
+  "rauchen_v": {
+    "lemma_id": "rauchen_v",
+    "lemma": "rauchen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geraucht",
+    "en": [
+      "to smoke"
+    ]
+  },
+  "Ravi_prop": {
+    "lemma_id": "Ravi_prop",
+    "lemma": "Ravi",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Rechnung_n": {
+    "lemma_id": "Rechnung_n",
+    "lemma": "Rechnung",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Rechnungen",
+    "en": [
+      "bill"
+    ]
+  },
+  "rechts_adv": {
+    "lemma_id": "rechts_adv",
+    "lemma": "rechts",
+    "pos": "adverb",
+    "en": [
+      "on the right",
+      "right"
+    ]
+  },
+  "Regen_n": {
+    "lemma_id": "Regen_n",
+    "lemma": "Regen",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Regens",
+    "en": [
+      "rain"
+    ]
+  },
+  "Regenschirm_n": {
+    "lemma_id": "Regenschirm_n",
+    "lemma": "Regenschirm",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Regenschirme",
+    "genitive": "Regenschirms",
+    "en": [
+      "umbrella"
+    ]
+  },
+  "regnen_v": {
+    "lemma_id": "regnen_v",
+    "lemma": "regnen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geregnet",
+    "en": [
+      "to rain"
+    ],
+    "note_en": "Only used with 'es': Es regnet."
+  },
+  "Reis_n": {
+    "lemma_id": "Reis_n",
+    "lemma": "Reis",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Reises",
+    "en": [
+      "rice"
+    ],
+    "note_en": "No plural."
+  },
+  "Reise_n": {
+    "lemma_id": "Reise_n",
+    "lemma": "Reise",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Reisen",
+    "en": [
+      "trip",
+      "journey"
+    ]
+  },
+  "reisen_v": {
+    "lemma_id": "reisen_v",
+    "lemma": "reisen",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "gereist",
+    "en": [
+      "to travel"
+    ],
+    "note_en": "The stem ends in -s, so the du-form is reist, the same as er/sie/es."
+  },
+  "Restaurant_n": {
+    "lemma_id": "Restaurant_n",
+    "lemma": "Restaurant",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Restaurants",
+    "genitive": "Restaurants",
+    "en": [
+      "restaurant"
+    ]
+  },
+  "richtig_adj": {
+    "lemma_id": "richtig_adj",
+    "lemma": "richtig",
+    "pos": "adjective",
+    "en": [
+      "right",
+      "correct"
+    ]
+  },
+  "Rock_n": {
+    "lemma_id": "Rock_n",
+    "lemma": "Rock",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Röcke",
+    "genitive": "Rocks",
+    "en": [
+      "skirt"
+    ]
+  },
+  "rot_adj": {
+    "lemma_id": "rot_adj",
+    "lemma": "rot",
+    "pos": "adjective",
+    "en": [
+      "red"
+    ]
+  },
+  "Roth_prop": {
+    "lemma_id": "Roth_prop",
+    "lemma": "Roth",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "rufen_v": {
+    "lemma_id": "rufen_v",
+    "lemma": "rufen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gerufen",
+    "irregular": true,
+    "en": [
+      "to call",
+      "to shout"
+    ]
+  },
+  "ruhig_adj": {
+    "lemma_id": "ruhig_adj",
+    "lemma": "ruhig",
+    "pos": "adjective",
+    "en": [
+      "quiet",
+      "calm"
+    ]
+  },
+  "Rücken_n": {
+    "lemma_id": "Rücken_n",
+    "lemma": "Rücken",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Rücken",
+    "genitive": "Rückens",
+    "en": [
+      "back"
+    ]
+  },
+  "Rückenschmerzen_n": {
+    "lemma_id": "Rückenschmerzen_n",
+    "lemma": "Rückenschmerzen",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "backache"
+    ],
+    "note_en": "Always plural: 'Ich habe Rückenschmerzen.'"
+  },
+  "Sabine_prop": {
+    "lemma_id": "Sabine_prop",
+    "lemma": "Sabine",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Saft_n": {
+    "lemma_id": "Saft_n",
+    "lemma": "Saft",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Säfte",
+    "genitive": "Saftes",
+    "en": [
+      "juice"
+    ]
+  },
+  "Salat_n": {
+    "lemma_id": "Salat_n",
+    "lemma": "Salat",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Salate",
+    "genitive": "Salats",
+    "en": [
+      "salad",
+      "lettuce"
+    ]
+  },
+  "Salon_n": {
+    "lemma_id": "Salon_n",
+    "lemma": "Salon",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Salons",
+    "genitive": "Salons",
+    "en": [
+      "salon (e.g. hairdresser's)"
+    ]
+  },
+  "Sam_prop": {
+    "lemma_id": "Sam_prop",
+    "lemma": "Sam",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Samstag_n": {
+    "lemma_id": "Samstag_n",
+    "lemma": "Samstag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Samstage",
+    "genitive": "Samstags",
+    "en": [
+      "Saturday"
+    ],
+    "note_en": "'am Samstag' = 'on Saturday'."
+  },
+  "Sara_prop": {
+    "lemma_id": "Sara_prop",
+    "lemma": "Sara",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "schade_intj": {
+    "lemma_id": "schade_intj",
+    "lemma": "schade",
+    "pos": "interjection",
+    "en": [
+      "what a pity",
+      "too bad"
+    ],
+    "note_en": "'Schade!' = 'What a shame!'"
+  },
+  "Schal_n": {
+    "lemma_id": "Schal_n",
+    "lemma": "Schal",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Schals",
+    "genitive": "Schals",
+    "en": [
+      "scarf"
+    ]
+  },
+  "schauen_v": {
+    "lemma_id": "schauen_v",
+    "lemma": "schauen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschaut",
+    "en": [
+      "to look",
+      "to watch"
+    ]
+  },
+  "scheinen_v": {
+    "lemma_id": "scheinen_v",
+    "lemma": "scheinen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschienen",
+    "irregular": true,
+    "en": [
+      "to shine",
+      "to seem"
+    ]
+  },
+  "schlafen_v": {
+    "lemma_id": "schlafen_v",
+    "lemma": "schlafen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschlafen",
+    "irregular": true,
+    "en": [
+      "to sleep"
+    ],
+    "note_en": "Vowel change in the du- and er-form: du schläfst, er schläft."
+  },
+  "Schlafzimmer_n": {
+    "lemma_id": "Schlafzimmer_n",
+    "lemma": "Schlafzimmer",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Schlafzimmer",
+    "genitive": "Schlafzimmers",
+    "en": [
+      "bedroom"
+    ]
+  },
+  "schlecht_adj": {
+    "lemma_id": "schlecht_adj",
+    "lemma": "schlecht",
+    "pos": "adjective",
+    "en": [
+      "bad",
+      "poor"
+    ]
+  },
+  "Schlüssel_n": {
+    "lemma_id": "Schlüssel_n",
+    "lemma": "Schlüssel",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Schlüssel",
+    "genitive": "Schlüssels",
+    "en": [
+      "key"
+    ]
+  },
+  "Schmidt_prop": {
+    "lemma_id": "Schmidt_prop",
+    "lemma": "Schmidt",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "Schnee_n": {
+    "lemma_id": "Schnee_n",
+    "lemma": "Schnee",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Schnees",
+    "en": [
+      "snow"
+    ]
+  },
+  "schneien_v": {
+    "lemma_id": "schneien_v",
+    "lemma": "schneien",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschneit",
+    "en": [
+      "to snow"
+    ],
+    "note_en": "Only used with 'es': Es schneit."
+  },
+  "schnell_adj": {
+    "lemma_id": "schnell_adj",
+    "lemma": "schnell",
+    "pos": "adjective",
+    "en": [
+      "fast",
+      "quick"
+    ]
+  },
+  "Schnupfen_n": {
+    "lemma_id": "Schnupfen_n",
+    "lemma": "Schnupfen",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Schnupfens",
+    "en": [
+      "runny nose",
+      "cold"
+    ]
+  },
+  "schon_adv": {
+    "lemma_id": "schon_adv",
+    "lemma": "schon",
+    "pos": "adverb",
+    "en": [
+      "already"
+    ]
+  },
+  "Schrank_n": {
+    "lemma_id": "Schrank_n",
+    "lemma": "Schrank",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Schränke",
+    "genitive": "Schranks",
+    "en": [
+      "cupboard",
+      "wardrobe"
+    ]
+  },
+  "schreiben_v": {
+    "lemma_id": "schreiben_v",
+    "lemma": "schreiben",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschrieben",
+    "irregular": true,
+    "en": [
+      "to write"
+    ]
+  },
+  "Schuh_n": {
+    "lemma_id": "Schuh_n",
+    "lemma": "Schuh",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Schuhe",
+    "genitive": "Schuhs",
+    "en": [
+      "shoe"
+    ]
+  },
+  "Schule_n": {
+    "lemma_id": "Schule_n",
+    "lemma": "Schule",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Schulen",
+    "en": [
+      "school"
+    ]
+  },
+  "Schulz_prop": {
+    "lemma_id": "Schulz_prop",
+    "lemma": "Schulz",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "schwarz_adj": {
+    "lemma_id": "schwarz_adj",
+    "lemma": "schwarz",
+    "pos": "adjective",
+    "en": [
+      "black"
+    ]
+  },
+  "Schweiz_prop": {
+    "lemma_id": "Schweiz_prop",
+    "lemma": "Schweiz",
+    "pos": "proper_noun",
+    "gender": "f",
+    "en": [
+      "Switzerland"
+    ],
+    "note_en": "Always with an article: 'die Schweiz', 'aus der Schweiz'."
+  },
+  "Schwester_n": {
+    "lemma_id": "Schwester_n",
+    "lemma": "Schwester",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Schwestern",
+    "en": [
+      "sister"
+    ]
+  },
+  "schwimmen_v": {
+    "lemma_id": "schwimmen_v",
+    "lemma": "schwimmen",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "geschwommen",
+    "irregular": true,
+    "en": [
+      "to swim"
+    ],
+    "note_en": "The perfect is usually with sein ('ist geschwommen'); haben is also heard when the swimming itself is the point."
+  },
+  "schön_adj": {
+    "lemma_id": "schön_adj",
+    "lemma": "schön",
+    "pos": "adjective",
+    "en": [
+      "beautiful",
+      "nice"
+    ]
+  },
+  "sechs_num": {
+    "lemma_id": "sechs_num",
+    "lemma": "sechs",
+    "pos": "numeral",
+    "en": [
+      "six"
+    ]
+  },
+  "sechzehn_num": {
+    "lemma_id": "sechzehn_num",
+    "lemma": "sechzehn",
+    "pos": "numeral",
+    "en": [
+      "sixteen"
+    ]
+  },
+  "sechzig_num": {
+    "lemma_id": "sechzig_num",
+    "lemma": "sechzig",
+    "pos": "numeral",
+    "en": [
+      "sixty"
+    ]
+  },
+  "sehen_v": {
+    "lemma_id": "sehen_v",
+    "lemma": "sehen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gesehen",
+    "irregular": true,
+    "en": [
+      "to see"
+    ],
+    "note_en": "Vowel change in the du- and er-form: du siehst, er sieht."
+  },
+  "sehr_adv": {
+    "lemma_id": "sehr_adv",
+    "lemma": "sehr",
+    "pos": "adverb",
+    "en": [
+      "very"
+    ]
+  },
+  "sein_art": {
+    "lemma_id": "sein_art",
+    "lemma": "sein",
+    "pos": "article",
+    "en": [
+      "his",
+      "its"
+    ],
+    "note_en": "Possessive article for er and es; it takes the same endings as ein."
+  },
+  "sein_v": {
+    "lemma_id": "sein_v",
+    "lemma": "sein",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "gewesen",
+    "irregular": true,
+    "en": [
+      "to be"
+    ],
+    "note_en": "The most important verb; it is irregular in the present: bin, bist, ist, sind, seid, sind."
+  },
+  "Seite_n": {
+    "lemma_id": "Seite_n",
+    "lemma": "Seite",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Seiten",
+    "en": [
+      "page",
+      "side"
+    ]
+  },
+  "September_n": {
+    "lemma_id": "September_n",
+    "lemma": "September",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Septembers",
+    "en": [
+      "September"
+    ],
+    "note_en": "'im September' = 'in September'."
+  },
+  "Sharma_prop": {
+    "lemma_id": "Sharma_prop",
+    "lemma": "Sharma",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "sich_pron": {
+    "lemma_id": "sich_pron",
+    "lemma": "sich",
+    "pos": "pronoun",
+    "en": [
+      "himself",
+      "herself",
+      "themselves"
+    ],
+    "note_en": "Reflexive pronoun for er, sie, es, sie (they) and Sie."
+  },
+  "Sie_pron": {
+    "lemma_id": "Sie_pron",
+    "lemma": "Sie",
+    "pos": "pronoun",
+    "en": [
+      "you (formal)"
+    ],
+    "note_en": "Always written with a capital S; same form for one or more people."
+  },
+  "sie_pron": {
+    "lemma_id": "sie_pron",
+    "lemma": "sie",
+    "pos": "pronoun",
+    "en": [
+      "she",
+      "they"
+    ],
+    "note_en": "Sie with a capital S is the formal 'you'."
+  },
+  "sieben_num": {
+    "lemma_id": "sieben_num",
+    "lemma": "sieben",
+    "pos": "numeral",
+    "en": [
+      "seven"
+    ]
+  },
+  "siebenundsechzig_num": {
+    "lemma_id": "siebenundsechzig_num",
+    "lemma": "siebenundsechzig",
+    "pos": "numeral",
+    "en": [
+      "sixty-seven"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "siebenundzwanzig_num": {
+    "lemma_id": "siebenundzwanzig_num",
+    "lemma": "siebenundzwanzig",
+    "pos": "numeral",
+    "en": [
+      "twenty-seven"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "siebzehn_num": {
+    "lemma_id": "siebzehn_num",
+    "lemma": "siebzehn",
+    "pos": "numeral",
+    "en": [
+      "seventeen"
+    ]
+  },
+  "siebzig_num": {
+    "lemma_id": "siebzig_num",
+    "lemma": "siebzig",
+    "pos": "numeral",
+    "en": [
+      "seventy"
+    ]
+  },
+  "Siemens_prop": {
+    "lemma_id": "Siemens_prop",
+    "lemma": "Siemens",
+    "pos": "proper_noun",
+    "en": [
+      "Siemens (German company)"
+    ]
+  },
+  "singen_v": {
+    "lemma_id": "singen_v",
+    "lemma": "singen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gesungen",
+    "irregular": true,
+    "en": [
+      "to sing"
+    ]
+  },
+  "Ski_n": {
+    "lemma_id": "Ski_n",
+    "lemma": "Ski",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Skier",
+    "genitive": "Skis",
+    "en": [
+      "ski"
+    ],
+    "note_en": "'Ski fahren' = 'to ski'."
+  },
+  "so_adv": {
+    "lemma_id": "so_adv",
+    "lemma": "so",
+    "pos": "adverb",
+    "en": [
+      "so",
+      "like this"
+    ],
+    "note_en": "'nicht so gut' = 'not so good'."
+  },
+  "Socke_n": {
+    "lemma_id": "Socke_n",
+    "lemma": "Socke",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Socken",
+    "en": [
+      "sock"
+    ],
+    "note_en": "Usually used in the plural: die Socken."
+  },
+  "Sofa_n": {
+    "lemma_id": "Sofa_n",
+    "lemma": "Sofa",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Sofas",
+    "genitive": "Sofas",
+    "en": [
+      "sofa"
+    ]
+  },
+  "Sofia_prop": {
+    "lemma_id": "Sofia_prop",
+    "lemma": "Sofia",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Sohn_n": {
+    "lemma_id": "Sohn_n",
+    "lemma": "Sohn",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Söhne",
+    "genitive": "Sohnes",
+    "en": [
+      "son"
+    ]
+  },
+  "Sommer_n": {
+    "lemma_id": "Sommer_n",
+    "lemma": "Sommer",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Sommer",
+    "genitive": "Sommers",
+    "en": [
+      "summer"
+    ]
+  },
+  "Sonne_n": {
+    "lemma_id": "Sonne_n",
+    "lemma": "Sonne",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Sonnen",
+    "en": [
+      "sun"
+    ]
+  },
+  "sonnig_adj": {
+    "lemma_id": "sonnig_adj",
+    "lemma": "sonnig",
+    "pos": "adjective",
+    "en": [
+      "sunny"
+    ]
+  },
+  "Sonntag_n": {
+    "lemma_id": "Sonntag_n",
+    "lemma": "Sonntag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Sonntage",
+    "genitive": "Sonntags",
+    "en": [
+      "Sunday"
+    ],
+    "note_en": "'am Sonntag' = 'on Sunday'."
+  },
+  "sonst_adv": {
+    "lemma_id": "sonst_adv",
+    "lemma": "sonst",
+    "pos": "adverb",
+    "en": [
+      "otherwise",
+      "else"
+    ]
+  },
+  "Spaghetti_n": {
+    "lemma_id": "Spaghetti_n",
+    "lemma": "Spaghetti",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "spaghetti"
+    ]
+  },
+  "Spanien_prop": {
+    "lemma_id": "Spanien_prop",
+    "lemma": "Spanien",
+    "pos": "proper_noun",
+    "en": [
+      "Spain"
+    ]
+  },
+  "Spanisch_n": {
+    "lemma_id": "Spanisch_n",
+    "lemma": "Spanisch",
+    "pos": "noun",
+    "gender": "n",
+    "en": [
+      "Spanish (language)"
+    ]
+  },
+  "spazieren-gehen_phr": {
+    "lemma_id": "spazieren-gehen_phr",
+    "lemma": "spazieren gehen",
+    "pos": "phrase",
+    "en": [
+      "to go for a walk"
+    ],
+    "note_en": "'spazieren' is used with gehen: 'Ich gehe im Park spazieren.'"
+  },
+  "Spiegel_n": {
+    "lemma_id": "Spiegel_n",
+    "lemma": "Spiegel",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Spiegel",
+    "genitive": "Spiegels",
+    "en": [
+      "mirror"
+    ]
+  },
+  "spielen_v": {
+    "lemma_id": "spielen_v",
+    "lemma": "spielen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gespielt",
+    "en": [
+      "to play"
+    ]
+  },
+  "Sport_n": {
+    "lemma_id": "Sport_n",
+    "lemma": "Sport",
+    "pos": "noun",
+    "gender": "m",
+    "genitive": "Sports",
+    "en": [
+      "sport",
+      "exercise"
+    ],
+    "note_en": "No plural in this meaning; 'Sport machen' = 'to do sport'."
+  },
+  "Sprache_n": {
+    "lemma_id": "Sprache_n",
+    "lemma": "Sprache",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Sprachen",
+    "en": [
+      "language"
+    ]
+  },
+  "sprechen_v": {
+    "lemma_id": "sprechen_v",
+    "lemma": "sprechen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gesprochen",
+    "irregular": true,
+    "en": [
+      "to speak",
+      "to talk"
+    ],
+    "note_en": "Vowel change e to i in the du and er/sie/es forms."
+  },
+  "spät_adj": {
+    "lemma_id": "spät_adj",
+    "lemma": "spät",
+    "pos": "adjective",
+    "en": [
+      "late"
+    ],
+    "note_en": "'Wie spät ist es?' = 'What time is it?'"
+  },
+  "später_adv": {
+    "lemma_id": "später_adv",
+    "lemma": "später",
+    "pos": "adverb",
+    "en": [
+      "later"
+    ],
+    "note_en": "'Bis später!' = 'See you later!'."
+  },
+  "Stadt_n": {
+    "lemma_id": "Stadt_n",
+    "lemma": "Stadt",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Städte",
+    "en": [
+      "city",
+      "town"
+    ]
+  },
+  "stark_adj": {
+    "lemma_id": "stark_adj",
+    "lemma": "stark",
+    "pos": "adjective",
+    "en": [
+      "strong"
+    ]
+  },
+  "stehen_v": {
+    "lemma_id": "stehen_v",
+    "lemma": "stehen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gestanden",
+    "irregular": true,
+    "en": [
+      "to stand"
+    ],
+    "note_en": "Also: 'Das Buch steht im Regal.'"
+  },
+  "Stift_n": {
+    "lemma_id": "Stift_n",
+    "lemma": "Stift",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Stifte",
+    "genitive": "Stifts",
+    "en": [
+      "pen"
+    ]
+  },
+  "Strand_n": {
+    "lemma_id": "Strand_n",
+    "lemma": "Strand",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Strände",
+    "genitive": "Strandes",
+    "en": [
+      "beach"
+    ]
+  },
+  "Straßenbahn_n": {
+    "lemma_id": "Straßenbahn_n",
+    "lemma": "Straßenbahn",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Straßenbahnen",
+    "en": [
+      "tram"
+    ]
+  },
+  "Student_n": {
+    "lemma_id": "Student_n",
+    "lemma": "Student",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Studenten",
+    "genitive": "Studenten",
+    "en": [
+      "student (man)"
+    ],
+    "note_en": "Weak noun: every form except the nominative singular ends in -en. Woman: die Studentin."
+  },
+  "Studentin_n": {
+    "lemma_id": "Studentin_n",
+    "lemma": "Studentin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Studentinnen",
+    "en": [
+      "student (woman)"
+    ]
+  },
+  "studieren_v": {
+    "lemma_id": "studieren_v",
+    "lemma": "studieren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "studiert",
+    "en": [
+      "to study (at university)"
+    ]
+  },
+  "Stuhl_n": {
+    "lemma_id": "Stuhl_n",
+    "lemma": "Stuhl",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Stühle",
+    "genitive": "Stuhls",
+    "en": [
+      "chair"
+    ]
+  },
+  "Stunde_n": {
+    "lemma_id": "Stunde_n",
+    "lemma": "Stunde",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Stunden",
+    "en": [
+      "hour",
+      "lesson"
+    ]
+  },
+  "Stück_n": {
+    "lemma_id": "Stück_n",
+    "lemma": "Stück",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Stücke",
+    "genitive": "Stücks",
+    "en": [
+      "piece"
+    ]
+  },
+  "suchen_v": {
+    "lemma_id": "suchen_v",
+    "lemma": "suchen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gesucht",
+    "en": [
+      "to look for"
+    ]
+  },
+  "super_intj": {
+    "lemma_id": "super_intj",
+    "lemma": "super",
+    "pos": "interjection",
+    "en": [
+      "great",
+      "super"
+    ],
+    "note_en": "Also used as an adjective that never changes."
+  },
+  "Supermarkt_n": {
+    "lemma_id": "Supermarkt_n",
+    "lemma": "Supermarkt",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Supermärkte",
+    "genitive": "Supermarkts",
+    "en": [
+      "supermarket"
+    ]
+  },
+  "Suppe_n": {
+    "lemma_id": "Suppe_n",
+    "lemma": "Suppe",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Suppen",
+    "en": [
+      "soup"
+    ]
+  },
+  "Suresh_prop": {
+    "lemma_id": "Suresh_prop",
+    "lemma": "Suresh",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "T-Shirt_n": {
+    "lemma_id": "T-Shirt_n",
+    "lemma": "T-Shirt",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "T-Shirts",
+    "genitive": "T-Shirts",
+    "en": [
+      "T-shirt"
+    ]
+  },
+  "Tablette_n": {
+    "lemma_id": "Tablette_n",
+    "lemma": "Tablette",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Tabletten",
+    "en": [
+      "tablet",
+      "pill"
+    ]
+  },
+  "Tag_n": {
+    "lemma_id": "Tag_n",
+    "lemma": "Tag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Tage",
+    "genitive": "Tages",
+    "en": [
+      "day"
+    ],
+    "note_en": "'Guten Tag' is the formal hello for the day."
+  },
+  "Tante_n": {
+    "lemma_id": "Tante_n",
+    "lemma": "Tante",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Tanten",
+    "en": [
+      "aunt"
+    ]
+  },
+  "tanzen_v": {
+    "lemma_id": "tanzen_v",
+    "lemma": "tanzen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "getanzt",
+    "en": [
+      "to dance"
+    ]
+  },
+  "Tasche_n": {
+    "lemma_id": "Tasche_n",
+    "lemma": "Tasche",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Taschen",
+    "en": [
+      "bag"
+    ]
+  },
+  "Taxi_n": {
+    "lemma_id": "Taxi_n",
+    "lemma": "Taxi",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Taxis",
+    "genitive": "Taxis",
+    "en": [
+      "taxi"
+    ]
+  },
+  "Tee_n": {
+    "lemma_id": "Tee_n",
+    "lemma": "Tee",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Tees",
+    "genitive": "Tees",
+    "en": [
+      "tea"
+    ]
+  },
+  "Telefon_n": {
+    "lemma_id": "Telefon_n",
+    "lemma": "Telefon",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Telefone",
+    "genitive": "Telefons",
+    "en": [
+      "telephone"
+    ]
+  },
+  "telefonieren_v": {
+    "lemma_id": "telefonieren_v",
+    "lemma": "telefonieren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "telefoniert",
+    "en": [
+      "to phone",
+      "to talk on the phone"
+    ]
+  },
+  "Telefonnummer_n": {
+    "lemma_id": "Telefonnummer_n",
+    "lemma": "Telefonnummer",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Telefonnummern",
+    "en": [
+      "phone number"
+    ]
+  },
+  "Tennis_n": {
+    "lemma_id": "Tennis_n",
+    "lemma": "Tennis",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Tennis",
+    "en": [
+      "tennis"
+    ]
+  },
+  "Termin_n": {
+    "lemma_id": "Termin_n",
+    "lemma": "Termin",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Termine",
+    "genitive": "Termins",
+    "en": [
+      "appointment",
+      "date"
+    ]
+  },
+  "Test_n": {
+    "lemma_id": "Test_n",
+    "lemma": "Test",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Tests",
+    "genitive": "Tests",
+    "en": [
+      "test"
+    ]
+  },
+  "teuer_adj": {
+    "lemma_id": "teuer_adj",
+    "lemma": "teuer",
+    "pos": "adjective",
+    "en": [
+      "expensive"
+    ],
+    "note_en": "Loses the e before an ending: 'ein teures Auto'."
+  },
+  "Text_n": {
+    "lemma_id": "Text_n",
+    "lemma": "Text",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Texte",
+    "genitive": "Textes",
+    "en": [
+      "text"
+    ]
+  },
+  "Tim_prop": {
+    "lemma_id": "Tim_prop",
+    "lemma": "Tim",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Tisch_n": {
+    "lemma_id": "Tisch_n",
+    "lemma": "Tisch",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Tische",
+    "genitive": "Tisches",
+    "en": [
+      "table"
+    ]
+  },
+  "Tochter_n": {
+    "lemma_id": "Tochter_n",
+    "lemma": "Tochter",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Töchter",
+    "en": [
+      "daughter"
+    ]
+  },
+  "Toilette_n": {
+    "lemma_id": "Toilette_n",
+    "lemma": "Toilette",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Toiletten",
+    "en": [
+      "toilet"
+    ]
+  },
+  "toll_adj": {
+    "lemma_id": "toll_adj",
+    "lemma": "toll",
+    "pos": "adjective",
+    "en": [
+      "great",
+      "fantastic"
+    ]
+  },
+  "Tom_prop": {
+    "lemma_id": "Tom_prop",
+    "lemma": "Tom",
+    "pos": "proper_noun",
+    "en": [
+      "first name"
+    ]
+  },
+  "Tomate_n": {
+    "lemma_id": "Tomate_n",
+    "lemma": "Tomate",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Tomaten",
+    "en": [
+      "tomato"
+    ]
+  },
+  "tragen_v": {
+    "lemma_id": "tragen_v",
+    "lemma": "tragen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "getragen",
+    "irregular": true,
+    "en": [
+      "to wear",
+      "to carry"
+    ],
+    "note_en": "The stem vowel changes a to ä: du trägst, er trägt."
+  },
+  "trinken_v": {
+    "lemma_id": "trinken_v",
+    "lemma": "trinken",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "getrunken",
+    "irregular": true,
+    "en": [
+      "to drink"
+    ]
+  },
+  "tschüss_intj": {
+    "lemma_id": "tschüss_intj",
+    "lemma": "tschüss",
+    "pos": "interjection",
+    "en": [
+      "bye"
+    ],
+    "note_en": "Informal goodbye."
+  },
+  "tun_v": {
+    "lemma_id": "tun_v",
+    "lemma": "tun",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "getan",
+    "irregular": true,
+    "en": [
+      "to do"
+    ]
+  },
+  "Tür_n": {
+    "lemma_id": "Tür_n",
+    "lemma": "Tür",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Türen",
+    "en": [
+      "door"
+    ]
+  },
+  "Türkei_prop": {
+    "lemma_id": "Türkei_prop",
+    "lemma": "Türkei",
+    "pos": "proper_noun",
+    "gender": "f",
+    "en": [
+      "Turkey"
+    ],
+    "note_en": "Always with an article: 'die Türkei', 'aus der Türkei'."
+  },
+  "Türkisch_n": {
+    "lemma_id": "Türkisch_n",
+    "lemma": "Türkisch",
+    "pos": "noun",
+    "gender": "n",
+    "en": [
+      "Turkish (language)"
+    ]
+  },
+  "U-Bahn_n": {
+    "lemma_id": "U-Bahn_n",
+    "lemma": "U-Bahn",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "U-Bahnen",
+    "en": [
+      "underground",
+      "subway"
+    ]
+  },
+  "Uhr_n": {
+    "lemma_id": "Uhr_n",
+    "lemma": "Uhr",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Uhren",
+    "en": [
+      "clock",
+      "watch",
+      "o'clock"
+    ],
+    "note_en": "In times it means 'o'clock': 'Es ist drei Uhr'."
+  },
+  "um_prep": {
+    "lemma_id": "um_prep",
+    "lemma": "um",
+    "pos": "preposition",
+    "en": [
+      "at",
+      "around"
+    ],
+    "note_en": "'um acht Uhr' = 'at eight o'clock'; takes the accusative."
+  },
+  "und_conj": {
+    "lemma_id": "und_conj",
+    "lemma": "und",
+    "pos": "conjunction",
+    "en": [
+      "and"
+    ]
+  },
+  "Universität_n": {
+    "lemma_id": "Universität_n",
+    "lemma": "Universität",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Universitäten",
+    "en": [
+      "university"
+    ]
+  },
+  "unser_art": {
+    "lemma_id": "unser_art",
+    "lemma": "unser",
+    "pos": "article",
+    "en": [
+      "our"
+    ],
+    "note_en": "Possessive article; it takes the same endings as ein."
+  },
+  "Urlaub_n": {
+    "lemma_id": "Urlaub_n",
+    "lemma": "Urlaub",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Urlaube",
+    "genitive": "Urlaubs",
+    "en": [
+      "holiday",
+      "vacation"
+    ],
+    "note_en": "Mostly used in the singular: 'im Urlaub' = 'on holiday'."
+  },
+  "USA_prop": {
+    "lemma_id": "USA_prop",
+    "lemma": "USA",
+    "pos": "proper_noun",
+    "gender": "pl_only",
+    "en": [
+      "the USA"
+    ],
+    "note_en": "Plural: 'die USA', 'aus den USA'."
+  },
+  "Vater_n": {
+    "lemma_id": "Vater_n",
+    "lemma": "Vater",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Väter",
+    "genitive": "Vaters",
+    "en": [
+      "father"
+    ]
+  },
+  "verheiratet_adj": {
+    "lemma_id": "verheiratet_adj",
+    "lemma": "verheiratet",
+    "pos": "adjective",
+    "en": [
+      "married"
+    ]
+  },
+  "Verkäufer_n": {
+    "lemma_id": "Verkäufer_n",
+    "lemma": "Verkäufer",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Verkäufer",
+    "genitive": "Verkäufers",
+    "en": [
+      "sales assistant (man)",
+      "shop assistant (man)"
+    ],
+    "note_en": "Woman: die Verkäuferin."
+  },
+  "Verkäuferin_n": {
+    "lemma_id": "Verkäuferin_n",
+    "lemma": "Verkäuferin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Verkäuferinnen",
+    "en": [
+      "sales assistant (woman)",
+      "shop assistant (woman)"
+    ]
+  },
+  "viel_adv": {
+    "lemma_id": "viel_adv",
+    "lemma": "viel",
+    "pos": "adverb",
+    "en": [
+      "a lot",
+      "much"
+    ],
+    "note_en": "Before a noun it is also an adjective: viel Zeit = a lot of time."
+  },
+  "vier_num": {
+    "lemma_id": "vier_num",
+    "lemma": "vier",
+    "pos": "numeral",
+    "en": [
+      "four"
+    ]
+  },
+  "Viertel_n": {
+    "lemma_id": "Viertel_n",
+    "lemma": "Viertel",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Viertel",
+    "genitive": "Viertels",
+    "en": [
+      "quarter"
+    ],
+    "note_en": "'Viertel nach drei' = 'quarter past three'."
+  },
+  "vierunddreißig_num": {
+    "lemma_id": "vierunddreißig_num",
+    "lemma": "vierunddreißig",
+    "pos": "numeral",
+    "en": [
+      "thirty-four"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "vierundfünfzig_num": {
+    "lemma_id": "vierundfünfzig_num",
+    "lemma": "vierundfünfzig",
+    "pos": "numeral",
+    "en": [
+      "fifty-four"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "vierzehn_num": {
+    "lemma_id": "vierzehn_num",
+    "lemma": "vierzehn",
+    "pos": "numeral",
+    "en": [
+      "fourteen"
+    ]
+  },
+  "vierzig_num": {
+    "lemma_id": "vierzig_num",
+    "lemma": "vierzig",
+    "pos": "numeral",
+    "en": [
+      "forty"
+    ]
+  },
+  "voll_adj": {
+    "lemma_id": "voll_adj",
+    "lemma": "voll",
+    "pos": "adjective",
+    "en": [
+      "full"
+    ]
+  },
+  "von_prep": {
+    "lemma_id": "von_prep",
+    "lemma": "von",
+    "pos": "preposition",
+    "en": [
+      "from",
+      "of"
+    ],
+    "note_en": "Always with the dative."
+  },
+  "vor_prep": {
+    "lemma_id": "vor_prep",
+    "lemma": "vor",
+    "pos": "preposition",
+    "en": [
+      "before",
+      "in front of",
+      "to (time)"
+    ],
+    "note_en": "'Viertel vor drei' = 'quarter to three'; takes the accusative or the dative."
+  },
+  "vorbeikommen_v": {
+    "lemma_id": "vorbeikommen_v",
+    "lemma": "vorbeikommen",
+    "pos": "verb",
+    "separable_prefix": "vorbei",
+    "perfect_auxiliary": "sein",
+    "participle": "vorbeigekommen",
+    "irregular": true,
+    "en": [
+      "to drop by",
+      "to come over"
+    ],
+    "note_en": "Separable: the prefix 'vorbei' goes to the end of the sentence ('vorbei' is split off in the present)."
+  },
+  "vorgestern_adv": {
+    "lemma_id": "vorgestern_adv",
+    "lemma": "vorgestern",
+    "pos": "adverb",
+    "en": [
+      "the day before yesterday"
+    ]
+  },
+  "vorher_adv": {
+    "lemma_id": "vorher_adv",
+    "lemma": "vorher",
+    "pos": "adverb",
+    "en": [
+      "before",
+      "beforehand"
+    ]
+  },
+  "Vormittag_n": {
+    "lemma_id": "Vormittag_n",
+    "lemma": "Vormittag",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Vormittage",
+    "genitive": "Vormittags",
+    "en": [
+      "morning",
+      "late morning"
+    ],
+    "note_en": "'am Vormittag' = 'in the morning' (before noon)."
+  },
+  "vorsichtig_adj": {
+    "lemma_id": "vorsichtig_adj",
+    "lemma": "vorsichtig",
+    "pos": "adjective",
+    "en": [
+      "careful",
+      "carefully"
+    ]
+  },
+  "vorstellen_v": {
+    "lemma_id": "vorstellen_v",
+    "lemma": "vorstellen",
+    "pos": "verb",
+    "separable_prefix": "vor",
+    "perfect_auxiliary": "haben",
+    "participle": "vorgestellt",
+    "en": [
+      "to introduce",
+      "to present"
+    ],
+    "note_en": "'sich vorstellen' = 'to introduce oneself': 'Bitte stellen Sie sich vor.'"
+  },
+  "wandern_v": {
+    "lemma_id": "wandern_v",
+    "lemma": "wandern",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "gewandert",
+    "en": [
+      "to hike"
+    ]
+  },
+  "wann_adv": {
+    "lemma_id": "wann_adv",
+    "lemma": "wann",
+    "pos": "adverb",
+    "en": [
+      "when"
+    ],
+    "note_en": "Question word."
+  },
+  "warm_adj": {
+    "lemma_id": "warm_adj",
+    "lemma": "warm",
+    "pos": "adjective",
+    "en": [
+      "warm"
+    ]
+  },
+  "warten_v": {
+    "lemma_id": "warten_v",
+    "lemma": "warten",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gewartet",
+    "en": [
+      "to wait"
+    ]
+  },
+  "warum_adv": {
+    "lemma_id": "warum_adv",
+    "lemma": "warum",
+    "pos": "adverb",
+    "en": [
+      "why"
+    ],
+    "note_en": "Question word."
+  },
+  "was_pron": {
+    "lemma_id": "was_pron",
+    "lemma": "was",
+    "pos": "pronoun",
+    "en": [
+      "what"
+    ]
+  },
+  "Wasser_n": {
+    "lemma_id": "Wasser_n",
+    "lemma": "Wasser",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Wassers",
+    "en": [
+      "water"
+    ],
+    "note_en": "Has no everyday plural."
+  },
+  "Weber_prop": {
+    "lemma_id": "Weber_prop",
+    "lemma": "Weber",
+    "pos": "proper_noun",
+    "en": [
+      "surname"
+    ]
+  },
+  "Wecker_n": {
+    "lemma_id": "Wecker_n",
+    "lemma": "Wecker",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Wecker",
+    "genitive": "Weckers",
+    "en": [
+      "alarm clock"
+    ]
+  },
+  "wehtun_v": {
+    "lemma_id": "wehtun_v",
+    "lemma": "wehtun",
+    "pos": "verb",
+    "separable_prefix": "weh",
+    "perfect_auxiliary": "haben",
+    "participle": "wehgetan",
+    "irregular": true,
+    "en": [
+      "to hurt"
+    ],
+    "note_en": "'Mein Kopf tut weh.' = 'My head hurts.'"
+  },
+  "Wein_n": {
+    "lemma_id": "Wein_n",
+    "lemma": "Wein",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Weine",
+    "genitive": "Weines",
+    "en": [
+      "wine"
+    ]
+  },
+  "weiß_adj": {
+    "lemma_id": "weiß_adj",
+    "lemma": "weiß",
+    "pos": "adjective",
+    "en": [
+      "white"
+    ]
+  },
+  "weit_adj": {
+    "lemma_id": "weit_adj",
+    "lemma": "weit",
+    "pos": "adjective",
+    "en": [
+      "far"
+    ]
+  },
+  "welcher_art": {
+    "lemma_id": "welcher_art",
+    "lemma": "welcher",
+    "pos": "article",
+    "en": [
+      "which"
+    ],
+    "note_en": "Endings like der: welcher, welche, welches."
+  },
+  "wer_pron": {
+    "lemma_id": "wer_pron",
+    "lemma": "wer",
+    "pos": "pronoun",
+    "en": [
+      "who"
+    ]
+  },
+  "werden_v": {
+    "lemma_id": "werden_v",
+    "lemma": "werden",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "geworden",
+    "irregular": true,
+    "en": [
+      "to become",
+      "to get"
+    ],
+    "note_en": "Also the auxiliary of the future: 'Ich werde kommen.'"
+  },
+  "Wetter_n": {
+    "lemma_id": "Wetter_n",
+    "lemma": "Wetter",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Wetters",
+    "en": [
+      "weather"
+    ],
+    "note_en": "Used without a plural."
+  },
+  "wie_adv": {
+    "lemma_id": "wie_adv",
+    "lemma": "wie",
+    "pos": "adverb",
+    "en": [
+      "how"
+    ],
+    "note_en": "Question word; 'Wie viel?' means 'How much?'."
+  },
+  "Wiederhören_n": {
+    "lemma_id": "Wiederhören_n",
+    "lemma": "Wiederhören",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Wiederhörens",
+    "en": [
+      "hearing again"
+    ],
+    "note_en": "Only in 'Auf Wiederhören!' (goodbye on the phone)."
+  },
+  "Wiedersehen_n": {
+    "lemma_id": "Wiedersehen_n",
+    "lemma": "Wiedersehen",
+    "pos": "noun",
+    "gender": "n",
+    "genitive": "Wiedersehens",
+    "en": [
+      "seeing again"
+    ],
+    "note_en": "Only in 'Auf Wiedersehen!' (goodbye, formal)."
+  },
+  "Wien_prop": {
+    "lemma_id": "Wien_prop",
+    "lemma": "Wien",
+    "pos": "proper_noun",
+    "en": [
+      "Vienna (capital of Austria)"
+    ]
+  },
+  "Wind_n": {
+    "lemma_id": "Wind_n",
+    "lemma": "Wind",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Winde",
+    "genitive": "Windes",
+    "en": [
+      "wind"
+    ]
+  },
+  "windig_adj": {
+    "lemma_id": "windig_adj",
+    "lemma": "windig",
+    "pos": "adjective",
+    "en": [
+      "windy"
+    ]
+  },
+  "Winter_n": {
+    "lemma_id": "Winter_n",
+    "lemma": "Winter",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Winter",
+    "genitive": "Winters",
+    "en": [
+      "winter"
+    ]
+  },
+  "wir_pron": {
+    "lemma_id": "wir_pron",
+    "lemma": "wir",
+    "pos": "pronoun",
+    "en": [
+      "we"
+    ]
+  },
+  "wo_adv": {
+    "lemma_id": "wo_adv",
+    "lemma": "wo",
+    "pos": "adverb",
+    "en": [
+      "where"
+    ],
+    "note_en": "Question word."
+  },
+  "Woche_n": {
+    "lemma_id": "Woche_n",
+    "lemma": "Woche",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Wochen",
+    "en": [
+      "week"
+    ]
+  },
+  "Wochenende_n": {
+    "lemma_id": "Wochenende_n",
+    "lemma": "Wochenende",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Wochenenden",
+    "genitive": "Wochenendes",
+    "en": [
+      "weekend"
+    ]
+  },
+  "woher_adv": {
+    "lemma_id": "woher_adv",
+    "lemma": "woher",
+    "pos": "adverb",
+    "en": [
+      "where from"
+    ],
+    "note_en": "Question word."
+  },
+  "wohin_adv": {
+    "lemma_id": "wohin_adv",
+    "lemma": "wohin",
+    "pos": "adverb",
+    "en": [
+      "where to"
+    ],
+    "note_en": "Question word."
+  },
+  "wohnen_v": {
+    "lemma_id": "wohnen_v",
+    "lemma": "wohnen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gewohnt",
+    "en": [
+      "to live",
+      "to reside"
+    ]
+  },
+  "Wohnung_n": {
+    "lemma_id": "Wohnung_n",
+    "lemma": "Wohnung",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Wohnungen",
+    "en": [
+      "flat",
+      "apartment"
+    ]
+  },
+  "Wohnzimmer_n": {
+    "lemma_id": "Wohnzimmer_n",
+    "lemma": "Wohnzimmer",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Wohnzimmer",
+    "genitive": "Wohnzimmers",
+    "en": [
+      "living room"
+    ]
+  },
+  "Wolke_n": {
+    "lemma_id": "Wolke_n",
+    "lemma": "Wolke",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Wolken",
+    "en": [
+      "cloud"
+    ]
+  },
+  "wollen_v": {
+    "lemma_id": "wollen_v",
+    "lemma": "wollen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gewollt",
+    "irregular": true,
+    "en": [
+      "to want to"
+    ],
+    "note_en": "Modal verb: the second verb goes to the end as an infinitive. No ending in ich and er/sie/es: ich will, er will."
+  },
+  "Yilmaz_prop": {
+    "lemma_id": "Yilmaz_prop",
+    "lemma": "Yilmaz",
+    "pos": "proper_noun",
+    "en": [
+      "family name"
+    ]
+  },
+  "zahlen_v": {
+    "lemma_id": "zahlen_v",
+    "lemma": "zahlen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gezahlt",
+    "en": [
+      "to pay"
+    ]
+  },
+  "Zahn_n": {
+    "lemma_id": "Zahn_n",
+    "lemma": "Zahn",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Zähne",
+    "genitive": "Zahnes",
+    "en": [
+      "tooth"
+    ],
+    "note_en": "'Zähne putzen' = 'to brush your teeth'."
+  },
+  "zehn_num": {
+    "lemma_id": "zehn_num",
+    "lemma": "zehn",
+    "pos": "numeral",
+    "en": [
+      "ten"
+    ]
+  },
+  "Zeit_n": {
+    "lemma_id": "Zeit_n",
+    "lemma": "Zeit",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Zeiten",
+    "en": [
+      "time"
+    ]
+  },
+  "Zeitung_n": {
+    "lemma_id": "Zeitung_n",
+    "lemma": "Zeitung",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Zeitungen",
+    "en": [
+      "newspaper"
+    ]
+  },
+  "ziemlich_adv": {
+    "lemma_id": "ziemlich_adv",
+    "lemma": "ziemlich",
+    "pos": "adverb",
+    "en": [
+      "quite",
+      "fairly"
+    ]
+  },
+  "Zimmer_n": {
+    "lemma_id": "Zimmer_n",
+    "lemma": "Zimmer",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Zimmer",
+    "genitive": "Zimmers",
+    "en": [
+      "room"
+    ]
+  },
+  "zu_prep": {
+    "lemma_id": "zu_prep",
+    "lemma": "zu",
+    "pos": "preposition",
+    "en": [
+      "to",
+      "at"
+    ],
+    "note_en": "Takes the dative: 'zu Fuß' = 'on foot'."
+  },
+  "zuerst_adv": {
+    "lemma_id": "zuerst_adv",
+    "lemma": "zuerst",
+    "pos": "adverb",
+    "en": [
+      "first",
+      "at first"
+    ]
+  },
+  "Zug_n": {
+    "lemma_id": "Zug_n",
+    "lemma": "Zug",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Züge",
+    "genitive": "Zuges",
+    "en": [
+      "train"
+    ]
+  },
+  "zumachen_v": {
+    "lemma_id": "zumachen_v",
+    "lemma": "zumachen",
+    "pos": "verb",
+    "separable_prefix": "zu",
+    "perfect_auxiliary": "haben",
+    "participle": "zugemacht",
+    "en": [
+      "to close",
+      "to shut"
+    ]
+  },
+  "zurückkommen_v": {
+    "lemma_id": "zurückkommen_v",
+    "lemma": "zurückkommen",
+    "pos": "verb",
+    "separable_prefix": "zurück",
+    "perfect_auxiliary": "sein",
+    "participle": "zurückgekommen",
+    "irregular": true,
+    "en": [
+      "to come back"
+    ],
+    "note_en": "Separable: the prefix 'zurück' goes to the end of the sentence ('zurück' is split off in the present)."
+  },
+  "zusammen_adv": {
+    "lemma_id": "zusammen_adv",
+    "lemma": "zusammen",
+    "pos": "adverb",
+    "en": [
+      "together"
+    ]
+  },
+  "zwanzig_num": {
+    "lemma_id": "zwanzig_num",
+    "lemma": "zwanzig",
+    "pos": "numeral",
+    "en": [
+      "twenty"
+    ]
+  },
+  "zwei_num": {
+    "lemma_id": "zwei_num",
+    "lemma": "zwei",
+    "pos": "numeral",
+    "en": [
+      "two"
+    ]
+  },
+  "zweiunddreißig_num": {
+    "lemma_id": "zweiunddreißig_num",
+    "lemma": "zweiunddreißig",
+    "pos": "numeral",
+    "en": [
+      "thirty-two"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "zweiundzwanzig_num": {
+    "lemma_id": "zweiundzwanzig_num",
+    "lemma": "zweiundzwanzig",
+    "pos": "numeral",
+    "en": [
+      "twenty-two"
+    ],
+    "note_en": "Units come first, then 'und', then the tens: einundzwanzig = one-and-twenty."
+  },
+  "zwölf_num": {
+    "lemma_id": "zwölf_num",
+    "lemma": "zwölf",
+    "pos": "numeral",
+    "en": [
+      "twelve"
+    ]
+  },
+  "Zürich_prop": {
+    "lemma_id": "Zürich_prop",
+    "lemma": "Zürich",
+    "pos": "proper_noun",
+    "en": [
+      "Zurich (city in Switzerland)"
+    ]
+  },
+  "Ärztin_n": {
+    "lemma_id": "Ärztin_n",
+    "lemma": "Ärztin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Ärztinnen",
+    "en": [
+      "doctor (woman)"
+    ]
+  },
+  "öffnen_v": {
+    "lemma_id": "öffnen_v",
+    "lemma": "öffnen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geöffnet",
+    "en": [
+      "to open"
+    ],
+    "note_en": "An e is inserted before -st and -t because the stem ends in -n after a consonant."
+  },
+  "Österreich_prop": {
+    "lemma_id": "Österreich_prop",
+    "lemma": "Österreich",
+    "pos": "proper_noun",
+    "en": [
+      "Austria"
+    ]
+  },
+  "über_prep": {
+    "lemma_id": "über_prep",
+    "lemma": "über",
+    "pos": "preposition",
+    "en": [
+      "about",
+      "over",
+      "above"
+    ],
+    "note_en": "Takes the accusative or the dative."
+  },
+  "übermorgen_adv": {
+    "lemma_id": "übermorgen_adv",
+    "lemma": "übermorgen",
+    "pos": "adverb",
+    "en": [
+      "the day after tomorrow"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # 0004: Optional Google Cloud speech backends
 
-Status: accepted
+Status: accepted; superseded in part by [0005](0005-google-only-tts-drop-parakeet.md): Google is now the only text-to-speech backend (speech-to-text stays optional)
 
 ## Context
 

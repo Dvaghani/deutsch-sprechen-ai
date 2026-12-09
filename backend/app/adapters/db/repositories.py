@@ -5,20 +5,23 @@ Each repository wraps one ``Session`` and never commits: the caller owns the tra
 by ``learner_id``.
 """
 
+import sys
 from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import replace
 from datetime import UTC, datetime
 from typing import Any
 
-from sqlalchemy import delete, select
+from sqlalchemy import delete, func, select
 from sqlalchemy.orm import Session
 
 from app.adapters.db.tables import (
     Base,
     ErrorRecordRow,
+    ExerciseResultRow,
     ExerciseRow,
     LearnerFactRow,
     LearnerRow,
+    LessonProgressRow,
     LessonRow,
     PatternRow,
     SessionSummaryRow,
@@ -32,7 +35,9 @@ from app.domain.content import (
     SyncCounts,
 )
 from app.domain.patterns import pattern_id_for
+from app.domain.progress import ExerciseResult, LessonProgressRecord
 from app.domain.schemas import (
+    CefrLevel,
     ErrorRecord,
     Exercise,
     Learner,
@@ -300,6 +305,89 @@ class SqlFactRepository(_Base):
         )
 
 
+class SqlProgressRepository(_Base):
+    """Per-learner lesson progress and per-exercise results."""
+
+    @staticmethod
+    def _progress_to_domain(row: LessonProgressRow) -> LessonProgressRecord:
+        return LessonProgressRecord(
+            lesson_id=row.lesson_id,
+            max_slide_seen=row.max_slide_seen,
+            exercises_attempted=row.exercises_attempted,
+            exercises_correct_first_try=row.exercises_correct_first_try,
+            exercises_correct=row.exercises_correct,
+            completed_at=None if row.completed_at is None else _utc(row.completed_at),
+            updated_at=_utc(row.updated_at),
+        )
+
+    @staticmethod
+    def _result_to_domain(row: ExerciseResultRow) -> ExerciseResult:
+        return ExerciseResult(
+            exercise_id=row.exercise_id,
+            lesson_id=row.lesson_id,
+            first_try_correct=row.first_try_correct,
+            latest_correct=row.latest_correct,
+            latest_answer=row.latest_answer,
+            last_wrong_answer=row.last_wrong_answer,
+            attempts=row.attempts,
+            updated_at=_utc(row.updated_at),
+        )
+
+    def get_lesson_progress(self, learner_id: str, lesson_id: str) -> LessonProgressRecord | None:
+        row = self._session.get(LessonProgressRow, (learner_id, lesson_id))
+        return None if row is None else self._progress_to_domain(row)
+
+    def list_lesson_progress(self, learner_id: str) -> dict[str, LessonProgressRecord]:
+        rows = self._session.scalars(
+            select(LessonProgressRow).where(LessonProgressRow.learner_id == learner_id)
+        )
+        return {row.lesson_id: self._progress_to_domain(row) for row in rows}
+
+    def save_lesson_progress(self, learner_id: str, progress: LessonProgressRecord) -> None:
+        self._require_learner(learner_id)
+        row = self._session.get(LessonProgressRow, (learner_id, progress.lesson_id))
+        if row is None:
+            row = LessonProgressRow(learner_id=learner_id, lesson_id=progress.lesson_id)
+            self._session.add(row)
+        row.max_slide_seen = progress.max_slide_seen
+        row.exercises_attempted = progress.exercises_attempted
+        row.exercises_correct_first_try = progress.exercises_correct_first_try
+        row.exercises_correct = progress.exercises_correct
+        row.completed_at = None if progress.completed_at is None else _utc(progress.completed_at)
+        row.updated_at = _utc(progress.updated_at)
+        self._session.flush()
+
+    def get_exercise_result(self, learner_id: str, exercise_id: str) -> ExerciseResult | None:
+        row = self._session.get(ExerciseResultRow, (learner_id, exercise_id))
+        return None if row is None else self._result_to_domain(row)
+
+    def list_exercise_results(self, learner_id: str, lesson_id: str) -> list[ExerciseResult]:
+        rows = self._session.scalars(
+            select(ExerciseResultRow)
+            .where(
+                ExerciseResultRow.learner_id == learner_id,
+                ExerciseResultRow.lesson_id == lesson_id,
+            )
+            .order_by(ExerciseResultRow.exercise_id)
+        )
+        return [self._result_to_domain(row) for row in rows]
+
+    def save_exercise_result(self, learner_id: str, result: ExerciseResult) -> None:
+        self._require_learner(learner_id)
+        row = self._session.get(ExerciseResultRow, (learner_id, result.exercise_id))
+        if row is None:
+            row = ExerciseResultRow(learner_id=learner_id, exercise_id=result.exercise_id)
+            self._session.add(row)
+        row.lesson_id = result.lesson_id
+        row.first_try_correct = result.first_try_correct
+        row.latest_correct = result.latest_correct
+        row.latest_answer = result.latest_answer
+        row.last_wrong_answer = result.last_wrong_answer
+        row.attempts = result.attempts
+        row.updated_at = _utc(result.updated_at)
+        self._session.flush()
+
+
 def _skill_values(spec: SkillItemSpec) -> dict[str, Any]:
     data = spec.model_dump(mode="json")
     return {name: data[name] for name in _SKILL_COLUMNS}
@@ -368,6 +456,34 @@ class SqlContentRepository(_Base):
             .order_by(ExerciseRow.difficulty, ExerciseRow.exercise_id)
         )
         return tuple(Exercise.model_validate(row.payload) for row in rows)
+
+    def get_exercise(self, exercise_id: str) -> Exercise:
+        row = self._session.get(ExerciseRow, exercise_id)
+        if row is None:
+            raise NotFoundError(f"exercise {exercise_id!r} does not exist")
+        return Exercise.model_validate(row.payload)
+
+    def list_lessons(self, level: CefrLevel) -> tuple[Lesson, ...]:
+        rows = self._session.scalars(select(LessonRow).where(LessonRow.level == level))
+        lessons = [Lesson.model_validate(row.payload) for row in rows]
+        order = {
+            skill_id: position
+            for skill_id, position in self._session.execute(
+                select(SkillItemRow.skill_id, SkillItemRow.order)
+            )
+        }
+
+        def curriculum_position(lesson: Lesson) -> tuple[int, str]:
+            # A skill id without an item cannot happen in validated content; sort it last.
+            return min(order.get(s, sys.maxsize) for s in lesson.skill_ids), lesson.lesson_id
+
+        return tuple(sorted(lessons, key=curriculum_position))
+
+    def count_exercises(self) -> dict[str, int]:
+        rows = self._session.execute(
+            select(ExerciseRow.lesson_id, func.count()).group_by(ExerciseRow.lesson_id)
+        )
+        return {lesson_id: count for lesson_id, count in rows}
 
     def replace_all(
         self, skills: Sequence[SkillItemSpec], bundles: Sequence[LessonBundle]

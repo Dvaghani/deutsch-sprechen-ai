@@ -1,5 +1,7 @@
 import { pictureUrl } from "../../api/client";
 import type { NounCardBlock as NounCardBlockData } from "../../domain/schemas";
+import { GermanWords } from "../GermanWords";
+import { SpeakButton } from "../SpeakButton";
 
 export interface NounCardBlockProps {
   readonly block: NounCardBlockData;
@@ -28,16 +30,21 @@ export function NounCardBlock({ block, active = false }: NounCardBlockProps) {
 
       <div className="block-noun-card__body">
         <div className="block-noun-card__head">
-          <span className={`gender-badge gender-${block.article}`}>{block.article}</span>
+          <span lang="de" className={`gender-badge gender-${block.article}`}>
+            <GermanWords text={block.article} />
+          </span>
           <span lang="de" className="block-noun-card__noun">
-            {block.noun}
+            <GermanWords text={block.noun} />
           </span>
         </div>
         <p className="block-noun-card__en">{block.en}</p>
         <p className="block-noun-card__plural">
           {block.plural !== null ? (
             <>
-              Plural: <span lang="de">die {block.plural}</span>
+              Plural:{" "}
+              <span lang="de">
+                <GermanWords text={`die ${block.plural}`} />
+              </span>
             </>
           ) : (
             "No plural form"
@@ -45,15 +52,7 @@ export function NounCardBlock({ block, active = false }: NounCardBlockProps) {
         </p>
       </div>
 
-      <button
-        type="button"
-        className="btn btn--icon-subtle"
-        disabled
-        aria-label={`Listen to ${block.article} ${block.noun} (audio coming later)`}
-        title="Word audio comes in a later phase"
-      >
-        <span aria-hidden="true">🔊</span>
-      </button>
+      <SpeakButton text={`${block.article} ${block.noun}`} size="sm" />
     </article>
   );
 }

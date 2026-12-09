@@ -31,10 +31,6 @@ class UnknownBackendError(SpeechError):
     """The settings name a speech backend that has no adapter."""
 
 
-class InvalidVoiceNameError(SpeechError):
-    """A voice name is not a plain model name (it could point outside the models folder)."""
-
-
 class MissingVoiceError(SpeechError):
     """A multilingual speaker was built without a voice for one of the languages."""
 

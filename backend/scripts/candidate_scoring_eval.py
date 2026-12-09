@@ -4,14 +4,10 @@ The scorer is the wav2vec2 espeak-phoneme CTC model (no language model), the dri
 verifier chosen in docs/adr/0002-stt-and-drill-verification.md. Sets:
 
 Set A: the learner's real clips (spoken sentence expected).
-Set B-real: the learner's real ``NN-correct.wav`` clips (corrected sentence expected). Clips not
-       recorded yet (``make record-clip N=01 ARGS=--correct``) are listed and skipped.
-Set B: Piper speaking the corrected sentence (corrected expected): control against a bias toward
-       wrong forms.
-Set C: Piper speaking the spoken (wrong) sentence (spoken expected).
-Piper runs without sampling noise and each sentence is synthesised once. Piper audio is
-resampled in memory and never written to disk. Balanced accuracy is mean(A, B-real) when
-corrected clips exist, otherwise mean(A, B).
+Set B: the learner's real ``NN-correct.wav`` clips (corrected sentence expected): the control
+       against a bias toward wrong forms. Clips not recorded yet
+       (``make record-clip N=01 ARGS=--correct``) are listed and skipped.
+Balanced accuracy is mean(A, B).
 """
 
 import argparse
@@ -29,7 +25,6 @@ from app.adapters.audio.review_store import ReviewStoreError
 from app.adapters.audio.wav import read_wav
 from app.adapters.stt.ctc import CtcCandidateScorer
 from app.adapters.stt.ctc_models import MODEL_FILE, create_phoneme_scorer
-from app.adapters.tts.factory import create_tts
 from app.domain.candidate_eval import (
     CORRECTED_INDEX,
     DEFAULT_MARGINS_NATS,
@@ -42,28 +37,21 @@ from app.domain.candidate_eval import (
 from app.domain.candidate_report import (
     SET_A,
     SET_B,
-    SET_B_REAL,
-    SET_C,
     ScorerRun,
     balanced_for,
     comparison_table,
 )
 from app.domain.text_compare import word_error_rate
-from app.ports.speech import STT_SAMPLE_RATE, AudioClip, SpeechError, TextToSpeech
+from app.ports.speech import STT_SAMPLE_RATE, AudioClip, SpeechError
 from app.settings import REPO_ROOT, Settings, get_settings
 
 logger = logging.getLogger("candidate_scoring_eval")
 
 DEFAULT_CLIPS_DIR = REPO_ROOT / "eval" / "stt_errors"
 PICK_LABELS = {SPOKEN_INDEX: "spoken", CORRECTED_INDEX: "corrected"}
-EXPECTED_PICK = {
-    SET_A: SPOKEN_INDEX,
-    SET_B_REAL: CORRECTED_INDEX,
-    SET_B: CORRECTED_INDEX,
-    SET_C: SPOKEN_INDEX,
-}
+EXPECTED_PICK = {SET_A: SPOKEN_INDEX, SET_B: CORRECTED_INDEX}
 KB_PER_MB = 1024
-SET_TAGS = {SET_A: "A", SET_B_REAL: "B-real", SET_B: "B", SET_C: "C"}
+SET_TAGS = {SET_A: "A", SET_B: "B"}
 CLEAR_REFS = Path("/proc/self/clear_refs")
 PROC_STATUS = Path("/proc/self/status")
 
@@ -101,28 +89,23 @@ def to_16k(clip: AudioClip) -> AudioClip:
     return resample_linear(clip, STT_SAMPLE_RATE)
 
 
-def build_trials(clips: Sequence[Clip], tts: TextToSpeech) -> list[Trial]:
+def build_trials(clips: Sequence[Clip]) -> list[Trial]:
     trials = []
     for clip in clips:
-        spoken, corrected = clip.spec.text, corrected_sentence(clip.spec)
-        audio = {
-            SET_A: to_16k(read_wav(clip.wav)),
-            SET_B: to_16k(tts.synthesize(corrected).audio),
-            SET_C: to_16k(tts.synthesize(spoken).audio),
-        }
+        audio = {SET_A: to_16k(read_wav(clip.wav))}
         if clip.correct_wav is not None:
-            audio[SET_B_REAL] = to_16k(read_wav(clip.correct_wav))
-        trials.append(Trial(clip, (spoken, corrected), audio))
+            audio[SET_B] = to_16k(read_wav(clip.correct_wav))
+        trials.append(Trial(clip, (clip.spec.text, corrected_sentence(clip.spec)), audio))
     return trials
 
 
 def report_correct_clips(clips: Sequence[Clip]) -> None:
     missing = [clip.name for clip in clips if clip.correct_wav is None]
     if not missing:
-        print(f"{SET_B_REAL}: all {len(clips)} correct clips found")
+        print(f"{SET_B}: all {len(clips)} correct clips found")
     else:
         print(
-            f"{SET_B_REAL}: {len(clips) - len(missing)} of {len(clips)} correct clips recorded; "
+            f"{SET_B}: {len(clips) - len(missing)} of {len(clips)} correct clips recorded; "
             f"not usable: {', '.join(missing)} (not recorded, or excluded by the review filter; "
             "record with make record-clip N=NN ARGS=--correct)"
         )
@@ -181,9 +164,8 @@ def score_trials(
                 scores.encoder_s,
             )
             results[key].append(scored)
-            if verbose or key in (SET_A, SET_B_REAL) or not scored.correct:
-                print(f"  [{SET_TAGS[key]}]", end="")
-                print_clip_line(scored, trial.candidates, verbose)
+            print(f"  [{SET_TAGS[key]}]", end="")
+            print_clip_line(scored, trial.candidates, verbose)
     return {key: clips for key, clips in results.items() if clips}
 
 
@@ -223,8 +205,7 @@ def run_scorer(settings: Settings, trials: Sequence[Trial], args: argparse.Names
     gc.collect()
     for title, scored_clips in results.items():
         print_summary(f"phoneme set {title}", scored_clips)
-    balanced, basis = balanced_for(results)
-    print(f"\n== phoneme balanced accuracy (mean of {basis}): {balanced:.1%} ==")
+    print(f"\n== phoneme balanced accuracy (mean of A and B): {balanced_for(results):.1%} ==")
     print_margin_table(results, args.margin)
     return ScorerRun("phoneme", results, peak)
 
@@ -240,7 +221,7 @@ def parse_args(argv: list[str] | None) -> argparse.Namespace:
         default=list(DEFAULT_MARGINS_NATS),
         help="margin thresholds in nats for the unsure table (default: 0 1 2 4)",
     )
-    parser.add_argument("--verbose", action="store_true", help="show every clip and set")
+    parser.add_argument("--verbose", action="store_true", help="always show both candidates")
     add_review_arguments(parser)
     args = parser.parse_args(argv)
     return args
@@ -265,10 +246,13 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     settings = get_settings()
     try:
-        tts = create_tts("de", settings, deterministic=True)
-        trials = build_trials(clips, tts)
-        del tts
         report_correct_clips(clips)
+        trials = build_trials(clips)
+        if not any(SET_B in trial.audio for trial in trials):
+            logger.error(
+                "No corrected clips to score; record them with make record-clip N=NN ARGS=--correct"
+            )
+            return 1
         run = run_scorer(settings, trials, args)
     except SpeechError as exc:
         logger.error("%s", exc)
