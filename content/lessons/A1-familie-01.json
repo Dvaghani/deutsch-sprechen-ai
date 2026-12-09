@@ -32,7 +32,43 @@
             "tone": "tip",
             "text_en": "die Eltern is always plural, like die Kinder: Meine Eltern wohnen in Delhi, not wohnt."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's meet the core family words. Every German noun comes with an article, so learn them together. Listen. {de:Der Vater. Die Mutter. Der Sohn. Die Tochter. Das Kind. Das Baby.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is how you introduce your father. {de:Das ist mein Vater.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Watch out for the word for parents. It only exists in the plural, so the verb has to be plural too.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Listen to the plural verb here. {de:Meine Eltern wohnen in Delhi.} That means: My parents live in Delhi.",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Now say this sentence aloud. {de:Das ist mein Vater.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: This is my father?",
+              "expected": ["Das ist mein Vater."],
+              "hint_en": "Father is masculine, so the word for my has no extra ending."
+            },
+            {
+              "question": "How do you say: My parents live in Delhi?",
+              "expected": ["Meine Eltern wohnen in Delhi."],
+              "hint_en": "Parents is always plural, so both my and the verb take plural forms."
+            }
+          ]
+        }
       },
       {
         "title": "Brothers and sisters",
@@ -51,7 +87,51 @@
             "tone": "warning",
             "text_en": "One Bruder, two Brüder. The umlaut is the only thing that shows the plural."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here is the word for brother. It is masculine. {de:Der Bruder.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Careful with the plural! Only the vowel sound changes. Listen to the difference. {de:Ein Bruder. Zwei Brüder.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Hear it in a sentence. {de:Ich habe zwei Brüder.} That means: I have two brothers.",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The word for sister is feminine, and its plural adds an ending. {de:Die Schwester. Die Schwestern.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Listen to this example. {de:Meine Schwester heißt Priya.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "German also has one handy plural word for brothers and sisters together. {de:Hast du Geschwister?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Your turn to ask. {de:Hast du Geschwister?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Do you have brothers or sisters?",
+              "expected": ["Hast du Geschwister?"],
+              "hint_en": "Use the single plural word for siblings."
+            },
+            {
+              "question": "How do you say: I have two brothers?",
+              "expected": ["Ich habe zwei Brüder."],
+              "hint_en": "Don't forget the vowel change in the plural."
+            }
+          ]
+        }
       },
       {
         "title": "Grandparents, uncles and aunts",
@@ -78,7 +158,47 @@
               {"de": "die Cousine", "en": "cousin (female)", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now let's expand to the wider family. In everyday speech, people usually use the short words for grandma and grandpa. {de:Die Oma. Der Opa.} The longer words are more formal. {de:Die Großmutter. Der Großvater.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Together they are grandparents, which is always plural. {de:Die Großeltern.} Male and female cousins also have different words. {de:Der Cousin. Die Cousine.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Let's hear three examples. First, about a grandma. {de:Meine Oma heißt Kamala.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Next, about an uncle. {de:Mein Onkel wohnt in London.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And about an aunt. Notice there is no word for a before a job in German. {de:Meine Tante ist Lehrerin.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Now try saying this one aloud. {de:Mein Onkel wohnt in London.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My uncle lives in London?",
+              "expected": ["Mein Onkel wohnt in London."],
+              "hint_en": "Uncle is masculine."
+            },
+            {
+              "question": "How do you say: My aunt is a teacher?",
+              "expected": ["Meine Tante ist Lehrerin."],
+              "hint_en": "Aunt is feminine, and leave out the word for a before the job."
+            }
+          ]
+        }
       },
       {
         "title": "My: mein or meine",
@@ -102,7 +222,51 @@
             "after": "Das ist mein Vater.",
             "label_en": "Masculine noun: mein, no ending"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Look at the table to see how the word for my changes. It matches the gender of the noun, just like the word for a.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "With a masculine noun, there is no extra ending. {de:Das ist mein Bruder.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Neuter nouns also take the short form with no ending. {de:Das ist mein Kind.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "With a feminine noun, add the extra ending. Listen. {de:Das ist meine Tante.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Plural nouns take that same longer form too, and the verb becomes plural. {de:Das sind meine Eltern.}",
+              "cue": {"target": "example", "index": 3}
+            },
+            {
+              "say": "Watch this common mistake get fixed. Father is masculine, so drop that extra ending. {de:Das ist mein Vater.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Repeat this sentence aloud. {de:Das ist meine Tante.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: This is my child?",
+              "expected": ["Das ist mein Kind."],
+              "hint_en": "Child is neuter, so use the short form with no ending."
+            },
+            {
+              "question": "How do you say: These are my parents?",
+              "expected": ["Das sind meine Eltern."],
+              "hint_en": "Parents is plural, so use the plural verb and the longer form of my."
+            }
+          ]
+        }
       },
       {
         "title": "Husband and wife",
@@ -116,7 +280,47 @@
         "blocks": [
           {"type": "noun_card", "noun": "Mann", "article": "der", "plural": "Männer", "en": "man; husband", "picture": "man"},
           {"type": "noun_card", "noun": "Frau", "article": "die", "plural": "Frauen", "en": "woman; wife", "picture": "woman"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In German, the word for man also means husband. {de:Der Mann.} When you put my in front of it, everyone knows you mean your husband.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "In the same way, the word for woman also means wife. {de:Die Frau.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Listen to how natural that sounds. {de:Das ist meine Frau. Sie heißt Lisa.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And here is husband in a sentence. {de:Mein Mann kommt aus Spanien.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Here is how to say you are married. {de:Ich bin verheiratet.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Say it aloud now. {de:Ich bin verheiratet.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am married?",
+              "expected": ["Ich bin verheiratet."],
+              "hint_en": "Use the verb to be followed by the word for married."
+            },
+            {
+              "question": "How do you say: My husband comes from Spain?",
+              "expected": ["Mein Mann kommt aus Spanien."],
+              "hint_en": "Husband is masculine."
+            }
+          ]
+        }
       },
       {
         "title": "Talking about your family",
@@ -137,7 +341,43 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": "du hast and er/sie/es hat drop the b."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To say who is in your family, you need the verb to have. Look at the highlighted forms in the table. Two forms drop a letter in the middle. Listen. {de:Ich habe. Du hast. Er hat.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is a simple way to say who is in your family. {de:Ich habe eine Schwester.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Then add details like name and age. {de:Mein Bruder heißt Arjun. Er ist zwanzig Jahre alt.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "You can also mention their job, again with no word for a. {de:Meine Mutter ist Ärztin.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Try saying this sentence aloud. {de:Ich habe eine Schwester.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I have a sister?",
+              "expected": ["Ich habe eine Schwester."],
+              "hint_en": "Sister is feminine."
+            },
+            {
+              "question": "How do you say: My mother is a doctor?",
+              "expected": ["Meine Mutter ist Ärztin."],
+              "hint_en": "Use the feminine word for doctor, with no article before it."
+            }
+          ]
+        }
       },
       {
         "title": "Family photos",
@@ -161,7 +401,34 @@
               {"speaker": "Ravi", "avatar": "man", "de": "Das ist Mia, die Tochter von Priya. Sie ist ein Jahr alt.", "en": "That is Mia, Priya's daughter. She is one year old.", "highlight": ["Tochter"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When looking at photos, this short question gets the conversation going. {de:Wer ist das?} That means: Who is that?",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Now follow the dialogue as Lena asks about Ravi's family photo. Tap any line to hear it.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Notice how Ravi changes the word for my between masculine and feminine. {de:Das ist mein Vater. Das ist meine Mutter.} And listen to his plural brothers. {de:Ich habe eine Schwester und zwei Brüder.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now practise answering about your mother. {de:Das ist meine Mutter.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Someone points at a photo and asks: {de:Wer ist das?} How do you answer: That is my mother?",
+              "expected": ["Das ist meine Mutter."],
+              "hint_en": "Mother is feminine, so my takes the longer ending."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -189,7 +456,43 @@
             "right": {"de": "Meine Eltern wohnen in Delhi.", "en": "My parents live in Delhi."},
             "note_en": "Eltern is plural, so the verb ends in -en."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Before we practise, let's catch three classic traps. First, father is masculine, so my stays short with no extra ending. {de:Das ist mein Vater.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Second, remember that brother changes its vowel in the plural. Listen closely.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "{de:Ich habe zwei Brüder.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Third, parents is always plural, so never use a singular verb after it.",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Say the right sentence aloud to lock it in. {de:Meine Eltern wohnen in Delhi.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My parents live in Delhi?",
+              "expected": ["Meine Eltern wohnen in Delhi."],
+              "hint_en": "Use the plural form of the verb to live."
+            },
+            {
+              "question": "How do you say: This is my father?",
+              "expected": ["Das ist mein Vater."],
+              "hint_en": "Father is masculine, so keep my short."
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -429,7 +732,7 @@
       "skill_id": "vocab.family",
       "mode": "listen",
       "type": "multiple_choice",
-      "prompt_en": "Listen to the dialogue. Who is Tom for Sara?",
+      "prompt_en": "Listen to the dialogue. Who is Tom to Sara?",
       "choices": ["der Bruder", "der Onkel", "der Vater"],
       "expected": ["der Bruder"],
       "difficulty": 2,

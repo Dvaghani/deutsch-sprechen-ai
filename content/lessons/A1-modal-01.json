@@ -30,7 +30,19 @@
             "tone": "memory_trick",
             "text_en": "It works like a separable verb: the conjugated part in position 2, the rest at the end. Ich stehe um sieben Uhr auf. Ich kann um sieben Uhr kommen."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Two verbs, one sentence. This is how you say what you can, want or would like to do.", "cue": {"target": "title"}},
+            {"say": "Listen. {de:Ich kann gut kochen.} That means: I can cook well.", "cue": {"target": "example", "index": 0}},
+            {"say": "Look at the order. The first verb is conjugated and stays in second position. The second verb stays in its basic form and goes to the very end.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Wir möchten ins Kino gehen.} That means: We would like to go to the cinema.", "cue": {"target": "example", "index": 1}},
+            {"say": "It works like a separable verb. One part stays in second place, and the rest waits at the end.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: I can cook well?", "expected": ["Ich kann gut kochen."], "hint_en": "The second verb goes to the end."}
+          ]
+        }
       },
       {
         "title": "können: can, to be able to",
@@ -57,7 +69,21 @@
             "after": "Ich kann Deutsch sprechen.",
             "label_en": "Add können: the main verb goes to the end in the infinitive"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The verb for can is irregular in the singular. The vowel changes, and with I and he, she or it there is no ending at all.", "cue": {"target": "explanation"}},
+            {"say": "Look at the table. The forms for I and he, she or it are exactly the same.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Ich kann schwimmen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Er kann gut Deutsch sprechen.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Kannst du Gitarre spielen?}", "cue": {"target": "example", "index": 2}},
+            {"say": "To use it, take your normal sentence and add the modal verb. The main verb moves to the end.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: I can swim?", "expected": ["Ich kann schwimmen."]},
+            {"question": "How do you say: He can speak German well?", "expected": ["Er kann gut Deutsch sprechen."], "hint_en": "No ending after er."}
+          ]
+        }
       },
       {
         "title": "wollen: to want to",
@@ -83,7 +109,21 @@
             "tone": "warning",
             "text_en": "False friend: Ich will kochen means \"I want to cook\", not \"I will cook\"."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The verb for want to follows the same pattern. The vowel changes in the singular, and there is no ending with I and he, she or it.", "cue": {"target": "explanation"}},
+            {"say": "Look at the highlighted forms in the table.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Ich will Deutsch lernen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Willst du Fußball spielen?}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Sie will ein Auto kaufen.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Be careful with this false friend. It does not mean I will. It means I want to.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: I want to learn German?", "expected": ["Ich will Deutsch lernen."], "hint_en": "The form for I has no ending."},
+            {"question": "How do you say: She wants to buy a car?", "expected": ["Sie will ein Auto kaufen."]}
+          ]
+        }
       },
       {
         "title": "möchten: would like to",
@@ -110,7 +150,20 @@
             "after": "Ich möchte einen Tee.",
             "label_en": "möchte is more polite than will"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "This verb is the polite way to say what you want. Use it in shops and cafés.", "cue": {"target": "explanation"}},
+            {"say": "{de:Ich möchte einen Kaffee trinken.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Möchtest du einen Tee trinken?}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Wir möchten ins Kino gehen.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Look at the table. The forms for I and he, she or it both end in the letter e.", "cue": {"target": "block", "index": 0}},
+            {"say": "Compare the two sentences. The second one is more polite.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "Say politely: I would like to drink a coffee.", "expected": ["Ich möchte einen Kaffee trinken."], "hint_en": "Use the form that ends in e."}
+          ]
+        }
       },
       {
         "title": "Questions and separable verbs",
@@ -139,7 +192,20 @@
             "after": "Ich will früh aufstehen.",
             "label_en": "After a modal verb the separable verb stays together at the end"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "In a yes or no question, the modal verb comes first. The main verb still goes to the end.", "cue": {"target": "explanation"}},
+            {"say": "{de:Kannst du gut schwimmen?}", "cue": {"target": "example", "index": 0}},
+            {"say": "See the order. Modal verb first, then the subject, and the infinitive last.", "cue": {"target": "block", "index": 0}},
+            {"say": "With a question word, the modal verb is second. {de:Was möchtest du essen?}", "cue": {"target": "example", "index": 1}},
+            {"say": "A separable verb stays in one piece at the end. {de:Ich will morgen früh aufstehen.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Compare the two sentences. After a modal verb, the verb and its prefix stay together.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: I want to get up early tomorrow?", "expected": ["Ich will morgen früh aufstehen."], "hint_en": "The separable verb stays together."}
+          ]
+        }
       },
       {
         "title": "Things you can do",
@@ -166,7 +232,19 @@
               {"de": "ins Kino gehen", "en": "to go to the cinema", "picture": "cinema"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "These are activities to use with the modal verbs. Say what you can do, or what you plan to do.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Ich kann gut tanzen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Kannst du Auto fahren?}", "cue": {"target": "example", "index": 1}},
+            {"say": "The word for well goes right before the infinitive.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "Say that you can dance well.", "expected": ["Ich kann gut tanzen."]},
+            {"question": "Ask a friend: Can you drive a car?", "expected": ["Kannst du Auto fahren?"]}
+          ]
+        }
       },
       {
         "title": "Plans for the weekend",
@@ -189,7 +267,18 @@
               {"speaker": "Lea", "avatar": "woman", "de": "Ja, gern!", "en": "Yes, I'd love to!", "highlight": []}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Listen to Lea and Ben. They plan their weekend.", "cue": {"target": "block", "index": 0}},
+            {"say": "Ben says: {de:Ich möchte ins Kino gehen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Listen for the modal verb in second position and the infinitive at the end.", "cue": {"target": "block", "index": 0}},
+            {"say": "Then answer the questions yourself.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you say: I would like to go to the cinema?", "expected": ["Ich möchte ins Kino gehen."]}
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -217,7 +306,19 @@
             "right": {"de": "Ich kann gut kochen.", "en": "I can cook well."},
             "note_en": "The infinitive goes to the very end, after gut."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Watch out for two typical mistakes. First, don't add an ending to the form for he, she or it.", "cue": {"target": "block", "index": 0}},
+            {"say": "Say it the right way. {de:Er kann Deutsch sprechen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Second, the infinitive always goes to the very end. {de:Ich will ins Kino gehen.}", "cue": {"target": "block", "index": 1}},
+            {"say": "Say it with me.", "cue": {"target": "say_it"}},
+            {"say": "It goes after the word for well, too. {de:Ich kann gut kochen.}", "cue": {"target": "block", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: He can speak German?", "expected": ["Er kann Deutsch sprechen."], "hint_en": "No ending after er."}
+          ]
+        }
       }
     ],
     "key_points": [

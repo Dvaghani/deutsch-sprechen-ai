@@ -39,7 +39,46 @@
             "after": "Die Bücher sind neu.",
             "label_en": "Plural: article, noun and verb all change"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here is good news. In the plural, every noun takes the same article, whatever its gender in the singular.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Das Buch ist neu. Die Bücher sind neu.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Der Tisch ist alt. Die Tische sind alt.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Die Lampe ist schön. Die Lampen sind schön.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Three things change in the plural: the article, the noun and the verb. A plural subject needs a plural verb.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Die Bücher sind neu.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The tables are old?",
+              "expected": ["Die Tische sind alt."],
+              "hint_en": "Plural article, plural noun, plural verb."
+            },
+            {
+              "question": "How do you say: The lamps are nice?",
+              "expected": ["Die Lampen sind schön.", "Die Lampen sind hübsch."]
+            }
+          ]
+        }
       },
       {
         "title": "Feminine nouns: add -n or -en",
@@ -65,7 +104,42 @@
             "tone": "tip",
             "text_en": "-e adds -n: die Lampe, die Lampen; die Banane, die Bananen. A consonant adds -en: die Frau, die Frauen; die Uhr, die Uhren."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Feminine nouns are the easiest group. Most add a short ending.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "A noun that ends in the letter e adds just an n. Listen. {de:Ich habe zwei Katzen.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Other feminine nouns add a longer ending. {de:Die Frauen arbeiten in Berlin.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Wir brauchen drei Lampen.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Remember: look at the end of the singular noun. A final e means the short ending, and a consonant means the longer one.",
+              "cue": {"target": "block", "index": 2}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I have two cats?",
+              "expected": ["Ich habe zwei Katzen."],
+              "hint_en": "The singular ends in e."
+            },
+            {
+              "question": "How do you say: We need three lamps?",
+              "expected": ["Wir brauchen drei Lampen."]
+            }
+          ]
+        }
       },
       {
         "title": "Masculine nouns: often -e, sometimes with an umlaut",
@@ -94,7 +168,46 @@
             "en": "shoe",
             "picture": "mans_shoe"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Many masculine nouns add an ending, and some also take an umlaut on the stem vowel.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "The dog just adds the ending. {de:Wir haben zwei Hunde.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The chair also gets an umlaut. {de:Die Stühle sind neu.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And so does the son. {de:Er hat zwei Söhne.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "The shoe, on the last card, adds the ending but gets no umlaut. You can't always guess, so learn each plural together with its noun.",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Wir haben zwei Hunde.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We have two dogs?",
+              "expected": ["Wir haben zwei Hunde."]
+            },
+            {
+              "question": "How do you say: The chairs are new?",
+              "expected": ["Die Stühle sind neu."],
+              "hint_en": "The chair gets an umlaut."
+            }
+          ]
+        }
       },
       {
         "title": "Short neuter nouns: -er with an umlaut",
@@ -131,7 +244,42 @@
             "tone": "memory_trick",
             "text_en": "Short neuter word, a, o or u inside: think -er plus umlaut. Buch, Bücher; Haus, Häuser; Glas, Gläser. Without a, o or u there is no umlaut: Kind, Kinder; Ei, Eier."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Short neuter nouns often take a longer ending, and the vowel gets an umlaut when it can.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "The child has no a, o or u, so there is no umlaut. {de:Die Kinder spielen im Garten.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The book does have a u, so it gets an umlaut. {de:Die Bücher sind neu.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The same goes for the house. {de:Die Häuser sind groß.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here is the memory trick. Short neuter noun, a, o or u inside: think the longer ending plus an umlaut.",
+              "cue": {"target": "block", "index": 2}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The children are playing in the garden?",
+              "expected": ["Die Kinder spielen im Garten."]
+            },
+            {
+              "question": "How do you say: The houses are big?",
+              "expected": ["Die Häuser sind groß."],
+              "hint_en": "The house gets an umlaut."
+            }
+          ]
+        }
       },
       {
         "title": "Plural with -s, and nouns that hardly change",
@@ -167,7 +315,46 @@
             "tone": "warning",
             "text_en": "der Apfel, die Äpfel: the only change is the umlaut. Listen for it and write it."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Words from English, and nouns that end in a, i, o or u, add just an s.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Die Autos sind teuer.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Nouns that end in er, el or en often don't change at all. Only the article and the verb show the plural. {de:Die Lehrer sind nett.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Some of these take only an umlaut. {de:Wir kaufen drei Äpfel.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Listen for that umlaut and write it. It is the only signal.",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Wir kaufen drei Äpfel.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The cars are expensive?",
+              "expected": ["Die Autos sind teuer."]
+            },
+            {
+              "question": "How do you say: We are buying three apples?",
+              "expected": ["Wir kaufen drei Äpfel."],
+              "hint_en": "Don't forget the umlaut."
+            }
+          ]
+        }
       },
       {
         "title": "Counting, kein and mein in the plural",
@@ -196,7 +383,46 @@
             "rows": ["indefinite", "negative", "possessive_mein"],
             "highlight_changes_from": null
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "After a number, the noun is plural and there is no article.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Ich habe zwei Brüder.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the change. One brother becomes two. The singular article disappears and the plural noun comes.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The negative word works the same way for every plural. {de:Wir haben keine Kinder.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "So does the word for my. {de:Meine Schwestern wohnen in Köln.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "In the accusative, the plural article doesn't change at all. Only the masculine column changes.",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I have two brothers?",
+              "expected": ["Ich habe zwei Brüder."]
+            },
+            {
+              "question": "How do you say: We don't have any children?",
+              "expected": ["Wir haben keine Kinder."],
+              "hint_en": "The plural negative."
+            }
+          ]
+        }
       },
       {
         "title": "At the market",
@@ -265,7 +491,46 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "At the market you almost always buy more than one thing, so plurals are everywhere.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to how the customer orders. {de:Ich hätte gern drei Äpfel und zwei Bananen.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The seller answers. {de:Gern. Sonst noch etwas?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The customer asks for more. {de:Ja, sechs Eier, bitte.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The seller recommends something. {de:Die Tomaten sind heute sehr gut.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now say your own order. {de:Ich hätte gern drei Äpfel und zwei Bananen.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Six eggs, please?",
+              "expected": ["Sechs Eier, bitte."],
+              "hint_en": "The egg takes the same ending as in the lesson."
+            },
+            {
+              "question": "How do you say: I would like three apples and two bananas?",
+              "expected": ["Ich hätte gern drei Äpfel und zwei Bananen.", "Ich möchte drei Äpfel und zwei Bananen."]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -297,7 +562,46 @@
             "right": {"de": "Die Bücher sind neu.", "en": "The books are new."},
             "note_en": "A plural subject takes a plural verb: sind, not ist."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "There are three typical plural mistakes: the noun stays singular, the umlaut is missing, or the verb stays singular.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "First, the noun must change. {de:Die Kinder spielen im Garten.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "It is the same with the cats. {de:Wir haben zwei Katzen zu Hause.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Second, don't forget the umlaut. {de:Wir kaufen drei Äpfel.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Third, a plural subject needs a plural verb. {de:Die Bücher sind neu.}",
+              "cue": {"target": "block", "index": 3}
+            },
+            {
+              "say": "Now say the first one. {de:Die Kinder spielen im Garten.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The books are new?",
+              "expected": ["Die Bücher sind neu."],
+              "hint_en": "Plural verb."
+            },
+            {
+              "question": "How do you say: We are buying three apples?",
+              "expected": ["Wir kaufen drei Äpfel."]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -648,7 +952,10 @@
         "Ich habe zwei Brüder.",
         "Ich habe zwei Schwestern.",
         "Ich habe einen Bruder und zwei Schwestern.",
-        "Ich habe keine Geschwister."
+        "Ich habe keine Geschwister.",
+        "Ich habe einen Bruder.",
+        "Ich habe eine Schwester.",
+        "Ich habe einen Bruder und eine Schwester."
       ],
       "wrong_answers": ["Ich habe zwei Bruder.", "Ich habe zwei Schwester.", "Ich habe einen Bruder und zwei Schwester."],
       "accept_rule": "Any true answer about siblings; with a number above one the noun is plural (Brüder, Schwestern); keine Geschwister is also correct.",

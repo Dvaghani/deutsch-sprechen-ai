@@ -18,7 +18,20 @@
           {"type": "noun_card", "noun": "Wohnung", "article": "die", "plural": "Wohnungen", "en": "flat, apartment", "picture": "house_with_garden"},
           {"type": "noun_card", "noun": "Haus", "article": "das", "plural": "Häuser", "en": "house", "picture": "house"},
           {"type": "noun_card", "noun": "Zimmer", "article": "das", "plural": "Zimmer", "en": "room", "picture": "door"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Let's start with the place where you live.", "cue": {"target": "title"}},
+            {"say": "A flat is a feminine noun.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Wir suchen eine Wohnung.} That means: We are looking for a flat.", "cue": {"target": "example", "index": 0}},
+            {"say": "A house is neuter.", "cue": {"target": "block", "index": 1}},
+            {"say": "A room is neuter too, and its plural stays the same. To say how many rooms a flat has, use the verb for have. {de:Die Wohnung hat drei Zimmer.}", "cue": {"target": "block", "index": 2}},
+            {"say": "And to say where you live. {de:Ich wohne in Berlin.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: The flat has three rooms?", "expected": ["Die Wohnung hat drei Zimmer."], "hint_en": "Use the verb for have."}
+          ]
+        }
       },
       {
         "title": "The rooms",
@@ -45,7 +58,19 @@
               {"de": "der Garten", "en": "garden", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "A flat usually has a living room, a bedroom, a kitchen and a bathroom. Always learn each room with its article.", "cue": {"target": "explanation"}},
+            {"say": "Here are the rooms.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Das Wohnzimmer ist groß.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Die Küche ist klein.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Das Bad ist neu.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: The kitchen is small?", "expected": ["Die Küche ist klein."], "hint_en": "The kitchen is feminine."}
+          ]
+        }
       },
       {
         "title": "Compound nouns: the last part decides",
@@ -62,7 +87,19 @@
             "tone": "memory_trick",
             "text_en": "The last part is the boss: schlafen + das Zimmer = das Schlafzimmer; wohnen + das Zimmer = das Wohnzimmer."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Many room names are compound nouns. That means two words joined into one.", "cue": {"target": "explanation"}},
+            {"say": "Here's the rule to remember. The last part of a compound decides the article.", "cue": {"target": "block", "index": 1}},
+            {"say": "{de:Das Schlafzimmer ist hell.}", "cue": {"target": "example", "index": 0}},
+            {"say": "The word for room is neuter, so the word for bedroom is neuter too.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Das Kinderzimmer ist klein.}", "cue": {"target": "example", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: The bedroom is bright?", "expected": ["Das Schlafzimmer ist hell."], "hint_en": "Look at the last part of the word."}
+          ]
+        }
       },
       {
         "title": "es gibt: there is, there are",
@@ -86,7 +123,21 @@
             "after": "Es gibt einen Balkon.",
             "label_en": "es gibt takes the accusative: ein becomes einen"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "To say what a flat has, use a phrase that means there is or there are.", "cue": {"target": "explanation"}},
+            {"say": "{de:Es gibt einen Balkon.}", "cue": {"target": "example", "index": 0}},
+            {"say": "After this phrase, the noun is in the accusative case. So a masculine noun changes its article.", "cue": {"target": "block", "index": 1}},
+            {"say": "Feminine and neuter nouns stay as they are. {de:Es gibt eine Küche und ein Bad.}", "cue": {"target": "example", "index": 1}},
+            {"say": "Look at the table. Only the masculine form changes.", "cue": {"target": "block", "index": 0}},
+            {"say": "The same goes for the word for no. {de:Es gibt keinen Garten.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: There is a balcony?", "expected": ["Es gibt einen Balkon."], "hint_en": "The balcony is masculine."},
+            {"question": "How do you say: There is no garden?", "expected": ["Es gibt keinen Garten."]}
+          ]
+        }
       },
       {
         "title": "Furniture",
@@ -115,7 +166,19 @@
               {"de": "die Tür", "en": "door", "picture": "door"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are things you find in a flat. Always learn them with their article.", "cue": {"target": "explanation"}},
+            {"say": "Look at the whole list.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Es gibt ein Bett und einen Schrank.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Die Küche hat einen Kühlschrank.}", "cue": {"target": "example", "index": 1}},
+            {"say": "The verb for have also takes the accusative, just like the phrase for there is.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you say: There is a bed and a wardrobe?", "expected": ["Es gibt ein Bett und einen Schrank."], "hint_en": "Only the masculine noun changes."}
+          ]
+        }
       },
       {
         "title": "More than one: plurals",
@@ -130,7 +193,20 @@
           {"type": "noun_card", "noun": "Stuhl", "article": "der", "plural": "Stühle", "en": "chair", "picture": "chair"},
           {"type": "noun_card", "noun": "Bad", "article": "das", "plural": "Bäder", "en": "bathroom", "picture": "bathtub"},
           {"type": "noun_card", "noun": "Fenster", "article": "das", "plural": "Fenster", "en": "window", "picture": "window"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Many of these nouns have plurals you have to learn.", "cue": {"target": "explanation"}},
+            {"say": "A chair gets an umlaut in the plural.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Wir brauchen vier Stühle.}", "cue": {"target": "example", "index": 1}},
+            {"say": "A bathroom changes too.", "cue": {"target": "block", "index": 1}},
+            {"say": "But words ending in er stay the same. {de:Das Wohnzimmer hat drei Fenster.}", "cue": {"target": "block", "index": 2}},
+            {"say": "{de:Die Wohnung hat zwei Schlafzimmer.}", "cue": {"target": "example", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you say: We need four chairs?", "expected": ["Wir brauchen vier Stühle."], "hint_en": "The plural has an umlaut."}
+          ]
+        }
       },
       {
         "title": "Viewing a flat",
@@ -155,7 +231,17 @@
               {"speaker": "Frau Becker", "avatar": "woman", "de": "Die Miete ist 850 Euro.", "en": "The rent is 850 euros.", "highlight": ["Miete"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Listen to a flat viewing. Mr Yilmaz asks about the rooms.", "cue": {"target": "block", "index": 0}},
+            {"say": "He asks: {de:Gibt es einen Balkon?}", "cue": {"target": "example", "index": 0}},
+            {"say": "The landlady answers with the phrase for there is, plus the accusative.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you ask: Is there a balcony?", "expected": ["Gibt es einen Balkon?"], "hint_en": "The verb comes first."}
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -183,7 +269,19 @@
             "right": {"de": "Es gibt keinen Garten.", "en": "There is no garden."},
             "note_en": "Garten is masculine, so kein becomes keinen after es gibt."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are the two most typical mistakes. First, the wrong article for a compound noun. Use the article of the last part.", "cue": {"target": "explanation"}},
+            {"say": "{de:Das Schlafzimmer ist hell.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Second, a masculine noun needs the accusative after the phrase for there is.", "cue": {"target": "block", "index": 1}},
+            {"say": "{de:Es gibt einen Balkon.}", "cue": {"target": "say_it"}},
+            {"say": "It's the same with the word for no. {de:Es gibt keinen Garten.}", "cue": {"target": "block", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: There is no garden?", "expected": ["Es gibt keinen Garten."], "hint_en": "Masculine, accusative."}
+          ]
+        }
       }
     ],
     "key_points": [

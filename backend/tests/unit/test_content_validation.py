@@ -20,6 +20,7 @@ from tests.content_builders import (
     bundle_data,
     dialogue_block_data,
     exercise_data,
+    narration_data,
     skill,
     slide_data,
 )
@@ -387,3 +388,162 @@ def test_slide_blocks_do_not_replace_the_other_checks() -> None:
         0, blocks=[{"type": "callout", "tone": "tip", "text_en": "x"}]
     )
     assert not errors(lesson_issues(data))
+
+
+# --- narration ----------------------------------------------------------------------------
+
+
+def narrated(**narration_overrides: Any) -> list[Sourced[LessonBundle]]:
+    """A lesson whose slide 0 has the default narration with the given fields replaced."""
+    slides = [slide_data(n) for n in range(6)]
+    slides[0]["narration"] = narration_data(**narration_overrides)
+    slides[1]["blocks"] = [dialogue_block_data()]
+    return [lb(slides=slides)]
+
+
+def narration_issues(**narration_overrides: Any) -> tuple[ContentIssue, ...]:
+    return run([sk("grammar.a")], narrated(**narration_overrides))
+
+
+def warnings_of(issues: tuple[ContentIssue, ...]) -> list[str]:
+    return [str(i) for i in issues if i.severity == "warning"]
+
+
+def step(say: str, cue: dict[str, Any] | None = None) -> dict[str, Any]:
+    return {"say": say, "cue": cue}
+
+
+def test_missing_narration_is_an_error_per_slide() -> None:
+    slides = [slide_data(n) for n in range(6)]
+    slides[1]["blocks"] = [dialogue_block_data()]
+    slides[2]["narration"] = None
+    slides[4]["narration"] = None
+    issues = run([sk("grammar.a")], [lb(slides=slides)])
+    missing = [m for m in errors(issues) if "no narration" in m]
+    assert len(missing) == 2
+    assert "lessons/L1.json: lesson.slides.2.narration" in missing[0]
+
+
+def test_missing_narration_can_be_tolerated_explicitly() -> None:
+    slides = [slide_data(n, narration=None) for n in range(6)]
+    slides[1]["blocks"] = [dialogue_block_data()]
+    issues = validate_content(
+        [sk("grammar.a")], [lb(slides=slides)], PICTURE_IDS, require_narration=False
+    )
+    assert errors(issues) == []
+
+
+def test_other_narration_rules_still_run_when_missing_narration_is_tolerated() -> None:
+    slides = [slide_data(n) for n in range(6)]
+    slides[1]["blocks"] = [dialogue_block_data()]
+    slides[0]["narration"] = narration_data(steps=[step("So {de:der} becomes {de:den}.")])
+    issues = validate_content(
+        [sk("grammar.a")], [lb(slides=slides)], PICTURE_IDS, require_narration=False
+    )
+    assert has(issues, "lesson.slides.0.narration.steps.0.say")
+
+
+def test_valid_narration_has_no_issues() -> None:
+    assert narration_issues() == ()
+
+
+def test_german_inside_an_english_sentence_in_a_step_is_an_error() -> None:
+    issues = narration_issues(steps=[step("The article {de:der} changes.")])
+    assert has(issues, "lesson.slides.0.narration.steps.0.say", "inside an English sentence")
+
+
+def test_german_inside_an_english_sentence_in_a_question_is_an_error() -> None:
+    check = {"question": "Say {de:der} please.", "expected": ["Der."]}
+    assert has(narration_issues(checks=[check]), "narration.checks.0.question")
+
+
+def test_cue_index_out_of_range_is_an_error() -> None:
+    issues = narration_issues(
+        steps=[step("{de:Ich sehe den Hund.}", {"target": "example", "index": 1})]
+    )
+    assert has(issues, "narration.steps.0.cue.index", "example cue 1")
+
+
+def test_block_cue_out_of_range_is_an_error() -> None:
+    issues = narration_issues(steps=[step("Look here.", {"target": "block", "index": 0})])
+    assert has(issues, "narration.steps.0.cue.index", "block cue 0")
+
+
+def test_block_cue_in_range_is_fine() -> None:
+    slides = [slide_data(n) for n in range(6)]
+    slides[0]["blocks"] = [dialogue_block_data()]
+    slides[0]["narration"] = narration_data(
+        steps=[step("{de:Ich sehe den Hund.}", {"target": "block", "index": 0})]
+    )
+    assert errors(run([sk("grammar.a")], [lb(slides=slides)])) == []
+
+
+def test_say_it_cue_needs_a_say_it_on_the_slide() -> None:
+    issues = narration_issues(steps=[step("Now you.", {"target": "say_it"})])
+    assert has(issues, "narration.steps.0.cue", "no say_it")
+
+
+def test_quick_check_answer_that_normalises_to_nothing_is_an_error() -> None:
+    check = {"question": "Say it.", "expected": ["...!"]}
+    assert has(narration_issues(checks=[check]), "narration.checks.0.expected.0", "empty")
+
+
+def test_quick_check_answer_with_markup_is_an_error() -> None:
+    check = {"question": "Say it.", "expected": ["{de:Ich sehe den Hund.}"]}
+    assert has(narration_issues(checks=[check]), "narration.checks.0.expected.0", "no markup")
+
+
+def test_example_never_spoken_is_a_warning() -> None:
+    issues = narration_issues(steps=[step("Look at this sentence.", {"target": "title"})])
+    assert errors(issues) == []
+    assert any("examples.0" in w and "never read aloud" in w for w in warnings_of(issues))
+
+
+def test_example_spoken_with_different_case_and_punctuation_counts_as_read() -> None:
+    issues = narration_issues(steps=[step("Listen. {de:ich sehe den hund!}")])
+    assert not any("never read aloud" in w for w in warnings_of(issues))
+
+
+def test_example_spoken_inside_a_longer_german_sentence_counts_as_read() -> None:
+    issues = narration_issues(steps=[step("Listen. {de:Ja, ich sehe den Hund.}")])
+    assert not any("never read aloud" in w for w in warnings_of(issues))
+
+
+def test_too_many_steps_is_a_warning() -> None:
+    steps = [step("{de:Ich sehe den Hund.}", {"target": "title"})] * 9
+    assert any("9 steps" in w for w in warnings_of(narration_issues(steps=steps)))
+
+
+def test_too_many_english_words_is_a_warning() -> None:
+    long_text = " ".join(["word"] * 151) + "."
+    steps = [step("{de:Ich sehe den Hund.}"), step(long_text, {"target": "title"})]
+    assert any("151 English words" in w for w in warnings_of(narration_issues(steps=steps)))
+
+
+def test_german_words_do_not_count_towards_the_english_word_limit() -> None:
+    german = "{de:" + " ".join(["Hund"] * 200) + ".}"
+    issues = narration_issues(steps=[step(german), step("{de:Ich sehe den Hund.}")])
+    assert not any("English words" in w for w in warnings_of(issues))
+
+
+def test_three_silent_steps_in_a_row_is_a_warning() -> None:
+    steps = [step("{de:Ich sehe den Hund.}"), step("One."), step("Two."), step("Three.")]
+    assert any("steps 1 to 3" in w for w in warnings_of(narration_issues(steps=steps)))
+
+
+def test_two_silent_steps_in_a_row_are_fine() -> None:
+    steps = [step("{de:Ich sehe den Hund.}"), step("One."), step("Two.")]
+    assert not any("nothing" in w for w in warnings_of(narration_issues(steps=steps)))
+
+
+def test_a_cue_or_german_breaks_a_silent_run() -> None:
+    steps = [
+        step("One."),
+        step("Two."),
+        step("Three.", {"target": "title"}),
+        step("Four."),
+        step("Five."),
+        step("{de:Ich sehe den Hund.}"),
+        step("Six."),
+    ]
+    assert not any("nothing" in w for w in warnings_of(narration_issues(steps=steps)))

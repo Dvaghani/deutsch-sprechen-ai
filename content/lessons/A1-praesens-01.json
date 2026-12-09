@@ -26,7 +26,60 @@
             "tone": "tip",
             "text_en": "German has only one present tense: Ich lerne Deutsch means both I learn German and I am learning German."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Regular verbs follow one simple recipe. Take the infinitive, remove the en ending, and you have the stem.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then add the ending for the person. For I, the ending is e. {de:Ich wohne in Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "For you, add st. {de:Du lernst Deutsch.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "For he, add t. {de:Er kommt aus Spanien.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "One more good thing. German has just one present tense, so it covers both I learn and I am learning.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I live in Berlin?",
+              "expected": [
+                "Ich wohne in Berlin."
+              ]
+            },
+            {
+              "question": "How do you say: You are learning German? Say it to a friend.",
+              "expected": [
+                "Du lernst Deutsch."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "The six endings",
@@ -59,7 +112,60 @@
             "tone": "memory_trick",
             "text_en": "Say the endings as a chant: e, st, t, en, t, en."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are all six endings for one verb. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "For we, the verb looks exactly like the infinitive. {de:Wir wohnen in Hamburg.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "For two or more friends, the ending is t, just like for he or she. {de:Ihr wohnt in Wien.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And for they, it is the infinitive again. {de:Sie wohnen in Köln.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Chant the six endings in order, and you will never lose the pattern.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We live in Hamburg?",
+              "expected": [
+                "Wir wohnen in Hamburg."
+              ]
+            },
+            {
+              "question": "How do you say: You all live in Vienna? Say it to your friends.",
+              "expected": [
+                "Ihr wohnt in Wien."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "er, sie, es: always -t",
@@ -87,7 +193,63 @@
             "highlight_position": 2,
             "caption_en": "The conjugated verb is in position 2."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "This is the ending learners forget most often. Watch the fix on screen.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Er spielt Gitarre.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "A name counts as he or she. {de:Anna spielt Tennis.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And a child counts as it. {de:Das Kind lernt Englisch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Notice that the verb stays in second place. Look at the word order.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "So whenever the subject is one person or thing, think of the ending t."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He plays the guitar?",
+              "expected": [
+                "Er spielt Gitarre."
+              ]
+            },
+            {
+              "question": "How do you say: Anna plays tennis?",
+              "expected": [
+                "Anna spielt Tennis."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Stems ending in -t or -d: an extra e",
@@ -115,7 +277,60 @@
             "highlight": ["du", "er_sie_es", "ihr"],
             "irregular_note_en": "The stem arbeit- ends in -t, so du, er/sie/es and ihr add an e: arbeitest, arbeitet."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some stems end in a t or a d sound. Adding just the plain ending would be hard to hear. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "So an extra e goes in, for you, he, she, and you all. {de:Du arbeitest viel.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now she. {de:Sie arbeitet in München.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The same happens with the verbs for to wait and to find. {de:Er wartet hier.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the highlighted forms. The extra e makes the ending easy to say.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: You work a lot? Say it to a friend.",
+              "expected": [
+                "Du arbeitest viel."
+              ]
+            },
+            {
+              "question": "How do you say: He is waiting here?",
+              "expected": [
+                "Er wartet hier."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Stems ending in -s, -ß or -z: du only adds -t",
@@ -143,7 +358,60 @@
             "highlight": ["du"],
             "irregular_note_en": "The stem heiß- already ends in an s sound, so du only adds -t: du heißt."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now the opposite problem. If the stem already ends in an s sound, you only add t after you. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here is the question for asking a name. {de:Wie heißt du?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now dancing. {de:Du tanzt sehr gut.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And travelling. {de:Du reist viel.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Notice that with these verbs, the form for you and the form for he are identical.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: You dance very well? Say it to a friend.",
+              "expected": [
+                "Du tanzt sehr gut."
+              ]
+            },
+            {
+              "question": "How do you ask a friend: What is your name?",
+              "expected": [
+                "Wie heißt du?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Everyday regular verbs",
@@ -173,7 +441,60 @@
               {"de": "reisen", "en": "to travel", "picture": "airplane"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "All these verbs follow the same pattern. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Wir hören Musik.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Notice there is no article before the music. It is the same here. {de:Ich trinke Kaffee.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And for two or more friends. {de:Ihr kocht heute.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Things you play, learn or drink often need no article. Try mixing a verb and a noun yourself.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I drink coffee?",
+              "expected": [
+                "Ich trinke Kaffee."
+              ]
+            },
+            {
+              "question": "How do you say: We are listening to music?",
+              "expected": [
+                "Wir hören Musik."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "In the break",
@@ -243,7 +564,60 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to two classmates talking about themselves.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look for the verb endings. Lena says where she is from. {de:Ich komme aus Hamburg.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ravi lives in the same city. {de:Ich wohne auch in Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lena compliments him. {de:Du lernst sehr schnell!}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "And she mentions a plan with a friend. {de:Tim und ich spielen heute Fußball.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I come from Hamburg?",
+              "expected": [
+                "Ich komme aus Hamburg."
+              ]
+            },
+            {
+              "question": "How do you say: I live in Berlin too?",
+              "expected": [
+                "Ich wohne auch in Berlin."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -269,7 +643,56 @@
             "right": {"de": "Du arbeitest viel.", "en": "You work a lot."},
             "note_en": "A stem ending in -t adds an e: du arbeitest."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are three common mistakes.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The first uses the infinitive after he. The right way: {de:Er spielt Gitarre.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The second puts the he ending on I. The right way: {de:Ich lerne Deutsch.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The third forgets the extra e. The right way: {de:Du arbeitest viel.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Always check who the subject is, then pick the ending."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am learning German?",
+              "expected": [
+                "Ich lerne Deutsch."
+              ]
+            },
+            {
+              "question": "How do you say: You work a lot? Say it to a friend.",
+              "expected": [
+                "Du arbeitest viel."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

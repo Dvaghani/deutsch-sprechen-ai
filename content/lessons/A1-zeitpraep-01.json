@@ -30,7 +30,51 @@
             "tone": "memory_trick",
             "text_en": "um for the clock, am for the day, im for the month and the season."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To say when something happens, German uses three small words. Each goes with a different kind of time.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "The first one goes with the clock. {de:Der Kurs beginnt um neun Uhr.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the word order. The verb is still in second place.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The second one goes with days. {de:Ich arbeite am Montag.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The third one goes with months and seasons. {de:Mein Geburtstag ist im April.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here is the trick. One for the clock, one for the day, one for the month and the season.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Der Kurs beginnt um neun Uhr.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The course starts at nine o'clock?",
+              "expected": ["Der Kurs beginnt um neun Uhr."],
+              "hint_en": "A clock time."
+            },
+            {
+              "question": "How do you say: My birthday is in April?",
+              "expected": ["Mein Geburtstag ist im April."],
+              "hint_en": "A month."
+            }
+          ]
+        }
       },
       {
         "title": "um + clock time",
@@ -49,7 +93,49 @@
             "after": "Ich komme um acht Uhr.",
             "label_en": "Clock time: um, not am"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Use the first small word with every clock time, official or everyday.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Ich komme um acht Uhr.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "It works with halves too. {de:Der Film beginnt um halb neun.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The clock shows half past seven in the evening. The official way and the everyday way both take the same small word.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "To ask for the exact time, use this question. {de:Um wie viel Uhr beginnt der Kurs?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Don't use the word for days with a clock time. Look at the correction.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Ich komme um acht Uhr.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'm coming at eight o'clock?",
+              "expected": ["Ich komme um acht Uhr."]
+            },
+            {
+              "question": "How do you ask: What time does the course start?",
+              "expected": ["Um wie viel Uhr beginnt der Kurs?"]
+            }
+          ]
+        }
       },
       {
         "title": "am + days",
@@ -75,7 +161,45 @@
               {"de": "am Wochenende", "en": "at the weekend", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Use the second small word with the days of the week and with the weekend. Just remember it as one word that goes with days.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Am Montag arbeite ich.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Ich habe am Samstag frei.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Wir spielen am Wochenende Fußball.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "The grid lists every day with this word. Say each one as a single chunk.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now say it yourself. {de:Ich habe am Samstag frei.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'm off on Saturday?",
+              "expected": ["Ich habe am Samstag frei."]
+            },
+            {
+              "question": "How do you say: We play football at the weekend?",
+              "expected": ["Wir spielen am Wochenende Fußball."]
+            }
+          ]
+        }
       },
       {
         "title": "am + parts of the day, but in der Nacht",
@@ -104,7 +228,46 @@
             ]
           },
           {"type": "callout", "tone": "warning", "text_en": "Say in der Nacht, never am Nacht."}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Parts of the day take the same small word as days. Look at the grid.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Ich trinke am Morgen einen Kaffee.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Am Abend lerne ich Deutsch.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "But the night is the one exception. {de:Ich schlafe in der Nacht.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Never use the day word with the night.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Am Abend lerne ich Deutsch.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: In the evening I study German?",
+              "expected": ["Am Abend lerne ich Deutsch."]
+            },
+            {
+              "question": "How do you say: I sleep at night?",
+              "expected": ["Ich schlafe in der Nacht."],
+              "hint_en": "The night is the exception."
+            }
+          ]
+        }
       },
       {
         "title": "im + months and seasons",
@@ -144,7 +307,49 @@
               {"de": "der Dezember", "en": "December", "picture": "christmas_tree"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The third small word goes with months and seasons. All of them are masculine.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Im Sommer fahren wir nach Italien.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here are the four seasons.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now a month. {de:Mein Geburtstag ist im April.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Here are the twelve months.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "{de:Im Winter ist es kalt.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Mein Geburtstag ist im April.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: In winter it is cold?",
+              "expected": ["Im Winter ist es kalt."]
+            },
+            {
+              "question": "How do you say: My birthday is in April?",
+              "expected": ["Mein Geburtstag ist im April."]
+            }
+          ]
+        }
       },
       {
         "title": "Asking: Wann? and Um wie viel Uhr?",
@@ -174,7 +379,50 @@
             "highlight_position": 2,
             "caption_en": "Um wie viel Uhr is one question word block; the verb follows it."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Use the general question word to ask when. The answer can be a day, a month or a time.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Wann hast du Zeit? – Am Freitag.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "To ask for the exact clock time, use the longer question. {de:Um wie viel Uhr? – Um acht.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The block shows the order. The whole question phrase counts as one block, then comes the verb.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "{de:Wann ist dein Geburtstag? – Im Mai.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Short answers are natural. You don't need a whole sentence.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "Now ask a friend. {de:Wann hast du Zeit?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: When do you have time?",
+              "expected": ["Wann hast du Zeit?"]
+            },
+            {
+              "question": "How do you answer: On Friday?",
+              "expected": ["Am Freitag."],
+              "hint_en": "A day."
+            }
+          ]
+        }
       },
       {
         "title": "Making plans",
@@ -230,7 +478,46 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Anna and Ben look for a time to play tennis. Listen.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Anna asks first. {de:Hast du am Samstag Zeit?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Ben works that day, but he has time on another one. {de:Nein, ich arbeite am Samstag. Aber am Sonntag habe ich Zeit.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Then they choose the time. {de:Ja, gern! Um wie viel Uhr?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Anna answers. {de:Um zehn Uhr. Am Nachmittag ist es zu warm.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now ask your own question. {de:Hast du am Samstag Zeit?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Do you have time on Saturday?",
+              "expected": ["Hast du am Samstag Zeit?"]
+            },
+            {
+              "question": "How do you answer: At ten o'clock?",
+              "expected": ["Um zehn Uhr.", "Um zehn."],
+              "hint_en": "A clock time."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -262,7 +549,45 @@
             "right": {"de": "Ich schlafe in der Nacht.", "en": "I sleep at night."},
             "note_en": "The night is the exception: in der Nacht."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Before you choose the small word, ask yourself: is it a clock time, a day, or a month?",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "A clock time needs the first word. {de:Ich komme um acht Uhr.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "A day needs the second. {de:Am Montag habe ich frei.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "A month needs the third. {de:Im Mai ist es warm.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "And don't forget the night. {de:Ich schlafe in der Nacht.}",
+              "cue": {"target": "block", "index": 3}
+            },
+            {
+              "say": "Now say it yourself. {de:Am Montag habe ich frei.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'm off on Monday?",
+              "expected": ["Am Montag habe ich frei."]
+            },
+            {
+              "question": "How do you say: It is warm in May?",
+              "expected": ["Im Mai ist es warm."]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -455,7 +780,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: In the evening we watch a film.",
-      "expected": ["Am Abend sehen wir einen Film.", "Wir sehen am Abend einen Film."],
+      "expected": ["Am Abend sehen wir einen Film.", "Wir sehen am Abend einen Film.", "Am Abend schauen wir einen Film.", "Wir schauen am Abend einen Film."],
       "wrong_answers": ["Im Abend sehen wir einen Film.", "Wir sehen im Abend einen Film."],
       "hint_en": "Parts of the day take am.",
       "difficulty": 3

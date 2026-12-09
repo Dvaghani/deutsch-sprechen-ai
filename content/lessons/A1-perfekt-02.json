@@ -30,7 +30,47 @@
             "tone": "tip",
             "text_en": "Ask yourself: does the person move from A to B? Then use sein."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Most German verbs use the helper verb for to have in the past. A special group uses the verb for to be instead, mainly when someone moves from one place to another.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "The sentence frame stays exactly the same: the helper verb sits in position two, and the past participle goes to the very end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to this first example. Driving from one city to another is movement, so it uses the to be helper. {de:Ich bin nach Berlin gefahren.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Going to the cinema is movement too. Listen. {de:Wir sind ins Kino gegangen.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Here is the one quick test to remember: does the person travel from point A to point B? If yes, reach for the to be helper.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Try saying this sentence aloud. {de:Ich bin nach Berlin gefahren.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I went to Berlin, by car or train?",
+              "expected": ["Ich bin nach Berlin gefahren."],
+              "hint_en": "Use the I form of to be in position two, and put the participle at the end."
+            },
+            {
+              "question": "How do you say: We went to the cinema?",
+              "expected": ["Wir sind ins Kino gegangen."],
+              "hint_en": "Use the we form of to be and the participle of to go."
+            }
+          ]
+        }
       },
       {
         "title": "sein does the work",
@@ -50,7 +90,43 @@
             "highlight": ["ihr"],
             "irregular_note_en": "The helper verb is sein: bin, bist, ist, sind, seid, sind. Watch ihr seid. gegangen never changes."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Just like before, only the helper verb changes with the person. Look at the table: the participle stays completely frozen for everyone.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Pay special attention to the highlighted plural you form, because learners often mix it up with we. Listen. {de:Wir sind gegangen. Ihr seid gegangen.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "In a question with a question word, the helper stays in position two. Listen. {de:Wann bist du gekommen?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "In a yes-or-no question, it jumps straight to the front. {de:Seid ihr mit dem Zug gefahren?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Now practice asking this question aloud. {de:Wann bist du gekommen?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: When did you come?",
+              "expected": ["Wann bist du gekommen?"],
+              "hint_en": "Question word first, informal you form of to be second, participle last."
+            },
+            {
+              "question": "How do you ask a group of friends: Did you go by train?",
+              "expected": ["Seid ihr mit dem Zug gefahren?"],
+              "hint_en": "Start with the plural you form of to be."
+            }
+          ]
+        }
       },
       {
         "title": "Verbs of movement",
@@ -75,7 +151,43 @@
               {"de": "reisen – ist gereist", "en": "to travel", "picture": "luggage"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Look at these everyday movement verbs on screen. Whether you walk, drive, fly, hike, or travel, they all take the to be helper.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Most of them are irregular, like to fly in this first example. Listen. {de:Sie ist nach Spanien geflogen.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Walking or running home works the same way. {de:Er ist nach Hause gelaufen.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Notice that even regular verbs ending in a t sound still take to be when they describe movement. Listen to hiking and travelling. {de:Wir sind am Sonntag gewandert.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "The helper depends on the meaning, not on whether the verb is regular or irregular. Say this sentence aloud. {de:Sie ist nach Spanien geflogen.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She flew to Spain?",
+              "expected": ["Sie ist nach Spanien geflogen."],
+              "hint_en": "Use the she form of to be and the irregular participle of to fly."
+            },
+            {
+              "question": "How do you say: We went hiking on Sunday?",
+              "expected": ["Wir sind am Sonntag gewandert.", "Am Sonntag sind wir gewandert."],
+              "hint_en": "Hiking takes the to be helper, even though its participle is regular."
+            }
+          ]
+        }
       },
       {
         "title": "Change of state, sein and bleiben",
@@ -99,11 +211,55 @@
             "tone": "tip",
             "text_en": "For the past of sein you will soon learn a shorter form, war. For now: ist gewesen."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Movement isn't the only reason to use the to be helper. Verbs showing a change of state use it too, like going from lying down to standing up. Watch the sentence change. {de:Ich stehe um sechs Uhr auf. Ich bin um sechs Uhr aufgestanden.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to getting up in the third person. Notice the extra syllable tucked inside the separable verb. {de:Er ist um sechs Uhr aufgestanden.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Falling asleep is another change of state, from awake to asleep. {de:Ich bin um elf Uhr eingeschlafen.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And memorize two extra verbs that take to be even though nothing moves at all: to stay, and to be itself. Listen to to stay. {de:Sie ist zu Hause geblieben.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "And here is to be in this past tense. {de:Ich bin noch nie in Berlin gewesen.}",
+              "cue": {"target": "example", "index": 3}
+            },
+            {
+              "say": "In the next lesson you'll learn a shorter past form for to be, which Germans use even more often. For now, remember this pair of exceptions.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Repeat this sentence aloud. {de:Sie ist zu Hause geblieben.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She stayed at home?",
+              "expected": ["Sie ist zu Hause geblieben."],
+              "hint_en": "To stay is one of the special verbs that takes to be."
+            },
+            {
+              "question": "How do you say: He got up at six o'clock?",
+              "expected": ["Er ist um sechs Uhr aufgestanden.", "Um sechs Uhr ist er aufgestanden."],
+              "hint_en": "To get up is a change of state, and its participle is separable and irregular."
+            }
+          ]
+        }
       },
       {
         "title": "haben or sein?",
-        "explanation_en": "Movement from A to B or a change of state: sein. Everything else: haben. You can even mix both in one sentence.",
+        "explanation_en": "Movement from A to B, a change of state, plus sein and bleiben: sein. Everything else: haben. You can even mix both in one sentence.",
         "examples": [
           {"de": "Ich habe ein Buch gelesen.", "en": "I read a book.", "highlight": ["habe", "gelesen"]},
           {"de": "Ich bin nach Hause gefahren.", "en": "I went home.", "highlight": ["bin", "gefahren"]},
@@ -126,9 +282,49 @@
           {
             "type": "callout",
             "tone": "memory_trick",
-            "text_en": "From A to B, or from one state to another: sein. Everything else: haben."
+            "text_en": "From A to B, a change of state, plus sein and bleiben: sein. Everything else: haben."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's put both helpers side by side so you can choose smoothly in real conversation.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Reading a book doesn't move you anywhere, so it uses to have. {de:Ich habe ein Buch gelesen.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Going home moves you from A to B, so it switches to to be. {de:Ich bin nach Hause gefahren.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "You can even mix both helpers in one sentence: to be for going to the restaurant, then to have for eating pizza. Listen. {de:Wir sind ins Restaurant gegangen und haben Pizza gegessen.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "In questions, the word order doesn't change either: helper second, participle last. Listen. {de:Wann seid ihr nach Hause gekommen?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Try saying the combined sentence aloud. {de:Wir sind ins Restaurant gegangen und haben Pizza gegessen.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I went home, by car or train?",
+              "expected": ["Ich bin nach Hause gefahren."],
+              "hint_en": "Movement from A to B uses the to be helper."
+            },
+            {
+              "question": "How do you say: I read a book?",
+              "expected": ["Ich habe ein Buch gelesen."],
+              "hint_en": "Reading has no movement, so use the to have helper."
+            }
+          ]
+        }
       },
       {
         "title": "Back from a trip",
@@ -152,7 +348,43 @@
               {"speaker": "Mia", "avatar": "woman", "de": "Gestern Abend. Heute bin ich sehr müde!", "en": "Yesterday evening. Today I'm very tired!", "highlight": []}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now listen in as Mia tells Jonas about her weekend trip. Watch how naturally Germans switch between the two helpers.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Jonas asks where she was, and Mia answers with movement. {de:Ich bin nach Hamburg gefahren.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Later in the chat, notice how Mia combines both helpers in a single line: walking takes to be, and eating takes to have. Listen. {de:Wir sind viel gelaufen und haben Fisch gegessen.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Also spot the separable movement verbs for coming along and coming back, which both use to be.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Practice saying Mia's opening answer aloud. {de:Ich bin nach Hamburg gefahren.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I went to Hamburg?",
+              "expected": ["Ich bin nach Hamburg gefahren."],
+              "hint_en": "Use the to be helper with the participle for travelling by vehicle."
+            },
+            {
+              "question": "How do you ask a friend: Did you go by train?",
+              "expected": ["Bist du mit dem Zug gefahren?"],
+              "hint_en": "Start with the informal you form of to be."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -180,7 +412,43 @@
             "right": {"de": "Er ist um sechs Uhr aufgestanden.", "en": "He got up at six o'clock."},
             "note_en": "aufstehen is irregular: aufgestanden."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are the three mistakes learners make most often. First, don't let English habits pull you into using to have with a movement verb. Listen to the right version. {de:Ich bin nach Berlin gefahren.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The same rule goes for walking or going to a place. Always use to be. {de:Ich bin nach Hause gegangen.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Watch the plural form too. {de:Wir sind ins Kino gegangen.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Finally, remember that getting up is irregular, so its participle changes its stem and ends in the same two letters as the base verb. Listen. {de:Er ist um sechs Uhr aufgestanden.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Say this sentence aloud so the right helper feels automatic. {de:Ich bin nach Berlin gefahren.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I went home, on foot?",
+              "expected": ["Ich bin nach Hause gegangen."],
+              "hint_en": "Use the to be helper and the irregular participle of to go."
+            },
+            {
+              "question": "How do you say: We went to the cinema?",
+              "expected": ["Wir sind ins Kino gegangen."],
+              "hint_en": "Movement takes the to be helper."
+            }
+          ]
+        }
       }
     ],
     "key_points": [

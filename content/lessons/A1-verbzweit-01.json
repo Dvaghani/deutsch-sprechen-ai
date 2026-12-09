@@ -30,7 +30,45 @@
             "highlight_position": 2,
             "caption_en": "Subject in position 1, verb in position 2."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here is the most important rule of German word order. In a statement, the verb is always the second element.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Usually the subject comes first, so it looks like English. {de:Ich arbeite heute zu Hause.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Wir spielen am Wochenende Fußball.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Mein Bruder wohnt in Berlin.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Look at the block again. The subject is in position one, the verb is in position two, and everything else follows.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now say it yourself. {de:Ich arbeite heute zu Hause.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My brother lives in Berlin?",
+              "expected": ["Mein Bruder wohnt in Berlin."]
+            },
+            {
+              "question": "How do you say: I'm working from home today?",
+              "expected": ["Ich arbeite heute zu Hause.", "Heute arbeite ich zu Hause."]
+            }
+          ]
+        }
       },
       {
         "title": "Start with the time: the subject moves behind the verb",
@@ -59,7 +97,54 @@
             "after": "Heute arbeite ich zu Hause.",
             "label_en": "heute moves to the front, ich moves behind the verb"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You can start a sentence with something other than the subject, for example a time word.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Heute arbeite ich zu Hause.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The time word takes position one, the verb stays in position two, and the subject moves behind it.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is the same change as a before and after. The time word moves to the front and the subject moves behind the verb.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "{de:Morgen kommt meine Mutter.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Jetzt lerne ich Deutsch.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "In English the subject stays in front of the verb. In German, it can't.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "Now say it yourself. {de:Heute arbeite ich zu Hause.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Today I'm working from home?",
+              "expected": ["Heute arbeite ich zu Hause."],
+              "hint_en": "Verb second."
+            },
+            {
+              "question": "How do you say: Now I'm learning German?",
+              "expected": ["Jetzt lerne ich Deutsch."]
+            }
+          ]
+        }
       },
       {
         "title": "One position can be several words",
@@ -95,7 +180,50 @@
             "tone": "tip",
             "text_en": "Count blocks, not words. Am Wochenende is one block, and the verb follows it."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Position one can hold several words. Together they still count as one position.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Am Wochenende spielen wir Fußball.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the block. It is one block, so the verb comes right after it.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "{de:Um acht Uhr beginnt der Kurs.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Im Sommer fahren wir nach Italien.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "So remember to count blocks, not words.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Am Wochenende spielen wir Fußball.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The course starts at eight o'clock?",
+              "expected": ["Um acht Uhr beginnt der Kurs."],
+              "hint_en": "Start with the time."
+            },
+            {
+              "question": "How do you say: In summer we go to Italy?",
+              "expected": ["Im Sommer fahren wir nach Italien."]
+            }
+          ]
+        }
       },
       {
         "title": "Start with a place or an object",
@@ -132,7 +260,49 @@
             "highlight_position": 2,
             "caption_en": "The object can start the sentence too."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A place or an object can take position one too, to put weight on it. The rule doesn't change.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:In Berlin wohnt mein Bruder.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The place is first, the verb is second, and the subject follows.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now an object comes first. {de:Fußball spiele ich gern.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The second block shows this order.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "{de:Kaffee trinke ich am Morgen.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:In Berlin wohnt mein Bruder.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say, starting with the place: My brother lives in Berlin?",
+              "expected": ["In Berlin wohnt mein Bruder."]
+            },
+            {
+              "question": "How do you say, starting with the drink: I drink coffee in the morning?",
+              "expected": ["Kaffee trinke ich am Morgen."]
+            }
+          ]
+        }
       },
       {
         "title": "Little words that often start a sentence",
@@ -164,7 +334,46 @@
             "tone": "warning",
             "text_en": "und, aber and oder don't count: Ich arbeite, aber morgen habe ich frei. After aber, morgen is position 1 and habe is position 2."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some little words very often start a sentence. Look at the grid.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "After each of them comes the verb, then the subject. {de:Dann koche ich.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Three little joining words are different. They only connect two sentences, and they don't take a position.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "Listen to an example. {de:Heute arbeite ich, aber morgen habe ich frei.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "After the joining word, the next word is position one and the verb is position two.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Heute arbeite ich, aber morgen habe ich frei.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Then I cook?",
+              "expected": ["Dann koche ich."]
+            },
+            {
+              "question": "How do you say: Today I'm working, but tomorrow I'm off?",
+              "expected": ["Heute arbeite ich, aber morgen habe ich frei."],
+              "hint_en": "The joining word doesn't count as a position."
+            }
+          ]
+        }
       },
       {
         "title": "W-questions follow the same rule",
@@ -192,7 +401,46 @@
             "tone": "memory_trick",
             "text_en": "Statement and W-question: verb second. Yes/no question: verb first."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Questions with a question word follow the same rule. The question word is position one and the verb is position two.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Was machst du am Wochenende?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Wann kommt deine Mutter?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Only yes or no questions put the verb first. {de:Kommt deine Mutter morgen?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here is the memory trick. A statement and a question word: verb second. A yes or no question: verb first.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Was machst du am Wochenende?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: When is your mother coming?",
+              "expected": ["Wann kommt deine Mutter?"]
+            },
+            {
+              "question": "How do you ask: Is your mother coming tomorrow?",
+              "expected": ["Kommt deine Mutter morgen?"],
+              "hint_en": "A yes or no question starts with the verb."
+            }
+          ]
+        }
       },
       {
         "title": "Plans for the weekend",
@@ -249,7 +497,45 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Jana and Paul talk about their weekend. Almost every answer starts with a time, and the verb comes next.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Jana asks first. {de:Was machst du am Wochenende?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Paul answers. {de:Am Samstag spiele ich Fußball.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And on Sunday. {de:Am Sonntag kommt meine Mutter. Wir kochen zusammen.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Jana talks about her own days. {de:Heute arbeite ich lange, aber morgen habe ich frei.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now say it yourself. {de:Am Samstag spiele ich Fußball.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: On Saturday I play football?",
+              "expected": ["Am Samstag spiele ich Fußball."]
+            },
+            {
+              "question": "How do you say: On Sunday my mother is coming?",
+              "expected": ["Am Sonntag kommt meine Mutter."]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -275,7 +561,41 @@
             "right": {"de": "Morgen kommt meine Mutter.", "en": "My mother is coming tomorrow."},
             "note_en": "The verb comes second, right after Morgen."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The most common mistake is to keep the English order. The verb must come second.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Don't put the subject before the verb. {de:Heute arbeite ich zu Hause.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "It is the same after a time block. {de:Am Montag spielen wir Fußball.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "And after a short time word. {de:Morgen kommt meine Mutter.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Morgen kommt meine Mutter.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: On Monday we play football?",
+              "expected": ["Am Montag spielen wir Fußball."]
+            },
+            {
+              "question": "How do you say: Tomorrow my mother is coming?",
+              "expected": ["Morgen kommt meine Mutter."]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -439,7 +759,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate, starting with Am Abend: In the evening we watch a film.",
-      "expected": ["Am Abend sehen wir einen Film."],
+      "expected": ["Am Abend sehen wir einen Film.", "Am Abend schauen wir einen Film."],
       "wrong_answers": ["Am Abend wir sehen einen Film."],
       "hint_en": "Am Abend is one block in position 1.",
       "difficulty": 2
@@ -671,7 +991,8 @@
       "expected": [
         "Am Montag arbeite ich zu Hause und am Dienstag arbeite ich im Büro.",
         "Am Montag arbeite ich zu Hause. Am Dienstag arbeite ich im Büro.",
-        "Am Montag arbeite ich zu Hause und am Dienstag im Büro."
+        "Am Montag arbeite ich zu Hause und am Dienstag im Büro.",
+        "Am Montag arbeite ich zu Hause, am Dienstag im Büro."
       ],
       "wrong_answers": [
         "Am Montag ich arbeite zu Hause und am Dienstag ich arbeite im Büro.",

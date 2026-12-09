@@ -31,7 +31,61 @@
             "tone": "culture",
             "text_en": "Use Sie at the doctor's, at an office or with people you don't know well. Use du with friends and family."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask a friend if they are free, use this question. It starts with the verb, because it is a yes or no question. {de:Hast du am Samstag Zeit?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To someone you address formally, use the polite form. {de:Haben Sie morgen Zeit?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The time goes before the word for time. {de:Hast du heute Abend Zeit?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the word order. The verb is first, and the word for time goes to the end.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Remember when to be formal. Check the culture note.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Are you free on Saturday?",
+              "expected": [
+                "Hast du am Samstag Zeit?"
+              ],
+              "hint_en": "A yes or no question starts with the verb."
+            },
+            {
+              "question": "How do you ask politely: Are you free tomorrow?",
+              "expected": [
+                "Haben Sie morgen Zeit?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Making a suggestion",
@@ -60,7 +114,61 @@
             "tone": "tip",
             "text_en": "Learn \"Wie wäre es mit ...?\" as one block. Add a day or a time: Wie wäre es mit Samstag? Wie wäre es mit acht Uhr?"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To suggest something, use a question that means shall we. The verb comes first, and the second verb goes to the very end. {de:Wollen wir ins Kino gehen?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the word order.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Add a day if you like. {de:Wollen wir am Sonntag Fußball spielen?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "To suggest a day or a time, learn this fixed phrase as one block. {de:Wie wäre es mit Freitag?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "You can add a day or a time after it. Check the tip.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Shall we go to the cinema?",
+              "expected": [
+                "Wollen wir ins Kino gehen?"
+              ],
+              "hint_en": "The second verb goes to the very end."
+            },
+            {
+              "question": "How do you say: How about Friday?",
+              "expected": [
+                "Wie wäre es mit Freitag?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Saying yes and agreeing on a time",
@@ -88,7 +196,61 @@
             "formal_de": "zwanzig Uhr",
             "informal_de": "acht Uhr"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To accept, there are friendly short phrases. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Accept, then ask about the time. {de:Gute Idee! Um wie viel Uhr?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the clock. It shows eight in the evening, said the casual way.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Um acht Uhr? Ja, das passt.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "To say goodbye, name the day. {de:Super, bis Samstag!}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Good idea! At what time?",
+              "expected": [
+                "Gute Idee! Um wie viel Uhr?"
+              ]
+            },
+            {
+              "question": "How do you say: Great, see you on Saturday?",
+              "expected": [
+                "Super, bis Samstag!",
+                "Bis Samstag!"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Saying no politely",
@@ -117,7 +279,62 @@
             "after": "Leider kann ich nicht.",
             "label_en": "After leider comes the verb"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To say no politely, start with a word that means unfortunately. {de:Leider kann ich nicht.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "That word takes position one, so the verb comes next and the subject follows. Look at the word order.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Do not put the subject first. Look at the fix.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "You can also place it in the middle. {de:Am Samstag habe ich leider keine Zeit.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "When a friend declines, show you are sorry and suggest another day. {de:Schade! Und am Sonntag?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Unfortunately I can't?",
+              "expected": [
+                "Leider kann ich nicht.",
+                "Ich kann leider nicht."
+              ],
+              "hint_en": "The verb comes right after the first word."
+            },
+            {
+              "question": "How do you say: What a pity?",
+              "expected": [
+                "Schade!"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Giving a reason",
@@ -146,7 +363,61 @@
             "after": "Ich muss arbeiten.",
             "label_en": "After muss: the infinitive"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "After saying no, give a short reason. Most reasons use the verb for have to. {de:Ich muss arbeiten.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the word order. The second verb goes to the end.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "It stays in the infinitive, with no ending of its own. Check the fix.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "With a time first, the verb still comes second. {de:Am Freitag muss ich lernen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Another reason is that you already have plans. {de:Ich habe schon einen Termin.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I have to work?",
+              "expected": [
+                "Ich muss arbeiten."
+              ],
+              "hint_en": "After the verb for have to, use the infinitive."
+            },
+            {
+              "question": "How do you say: On Friday I have to study?",
+              "expected": [
+                "Am Freitag muss ich lernen."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Making an appointment",
@@ -172,7 +443,68 @@
               {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Gern. Bis Dienstag, Herr Klein. Auf Wiederhören!", "en": "You're welcome. See you on Tuesday, Mr Klein. Goodbye!", "highlight": ["Auf Wiederhören"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To book an appointment at a doctor's or a hairdresser's, use this polite phrase. {de:Ich möchte einen Termin machen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The word for appointment is masculine, so its article changes here. Look at the card.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The other person suggests a time. {de:Geht es am Montag um zehn Uhr?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "To cancel later, use a separable verb. {de:Ich muss den Termin leider absagen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen to a phone call to a doctor's practice.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "On the phone, goodbye has its own special phrase. {de:Auf Wiederhören!}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I would like to make an appointment?",
+              "expected": [
+                "Ich möchte einen Termin machen."
+              ],
+              "hint_en": "Appointment is masculine."
+            },
+            {
+              "question": "How do you ask: Is Monday at ten o'clock possible?",
+              "expected": [
+                "Geht es am Montag um zehn Uhr?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Plans for the weekend",
@@ -196,7 +528,75 @@
               {"speaker": "Max", "avatar": "man", "de": "Das passt. Bis Sonntag!", "en": "That works. See you on Sunday!", "highlight": ["Das passt"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to Lisa and Max make plans.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lisa asks. {de:Hallo Max! Hast du am Samstag Zeit?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Max says no and gives a reason. {de:Leider kann ich nicht. Ich muss arbeiten.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lisa suggests another day. {de:Schade! Und am Sonntag?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Max is free then. {de:Am Sonntag habe ich Zeit.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "They plan the cinema. {de:Wollen wir ins Kino gehen? Gute Idee! Um wie viel Uhr?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "They agree on a time. {de:Das passt. Bis Sonntag!}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'm free on Sunday?",
+              "expected": [
+                "Am Sonntag habe ich Zeit.",
+                "Ich habe am Sonntag Zeit."
+              ]
+            },
+            {
+              "question": "How do you say: Unfortunately I can't. I have to work?",
+              "expected": [
+                "Leider kann ich nicht. Ich muss arbeiten."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -224,7 +624,68 @@
             "right": {"de": "Wollen wir ins Kino gehen?", "en": "Shall we go to the cinema?"},
             "note_en": "After wollen the infinitive goes to the very end."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are three typical mistakes, all about verbs. First, after the word for unfortunately, the verb comes next. Look at the first pair.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Leider kann ich nicht.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, after the verb for have to, use the infinitive. Look at the second pair.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Put it together. {de:Leider kann ich nicht. Ich muss arbeiten.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Third, after the question for shall we, the second verb goes to the very end. Look at the last pair.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen. {de:Wollen wir ins Kino gehen?}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Shall we go to the cinema?",
+              "expected": [
+                "Wollen wir ins Kino gehen?"
+              ]
+            },
+            {
+              "question": "How do you say: Unfortunately I can't?",
+              "expected": [
+                "Leider kann ich nicht.",
+                "Ich kann leider nicht."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -533,7 +994,10 @@
       "expected": [
         "Leider kann ich nicht. Ich muss arbeiten.",
         "Leider kann ich nicht. Ich muss lernen.",
-        "Leider habe ich keine Zeit. Ich muss arbeiten."
+        "Leider habe ich keine Zeit. Ich muss arbeiten.",
+        "Ich kann leider nicht. Ich muss arbeiten.",
+        "Am Samstag kann ich leider nicht. Ich muss arbeiten.",
+        "Ich habe leider keine Zeit. Ich muss arbeiten."
       ],
       "wrong_answers": ["Leider ich kann nicht. Ich muss arbeiten.", "Leider ich habe keine Zeit. Ich muss arbeiten."],
       "accept_rule": "A polite no with leider (verb right after leider, or Ich kann leider nicht) plus any reason; after muss the verb is an infinitive at the end.",
@@ -551,7 +1015,9 @@
       "expected": [
         "Am Freitag kann ich leider nicht. Wie wäre es mit Samstag?",
         "Leider kann ich am Freitag nicht. Wie wäre es mit Samstag?",
-        "Am Freitag kann ich leider nicht. Hast du am Samstag Zeit?"
+        "Am Freitag kann ich leider nicht. Hast du am Samstag Zeit?",
+        "Am Freitag kann ich leider nicht. Wollen wir am Samstag Fußball spielen?",
+        "Am Freitag habe ich leider keine Zeit. Wie wäre es mit Samstag?"
       ],
       "wrong_answers": ["Am Freitag ich kann leider nicht. Wie wäre es mit Samstag?", "Leider ich kann am Freitag nicht. Wie wäre es mit Samstag?"],
       "accept_rule": "Declines Friday with the verb in position 2 and suggests Saturday with Wie wäre es mit Samstag?, Hast du am Samstag Zeit? or Wollen wir am Samstag ...?",
@@ -567,7 +1033,8 @@
       "prompt_en": "Look at the pictures and invite a friend: say what, when and at what time.",
       "expected": [
         "Wollen wir am Samstag um acht Uhr ins Kino gehen?",
-        "Hast du am Samstag Zeit? Wollen wir um acht Uhr ins Kino gehen?"
+        "Hast du am Samstag Zeit? Wollen wir um acht Uhr ins Kino gehen?",
+        "Wollen wir am Samstag um acht ins Kino gehen?"
       ],
       "wrong_answers": ["Wollen wir am Samstag um acht Uhr gehen ins Kino?", "Wir wollen am Samstag um acht Uhr ins Kino gehen?"],
       "accept_rule": "An invitation naming Samstag, acht Uhr and das Kino, with Wollen wir ... gehen? (infinitive at the end) or Hast du ... Zeit?",
@@ -595,7 +1062,8 @@
       "prompt_de": "Praxis Dr. Weber, guten Tag!",
       "expected": [
         "Guten Tag! Ich möchte einen Termin machen. Geht es am Dienstag?",
-        "Guten Tag! Ich möchte einen Termin machen. Haben Sie am Dienstag einen Termin frei?"
+        "Guten Tag! Ich möchte einen Termin machen. Haben Sie am Dienstag einen Termin frei?",
+        "Guten Tag! Ich möchte einen Termin machen. Haben Sie am Dienstag Zeit?"
       ],
       "wrong_answers": ["Guten Tag! Ich möchte ein Termin machen. Geht es am Dienstag?", "Guten Tag! Ich möchte machen einen Termin. Geht es am Dienstag?"],
       "accept_rule": "A greeting, Ich möchte einen Termin machen (einen, machen at the end) and a polite question about Tuesday with Sie or Geht es.",

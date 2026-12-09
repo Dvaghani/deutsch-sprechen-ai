@@ -33,7 +33,72 @@
             "tone": "memory_trick",
             "text_en": "Most drinks take der. Remember the three exceptions: das Wasser, das Bier, die Milch."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Learn every drink with its article. Most drinks are masculine, like coffee, tea, juice and wine.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the list of drinks.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Kaffee ist heiß.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Three common drinks are different. Water and beer are neuter, and milk is feminine.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das Wasser ist kalt.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Die Milch ist frisch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Now you say it. {de:Das Wasser ist kalt.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The water is cold?",
+              "expected": [
+                "Das Wasser ist kalt."
+              ]
+            },
+            {
+              "question": "How do you say: The milk is fresh?",
+              "expected": [
+                "Die Milch ist frisch."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Food",
@@ -65,7 +130,65 @@
               {"de": "der Kuchen", "en": "cake", "picture": "shortcake"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here is the food you need every day.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Learn each noun together with its article, because the article is part of the word.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das Brot ist frisch.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Käse ist sehr gut.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Die Pizza ist lecker.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Now you say it. {de:Das Brot ist frisch.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The bread is fresh?",
+              "expected": [
+                "Das Brot ist frisch."
+              ]
+            },
+            {
+              "question": "How do you say: The pizza is delicious?",
+              "expected": [
+                "Die Pizza ist lecker."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "essen: e becomes i",
@@ -92,7 +215,66 @@
             "after": "Du isst Brot.",
             "label_en": "du form: e becomes i"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The verb to eat changes its stem. For you and for he, she, it, the e becomes an i, and both forms end up the same.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the table. The two highlighted forms are identical.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Du isst Brot.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Er isst einen Apfel.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Wir essen Fisch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the correction. With you, the e must become an i. {de:Du isst Brot.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say to a friend: You are eating bread.",
+              "expected": [
+                "Du isst Brot."
+              ]
+            },
+            {
+              "question": "How do you say: He is eating an apple?",
+              "expected": [
+                "Er isst einen Apfel."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "trinken is regular",
@@ -113,7 +295,65 @@
             "highlight": [],
             "irregular_note_en": null
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The verb to drink is regular. The stem stays the same and takes the normal endings.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the table. Nothing is highlighted, because nothing is irregular.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich trinke Tee.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Trinkst du Milch?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Sie trinkt Wasser.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Now you say it. {de:Ich trinke Tee.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am drinking tea?",
+              "expected": [
+                "Ich trinke Tee."
+              ]
+            },
+            {
+              "question": "Ask a friend: Do you drink milk?",
+              "expected": [
+                "Trinkst du Milch?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "In general: no article",
@@ -142,7 +382,66 @@
             "after": "Ich trinke gern Kaffee.",
             "label_en": "In general: no article"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When you talk about food or drink in general, use no article. To say you like something, add the word for gladly after the verb. To say you don't eat something, use the no-word.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the order. The word for gladly comes right after the verb.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich trinke gern Tee.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Er isst gern Pizza.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Ich esse kein Fleisch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Don't add an article for things in general. {de:Ich trinke gern Kaffee.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I like drinking tea?",
+              "expected": [
+                "Ich trinke gern Tee."
+              ]
+            },
+            {
+              "question": "How do you say: I don't eat meat?",
+              "expected": [
+                "Ich esse kein Fleisch."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "One thing: einen, eine, ein",
@@ -162,7 +461,66 @@
             "highlight_changes_from": "nominative"
           },
           {"type": "noun_card", "noun": "Ei", "article": "das", "plural": "Eier", "en": "egg", "picture": "egg"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When you eat or drink one thing, use the word for a. The food is the object, so it is accusative. A masculine noun takes the longer ending, while feminine and neuter forms stay the same.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the table. Only the masculine form changes.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Er isst einen Apfel.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich nehme eine Banane.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Sie trinkt keinen Wein.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The egg is neuter, so the a-word doesn't change. {de:Ich esse ein Ei.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'll take a banana?",
+              "expected": [
+                "Ich nehme eine Banane."
+              ]
+            },
+            {
+              "question": "How do you say: She doesn't drink wine?",
+              "expected": [
+                "Sie trinkt keinen Wein."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Lunch at home",
@@ -186,7 +544,67 @@
               {"speaker": "Ben", "avatar": "man", "de": "Einen Saft, bitte. Ich trinke gern Saft.", "en": "A juice, please. I like drinking juice.", "highlight": ["Einen Saft", "gern"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to the dialogue. Lisa and Ben talk about lunch.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Hast du Hunger, Ben? Ja, sehr! Was essen wir?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich mache eine Pizza.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich esse gern Pizza.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now the drinks. {de:Und was trinken wir? Ich trinke Wasser. Und du? Wasser oder Saft?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ben chooses one juice, so the masculine form changes. {de:Einen Saft, bitte.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I like eating pizza?",
+              "expected": [
+                "Ich esse gern Pizza."
+              ]
+            },
+            {
+              "question": "Say: A juice, please.",
+              "expected": [
+                "Einen Saft, bitte."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -214,7 +632,65 @@
             "right": {"de": "Die Milch ist kalt.", "en": "The milk is cold."},
             "note_en": "Milch is feminine: die Milch."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These mistakes are common: a wrong article, an article where none belongs, and the stem change of the verb to eat.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "First, in general statements there is no article.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich trinke gern Kaffee.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, the stem change. {de:Du isst Brot.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, learn the article of each word. Milk is feminine. {de:Die Milch ist kalt.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Ich trinke gern Kaffee.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The milk is cold?",
+              "expected": [
+                "Die Milch ist kalt."
+              ]
+            },
+            {
+              "question": "How do you say: I like drinking coffee?",
+              "expected": [
+                "Ich trinke gern Kaffee."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

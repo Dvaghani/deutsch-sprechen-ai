@@ -26,7 +26,67 @@
             "tone": "tip",
             "text_en": "English says \"I am a teacher\", German says Ich bin Lehrer, without ein."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask about a job politely, use this question. {de:Was sind Sie von Beruf?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "With a friend you can use a more casual question. {de:Was machst du beruflich?}",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Answer with the verb for being and the job. {de:Ich bin Ingenieurin.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Same pattern. {de:Mein Vater ist Arzt.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Here is the big difference from English. After the verb for being, the job usually has no article. Look at the fix.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "English says I am a teacher. German just names the job, with nothing in front of it.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask politely: What do you do for a living?",
+              "expected": [
+                "Was sind Sie von Beruf?"
+              ]
+            },
+            {
+              "question": "How do you say: My father is a doctor?",
+              "expected": [
+                "Mein Vater ist Arzt."
+              ],
+              "hint_en": "No article after the verb for being."
+            }
+          ]
+        }
       },
       {
         "title": "Men and women: -in",
@@ -40,7 +100,69 @@
           {"type": "noun_card", "noun": "Lehrer", "article": "der", "plural": "Lehrer", "en": "teacher (man)", "picture": "man_teacher"},
           {"type": "noun_card", "noun": "Lehrerin", "article": "die", "plural": "Lehrerinnen", "en": "teacher (woman)", "picture": "woman_teacher"},
           {"type": "noun_card", "noun": "Ärztin", "article": "die", "plural": "Ärztinnen", "en": "doctor (woman)", "picture": "woman_health_worker"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Most jobs have a masculine and a feminine form. Look at the two teacher cards.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The feminine form adds an ending and takes the feminine article.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Sie ist Lehrerin.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Some jobs also add an umlaut. Look at the doctor card.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen to the cook. {de:Er ist Koch und sie ist Köchin.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The plural of the feminine form is always regular. Check the cards.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She is a teacher?",
+              "expected": [
+                "Sie ist Lehrerin."
+              ],
+              "hint_en": "A woman, so the feminine form."
+            },
+            {
+              "question": "How do you say: He is a cook and she is a cook?",
+              "expected": [
+                "Er ist Koch und sie ist Köchin."
+              ],
+              "hint_en": "The feminine form adds an umlaut."
+            }
+          ]
+        }
       },
       {
         "title": "Jobs",
@@ -73,7 +195,53 @@
               {"de": "die Kellnerin", "en": "waitress", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are common jobs in both forms. Learn each one with its article.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Meine Schwester ist Polizistin.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And a man. {de:Er ist Verkäufer.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Notice the pattern in the grid. Every feminine form is the masculine one plus an ending, and some also get an umlaut.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My sister is a police officer?",
+              "expected": [
+                "Meine Schwester ist Polizistin."
+              ]
+            },
+            {
+              "question": "How do you say: He is a sales assistant?",
+              "expected": [
+                "Er ist Verkäufer."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "als, bei and in",
@@ -101,7 +269,62 @@
             "tone": "warning",
             "text_en": "\"As a cook\" is als Koch, never wie Koch. wie means \"like\"."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Three small words go with the verb for working. The first says what you work as. {de:Er arbeitet als Koch.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The second says which company. {de:Sie arbeitet bei einer Bank.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The third says the place, with the dative. {de:Ich arbeite in einem Krankenhaus.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the order. First the job, then the place. {de:Er arbeitet als Koch in einem Restaurant.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Never use the word for like when you mean as. Check the warning.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He works as a cook?",
+              "expected": [
+                "Er arbeitet als Koch."
+              ]
+            },
+            {
+              "question": "How do you say: She works at a bank?",
+              "expected": [
+                "Sie arbeitet bei einer Bank.",
+                "Sie arbeitet in einer Bank."
+              ],
+              "hint_en": "For a company, use the word for at."
+            }
+          ]
+        }
       },
       {
         "title": "Places of work",
@@ -126,7 +349,54 @@
               {"de": "die Universität", "en": "university", "picture": "graduation_cap"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Look at the places where people work.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "After in, these places take the dative. For masculine and neuter nouns, the preposition and the article merge. {de:Mein Bruder arbeitet im Büro.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "For a feminine noun, the article changes to a different form. {de:Die Lehrerin arbeitet in einer Schule.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now try it yourself. {de:Ich arbeite im Büro.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My brother works in the office?",
+              "expected": [
+                "Mein Bruder arbeitet im Büro.",
+                "Mein Bruder arbeitet in dem Büro."
+              ]
+            },
+            {
+              "question": "How do you say: The teacher works in a school?",
+              "expected": [
+                "Die Lehrerin arbeitet in einer Schule."
+              ],
+              "hint_en": "School is feminine."
+            }
+          ]
+        }
       },
       {
         "title": "Talking about work",
@@ -155,7 +425,61 @@
               {"de": "die Chefin", "en": "boss (woman)", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are some useful words for talking about work.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Meine Kollegen sind nett.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To talk about an old job, use the past form of the verb for being. Look at the fix.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Früher war ich Student.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Or use the Perfekt. {de:Ich habe als Kellner gearbeitet.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I used to be a student?",
+              "expected": [
+                "Früher war ich Student.",
+                "Ich war früher Student."
+              ]
+            },
+            {
+              "question": "How do you say: My colleagues are nice?",
+              "expected": [
+                "Meine Kollegen sind nett."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "At a party",
@@ -179,7 +503,64 @@
               {"speaker": "Ahmed", "avatar": "man", "de": "Früher war ich Student und habe als Kellner gearbeitet. Das war auch anstrengend!", "en": "I used to be a student and worked as a waiter. That was tiring too!", "highlight": ["als", "Kellner"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to Julia and Ahmed at a party.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Julia asks. {de:Was machst du beruflich?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ahmed answers with no article, and names his company. {de:Ich bin Ingenieur. Ich arbeite bei Siemens in München.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Julia is a doctor. {de:Ich bin Ärztin. Ich arbeite in einem Krankenhaus.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ahmed was once a student. {de:Früher war ich Student und habe als Kellner gearbeitet.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am an engineer and I work at Siemens?",
+              "expected": [
+                "Ich bin Ingenieur. Ich arbeite bei Siemens.",
+                "Ich bin Ingenieur und arbeite bei Siemens.",
+                "Ich bin Ingenieurin. Ich arbeite bei Siemens.",
+                "Ich bin Ingenieurin und arbeite bei Siemens."
+              ],
+              "hint_en": "No article after the verb for being."
+            },
+            {
+              "question": "How do you say, as a woman: I am a doctor?",
+              "expected": [
+                "Ich bin Ärztin."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -207,7 +588,67 @@
             "right": {"de": "Ich bin Ingenieur.", "en": "I am an engineer."},
             "note_en": "After sein a job usually has no article."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are three common mistakes. First, use the right word for as. Look at the first pair.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich arbeite als Koch.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, women use the feminine form. Look at the second pair.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Sie ist Lehrerin.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, no article after the verb for being. Look at the last pair.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen. {de:Ich bin Ingenieur.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She is a teacher?",
+              "expected": [
+                "Sie ist Lehrerin."
+              ]
+            },
+            {
+              "question": "How do you say: I work as a cook?",
+              "expected": [
+                "Ich arbeite als Koch."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -527,7 +968,7 @@
       "type": "answer_question",
       "prompt_en": "Say what your job is.",
       "prompt_de": "Was sind Sie von Beruf?",
-      "expected": ["Ich bin Lehrer.", "Ich bin Lehrerin.", "Ich bin Ingenieur.", "Ich bin Ingenieurin.", "Ich bin Student.", "Ich bin Studentin."],
+      "expected": ["Ich bin Lehrer.", "Ich bin Lehrerin.", "Ich bin Ingenieur.", "Ich bin Ingenieurin.", "Ich bin Student.", "Ich bin Studentin.", "Ich bin Arzt.", "Ich bin Ärztin.", "Ich bin Koch.", "Ich bin Köchin.", "Ich bin Verkäufer.", "Ich bin Verkäuferin."],
       "wrong_answers": ["Ich bin ein Lehrer.", "Ich bin ein Ingenieur.", "Ich bin ein Student."],
       "accept_rule": "Ich bin + a job without an article, in the right form for the speaker's gender; Ich arbeite als + job is also fine.",
       "hint_en": "No article after bin.",
@@ -541,7 +982,7 @@
       "type": "answer_question",
       "prompt_en": "Say where you work.",
       "prompt_de": "Wo arbeitest du?",
-      "expected": ["Ich arbeite in einem Büro.", "Ich arbeite im Büro.", "Ich arbeite bei einer Bank.", "Ich arbeite in einer Schule.", "Ich arbeite in einem Krankenhaus."],
+      "expected": ["Ich arbeite in einem Büro.", "Ich arbeite im Büro.", "Ich arbeite bei einer Bank.", "Ich arbeite in einer Schule.", "Ich arbeite in einem Krankenhaus.", "Ich arbeite in einem Restaurant.", "Ich arbeite in einer Firma.", "Ich arbeite bei Siemens."],
       "wrong_answers": ["Ich arbeite in ein Büro.", "Ich arbeite in eine Schule.", "Ich arbeite in ein Krankenhaus."],
       "accept_rule": "Ich arbeite + bei + a company or in + a place in the dative (in einem Büro, in einer Schule, im Krankenhaus).",
       "hint_en": "in einem for der and das words, in einer for die words.",

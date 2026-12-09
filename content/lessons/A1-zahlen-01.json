@@ -39,7 +39,67 @@
             "tone": "culture",
             "text_en": "On the phone Germans often say zwo instead of zwei, so it doesn't sound like drei."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The numbers from 0 to 12 are separate words, so just learn them by heart. Listen as I count. {de:Null, eins, zwei, drei, vier, fünf, sechs.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Keep going. {de:Sieben, acht, neun, zehn, elf, zwölf.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now use them. {de:Er ist elf.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Prices need them too. {de:Das kostet zwei Euro.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And ages. {de:Anna ist zwölf Jahre alt.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "On the phone, Germans often say a different word for two, so it can't be mixed up with three.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He is eleven?",
+              "expected": [
+                "Er ist elf."
+              ]
+            },
+            {
+              "question": "How do you say: That costs two euros?",
+              "expected": [
+                "Das kostet zwei Euro."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "13 to 19: add -zehn",
@@ -70,7 +130,60 @@
             "after": "sechzehn",
             "label_en": "16 drops the s of sechs"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "From 13 to 19, put the small number first and add the word for ten. Listen. {de:Dreizehn, vierzehn, fünfzehn.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now use one. {de:Sie ist dreizehn.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Two numbers are special. Sixteen loses the s from the word for six.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Er ist sechzehn Jahre alt.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And seventeen loses the ending of the word for seven. {de:Meine Hausnummer ist siebzehn.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She is thirteen?",
+              "expected": [
+                "Sie ist dreizehn."
+              ]
+            },
+            {
+              "question": "How do you say: He is sixteen years old?",
+              "expected": [
+                "Er ist sechzehn Jahre alt."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "The tens: -zig",
@@ -102,7 +215,68 @@
             "tone": "memory_trick",
             "text_en": "dreißig is the odd one out: it is spelled with ß. sechzig and siebzig drop letters, the same way as sechzehn and siebzehn."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The tens end in zig. Listen to the first few. {de:Zwanzig, dreißig, vierzig, fünfzig.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Thirty is the odd one out. It is spelled with a special letter. {de:Ich bin dreißig Jahre alt.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Next, fifty. {de:Das kostet fünfzig Euro.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Sixty and seventy drop letters, exactly like sixteen and seventeen.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Er ist siebzig.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "And one hundred is its own word. {de:Hundert.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am thirty years old?",
+              "expected": [
+                "Ich bin dreißig Jahre alt."
+              ],
+              "hint_en": "Thirty is the odd one out."
+            },
+            {
+              "question": "How do you say: That costs fifty euros?",
+              "expected": [
+                "Das kostet fünfzig Euro."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "21 to 99: the small number comes first",
@@ -131,7 +305,69 @@
               {"de": "neunundneunzig", "en": "99", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "From 21 on, German says the numbers the other way round from English. The small number comes first, then and, then the tens, all in one word.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Er ist einundzwanzig.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Think of forty-five as five and forty. {de:Das kostet fünfundvierzig Euro.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Notice that in twenty-one, the word for one becomes a shorter form.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Try a big one. {de:Sie ist achtundneunzig Jahre alt.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen to a few more. {de:Zweiunddreißig. Siebenundsechzig. Neunundneunzig.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He is twenty-one?",
+              "expected": [
+                "Er ist einundzwanzig."
+              ],
+              "hint_en": "Say one, and, twenty."
+            },
+            {
+              "question": "How do you say: That costs forty-five euros?",
+              "expected": [
+                "Das kostet fünfundvierzig Euro."
+              ],
+              "hint_en": "Say five, and, forty."
+            }
+          ]
+        }
       },
       {
         "title": "How old are you?",
@@ -154,7 +390,64 @@
             "highlight_position": 3,
             "caption_en": "Ich bin + number + Jahre alt. You can also stop after the number."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask someone's age, use this question. {de:Wie alt bist du?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "You answer with I am, the number, and the words for years old. {de:Ich bin vierunddreißig Jahre alt.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "You can also stop after the number. Look at the word order.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The word for year has a plural. Look at the card.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Before a noun, the word for one becomes a shorter form. {de:Das Baby ist ein Jahr alt.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "To ask a stranger politely, use a slightly different question. {de:Wie alt sind Sie?}"
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: How old are you?",
+              "expected": [
+                "Wie alt bist du?"
+              ]
+            },
+            {
+              "question": "How do you say: I am thirty years old?",
+              "expected": [
+                "Ich bin dreißig Jahre alt.",
+                "Ich bin dreißig."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Prices and phone numbers",
@@ -168,7 +461,60 @@
         "blocks": [
           {"type": "noun_card", "noun": "Euro", "article": "der", "plural": "Euro", "en": "euro", "picture": "euro_banknote"},
           {"type": "noun_card", "noun": "Telefonnummer", "article": "die", "plural": "Telefonnummern", "en": "phone number", "picture": "telephone"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask a price, use this question. {de:Wie viel kostet das?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And answer like this. {de:Das kostet zwanzig Euro.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the first card. The word for euro doesn't change in the plural.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Phone numbers are read digit by digit, starting with zero. {de:Die Telefonnummer ist null, eins, sieben, zwei, vier.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the second card. The word for phone number is feminine, and its plural adds n.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That costs twenty euros?",
+              "expected": [
+                "Das kostet zwanzig Euro."
+              ]
+            },
+            {
+              "question": "How do you ask: How much does that cost?",
+              "expected": [
+                "Wie viel kostet das?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "At the language school",
@@ -192,7 +538,60 @@
               {"speaker": "Ravi", "avatar": "man_student", "de": "Neunzig Euro? Gut, danke!", "en": "Ninety euros? Good, thank you!", "highlight": ["Neunzig"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Ravi signs up for a German course. Listen for his age, his phone number and the price.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "She asks his age. {de:Wie alt sind Sie?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "He answers. {de:Ich bin achtundzwanzig Jahre alt.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then he reads out his phone number. {de:Null, eins, sieben, sechs, drei, fünf, acht, neun.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "And the price of the course. {de:Der Kurs kostet neunzig Euro.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am twenty-eight years old?",
+              "expected": [
+                "Ich bin achtundzwanzig Jahre alt."
+              ]
+            },
+            {
+              "question": "How do you say: The course costs ninety euros?",
+              "expected": [
+                "Der Kurs kostet neunzig Euro."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -226,7 +625,60 @@
             "right": {"de": "Das kostet siebzehn Euro.", "en": "That costs seventeen euros."},
             "note_en": "17 drops the -en of sieben: siebzehn. 70 does the same: siebzig."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's fix the four most common mistakes. Look at the first pair.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The order in twenty-one is small number first. {de:Er ist einundzwanzig.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Thirty has a special spelling. {de:Ich bin dreißig.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Sixteen drops the s. {de:Sie ist sechzehn.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "And seventeen drops the ending of the word for seven. {de:Das kostet siebzehn Euro.}",
+              "cue": {
+                "target": "block",
+                "index": 3
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She is sixteen?",
+              "expected": [
+                "Sie ist sechzehn."
+              ]
+            },
+            {
+              "question": "How do you say: I am thirty?",
+              "expected": [
+                "Ich bin dreißig."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -563,7 +1015,7 @@
       "mode": "speak",
       "type": "describe_picture",
       "prompt_en": "The price tag shows 85 euros. Say the price. Start with \"Das kostet ...\".",
-      "expected": ["Das kostet fünfundachtzig Euro."],
+      "expected": ["Das kostet fünfundachtzig Euro.", "Fünfundachtzig Euro."],
       "wrong_answers": ["Das kostet achtundfünfzig Euro.", "Das kostet achtzigfünf Euro."],
       "accept_rule": "Das kostet fünfundachtzig Euro, or just fünfundachtzig Euro; the 5 must come before the 80.",
       "hint_en": "Read 85 as 5 and 80.",

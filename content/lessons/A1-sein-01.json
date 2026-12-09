@@ -35,7 +35,67 @@
             "tone": "memory_trick",
             "text_en": "sie with a small s is she or they; Sie with a capital S is formal you. The verb helps: sie ist = she is, sie sind = they are."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Pronouns are the small words that stand in for people. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here is how you introduce yourself. {de:Ich bin Ravi.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "For a man, use the word for he. {de:Er ist Tom.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "For a woman, use the word for she. {de:Sie ist Anna.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Careful: three different words look alike, the one for she, the one for they, and the formal you. The capital letter and the verb tell them apart.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen to how the verb helps. {de:Sie ist hier. Sie sind hier.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am Ravi?",
+              "expected": [
+                "Ich bin Ravi."
+              ]
+            },
+            {
+              "question": "How do you say: He is Tom?",
+              "expected": [
+                "Er ist Tom."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "The verb sein",
@@ -56,7 +116,67 @@
             "highlight": ["ich", "du", "er_sie_es", "ihr"],
             "irregular_note_en": "sein is irregular. Only wir sind and sie/Sie sind look alike; learn the other forms by heart."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The verb to be is the most important verb in German, and it is irregular. So you simply learn its forms by heart.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Start with I. {de:Ich bin müde.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now you, said to one friend. {de:Du bist sehr nett.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And we. {de:Wir sind hier.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Notice that the forms for we and for they are the same. That cuts the work down.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say the whole list out loud a few times. {de:Ich bin. Du bist. Er ist. Wir sind. Ihr seid. Sie sind.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: You are very nice? Say it to one friend.",
+              "expected": [
+                "Du bist sehr nett."
+              ]
+            },
+            {
+              "question": "How do you say: We are here?",
+              "expected": [
+                "Wir sind hier."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "er, sie, es: ist",
@@ -84,7 +204,64 @@
             "highlight_position": 2,
             "caption_en": "The verb sein comes second in a statement."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "He, she and it all share one form of the verb. Watch the fix on screen.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Er ist Lehrer.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "A name works just like he or she. {de:Anna ist sehr nett.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And a child counts as it. {de:Das Kind ist müde.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Remember that the verb sits in second place in a statement. Look at how the words line up.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The one thing to remember: he, she, it, or a name, all take the same verb form."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He is a teacher?",
+              "expected": [
+                "Er ist Lehrer."
+              ],
+              "hint_en": "No article before the job."
+            },
+            {
+              "question": "How do you say: Anna is very nice?",
+              "expected": [
+                "Anna ist sehr nett."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "wir, ihr, sie and Sie",
@@ -111,7 +288,61 @@
             "tone": "warning",
             "text_en": "ihr seid is written with d. seit with t is a different word (since)."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now the plural. Look at the fix first.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "With we, the verb has a form that is easy to remember. {de:Wir sind aus Indien.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "For two or more friends, the plural of you has its own form. In a yes or no question, the verb jumps to the front. {de:Seid ihr müde?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "To one person you address formally, use the formal you, which has the same verb form as they. {de:Sie sind sehr nett, Frau Weber.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Watch the spelling of the plural you verb. It is written with a d, not a t. The word with a t is a different word that means since.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We are from India?",
+              "expected": [
+                "Wir sind aus Indien."
+              ]
+            },
+            {
+              "question": "Ask your two friends: Are you tired?",
+              "expected": [
+                "Seid ihr müde?"
+              ],
+              "hint_en": "The verb comes first in a yes or no question."
+            }
+          ]
+        }
       },
       {
         "title": "Jobs: no article after sein",
@@ -143,7 +374,68 @@
             "after": "Ich bin Lehrer.",
             "label_en": "No article before the job"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To say your job, use the verb to be and the job. Here is the surprise for English speakers: no article.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Ich bin Lehrerin.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now a man. {de:Er ist Arzt.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And a woman. {de:Sie ist Studentin.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Most jobs have a male form and a female form with the ending in. Some female forms also add an umlaut, like the doctor and the cook. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Remember: after to be, name the job and leave out the word for a.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am a teacher? Say it as a woman.",
+              "expected": [
+                "Ich bin Lehrerin."
+              ],
+              "hint_en": "Use the female form."
+            },
+            {
+              "question": "How do you say: He is a doctor?",
+              "expected": [
+                "Er ist Arzt."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Describing people",
@@ -168,7 +460,63 @@
               {"de": "alt", "en": "old", "picture": "older_person"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You can also describe people with the verb to be plus a describing word. Look at the words in the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Er ist sehr groß.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here is the good news: the describing word never changes. {de:Wir sind müde.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "It stays the same for he, we, you and they.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now for two or more friends. {de:Ihr seid sehr nett.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The same verb also tells where you are from. {de:Ich bin aus Indien.}"
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We are tired?",
+              "expected": [
+                "Wir sind müde."
+              ]
+            },
+            {
+              "question": "How do you say: He is very tall?",
+              "expected": [
+                "Er ist sehr groß."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "First day at the language course",
@@ -231,7 +579,60 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Time to hear the verb in a real conversation. Listen to the dialogue.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Notice how the form changes with every person. The teacher says who she is. {de:Ich bin Frau Weber. Ich bin Lehrerin.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Later, two friends speak together. {de:Ravi und ich sind Freunde.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The teacher uses the plural you. {de:Ihr seid sehr nett.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ana is polite to her teacher and uses the formal form. {de:Sie sind auch sehr nett, Frau Weber.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am from India?",
+              "expected": [
+                "Ich bin aus Indien."
+              ]
+            },
+            {
+              "question": "How do you say: Ravi and I are friends?",
+              "expected": [
+                "Ravi und ich sind Freunde."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -257,7 +658,56 @@
             "right": {"de": "Ich bin Lehrer.", "en": "I am a teacher."},
             "note_en": "After sein a job usually has no article."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's look at the three most common mistakes.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The first one uses the wrong verb form after he. The right way: {de:Er ist Lehrer.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The second uses the singular form with we. The right way: {de:Wir sind aus Indien.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The third adds an article before a job. The right way: {de:Ich bin Lehrer.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Always match the verb to the person, and drop the article before a job."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He is a teacher?",
+              "expected": [
+                "Er ist Lehrer."
+              ]
+            },
+            {
+              "question": "How do you say: We are from India?",
+              "expected": [
+                "Wir sind aus Indien."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

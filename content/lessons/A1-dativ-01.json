@@ -25,7 +25,47 @@
             "tone": "tip",
             "text_en": "in and an take the dative when they answer \"Wo?\": Wo bist du? Im Kino. Wo wartest du? Am Bahnhof."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Today you unlock the rule behind the phrases you already know. Four key prepositions always trigger the dative case. Say them together like a little song. {de:Mit, bei, zu, von.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to the first one, meaning with or by. {de:Ich fahre mit dem Zug.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The next one means at someone's place or staying with a person. {de:Sie wohnt bei ihrer Tante.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And this one means from. {de:Das Geschenk ist von meinem Bruder.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Two more prepositions join this club whenever they answer the question where. Listen. {de:Wo bist du? Im Kino. Wo wartest du? Am Bahnhof.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say the first sentence aloud to feel the rhythm. {de:Ich fahre mit dem Zug.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I go by train?",
+              "expected": ["Ich fahre mit dem Zug."],
+              "hint_en": "Train is masculine, and the preposition takes the dative."
+            },
+            {
+              "question": "How do you say: She lives with her aunt?",
+              "expected": ["Sie wohnt bei ihrer Tante."],
+              "hint_en": "Use the preposition for at someone's place, and remember aunt is feminine."
+            }
+          ]
+        }
       },
       {
         "title": "The dative articles: dem, der, den",
@@ -49,7 +89,47 @@
             "after": "Ich fahre mit dem Bus.",
             "label_en": "After mit, masculine der becomes dem"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Look at the dative table. Every single article changes here, which actually makes it easy to spot! Masculine and neuter share the same m ending.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to a masculine noun. {de:Ich fahre mit dem Bus.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Neuter takes the exact same article. {de:Er fährt mit dem Auto.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Here is the big surprise: feminine turns into the r ending! Don't mistake it for masculine. Listen. {de:Wir fahren mit der U-Bahn.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Watch the fix on screen. After the preposition for by, the masculine article changes to the m form. {de:Ich fahre mit dem Bus.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "And in the plural, the article gets an n ending, and the noun usually adds one too. We'll practise that soon.",
+              "cue": {"target": "block", "index": 0}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He goes by car?",
+              "expected": ["Er fährt mit dem Auto."],
+              "hint_en": "Car is neuter, so it takes the m ending in the dative."
+            },
+            {
+              "question": "How do you say: We go by underground?",
+              "expected": ["Wir fahren mit der U-Bahn."],
+              "hint_en": "Underground is feminine, so its article changes to the r form."
+            }
+          ]
+        }
       },
       {
         "title": "ein, kein and mein in the dative",
@@ -73,7 +153,47 @@
             "after": "Ich wohne bei meinem Onkel.",
             "label_en": "After bei, mein becomes meinem"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Good news! Words like a, no, and my copy the exact same dative endings you just saw. Masculine and neuter end in em, and feminine ends in er.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to a masculine noun with my. {de:Ich wohne bei meinem Onkel.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Neuter uses that same em ending. {de:Sie fährt mit meinem Auto.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "And feminine takes the er ending. Listen. {de:Er spricht mit einer Frau.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Watch what happens when you forget the ending. You need that em on the possessive. {de:Ich wohne bei meinem Onkel.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say that sentence aloud now. {de:Ich wohne bei meinem Onkel.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I live with my uncle?",
+              "expected": ["Ich wohne bei meinem Onkel."],
+              "hint_en": "Uncle is masculine, so add the em ending to my."
+            },
+            {
+              "question": "How do you say: He is talking to a woman?",
+              "expected": ["Er spricht mit einer Frau."],
+              "hint_en": "Woman is feminine, so use the er ending."
+            }
+          ]
+        }
       },
       {
         "title": "Short forms: zum, zur, im, am, beim",
@@ -98,7 +218,51 @@
             "after": "Wir sind im Park.",
             "label_en": "in dem becomes im"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In everyday German, prepositions love to melt together with the dative article. Native speakers almost always use these short forms.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "Masculine and neuter fuse with the preposition for to into a single m sound. {de:Er geht zum Arzt.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Feminine fuses into an r sound. {de:Ich gehe zur Post.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "See how those two words shrink into one. Listen. {de:Ich gehe zur Schule.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Inside a masculine or neuter place shrinks the same way. {de:Wir sind im Kino.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "And at the doctor's melts together too. {de:Sie ist beim Arzt.}",
+              "cue": {"target": "example", "index": 3}
+            },
+            {
+              "say": "Here is one more short form to see in action. {de:Wir sind im Park.}",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He is going to the doctor?",
+              "expected": ["Er geht zum Arzt."],
+              "hint_en": "Doctor is masculine, so melt the preposition and article into the m short form."
+            },
+            {
+              "question": "How do you say: We are at the cinema?",
+              "expected": ["Wir sind im Kino."],
+              "hint_en": "Cinema is neuter; use the short form for in the."
+            }
+          ]
+        }
       },
       {
         "title": "Where? in and an with the dative",
@@ -121,7 +285,47 @@
             "tone": "tip",
             "text_en": "Ask \"Wo?\" for a place. The answer with in or an takes the dative."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Whenever you want to say where someone is, ask yourself the question where. The answer with in or at always uses the dative.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Use in when you are inside a room or building. Kitchen is feminine, so listen to the article. {de:Mama ist in der Küche.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Inside a masculine place uses the short form. {de:Wir sind heute im Park.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Use at when you are right next to a place or waiting there, like at the station. {de:Ich warte am Bahnhof.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Look at the sentence slots here. Because bus stop is feminine, it does not shrink; it takes the full feminine dative article. Listen. {de:Ich warte heute an der Haltestelle.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Say this useful sentence aloud. {de:Ich warte am Bahnhof.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Mum is in the kitchen?",
+              "expected": ["Mama ist in der Küche.", "Die Mama ist in der Küche."],
+              "hint_en": "Kitchen is feminine, so its article changes in the dative."
+            },
+            {
+              "question": "How do you say: I am waiting at the station?",
+              "expected": ["Ich warte am Bahnhof."],
+              "hint_en": "Station is masculine; use the short form for at the."
+            }
+          ]
+        }
       },
       {
         "title": "Plural: den and an extra -n",
@@ -144,7 +348,47 @@
             "tone": "warning",
             "text_en": "The extra -n is easy to miss when you listen, so check it when you write."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now for the dative plural. Remember the double n rule: the article gets an n ending, and the noun gets an extra n too.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "Listen closely to the ending on friends. {de:Ich spiele mit meinen Freunden.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Watch that extra letter appear at the end of the noun. {de:Ich spiele mit meinen Freunden.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "It works the same way with children. {de:Er spricht mit den Kindern.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Only one tiny exception: if the plural already ends in n or s, like parents or cars, don't add another one. {de:Sie wohnt bei ihren Eltern.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Keep an eye on that extra n when you write, because it is easy to miss when listening!",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am playing with my friends?",
+              "expected": ["Ich spiele mit meinen Freunden."],
+              "hint_en": "Remember the double n rule on both the possessive and the plural noun."
+            },
+            {
+              "question": "How do you say: She lives with her parents?",
+              "expected": ["Sie wohnt bei ihren Eltern."],
+              "hint_en": "Parents already ends in n, so add nothing extra to the noun."
+            }
+          ]
+        }
       },
       {
         "title": "Where are you?",
@@ -183,7 +427,38 @@
               {"speaker": "Mia", "avatar": "woman", "de": "Super! Bis später!", "en": "Great! See you later!", "highlight": []}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's hear all these dative forms in a natural phone call between Mia and Jonas. First, listen to where Mia is. {de:Ich bin bei meiner Oma.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Follow the conversation and spot every highlighted dative phrase.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Notice the short forms for supermarket and cinema. Listen. {de:Ich bin im Supermarkt. Ich fahre heute Abend mit dem Fahrrad zum Kino.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "And listen to the dative plural right near the end. {de:Am Bahnhof. Ich komme mit meinen Freunden.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Say Mia's line aloud once more. {de:Ich bin bei meiner Oma.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "A friend calls and asks where you are. Answer: I am at my grandma's.",
+              "expected": ["Ich bin bei meiner Oma."],
+              "hint_en": "Grandma is feminine, so add the er ending to my."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -209,7 +484,43 @@
             "right": {"de": "Ich spiele mit meinen Freunden Fußball.", "en": "I play football with my friends."},
             "note_en": "In the dative plural the noun adds -n: Freunden."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are the three dative slips to watch out for before we jump into the exercises.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "First, don't leave the nominative article after a dative preposition. Bus is masculine, so it takes the m ending. {de:Ich fahre mit dem Bus zur Arbeit.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Second, remember to add the dative ending to possessives like my. {de:Ich wohne bei meinem Onkel.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, don't forget the extra n on plural nouns in the dative. {de:Ich spiele mit meinen Freunden Fußball.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Say this great double dative sentence aloud to finish. {de:Ich fahre mit dem Bus zur Arbeit.}",
+              "cue": {"target": "example", "index": 0}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I go to work by bus?",
+              "expected": ["Ich fahre mit dem Bus zur Arbeit."],
+              "hint_en": "Use the masculine dative for bus and the feminine short form for to work."
+            },
+            {
+              "question": "How do you say: I play football with my friends?",
+              "expected": ["Ich spiele mit meinen Freunden Fußball.", "Ich spiele Fußball mit meinen Freunden."],
+              "hint_en": "Remember the extra n on the plural noun."
+            }
+          ]
+        }
       }
     ],
     "key_points": [

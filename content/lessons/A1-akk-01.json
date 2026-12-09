@@ -29,7 +29,65 @@
             "tone": "tip",
             "text_en": "Ask \"Wen oder was sieht der Mann?\" The answer, den Hund, is the accusative object."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The subject does the action. Many verbs also have a direct object, the one the action is done to. The subject is nominative and the object is accusative.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the order. The man does the seeing, so he is the subject. The dog is what he sees.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Mann sieht den Hund.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To find the object, ask whom or what. {de:Wen oder was sieht der Mann?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Ich kaufe einen Kuchen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you say it. {de:Ich sehe den Hund.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I see the dog?",
+              "expected": [
+                "Ich sehe den Hund."
+              ]
+            },
+            {
+              "question": "How do you say: I am buying a cake?",
+              "expected": [
+                "Ich kaufe einen Kuchen."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Only masculine changes: der becomes den",
@@ -53,7 +111,66 @@
             "after": "Ich sehe den Hund.",
             "label_en": "Masculine object: der becomes den"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In the accusative only the masculine article changes. The feminine, neuter and plural forms stay exactly as they were.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the table. Only the highlighted form changes.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich sehe den Mann.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Wir kaufen den Tisch.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Er trinkt den Kaffee.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the correction. A masculine object needs the new form. {de:Ich sehe den Hund.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I see the man?",
+              "expected": [
+                "Ich sehe den Mann."
+              ]
+            },
+            {
+              "question": "How do you say: He is drinking the coffee?",
+              "expected": [
+                "Er trinkt den Kaffee."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "ein becomes einen, kein becomes keinen",
@@ -77,7 +194,66 @@
             "after": "Ich habe einen Bruder.",
             "label_en": "Masculine object: ein becomes einen"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The word for a follows the same rule. For a masculine object it gets an extra ending, and so does the no-word.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the table. Only the masculine column changes.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich habe einen Bruder.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Er braucht keinen Stift.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Sie hat keinen Hund.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the correction. {de:Ich habe einen Bruder.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I have a brother?",
+              "expected": [
+                "Ich habe einen Bruder."
+              ]
+            },
+            {
+              "question": "How do you say: She doesn't have a dog?",
+              "expected": [
+                "Sie hat keinen Hund."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Feminine, neuter and plural stay the same",
@@ -96,7 +272,73 @@
             "tone": "warning",
             "text_en": "Don't over-correct: Ich kaufe die Lampe stays die Lampe, and Ich habe ein Auto stays ein Auto."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Don't change what doesn't change. Feminine, neuter and plural objects keep their forms.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "The cat is feminine.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich sehe die Katze.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The book is neuter.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Er kauft ein Buch.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Wir haben keine Kinder.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "So don't over-correct. {de:Ich kaufe die Lampe. Ich habe ein Auto.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He is buying a book?",
+              "expected": [
+                "Er kauft ein Buch."
+              ]
+            },
+            {
+              "question": "How do you say: I see the cat?",
+              "expected": [
+                "Ich sehe die Katze."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Masculine nouns you will use a lot",
@@ -125,7 +367,58 @@
               {"de": "der Mann", "en": "man", "picture": "man"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These everyday nouns are all masculine, so as objects they take the new forms. Learn each one with its article.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the grid. Every noun here is masculine.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich möchte einen Apfel.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Hast du einen Schlüssel?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you say it. {de:Ich möchte einen Apfel.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I would like an apple?",
+              "expected": [
+                "Ich möchte einen Apfel."
+              ]
+            },
+            {
+              "question": "Ask a friend: Do you have a key?",
+              "expected": [
+                "Hast du einen Schlüssel?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Verbs that take an accusative object",
@@ -158,7 +451,66 @@
               {"de": "essen", "en": "to eat", "picture": "fork_and_knife"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Many everyday verbs take an accusative object: to have, to see, to buy, to need, to drink, to eat, to take and to look for.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the list of verbs.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Ich brauche einen Stift.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Er nimmt den Bus.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Wir suchen einen Tisch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The most common verb is to have. It is irregular for you and for he, she, it, because the b drops out. {de:Du hast einen Bruder. Er hat einen Hund.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I need a pen?",
+              "expected": [
+                "Ich brauche einen Stift."
+              ]
+            },
+            {
+              "question": "How do you say: He takes the bus?",
+              "expected": [
+                "Er nimmt den Bus."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "In the café",
@@ -180,7 +532,66 @@
               {"speaker": "Kellner", "avatar": "man", "de": "Gern. Einen Kaffee, einen Tee und ein Stück Kuchen.", "en": "Sure. One coffee, one tea and a piece of cake.", "highlight": ["Einen", "einen", "ein"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to the dialogue in the café. Every order is an accusative object.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Was möchten Sie?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich möchte einen Kaffee, bitte.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Tom isn't hungry. {de:Ich habe keinen Hunger.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Anna orders tea and a piece of cake. The word for piece is neuter, so the a-word doesn't change. {de:Ich nehme einen Tee und ein Stück Kuchen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now you say it. {de:Ich möchte einen Kaffee, bitte.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "You are in a café. Order a coffee, please.",
+              "expected": [
+                "Ich möchte einen Kaffee, bitte."
+              ]
+            },
+            {
+              "question": "How do you say: I'm not hungry?",
+              "expected": [
+                "Ich habe keinen Hunger."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -208,7 +619,65 @@
             "right": {"de": "Er hat keinen Bruder.", "en": "He doesn't have a brother."},
             "note_en": "Bruder is masculine and the object of haben, so kein becomes keinen."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These mistakes are common. In each case the noun is masculine and it is the object, so the article has to change.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "First, the a-word.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ich habe einen Hund.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, the article for the. {de:Ich sehe den Mann.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, the no-word. {de:Er hat keinen Bruder.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Ich habe einen Hund.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I have a dog?",
+              "expected": [
+                "Ich habe einen Hund."
+              ]
+            },
+            {
+              "question": "How do you say: He doesn't have a brother?",
+              "expected": [
+                "Er hat keinen Bruder."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -517,7 +986,7 @@
       "type": "answer_question",
       "prompt_en": "Say what pets you have.",
       "prompt_de": "Hast du Haustiere?",
-      "expected": ["Ich habe einen Hund.", "Ich habe keinen Hund."],
+      "expected": ["Ich habe einen Hund.", "Ich habe keinen Hund.", "Ich habe eine Katze.", "Ich habe keine Haustiere."],
       "wrong_answers": ["Ich habe ein Hund.", "Ich habe kein Hund."],
       "accept_rule": "Any sentence about pets with a correct accusative article; masculine nouns need einen, keinen or den.",
       "hint_en": "Hund is masculine.",
@@ -581,7 +1050,7 @@
       "type": "roleplay",
       "prompt_en": "You are at a market stall. Ask for an apple and a cake.",
       "prompt_de": "Was möchten Sie?",
-      "expected": ["Ich möchte einen Apfel und einen Kuchen."],
+      "expected": ["Ich möchte einen Apfel und einen Kuchen.", "Ich hätte gern einen Apfel und einen Kuchen."],
       "wrong_answers": ["Ich möchte ein Apfel und ein Kuchen."],
       "accept_rule": "A polite request naming both items, each masculine noun with einen.",
       "hint_en": "Apfel and Kuchen are masculine.",

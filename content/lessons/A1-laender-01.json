@@ -30,7 +30,60 @@
             "tone": "warning",
             "text_en": "Use aus, not von, for the country you come from: Ich komme aus Indien."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask where someone is from, use this question. {de:Woher kommst du?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And you answer with the little word for out of, plus the country. {de:Ich komme aus Indien.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the word order.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The same works for other people. {de:Er kommt aus Spanien.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Watch out: for your country of origin, always use the word for out of, never the word for from. Here is the warning.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I come from India?",
+              "expected": [
+                "Ich komme aus Indien."
+              ]
+            },
+            {
+              "question": "How do you ask a friend: Where are you from?",
+              "expected": [
+                "Woher kommst du?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Where do you live? in",
@@ -53,7 +106,60 @@
             "tone": "tip",
             "text_en": "Woher kommst du? asks where you are from. Wo wohnst du? asks where you live now."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask where someone lives, use this question. {de:Wo wohnst du?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Answer with the little word for in, plus the city. {de:Ich wohne in Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "It works for countries too. {de:Sie wohnt in Österreich.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Now compare the two ideas on screen. Where you come from and where you live now use different small words.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "One question asks for the origin, the other asks for the place. Look at the tip.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I live in Berlin?",
+              "expected": [
+                "Ich wohne in Berlin."
+              ]
+            },
+            {
+              "question": "How do you ask a friend: Where do you live?",
+              "expected": [
+                "Wo wohnst du?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Most countries have no article",
@@ -79,7 +185,56 @@
               {"de": "China", "en": "China", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Most countries have no article at all. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "So you just say the country after the little word. {de:Ich komme aus Deutschland.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Another one. {de:Maria kommt aus Spanien.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And for living somewhere. {de:Wir wohnen in Italien.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Countries are nouns, so they start with a capital letter."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Maria comes from Spain?",
+              "expected": [
+                "Maria kommt aus Spanien."
+              ]
+            },
+            {
+              "question": "How do you say: We live in Italy?",
+              "expected": [
+                "Wir wohnen in Italien."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "A few countries have an article",
@@ -108,7 +263,60 @@
             "tone": "memory_trick",
             "text_en": "Never drop the article here: aus der Schweiz, aus der Türkei, aus den USA."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A few countries do have an article. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "After the little word, the feminine article changes its form. {de:Er kommt aus der Schweiz.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Turkey works the same way. {de:Ayşe wohnt in der Türkei.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The USA is plural, so the article is a different form. {de:Wir kommen aus den USA.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "For now, learn these as fixed phrases and never drop the article. The reason comes in a later lesson.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He comes from Switzerland?",
+              "expected": [
+                "Er kommt aus der Schweiz."
+              ]
+            },
+            {
+              "question": "How do you say: We come from the USA?",
+              "expected": [
+                "Wir kommen aus den USA."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "sprechen: e becomes i",
@@ -129,7 +337,60 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": "e becomes i in the du and er/sie/es forms: du sprichst, er spricht."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To talk about languages, use the verb to speak. It is a little irregular. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "With I, it is regular. {de:Ich spreche Deutsch und Englisch.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "With you, the e changes to i. {de:Sprichst du Spanisch?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And the same for he and she. {de:Er spricht Hindi.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The one thing to remember: e becomes i for you and for he, she and it. The other forms are regular.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Do you speak Spanish?",
+              "expected": [
+                "Sprichst du Spanisch?"
+              ]
+            },
+            {
+              "question": "How do you say: He speaks Hindi?",
+              "expected": [
+                "Er spricht Hindi."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Languages",
@@ -161,7 +422,60 @@
             "after": "Ich spreche Deutsch.",
             "label_en": "No article before a language after sprechen"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Many language names share the same ending. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Wir sprechen Englisch und Hindi.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To say you only speak a little, add a small phrase. {de:Ich spreche ein bisschen Deutsch.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And for her. {de:Sie spricht Französisch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "After the verb to speak, a language has no article. Look at the fix.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I speak a little German?",
+              "expected": [
+                "Ich spreche ein bisschen Deutsch."
+              ]
+            },
+            {
+              "question": "How do you say: She speaks French?",
+              "expected": [
+                "Sie spricht Französisch."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "First day of the German course",
@@ -185,7 +499,60 @@
               {"speaker": "Laura", "avatar": "woman_student", "de": "Ja, ich spreche Deutsch, Französisch und Italienisch.", "en": "Yes, I speak German, French and Italian.", "highlight": ["spreche"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to the dialogue. The teacher asks the new students where they come from and which languages they speak.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ravi answers with his origin and where he lives now. {de:Ich komme aus Indien. Ich wohne jetzt in Köln.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "He also says what he speaks. {de:Ja, ich spreche Englisch und Hindi.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Laura comes from a country with an article. {de:Ich komme aus der Schweiz.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "She speaks three languages. {de:Ja, ich spreche Deutsch, Französisch und Italienisch.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I come from Switzerland?",
+              "expected": [
+                "Ich komme aus der Schweiz."
+              ]
+            },
+            {
+              "question": "How do you say: I live in Cologne now?",
+              "expected": [
+                "Ich wohne jetzt in Köln."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -219,7 +586,60 @@
             "right": {"de": "Du sprichst Englisch.", "en": "You speak English."},
             "note_en": "sprechen changes e to i: du sprichst, er spricht."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are four common mistakes. Look at the first one.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "For origin, use the word for out of. {de:Ich komme aus Indien.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Don't drop the article with the country. {de:Er kommt aus der Schweiz.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "No article before a language. {de:Ich spreche Deutsch.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "And remember the vowel change. {de:Du sprichst Englisch.}",
+              "cue": {
+                "target": "block",
+                "index": 3
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I speak German?",
+              "expected": [
+                "Ich spreche Deutsch."
+              ]
+            },
+            {
+              "question": "How do you say: You speak English? Say it to a friend.",
+              "expected": [
+                "Du sprichst Englisch."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

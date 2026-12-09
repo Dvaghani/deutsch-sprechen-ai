@@ -21,8 +21,9 @@ from app.domain.content import (
     missing_highlights,
     skill_picture_refs,
 )
-from app.domain.schemas import CEFR_ORDER, Exercise
-from app.domain.text import normalize_answer
+from app.domain.schemas import CEFR_ORDER, Exercise, Slide
+from app.domain.speech_markup import SpeechMarkupError, narration_style_issues, parse_speech_markup
+from app.domain.text import normalize_answer, tokenize
 
 # Lesson size rules. They are errors, not warnings: a lesson below them is too thin to teach from.
 MIN_SLIDES_PER_LESSON = 6
@@ -32,6 +33,10 @@ MIN_DIALOGUES_PER_LESSON = 1
 MIN_LISTEN_EXERCISES_PER_LESSON = 2
 MIN_EXERCISE_TYPES_PER_LESSON = 3
 REQUIRED_EXERCISE_MODES = ("speak", "write")
+# Narration length hints (warnings): slides should stay short.
+MAX_NARRATION_STEPS = 8
+MAX_NARRATION_ENGLISH_WORDS = 150
+MAX_SILENT_STEPS_IN_A_ROW = 2
 
 Severity = Literal["error", "warning"]
 
@@ -203,7 +208,10 @@ def _check_lesson_ids(bundles: Sequence[Sourced[LessonBundle]]) -> list[ContentI
 
 
 def _check_bundle(
-    entry: Sourced[LessonBundle], skills_by_id: Mapping[str, SkillItemSpec]
+    entry: Sourced[LessonBundle],
+    skills_by_id: Mapping[str, SkillItemSpec],
+    *,
+    require_narration: bool,
 ) -> list[ContentIssue]:
     bundle, source = entry.item, entry.source
     lesson = bundle.lesson
@@ -231,9 +239,177 @@ def _check_bundle(
                         f"{word!r} does not occur as a word in {example.de!r}",
                     )
                 )
+        issues.extend(check_slide_narration(source, s_index, slide, require=require_narration))
     issues.extend(_check_lesson_size(source, bundle))
     for index, exercise in enumerate(bundle.exercises):
         issues.extend(_check_exercise(source, index, lesson.lesson_id, lesson.skill_ids, exercise))
+    return issues
+
+
+def _narration_texts(slide: Slide) -> list[tuple[str, str]]:
+    """Every speech-markup string of a slide's narration with the field it lives in."""
+    narration = slide.narration
+    if narration is None:
+        return []
+    texts = [(f"narration.steps.{i}.say", step.say) for i, step in enumerate(narration.steps)]
+    texts.extend(
+        (f"narration.checks.{i}.question", c.question) for i, c in enumerate(narration.checks)
+    )
+    return texts
+
+
+def _check_narration_present(source: str, prefix: str, slide: Slide) -> list[ContentIssue]:
+    if slide.narration is None:
+        return [error(source, f"{prefix}.narration", "slide has no narration script")]
+    return []
+
+
+def _check_cues(source: str, prefix: str, slide: Slide) -> list[ContentIssue]:
+    issues: list[ContentIssue] = []
+    for index, step in enumerate(slide.narration.steps if slide.narration else ()):
+        cue = step.cue
+        if cue is None:
+            continue
+        field = f"{prefix}.narration.steps.{index}.cue"
+        if cue.target == "say_it" and slide.say_it is None:
+            issues.append(error(source, field, "cue 'say_it' but the slide has no say_it"))
+        for target, count in (("example", len(slide.examples)), ("block", len(slide.blocks))):
+            if cue.target == target and cue.index is not None and cue.index >= count:
+                issues.append(
+                    error(
+                        source,
+                        f"{field}.index",
+                        f"{target} cue {cue.index} but the slide has {count} {target}s",
+                    )
+                )
+    return issues
+
+
+def _check_narration_style(source: str, prefix: str, slide: Slide) -> list[ContentIssue]:
+    issues: list[ContentIssue] = []
+    for field, text in _narration_texts(slide):
+        try:
+            problems = narration_style_issues(text)
+        except SpeechMarkupError as exc:
+            problems = [str(exc)]
+        issues.extend(error(source, f"{prefix}.{field}", problem) for problem in problems)
+    return issues
+
+
+def _check_quick_checks(source: str, prefix: str, slide: Slide) -> list[ContentIssue]:
+    issues: list[ContentIssue] = []
+    for c_index, check in enumerate(slide.narration.checks if slide.narration else ()):
+        for e_index, answer in enumerate(check.expected):
+            field = f"{prefix}.narration.checks.{c_index}.expected.{e_index}"
+            if "{de:" in answer:
+                issues.append(error(source, field, f"{answer!r} must be plain German, no markup"))
+            elif not normalize_answer(answer):
+                issues.append(error(source, field, f"{answer!r} is empty once normalised"))
+    return issues
+
+
+def _spoken_german(slide: Slide) -> list[tuple[str, ...]]:
+    """Token lists of every German segment in the slide's narration steps."""
+    spoken: list[tuple[str, ...]] = []
+    for step in slide.narration.steps if slide.narration else ():
+        try:
+            segments = parse_speech_markup(step.say)
+        except SpeechMarkupError:
+            continue  # the model validator already rejects malformed markup
+        spoken.extend(tokenize(seg.text) for seg in segments if seg.language == "de")
+    return spoken
+
+
+def _contains_run(tokens: Sequence[str], wanted: Sequence[str]) -> bool:
+    width = len(wanted)
+    return bool(wanted) and any(
+        tuple(tokens[start : start + width]) == tuple(wanted)
+        for start in range(len(tokens) - width + 1)
+    )
+
+
+def _english_word_count(slide: Slide) -> int:
+    total = 0
+    for step in slide.narration.steps if slide.narration else ():
+        try:
+            segments = parse_speech_markup(step.say)
+        except SpeechMarkupError:
+            continue
+        total += sum(len(seg.text.split()) for seg in segments if seg.language == "en")
+    return total
+
+
+def _silent_runs(slide: Slide) -> list[tuple[int, int]]:
+    """(first, last) step indexes of each run of too many steps with no German and no cue."""
+    runs: list[tuple[int, int]] = []
+    start: int | None = None
+    steps = slide.narration.steps if slide.narration else ()
+    for index, step in enumerate((*steps, None)):
+        silent = step is not None and step.cue is None and "{de:" not in step.say
+        if silent and start is None:
+            start = index
+        elif not silent and start is not None:
+            if index - start > MAX_SILENT_STEPS_IN_A_ROW:
+                runs.append((start, index - 1))
+            start = None
+    return runs
+
+
+def _narration_warnings(source: str, prefix: str, slide: Slide) -> list[ContentIssue]:
+    narration = slide.narration
+    if narration is None:
+        return []
+    issues: list[ContentIssue] = []
+    spoken = _spoken_german(slide)
+    for index, example in enumerate(slide.examples):
+        wanted = tokenize(example.de)
+        if not any(_contains_run(tokens, wanted) for tokens in spoken):
+            issues.append(
+                warning(
+                    source,
+                    f"{prefix}.examples.{index}",
+                    f"{example.de!r} is never read aloud in a {{de:...}} segment of the narration",
+                )
+            )
+    if len(narration.steps) > MAX_NARRATION_STEPS:
+        issues.append(
+            warning(
+                source,
+                f"{prefix}.narration.steps",
+                f"{len(narration.steps)} steps, keep it to {MAX_NARRATION_STEPS} or fewer",
+            )
+        )
+    words = _english_word_count(slide)
+    if words > MAX_NARRATION_ENGLISH_WORDS:
+        issues.append(
+            warning(
+                source,
+                f"{prefix}.narration.steps",
+                f"{words} English words, keep it to {MAX_NARRATION_ENGLISH_WORDS} or fewer",
+            )
+        )
+    issues.extend(
+        warning(
+            source,
+            f"{prefix}.narration.steps.{first}",
+            f"steps {first} to {last} have no German and no cue: too much talk with nothing "
+            "happening on screen",
+        )
+        for first, last in _silent_runs(slide)
+    )
+    return issues
+
+
+def check_slide_narration(
+    source: str, slide_index: int, slide: Slide, *, require: bool
+) -> list[ContentIssue]:
+    """All narration rules for one slide; ``require`` makes a missing script an error."""
+    prefix = f"lesson.slides.{slide_index}"
+    issues = _check_narration_present(source, prefix, slide) if require else []
+    issues.extend(_check_cues(source, prefix, slide))
+    issues.extend(_check_narration_style(source, prefix, slide))
+    issues.extend(_check_quick_checks(source, prefix, slide))
+    issues.extend(_narration_warnings(source, prefix, slide))
     return issues
 
 
@@ -334,11 +510,15 @@ def validate_content(
     skills: Sequence[Sourced[SkillItemSpec]],
     bundles: Sequence[Sourced[LessonBundle]],
     picture_ids: AbstractSet[str] | None,
+    *,
+    require_narration: bool = True,
 ) -> tuple[ContentIssue, ...]:
     """Check everything that spans items. Per-item format errors are caught when parsing.
 
     ``picture_ids`` are the ids in the picture manifest; ``None`` means the manifest could not be
-    read (reported by the caller), so picture ids are not checked.
+    read (reported by the caller), so picture ids are not checked. ``require_narration=False``
+    stops a slide without narration from being an error (the other narration rules still run);
+    it exists for the period while lessons are being narrated and for tests of other rules.
     """
     issues = [*_check_unique_skills(skills), *_check_prerequisites(skills)]
     issues.extend(_check_lesson_ids(bundles))
@@ -346,7 +526,7 @@ def validate_content(
         issues.extend(_check_pictures(skills, bundles, picture_ids))
     skills_by_id = {s.item.skill_id: s.item for s in skills}
     for entry in bundles:
-        issues.extend(_check_bundle(entry, skills_by_id))
+        issues.extend(_check_bundle(entry, skills_by_id, require_narration=require_narration))
     taught = {sid for b in bundles for sid in b.item.lesson.skill_ids}
     issues.extend(
         warning(s.source, "skill_id", f"skill {s.item.skill_id!r} has no lesson yet")

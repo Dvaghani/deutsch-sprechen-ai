@@ -31,7 +31,21 @@
             "after": "Das Zimmer ist groß.",
             "label_en": "After sein: no ending"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "To say what something is like, use the verb to be and an adjective. After this verb, the adjective never changes.", "cue": {"target": "explanation"}},
+            {"say": "{de:Das Zimmer ist groß.} That means: The room is big.", "cue": {"target": "example", "index": 0}},
+            {"say": "The adjective comes after the verb, in its basic form.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Die Küche ist klein.}", "cue": {"target": "example", "index": 1}},
+            {"say": "It doesn't matter if the noun is plural. {de:Die Zimmer sind hell.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Don't add an ending here. This version is wrong. Keep the adjective bare.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: The room is big?", "expected": ["Das Zimmer ist groß."], "hint_en": "No ending after the verb to be."},
+            {"question": "How do you say: The kitchen is small?", "expected": ["Die Küche ist klein."]}
+          ]
+        }
       },
       {
         "title": "Opposites come in pairs",
@@ -65,7 +79,20 @@
             "tone": "tip",
             "text_en": "alt has two opposites: Das Auto ist neu (things), Das Kind ist jung (people)."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Learn adjectives in pairs of opposites. You remember them better, and you can always say the opposite.", "cue": {"target": "explanation"}},
+            {"say": "Look at the pairs.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Das Haus ist alt, aber das Auto ist neu.}", "cue": {"target": "example", "index": 0}},
+            {"say": "The word for old has two opposites. One is for things, and one is for people.", "cue": {"target": "block", "index": 1}},
+            {"say": "{de:Mein Opa ist alt, aber fit.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Meine Schwester ist jung.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: The house is old, but the car is new?", "expected": ["Das Haus ist alt, aber das Auto ist neu."], "hint_en": "New is for things."}
+          ]
+        }
       },
       {
         "title": "sehr, ziemlich, zu",
@@ -93,7 +120,20 @@
             "tone": "warning",
             "text_en": "Die Wohnung ist sehr teuer: it costs a lot, maybe you still take it. Die Wohnung ist zu teuer: it costs too much, you don't take it."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Put a small word right before the adjective to say how much.", "cue": {"target": "explanation"}},
+            {"say": "{de:Das Zimmer ist sehr groß.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Die Küche ist ziemlich klein.}", "cue": {"target": "example", "index": 1}},
+            {"say": "Now careful. The third word means too, not very. {de:Die Wohnung ist zu teuer.}", "cue": {"target": "example", "index": 2}},
+            {"say": "See the order. It goes directly before the adjective.", "cue": {"target": "block", "index": 0}},
+            {"say": "Compare the two ideas. With very, the flat costs a lot, but you might still take it. With too, it costs too much and you won't take it.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: The flat is too expensive?", "expected": ["Die Wohnung ist zu teuer."], "hint_en": "Too means a problem."}
+          ]
+        }
       },
       {
         "title": "Describing a flat",
@@ -117,7 +157,20 @@
               {"de": "modern", "en": "modern", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Now you can describe a flat. Ask what it is like, then answer with the verb to be and an adjective.", "cue": {"target": "explanation"}},
+            {"say": "{de:Wie ist die Wohnung? Sie ist hell und ruhig.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Here are adjectives for a home.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Der Balkon ist klein, aber schön.}", "cue": {"target": "example", "index": 1}},
+            {"say": "Use a small word for not to say the opposite. {de:Die Zimmer sind nicht modern.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Say it with me. {de:Die Wohnung ist hell und ruhig.}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "How do you say: The flat is bright and quiet?", "expected": ["Die Wohnung ist hell und ruhig."]}
+          ]
+        }
       },
       {
         "title": "Describing people and things",
@@ -141,7 +194,20 @@
               {"de": "toll", "en": "great", "picture": "star_struck"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The same rule works for people, food, films and the weather.", "cue": {"target": "explanation"}},
+            {"say": "Here are adjectives for people and things.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Der Film ist langweilig.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Die Pizza ist sehr lecker.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Mein Bruder ist nett und lustig.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: The film is boring?", "expected": ["Der Film ist langweilig."]},
+            {"question": "How do you say: My brother is nice and funny?", "expected": ["Mein Bruder ist nett und lustig."]}
+          ]
+        }
       },
       {
         "title": "Your opinion: finden",
@@ -168,7 +234,21 @@
             "after": "Ich finde die Küche schön.",
             "label_en": "With finden: no ist"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "To give an opinion, use the verb for think, then the thing, then an adjective. Don't add the verb to be.", "cue": {"target": "explanation"}},
+            {"say": "{de:Ich finde die Küche schön.} That means: I think the kitchen is nice.", "cue": {"target": "example", "index": 0}},
+            {"say": "Compare the two sentences. With this verb, leave out the extra verb.", "cue": {"target": "block", "index": 1}},
+            {"say": "To ask for an opinion, say this. {de:Wie findest du den Film?}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Ich finde den Balkon toll.} The thing is an object, so a masculine noun changes its article.", "cue": {"target": "example", "index": 2}},
+            {"say": "Look at the table. After the letter d, the endings get an extra e.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you say: I think the kitchen is nice?", "expected": ["Ich finde die Küche schön."], "hint_en": "Leave out the verb to be."},
+            {"question": "How do you ask: What do you think of the film?", "expected": ["Wie findest du den Film?"]}
+          ]
+        }
       },
       {
         "title": "How is the new flat?",
@@ -192,7 +272,18 @@
               {"speaker": "Ben", "avatar": "man", "de": "Ich finde den Balkon super!", "en": "I think the balcony is great!", "highlight": ["finde", "super"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Listen to Jana and Ben. He talks about his new flat.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Das Schlafzimmer ist ziemlich klein, aber ruhig.}", "cue": {"target": "example", "index": 0}},
+            {"say": "And about the living room. {de:Das Wohnzimmer ist sehr groß und hell.}", "cue": {"target": "say_it"}},
+            {"say": "Notice that none of the adjectives has an ending. He also gives his opinion with the verb for think.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you say: The bedroom is quite small but quiet?", "expected": ["Das Schlafzimmer ist ziemlich klein, aber ruhig."]}
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -220,7 +311,18 @@
             "right": {"de": "Ich finde den Film langweilig.", "en": "I think the film is boring."},
             "note_en": "Film is the object of finden and masculine, so der becomes den."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are the typical mistakes. After the verb to be, don't add an ending. {de:Das Zimmer ist groß.}", "cue": {"target": "block", "index": 0}},
+            {"say": "With the verb for think, leave out the extra verb. {de:Ich finde die Küche schön.}", "cue": {"target": "block", "index": 1}},
+            {"say": "And the thing you judge is an object. {de:Ich finde den Film langweilig.}", "cue": {"target": "block", "index": 2}},
+            {"say": "Say it with me.", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "How do you say: I think the film is boring?", "expected": ["Ich finde den Film langweilig."], "hint_en": "Masculine accusative."}
+          ]
+        }
       }
     ],
     "key_points": [
@@ -394,8 +496,8 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: I think the flat is too expensive.",
-      "expected": ["Ich finde die Wohnung zu teuer."],
-      "wrong_answers": ["Ich finde die Wohnung ist zu teuer.", "Ich finde die Wohnung sehr teuer."],
+      "expected": ["Ich finde die Wohnung zu teuer.", "Ich finde, die Wohnung ist zu teuer."],
+      "wrong_answers": ["Ich finde die Wohnung sehr teuer."],
       "hint_en": "Use finden, without ist.",
       "difficulty": 3
     },

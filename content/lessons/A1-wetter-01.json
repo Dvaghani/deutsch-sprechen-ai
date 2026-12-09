@@ -28,7 +28,53 @@
               {"de": "das Gewitter", "en": "thunderstorm", "picture": "cloud_with_lightning"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Germans love to talk about the weather. Here is how you ask. {de:Wie ist das Wetter heute?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Answer with an adjective. {de:Das Wetter ist schön.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And the opposite. {de:Das Wetter ist schlecht.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the weather words. Learn each one with its article. The word for weather itself is neuter.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: What is the weather like today?",
+              "expected": [
+                "Wie ist das Wetter heute?"
+              ]
+            },
+            {
+              "question": "How do you say: The weather is nice?",
+              "expected": [
+                "Das Wetter ist schön."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Es regnet, es schneit",
@@ -52,7 +98,60 @@
             "highlight_position": 2,
             "caption_en": "The verb stays in position 2, so es moves behind it: Heute regnet es."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Weather verbs use the little word for it as their subject. The verb already says everything, so there is no verb for being. Look at the fix.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Es regnet.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Same for snow. {de:Es schneit.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "For the sun, the sun itself is the subject. {de:Die Sonne scheint.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Now look at the word order. The verb stays in second position, so the little subject moves behind it. {de:Heute regnet es.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is raining?",
+              "expected": [
+                "Es regnet."
+              ]
+            },
+            {
+              "question": "How do you say: The sun is shining?",
+              "expected": [
+                "Die Sonne scheint."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Es ist kalt, es ist sonnig",
@@ -82,7 +181,62 @@
             "tone": "warning",
             "text_en": "Es ist kalt, not Ist kalt. The es must be there."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "For other weather, use the little word for it, the verb for being, and an adjective. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Es ist sehr kalt.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "With a time word first, the verb stays second and the subject follows. {de:Heute ist es sonnig.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "You can join two adjectives with and. {de:Es ist windig und bewölkt.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Never drop the subject. German sentences always need one. Check the warning.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is very cold?",
+              "expected": [
+                "Es ist sehr kalt."
+              ]
+            },
+            {
+              "question": "How do you say: It is sunny today?",
+              "expected": [
+                "Heute ist es sonnig.",
+                "Es ist heute sonnig."
+              ],
+              "hint_en": "Start with the time word, then the verb."
+            }
+          ]
+        }
       },
       {
         "title": "How warm is it?",
@@ -100,7 +254,62 @@
             "tone": "culture",
             "text_en": "Germany uses Celsius. Twenty degrees is a pleasant warm day, thirty degrees is very hot."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Temperature is in degrees Celsius. The verb is plural here, because the number is more than one. Look at the card for degree.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Es sind zwanzig Grad.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Put a time word first, and the subject moves behind the verb. {de:Heute sind es nur zehn Grad.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Below zero, say the word for minus before the number. {de:Im Winter sind es oft minus fünf Grad.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Germany uses Celsius. Twenty degrees is pleasant, and thirty is very hot.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is twenty degrees?",
+              "expected": [
+                "Es sind zwanzig Grad.",
+                "Es ist zwanzig Grad."
+              ]
+            },
+            {
+              "question": "How do you say: It is only ten degrees today?",
+              "expected": [
+                "Heute sind es nur zehn Grad.",
+                "Es sind heute nur zehn Grad."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "The four seasons: im Winter",
@@ -128,7 +337,61 @@
             "after": "Im Sommer ist es heiß.",
             "label_en": "Seasons take im"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "All four seasons are masculine. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "To say when, use the contraction of in and the masculine article. {de:Im Sommer ist es heiß.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Notice that the verb stays second. {de:Im Winter schneit es oft.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "One more. {de:Im Herbst ist es windig.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Do not use the plain preposition with a season. Check the fix.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: In summer it is hot?",
+              "expected": [
+                "Im Sommer ist es heiß."
+              ]
+            },
+            {
+              "question": "How do you say: In winter it often snows?",
+              "expected": [
+                "Im Winter schneit es oft."
+              ],
+              "hint_en": "Start with the season, then the verb."
+            }
+          ]
+        }
       },
       {
         "title": "What do you do in this weather?",
@@ -139,7 +402,63 @@
           {"de": "Die Sonne scheint. Wir spielen im Park.", "en": "The sun is shining. We are playing in the park.", "highlight": ["scheint"]}
         ],
         "say_it": "Es regnet. Nimm den Regenschirm mit!",
-        "blocks": [{"type": "noun_card", "noun": "Regenschirm", "article": "der", "plural": "Regenschirme", "en": "umbrella", "picture": "umbrella"}]
+        "blocks": [{"type": "noun_card", "noun": "Regenschirm", "article": "der", "plural": "Regenschirme", "en": "umbrella", "picture": "umbrella"}],
+        "narration": {
+          "steps": [
+            {
+              "say": "The weather often comes with advice. Use the imperative you already know.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Es regnet. Nimm den Regenschirm mit!}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Both verbs are separable, so the small part goes to the end. {de:Es ist kalt. Zieh eine Jacke an!}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Or you can simply say what you do. {de:Die Sonne scheint. Wir spielen im Park.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The umbrella is masculine, and as an object its article changes. Look at the card.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Put on a jacket?",
+              "expected": [
+                "Zieh eine Jacke an!",
+                "Zieh eine Jacke an.",
+                "Zieh dir eine Jacke an!"
+              ],
+              "hint_en": "The small part goes to the end."
+            },
+            {
+              "question": "How do you say: Take the umbrella with you?",
+              "expected": [
+                "Nimm den Regenschirm mit!",
+                "Nimm den Regenschirm mit."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "A phone call",
@@ -195,7 +514,61 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to a phone call. Lisa lives in Munich and her mum lives in Hamburg. They compare the weather.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lisa starts. {de:Hallo Mama! Wie ist das Wetter in Hamburg?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Her mum answers. {de:Nicht so gut. Es regnet und es ist windig.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lisa has better news. {de:Hier scheint die Sonne.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Her mum gives the temperature. {de:Schön! Hier sind es nur zwölf Grad.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The sun is shining here?",
+              "expected": [
+                "Hier scheint die Sonne."
+              ]
+            },
+            {
+              "question": "How do you say: It is only twelve degrees here?",
+              "expected": [
+                "Hier sind es nur zwölf Grad.",
+                "Es sind hier nur zwölf Grad."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -221,7 +594,67 @@
             "right": {"de": "Im Sommer ist es heiß.", "en": "In summer it is hot."},
             "note_en": "Seasons take im."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are three common mistakes. First, never add the verb for being to a weather verb. Look at the first pair.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the right version. {de:Es regnet.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, never drop the little subject. Look at the second pair.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Es ist kalt.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, seasons need the contracted form of in. Look at the third pair.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen. {de:Im Sommer ist es heiß.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is raining?",
+              "expected": [
+                "Es regnet."
+              ]
+            },
+            {
+              "question": "How do you say: It is cold?",
+              "expected": [
+                "Es ist kalt."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -532,7 +965,7 @@
       "type": "answer_question",
       "prompt_en": "Say what the weather is like today.",
       "prompt_de": "Wie ist das Wetter heute?",
-      "expected": ["Es regnet.", "Es schneit.", "Die Sonne scheint.", "Es ist kalt.", "Es ist warm.", "Es ist sonnig.", "Es ist bewölkt."],
+      "expected": ["Es regnet.", "Es schneit.", "Die Sonne scheint.", "Es ist kalt.", "Es ist warm.", "Es ist sonnig.", "Es ist bewölkt.", "Es ist heiß.", "Es ist windig.", "Es ist kühl.", "Das Wetter ist schön.", "Das Wetter ist schlecht."],
       "wrong_answers": ["Es ist regnet.", "Ist kalt.", "Ist warm.", "Es ist schneit."],
       "accept_rule": "Any weather sentence: es + a weather verb without ist (Es regnet), es ist + an adjective, or Die Sonne scheint. Several sentences are fine.",
       "hint_en": "Es regnet, but Es ist kalt.",
@@ -546,7 +979,7 @@
       "type": "answer_question",
       "prompt_en": "Say what the weather is like in summer where you live.",
       "prompt_de": "Wie ist das Wetter im Sommer?",
-      "expected": ["Im Sommer ist es heiß.", "Im Sommer ist es warm.", "Im Sommer scheint oft die Sonne.", "Im Sommer regnet es oft."],
+      "expected": ["Im Sommer ist es heiß.", "Im Sommer ist es warm.", "Im Sommer scheint oft die Sonne.", "Im Sommer regnet es oft.", "Im Sommer scheint die Sonne oft.", "Im Sommer ist es oft heiß."],
       "wrong_answers": ["In Sommer ist es heiß.", "Im Sommer ist heiß.", "Im Sommer es ist heiß."],
       "accept_rule": "A weather sentence that starts with Im Sommer, with the verb in position 2 and es after it (Im Sommer ist es ...).",
       "hint_en": "Im Sommer + verb + es.",
@@ -570,7 +1003,7 @@
       "mode": "speak",
       "type": "describe_picture",
       "prompt_en": "Say what the weather is like.",
-      "expected": ["Es regnet und es ist windig."],
+      "expected": ["Es regnet und es ist windig.", "Es ist windig und es regnet."],
       "wrong_answers": ["Es ist regnet und es ist windig.", "Es regnet und ist windig."],
       "accept_rule": "Es regnet (no ist) and es ist windig, in either order; Der Wind ist stark is also fine.",
       "hint_en": "One weather verb, one adjective.",
@@ -585,7 +1018,7 @@
       "type": "roleplay",
       "prompt_en": "Your friend phones from Spain. Tell them that it is raining here and that it is only ten degrees.",
       "prompt_de": "Hallo! Wie ist das Wetter bei euch?",
-      "expected": ["Es regnet und es sind nur zehn Grad.", "Hier regnet es und es sind nur zehn Grad."],
+      "expected": ["Es regnet und es sind nur zehn Grad.", "Hier regnet es und es sind nur zehn Grad.", "Es regnet und es ist nur zehn Grad."],
       "wrong_answers": ["Es ist regnet und es sind nur zehn Grad.", "Regnet und nur zehn Grad."],
       "accept_rule": "Es regnet (or Hier regnet es) without ist, and the temperature with Grad; es ist nur zehn Grad, common in speech, is also fine.",
       "hint_en": "Es regnet. Es sind ... Grad.",

@@ -25,7 +25,47 @@
             "tone": "culture",
             "text_en": "Ich habe keine Zeit gehabt is not wrong, but most Germans simply say Ich hatte keine Zeit."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "For almost every verb, Germans use the two-part past tense in conversation. The two big exceptions are to be and to have, where speakers almost always prefer a shorter, one-word past form.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Watch how the long two-part sentence shrinks into a single smooth verb in position two. Listen. {de:Ich bin gestern krank gewesen. Ich war gestern krank.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Hear that short past of to be again. Nothing has to wait at the end of the sentence. {de:Ich war gestern krank.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And here is the short past of to have. {de:Wir hatten keine Zeit.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The longer two-part version isn't wrong, it just sounds clunky to native ears. Using the short form makes you sound natural right away.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Repeat this sentence aloud. {de:Ich war gestern krank.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I was ill yesterday?",
+              "expected": ["Ich war gestern krank.", "Gestern war ich krank."],
+              "hint_en": "Use the short past form of to be in position two."
+            },
+            {
+              "question": "How do you say: We had no time?",
+              "expected": ["Wir hatten keine Zeit."],
+              "hint_en": "Use the plural short past form of to have."
+            }
+          ]
+        }
       },
       {
         "title": "sein in the past: war",
@@ -46,7 +86,47 @@
             "highlight": ["ich", "er_sie_es"],
             "irregular_note_en": "ich war and er/sie/es war: same form, no ending."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Look at the table for the past of to be. The one key pattern to remember is highlighted: the I form and the he, she, it form are identical, with no ending at all. Listen. {de:Ich war. Er war.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Every other person just adds the usual verb ending onto that base.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "For informal you, add an s t sound. Listen. {de:Wo warst du am Wochenende?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "For a single thing like the weather, use that short base form with no ending. {de:Das Wetter war schön.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And for plural informal you, add just a t sound. {de:Ihr wart im Kino.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Say this everyday weekend question aloud. {de:Wo warst du am Wochenende?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Where were you at the weekend?",
+              "expected": ["Wo warst du am Wochenende?"],
+              "hint_en": "Informal you adds an s t ending."
+            },
+            {
+              "question": "How do you say: The weather was nice?",
+              "expected": ["Das Wetter war schön."],
+              "hint_en": "The weather is singular, so use the short base form."
+            }
+          ]
+        }
       },
       {
         "title": "haben in the past: hatte",
@@ -67,7 +147,47 @@
             "highlight": ["ich", "er_sie_es"],
             "irregular_note_en": "ich hatte and er/sie/es hatte: same form. Don't mix up wir hatten and ihr hattet."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The past of to have follows the exact same pattern. Look at the highlighted forms: I and he, she, it match each other completely. Listen. {de:Ich hatte. Er hatte.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The other forms just add the familiar endings, though watch the plural forms carefully: we ends in an n sound, while plural you ends in a t sound. Listen. {de:Wir hatten. Ihr hattet.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is informal you in a question. Notice that in German you literally had hunger. {de:Hattest du Hunger?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is the third person singular. {de:Er hatte Kopfschmerzen.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And here is we. In German, being lucky is having luck. {de:Wir hatten Glück.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Repeat that cheerful phrase aloud. {de:Wir hatten Glück.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We were lucky?",
+              "expected": ["Wir hatten Glück."],
+              "hint_en": "In German you say: we had luck."
+            },
+            {
+              "question": "How do you ask a friend: Were you hungry?",
+              "expected": ["Hattest du Hunger?"],
+              "hint_en": "Start with the informal you past form of to have."
+            }
+          ]
+        }
       },
       {
         "title": "Where were you? How was it?",
@@ -102,7 +222,51 @@
               {"de": "müde", "en": "tired", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "This short past of to be is your go-to tool for saying where you were and how things went.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Look at the word order block. Because this is a one-word verb, it sits in position two and nothing goes to the end. Listen. {de:Wo warst du am Wochenende?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Use it with a place to say where you were. {de:Ich war im Büro.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Use it to ask how an event or trip was. {de:Wie war der Urlaub?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And pair it with any of the adjectives in the grid on screen to describe how it felt. Listen. {de:Der Film war langweilig.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Check the grid for more handy describing words, like nice, great, cold, ill, and tired.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this question aloud. {de:Wie war der Urlaub?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I was at the office?",
+              "expected": ["Ich war im Büro."],
+              "hint_en": "Use the short past of to be plus the phrase for in the office."
+            },
+            {
+              "question": "How do you ask: How was the holiday?",
+              "expected": ["Wie war der Urlaub?"],
+              "hint_en": "Start with the question word for how, then the past of to be."
+            }
+          ]
+        }
       },
       {
         "title": "What you had: hatte",
@@ -132,7 +296,43 @@
             "after": "Ich hatte keine Zeit.",
             "label_en": "habe becomes hatte"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The short past of to have works just like the present tense: you pair it with a noun. Look at the grid of everyday nouns Germans often combine with it, from time and appointments to hunger, thirst, and fever.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Watch how a present-tense sentence shifts into the past just by swapping that one verb. Listen. {de:Ich habe keine Zeit. Ich hatte keine Zeit.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Notice that German often uses to have where English uses to be, or with illnesses and symptoms. Listen. {de:Ich hatte Fieber.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And here it is with an appointment on a specific day. {de:Sie hatte am Montag einen Termin.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Practice saying this super useful everyday excuse aloud. {de:Ich hatte keine Zeit.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I had no time?",
+              "expected": ["Ich hatte keine Zeit."],
+              "hint_en": "Swap the present tense of to have for the short past form."
+            },
+            {
+              "question": "How do you say: I had a temperature?",
+              "expected": ["Ich hatte Fieber."],
+              "hint_en": "Use the short past of to have with the German word for fever, with no article."
+            }
+          ]
+        }
       },
       {
         "title": "war and hatte with the Perfekt",
@@ -148,7 +348,38 @@
             "tone": "memory_trick",
             "text_en": "sein and haben: war and hatte. Every other verb: Perfekt."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When you tell a real story about your weekend, you naturally mix both past tenses together.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Here is the one golden rule to remember: use the short past for to be and to have, and the two-part past tense for every other verb.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Hear how smoothly that flows in this first example: short past for being in Cologne, then two-part past for seeing the cathedral. {de:Am Samstag war ich in Köln. Ich habe den Dom gesehen.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And here they are inside a single sentence: short past for being hungry, then two-part past for eating pizza. {de:Ich hatte Hunger und habe eine Pizza gegessen.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Try saying that whole sentence aloud. {de:Ich hatte Hunger und habe eine Pizza gegessen.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I was hungry and ate a pizza?",
+              "expected": ["Ich hatte Hunger und habe eine Pizza gegessen.", "Ich hatte Hunger und ich habe eine Pizza gegessen."],
+              "hint_en": "Use the short past for having hunger, then the two-part past for eating."
+            }
+          ]
+        }
       },
       {
         "title": "Monday at the office",
@@ -171,11 +402,47 @@
               {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Toll! Wir hatten Glück.", "en": "Great! We were lucky.", "highlight": ["hatten"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's listen to two colleagues chatting on Monday morning. Notice that they use the formal form of you, which takes the plural verb endings.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is the polite way to ask a colleague about their weekend. {de:Wie war Ihr Wochenende?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Notice how the formal question uses the plural past of to have when she asks what was wrong. Listen. {de:Oh nein! Was hatten Sie denn?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "As you follow the rest of the chat, spot how every sentence stays short and crisp with no participle at the end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Practice asking this polite question aloud. {de:Wie war Ihr Wochenende?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you politely ask a colleague: How was your weekend?",
+              "expected": ["Wie war Ihr Wochenende?"],
+              "hint_en": "Use the formal possessive word for your."
+            },
+            {
+              "question": "How do you say: We were in Cologne?",
+              "expected": ["Wir waren in Köln."],
+              "hint_en": "Use the plural past form of to be."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
-        "explanation_en": "These are the mistakes learners make most often: the wrong ending for the person. Remember: ich and er/sie/es have no ending; du takes -st; wir and sie/Sie take -en.",
+        "explanation_en": "These are the mistakes learners make most often: the wrong ending for the person. Remember: ich and er/sie/es have the same base form; du takes -st; wir and sie/Sie end in -en.",
         "examples": [
           {"de": "Ich war krank.", "en": "I was ill.", "highlight": ["war"]}
         ],
@@ -199,7 +466,47 @@
             "right": {"de": "Wo warst du?", "en": "Where were you?"},
             "note_en": "du takes warst, with -st."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Nearly every mistake with these two verbs comes down to mixing up the personal endings. Let's clear up the top three.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "First, never put the informal you ending onto the I form. Keep it short. {de:Ich war krank.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Check the first pair on screen to see that contrast clearly.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Second, don't mix up we and plural you. We always ends in an n sound. Listen. {de:Wir hatten keine Zeit.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, don't forget the s t ending for informal you. Listen. {de:Wo warst du?}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Say this sentence aloud to lock in the we ending. {de:Wir hatten keine Zeit.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Where were you?",
+              "expected": ["Wo warst du?"],
+              "hint_en": "Remember the s t ending for informal you."
+            },
+            {
+              "question": "How do you say: I was ill?",
+              "expected": ["Ich war krank."],
+              "hint_en": "The I form has no extra ending."
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -570,7 +877,7 @@
       "type": "roleplay",
       "prompt_en": "Your teacher asks why you weren't in class yesterday. Say that you were ill and had a headache.",
       "prompt_de": "Warum waren Sie gestern nicht im Kurs?",
-      "expected": ["Ich war krank und hatte Kopfschmerzen.", "Ich war krank. Ich hatte Kopfschmerzen."],
+      "expected": ["Ich war krank und hatte Kopfschmerzen.", "Ich war krank. Ich hatte Kopfschmerzen.", "Ich war krank und ich hatte Kopfschmerzen."],
       "wrong_answers": ["Ich warst krank und hattest Kopfschmerzen.", "Ich bin krank und habe Kopfschmerzen."],
       "accept_rule": "Ich war krank + ich hatte Kopfschmerzen, in the past with war and hatte.",
       "hint_en": "ich war, ich hatte.",

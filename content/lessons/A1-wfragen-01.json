@@ -29,7 +29,56 @@
             "tone": "tip",
             "text_en": "The verb is in position 2 in statements too: Ich komme aus Indien. In a W-question the question word simply takes position 1."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A W-question starts with a question word, and the verb comes right after it, in second place.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Woher kommst du?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The verb comes second, and the subject comes after it. {de:Wie heißen Sie?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "This is the rule you already know: the verb is in second place. The question word simply takes first place.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Remember, your voice goes down at the end of a W-question."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Where are you from?",
+              "expected": [
+                "Woher kommst du?"
+              ]
+            },
+            {
+              "question": "How do you ask politely: What is your name?",
+              "expected": [
+                "Wie heißen Sie?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "The question words",
@@ -56,7 +105,60 @@
               {"de": "wie viel", "en": "how much", "picture": "coin"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Almost every question word starts with w. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Start with the word for who. {de:Wer ist das?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now the word for what. {de:Was machst du?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And to ask for a price. {de:Wie viel kostet das?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Learn each question word together with a typical answer, and it will stick.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: Who is that?",
+              "expected": [
+                "Wer ist das?"
+              ]
+            },
+            {
+              "question": "How do you ask: How much does that cost?",
+              "expected": [
+                "Wie viel kostet das?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "wo, woher, wohin",
@@ -81,7 +183,54 @@
             "tone": "memory_trick",
             "text_en": "her means towards the speaker, hin means away: woher = from where, wohin = to where. Plain wo is just where."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These three are easy to mix up. Start with the plain question for a place. {de:Wo wohnst du? – In Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now the one for where someone comes from. {de:Woher kommst du? – Aus Indien.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And the one for a direction. {de:Wohin gehst du? – Nach Hause.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Here is a memory trick. One small part points towards the speaker, and the other points away. So one question asks where from, and the other asks where to.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Where do you live?",
+              "expected": [
+                "Wo wohnst du?"
+              ]
+            },
+            {
+              "question": "How do you ask a friend: Where are you going?",
+              "expected": [
+                "Wohin gehst du?"
+              ],
+              "hint_en": "This one asks for a direction."
+            }
+          ]
+        }
       },
       {
         "title": "wie, wann, warum, wie viel",
@@ -102,7 +251,61 @@
             "tone": "warning",
             "text_en": "What is your name? is Wie heißt du? or Wie heißen Sie?, with wie, not was."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now four more. The first one asks how, and it is how you ask how someone is. {de:Wie geht es dir?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To ask for a time. {de:Wann beginnt der Kurs? – Morgen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "To ask for a reason. {de:Warum lernst du Deutsch?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "A warning for English speakers: to ask someone's name, German says how are you called, not what.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The name question sounds like this. {de:Wie heißt du?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Why are you learning German?",
+              "expected": [
+                "Warum lernst du Deutsch?"
+              ]
+            },
+            {
+              "question": "How do you ask a friend: What is your name?",
+              "expected": [
+                "Wie heißt du?"
+              ],
+              "hint_en": "Use the word for how."
+            }
+          ]
+        }
       },
       {
         "title": "The verb matches the subject",
@@ -136,7 +339,60 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": null
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The question word never changes the verb ending. The verb still matches the subject. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "For he, the ending is t. {de:Woher kommt er?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "For two or more friends. {de:Was macht ihr?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And for the formal you. {de:Wo wohnen Sie?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the fix on screen. A common mistake is to use the plain infinitive when you talk to a friend.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Where do you live?",
+              "expected": [
+                "Wo wohnst du?"
+              ]
+            },
+            {
+              "question": "How do you ask: Where is he from?",
+              "expected": [
+                "Woher kommt er?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "From statement to question",
@@ -163,7 +419,53 @@
             "highlight_position": 2,
             "caption_en": "Wo wohnt Anna? The subject comes after the verb."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You can turn a statement into a W-question in one move. Here is the statement. {de:Du kommst aus Indien.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Put the question word in first place and move the subject behind the verb. {de:Woher kommst du?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The verb stays in second place. Watch the change on screen.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "English adds do or does in questions, but German never does. Compare. {de:Wo wohnt Anna?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: Where does Anna live?",
+              "expected": [
+                "Wo wohnt Anna?"
+              ]
+            },
+            {
+              "question": "How do you ask a friend: Where do you come from?",
+              "expected": [
+                "Woher kommst du?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "At the language school",
@@ -246,7 +548,60 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to the dialogue. The secretary asks Ravi many questions, and each time the verb comes right after the question word.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "She asks his name. {de:Wie heißen Sie?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then where he is from. {de:Woher kommen Sie, Herr Kumar?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then where he lives. {de:Und wo wohnen Sie?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Finally Ravi asks his own question. {de:Wann beginnt der Kurs?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask politely: Where do you live?",
+              "expected": [
+                "Wo wohnen Sie?"
+              ]
+            },
+            {
+              "question": "How do you ask: When does the course start?",
+              "expected": [
+                "Wann beginnt der Kurs?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -272,7 +627,56 @@
             "right": {"de": "Wie heißt du?", "en": "What's your name?"},
             "note_en": "The verb comes right after the question word."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are three common mistakes. In each one, something is in the wrong place.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The first has the verb too late. The right way: {de:Woher kommst du?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The second has the wrong verb ending. The right way: {de:Wo wohnst du?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The third has the verb in the wrong place again. The right way: {de:Wie heißt du?}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Put the verb right after the question word, then match its ending to the subject."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Where are you from?",
+              "expected": [
+                "Woher kommst du?"
+              ]
+            },
+            {
+              "question": "How do you ask a friend: What is your name?",
+              "expected": [
+                "Wie heißt du?"
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

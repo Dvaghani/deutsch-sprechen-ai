@@ -83,11 +83,27 @@ def exercise_data(
     return data
 
 
+def narration_data(**overrides: Any) -> dict[str, Any]:
+    """A valid narration for the default slide (one example, no blocks, no say_it)."""
+    data: dict[str, Any] = {
+        "steps": [
+            {"say": "Look at this sentence.", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Ich sehe den Hund.}", "cue": {"target": "example", "index": 0}},
+        ],
+        "checks": [
+            {"question": "How do you say: I see the dog?", "expected": ["Ich sehe den Hund."]}
+        ],
+    }
+    data.update(overrides)
+    return data
+
+
 def slide_data(number: int, **overrides: Any) -> dict[str, Any]:
     data: dict[str, Any] = {
         "title": f"Slide {number}",
         "explanation_en": "Text",
         "examples": [{"de": "Ich sehe den Hund.", "en": "I see the dog.", "highlight": ["den"]}],
+        "narration": narration_data(),
     }
     data.update(overrides)
     return data

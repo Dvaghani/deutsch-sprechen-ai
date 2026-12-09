@@ -31,7 +31,62 @@
             "tone": "tip",
             "text_en": "\"I like swimming\" is simply Ich schwimme gern: the activity is the verb, gern adds the liking."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's talk about hobbies. Start with the question. {de:Was machst du in deiner Freizeit?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To say you like doing something, you don't need a verb for like. Put one small word right after the verb. {de:Ich spiele gern Gitarre.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the word order. The small word sits right after the verb.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Same with another verb. {de:Sie liest gern.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "For swimming, the activity is the verb, and the small word adds the liking. Check the tip.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I like playing the guitar?",
+              "expected": [
+                "Ich spiele gern Gitarre."
+              ],
+              "hint_en": "Put the small word right after the verb."
+            },
+            {
+              "question": "How do you say: She likes reading?",
+              "expected": [
+                "Sie liest gern."
+              ],
+              "hint_en": "The verb for reading changes its stem with she."
+            }
+          ]
+        }
       },
       {
         "title": "Hobbies",
@@ -60,7 +115,53 @@
               {"de": "reisen", "en": "to travel", "picture": "airplane"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are popular hobbies. Many are a noun plus a verb. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "In a sentence, the verb moves to second position and the noun stays at the end. {de:Ich höre gern Musik.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Same for cycling. {de:Wir fahren gern Rad.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Other hobbies are just one verb, like swimming and dancing.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I like listening to music?",
+              "expected": [
+                "Ich höre gern Musik."
+              ]
+            },
+            {
+              "question": "How do you say: We like cycling?",
+              "expected": [
+                "Wir fahren gern Rad."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "gern, lieber, am liebsten",
@@ -87,7 +188,62 @@
             "tone": "memory_trick",
             "text_en": "gern, lieber, am liebsten works like good, better, best."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "There are three steps of liking, just like good, better, best. Look at the memory trick.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The first means you like it, and the second means you prefer it. {de:Ich lese gern, aber ich schwimme lieber.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The third means you like it most of all. When it starts the sentence, the verb must come next. {de:Am liebsten tanze ich.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the word order. The verb is second, and the subject follows.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "To say you don't like something, add the word for not. {de:Er kocht nicht gern.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Most of all I like dancing?",
+              "expected": [
+                "Am liebsten tanze ich.",
+                "Ich tanze am liebsten."
+              ],
+              "hint_en": "If it starts the sentence, the verb comes next."
+            },
+            {
+              "question": "How do you say: He doesn't like cooking?",
+              "expected": [
+                "Er kocht nicht gern."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "How often? oft, manchmal, nie",
@@ -117,7 +273,67 @@
             "highlight_position": 2,
             "caption_en": "Manchmal first, the verb second."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Say how often you do something with three small words: often, sometimes and never. They usually go right after the verb. {de:Wir gehen manchmal ins Kino.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the fix. The small word goes right after the verb.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich koche oft.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "They can also start the sentence. Then the verb comes next. {de:Manchmal spiele ich Tennis.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the word order.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "And for never. {de:Er tanzt nie.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I often cook?",
+              "expected": [
+                "Ich koche oft."
+              ]
+            },
+            {
+              "question": "How do you say: He never dances?",
+              "expected": [
+                "Er tanzt nie."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "spielen, fahren, gehen",
@@ -150,7 +366,61 @@
               {"de": "joggen", "en": "to jog", "picture": "person_running"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Games, sports and instruments take one verb, and cycling takes another. Look at the hobby grid.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Sie spielt Klavier.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Two verbs change their stem with you and with he, she and it. Look at the table for the verb for riding.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Mein Bruder fährt gern Rad.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The verb for reading changes too, from e to ie. {de:Liest du gern?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My brother likes cycling?",
+              "expected": [
+                "Mein Bruder fährt gern Rad."
+              ],
+              "hint_en": "The a gets two dots."
+            },
+            {
+              "question": "How do you ask a friend: Do you like reading?",
+              "expected": [
+                "Liest du gern?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "What did you do last weekend?",
@@ -168,7 +438,58 @@
             "after": "Ich habe Tennis gespielt.",
             "label_en": "Present to Perfekt"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To talk about last weekend, use the Perfekt. Look at the fix.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Playing, reading and listening take the verb for having. {de:Ich habe Tennis gespielt.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Verbs of movement, like hiking, take the verb for being. {de:Wir sind am Sonntag gewandert.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Cycling is movement too. {de:Er ist Rad gefahren.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Remember: movement from place to place means the verb for being. Other activities take the verb for having."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I played tennis?",
+              "expected": [
+                "Ich habe Tennis gespielt."
+              ],
+              "hint_en": "Playing takes the verb for having."
+            },
+            {
+              "question": "How do you say: He went cycling?",
+              "expected": [
+                "Er ist Rad gefahren."
+              ],
+              "hint_en": "Cycling is movement."
+            }
+          ]
+        }
       },
       {
         "title": "Getting to know each other",
@@ -192,7 +513,67 @@
               {"speaker": "Sam", "avatar": "man", "de": "Gern! Ich koche nie, aber ich esse sehr gern!", "en": "I'd love to! I never cook, but I really like eating!", "highlight": ["nie", "gern"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to Lea and Sam talk about their hobbies.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lea asks. {de:Was machst du in deiner Freizeit, Sam?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Sam likes football and cycling. {de:Ich spiele gern Fußball. Und am Wochenende fahre ich oft Rad.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lea is different. Notice how she softens it. {de:Ich mache nicht so gern Sport.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "She prefers reading. {de:Ich lese lieber.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Most of all she likes cooking with friends. {de:Aber am liebsten koche ich mit Freunden.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I don't really like doing sport?",
+              "expected": [
+                "Ich mache nicht so gern Sport."
+              ]
+            },
+            {
+              "question": "How do you ask: What do you do in your free time?",
+              "expected": [
+                "Was machst du in deiner Freizeit?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -220,7 +601,68 @@
             "right": {"de": "Am liebsten tanze ich.", "en": "Most of all I like dancing."},
             "note_en": "Am liebsten is in position 1, so the verb comes next."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are three common mistakes. First, the small word for liking goes after the verb. Look at the first pair.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich spiele gern Gitarre.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, do not copy the English verb for love. German uses the small word, with a stronger word before it. Look at the second pair.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Ich tanze sehr gern.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, after the phrase for most of all, the verb comes next. Look at the last pair.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen. {de:Am liebsten tanze ich.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I like dancing a lot?",
+              "expected": [
+                "Ich tanze sehr gern."
+              ]
+            },
+            {
+              "question": "How do you say: Most of all I like dancing?",
+              "expected": [
+                "Am liebsten tanze ich.",
+                "Ich tanze am liebsten."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -394,7 +836,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: I like listening to music.",
-      "expected": ["Ich höre gern Musik."],
+      "expected": ["Ich höre gern Musik.", "Ich höre Musik gern."],
       "wrong_answers": ["Ich liebe Musik zu hören.", "Ich gern höre Musik."],
       "hint_en": "Use gern after the verb.",
       "difficulty": 2
@@ -527,7 +969,7 @@
       "mode": "speak",
       "type": "translate",
       "prompt_en": "Say in German: I don't like cooking.",
-      "expected": ["Ich koche nicht gern."],
+      "expected": ["Ich koche nicht gern.", "Ich koche nicht so gern."],
       "wrong_answers": ["Ich nicht gern koche.", "Ich liebe nicht zu kochen."],
       "hint_en": "nicht gern after the verb.",
       "difficulty": 2
@@ -540,7 +982,7 @@
       "type": "answer_question",
       "prompt_en": "Say what you like doing in your free time.",
       "prompt_de": "Was machst du gern in deiner Freizeit?",
-      "expected": ["Ich lese gern.", "Ich spiele gern Fußball.", "Ich höre gern Musik.", "Ich koche gern."],
+      "expected": ["Ich lese gern.", "Ich spiele gern Fußball.", "Ich höre gern Musik.", "Ich koche gern.", "Ich schwimme gern.", "Ich tanze gern.", "Ich fahre gern Rad.", "Ich gehe gern ins Kino."],
       "wrong_answers": ["Ich gern lese.", "Ich gern spiele Fußball.", "Ich liebe zu lesen."],
       "accept_rule": "Any hobby with the verb in position 2 and gern right after it.",
       "hint_en": "Ich + verb + gern.",
@@ -554,7 +996,7 @@
       "type": "answer_question",
       "prompt_en": "Say what you like doing most of all.",
       "prompt_de": "Was machst du am liebsten?",
-      "expected": ["Am liebsten lese ich.", "Am liebsten koche ich.", "Am liebsten spiele ich Fußball.", "Ich lese am liebsten."],
+      "expected": ["Am liebsten lese ich.", "Am liebsten koche ich.", "Am liebsten spiele ich Fußball.", "Ich lese am liebsten.", "Ich koche am liebsten.", "Am liebsten schwimme ich.", "Am liebsten tanze ich."],
       "wrong_answers": ["Am liebsten ich lese.", "Am liebsten ich koche.", "Am liebsten ich spiele Fußball."],
       "accept_rule": "Any hobby with am liebsten; if Am liebsten starts the sentence, the verb comes next.",
       "hint_en": "Am liebsten + verb + ich.",
@@ -592,7 +1034,7 @@
       "type": "roleplay",
       "prompt_en": "A new friend asks about your hobbies. Say that you like reading, you prefer swimming, but most of all you like travelling.",
       "prompt_de": "Was sind deine Hobbys?",
-      "expected": ["Ich lese gern, ich schwimme lieber, aber am liebsten reise ich.", "Ich lese gern und ich schwimme lieber, aber am liebsten reise ich."],
+      "expected": ["Ich lese gern, ich schwimme lieber, aber am liebsten reise ich.", "Ich lese gern und ich schwimme lieber, aber am liebsten reise ich.", "Ich lese gern, aber ich schwimme lieber. Am liebsten reise ich."],
       "wrong_answers": ["Ich lese gern, ich schwimme lieber, aber am liebsten ich reise.", "Ich gern lese, ich lieber schwimme, aber am liebsten reise ich."],
       "accept_rule": "Three hobbies with gern, lieber and am liebsten in the right places; after am liebsten the verb comes next.",
       "hint_en": "aber does not change the word order: aber am liebsten reise ich.",

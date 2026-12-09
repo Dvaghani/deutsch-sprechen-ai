@@ -752,6 +752,96 @@
       "title": "Lesson",
       "type": "object"
     },
+    "Narration": {
+      "additionalProperties": false,
+      "description": "The scripted voice-over of one slide, followed by one or two quick-check questions.",
+      "properties": {
+        "steps": {
+          "items": {
+            "$ref": "#/$defs/NarrationStep"
+          },
+          "minItems": 1,
+          "title": "Steps",
+          "type": "array"
+        },
+        "checks": {
+          "items": {
+            "$ref": "#/$defs/QuickCheck"
+          },
+          "maxItems": 2,
+          "minItems": 1,
+          "title": "Checks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "steps",
+        "checks"
+      ],
+      "title": "Narration",
+      "type": "object"
+    },
+    "NarrationCue": {
+      "additionalProperties": false,
+      "description": "What the slide highlights while a narration step plays.\n\n``index`` is required for ``example`` and ``block`` (position in the slide's list, from 0)\nand forbidden for the other targets.",
+      "properties": {
+        "target": {
+          "enum": [
+            "title",
+            "explanation",
+            "example",
+            "say_it",
+            "block"
+          ],
+          "title": "Target",
+          "type": "string"
+        },
+        "index": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Index"
+        }
+      },
+      "required": [
+        "target"
+      ],
+      "title": "NarrationCue",
+      "type": "object"
+    },
+    "NarrationStep": {
+      "additionalProperties": false,
+      "properties": {
+        "say": {
+          "minLength": 1,
+          "title": "Say",
+          "type": "string"
+        },
+        "cue": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NarrationCue"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "say"
+      ],
+      "title": "NarrationStep",
+      "type": "object"
+    },
     "NounCardBlock": {
       "additionalProperties": false,
       "description": "One noun as a gender-coloured card (der blue, die red, das green) with audio.\n\nUse it to introduce a single noun that deserves attention, with its article, plural and a\npicture. For many nouns at once use ``vocab_grid``.\n\nRules: ``noun`` starts with a capital letter; ``plural`` is the full plural noun\n(\"Hunde\"), or null when the noun has no plural.",
@@ -887,6 +977,44 @@
       "title": "PictureSceneItem",
       "type": "object"
     },
+    "QuickCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "question": {
+          "minLength": 1,
+          "title": "Question",
+          "type": "string"
+        },
+        "expected": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Expected",
+          "type": "array"
+        },
+        "hint_en": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hint En"
+        }
+      },
+      "required": [
+        "question",
+        "expected"
+      ],
+      "title": "QuickCheck",
+      "type": "object"
+    },
     "SeparableVerbBlock": {
       "additionalProperties": false,
       "description": "An animation that splits a separable verb: the prefix jumps to the end of the sentence.\n\nUse it when teaching separable verbs (aufstehen, anrufen, einkaufen, ...).\n\nRules: ``infinitive`` starts with ``prefix`` and is longer than it; ``prefix`` occurs as a\nword in ``sentence``.",
@@ -1019,6 +1147,17 @@
           },
           "title": "Blocks",
           "type": "array"
+        },
+        "narration": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Narration"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         }
       },
       "required": [

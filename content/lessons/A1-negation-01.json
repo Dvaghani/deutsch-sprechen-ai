@@ -25,7 +25,59 @@
             "tone": "memory_trick",
             "text_en": "kein is just k + ein. Wherever you could say ein, eine or no article at all, say kein."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "German has two words for not. One negates nouns that would have the a-form or no article. The other negates everything else.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Ich habe kein Auto.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the change. We put a k in front of the a-word. {de:Ich habe ein Auto. Ich habe kein Auto.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Er kommt heute nicht.} Here the verb is negated, so we use the other word.",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Remember: wherever you could say a, an or nothing, use the no-word.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I don't have a car?",
+              "expected": [
+                "Ich habe kein Auto."
+              ]
+            },
+            {
+              "question": "How do you say: He is not coming today?",
+              "expected": [
+                "Er kommt heute nicht."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "kein takes the endings of ein",
@@ -48,7 +100,66 @@
             "after": "Das ist keine Katze.",
             "label_en": "eine becomes keine"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The no-word takes the same endings as the a-word. And unlike the a-word, it also has a plural.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the table and compare the two rows.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist kein Hund.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist keine Katze.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das ist kein Haus.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the correction. A feminine noun needs the e. {de:Das ist eine Katze. Das ist keine Katze.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is not a cat?",
+              "expected": [
+                "Das ist keine Katze."
+              ]
+            },
+            {
+              "question": "How do you say: That is not a dog?",
+              "expected": [
+                "Das ist kein Hund."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "kein with no article",
@@ -71,7 +182,66 @@
             "tone": "warning",
             "text_en": "Don't say nicht ein or nicht with a bare noun. Ich habe nicht Zeit is wrong: Ich habe keine Zeit."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Nouns with no article also take the no-word. That includes plural nouns and things you can't count, like time or water.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Ich habe heute keine Zeit.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Wir haben keine Kinder.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Sie trinkt kein Wasser.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the change. Put the no-word before the noun. {de:Ich habe Geschwister. Ich habe keine Geschwister.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Never use the plain word for not before a bare noun. That sounds wrong. {de:Ich habe keine Zeit.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I don't have time today?",
+              "expected": [
+                "Ich habe heute keine Zeit."
+              ]
+            },
+            {
+              "question": "How do you say: We don't have any children?",
+              "expected": [
+                "Wir haben keine Kinder."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "nicht for verbs and adjectives",
@@ -100,7 +270,66 @@
             "after": "Ich komme nicht.",
             "label_en": "nicht comes after the verb, never before it"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Use the not-word to negate a verb or an adjective. With a verb it usually goes to the end. With an adjective it goes right before it.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Er kommt heute nicht.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the order. The verb stays in position two, and the not-word goes to the end.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das Essen ist nicht teuer.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Ich rauche nicht.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "It never goes before the verb. {de:Ich komme nicht.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I don't smoke?",
+              "expected": [
+                "Ich rauche nicht."
+              ]
+            },
+            {
+              "question": "How do you say: The food is not expensive?",
+              "expected": [
+                "Das Essen ist nicht teuer."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "nicht with der, die, das, mein and names",
@@ -118,7 +347,59 @@
             "after": "Das ist nicht mein Buch.",
             "label_en": "With mein, negate with nicht"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "If a noun already has the or my in front of it, you can't use the no-word. Use the not-word, right before the part you negate.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Das ist nicht mein Handy.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist nicht der Lehrer.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Ich wohne nicht in Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the correction. Never combine the no-word with my. {de:Das ist nicht mein Buch.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is not my phone?",
+              "expected": [
+                "Das ist nicht mein Handy."
+              ]
+            },
+            {
+              "question": "How do you say: I don't live in Berlin?",
+              "expected": [
+                "Ich wohne nicht in Berlin."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Saying no to a question",
@@ -145,11 +426,72 @@
               {"de": "billig", "en": "cheap", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Answer a yes or no question with no and a full sentence. Choose the no-word or the not-word by the same rules.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Hast du ein Auto? Nein, ich habe kein Auto.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Kommst du heute? Nein, ich komme heute nicht.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Ist das dein Handy? Nein, das ist nicht mein Handy.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "And remember the special yes for negative questions. {de:Hast du kein Auto? Doch!}"
+            },
+            {
+              "say": "Here are useful words to practise with.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now you say it. {de:Nein, ich habe kein Auto.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Answer no: {de:Hast du ein Auto?}",
+              "expected": [
+                "Nein, ich habe kein Auto."
+              ]
+            },
+            {
+              "question": "Answer no: {de:Ist das dein Handy?}",
+              "expected": [
+                "Nein, das ist nicht mein Handy."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Looking for a flatmate",
-        "explanation_en": "Listen to the dialogue. Jana is looking for a flatmate. Ben answers no to most questions: kein for nouns, nicht for the verb and the adjectives.",
+        "explanation_en": "Listen to the dialogue. Jana is looking for a flatmate. Ben answers no to most questions: kein for nouns and nicht for the verb. Jana uses nicht with the adjectives.",
         "examples": [
           {"de": "Nein, ich rauche nicht.", "en": "No, I don't smoke.", "highlight": ["nicht"]}
         ],
@@ -169,7 +511,66 @@
               {"speaker": "Ben", "avatar": "man", "de": "Kein Problem!", "en": "No problem!", "highlight": ["Kein"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to the dialogue. Jana is looking for a flatmate, and Ben says no to most questions.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Hast du ein Auto? Nein, ich habe kein Auto.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Hast du Haustiere? Nein, ich habe keine Haustiere.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now a negated verb. {de:Nein, ich rauche nicht.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Jana uses the not-word with adjectives. {de:Das Zimmer ist nicht groß, aber es ist auch nicht teuer.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Nein, ich habe keine Haustiere.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say: No, I don't smoke.",
+              "expected": [
+                "Nein, ich rauche nicht."
+              ]
+            },
+            {
+              "question": "Say: No, I don't have any pets.",
+              "expected": [
+                "Nein, ich habe keine Haustiere."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -197,7 +598,65 @@
             "right": {"de": "Ich komme nicht.", "en": "I'm not coming."},
             "note_en": "nicht goes after the verb, here at the end."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These mistakes are common: the wrong word before a noun, the no-word before my, and the not-word in front of the verb.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Before a noun with no article, use the no-word. {de:Ich habe kein Auto.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "With my, use the not-word. {de:Das ist nicht mein Buch.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The not-word never goes before the verb.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Ich komme nicht.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Ich komme nicht.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'm not coming?",
+              "expected": [
+                "Ich komme nicht."
+              ]
+            },
+            {
+              "question": "How do you say: That is not my book?",
+              "expected": [
+                "Das ist nicht mein Buch."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

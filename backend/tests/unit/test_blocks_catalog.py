@@ -60,3 +60,20 @@ def test_schema_is_valid_json_listing_every_block_type() -> None:
 def test_generation_is_deterministic() -> None:
     assert render_blocks_markdown() == render_blocks_markdown()
     assert render_lesson_schema() == render_lesson_schema()
+
+
+def test_narration_example_in_the_catalog_is_a_valid_slide_without_issues() -> None:
+    from app.domain.blocks_catalog import NARRATION_EXAMPLE
+    from app.domain.content_validation import check_slide_narration
+    from app.domain.schemas import Slide
+
+    slide = Slide.model_validate(NARRATION_EXAMPLE)
+    assert check_slide_narration("x.json", 0, slide, require=True) == []
+
+
+def test_catalog_documents_narration() -> None:
+    from app.domain.blocks_catalog import render_blocks_markdown
+
+    text = render_blocks_markdown()
+    assert "## Narration" in text
+    assert "Der Mann sieht den Hund." in text

@@ -30,7 +30,66 @@
             "tone": "tip",
             "text_en": "German has no extra word like English do. Kommst du ...? already means Do you come ...?"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A question you can answer with yes or no has no question word. The verb comes first, then the subject, and your voice goes up at the end.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the order. The verb is in position one.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Kommst du aus Indien?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Sprechen Sie Englisch?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Wohnt ihr in Berlin?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "German has no extra word like do. The verb order alone makes the question.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask a friend: Do you come from India?",
+              "expected": [
+                "Kommst du aus Indien?"
+              ]
+            },
+            {
+              "question": "Ask a stranger politely: Do you speak English?",
+              "expected": [
+                "Sprechen Sie Englisch?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "From statement to question",
@@ -53,7 +112,59 @@
             "after": "Lernt er Deutsch?",
             "label_en": "The verb moves to the front"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To turn a statement into a question, swap the subject and the verb. The verb keeps its ending.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Du wohnst in Berlin. Wohnst du in Berlin?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the swap. The verb moves to the front.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Sie arbeitet in München. Arbeitet sie in München?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "One more. {de:Lernt er Deutsch?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Turn this into a question: {de:Du wohnst in Berlin.}",
+              "expected": [
+                "Wohnst du in Berlin?"
+              ]
+            },
+            {
+              "question": "Ask: Does she work in Munich?",
+              "expected": [
+                "Arbeitet sie in München?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Questions with sein and haben",
@@ -74,7 +185,65 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": "sein is irregular in every form. Questions: Bist du ...? Ist er ...? Sind Sie ...?"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The verbs for being and having work the same way: the verb comes first. But they are irregular, so check the form for each person.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Ist das dein Handy?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Bist du müde?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the table for the verb to be. Every form is different, so learn them one by one.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Hast du heute Zeit?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Hast du heute Zeit?}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask a friend: Are you tired?",
+              "expected": [
+                "Bist du müde?"
+              ]
+            },
+            {
+              "question": "Ask a friend: Do you have time today?",
+              "expected": [
+                "Hast du heute Zeit?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Answering with ja or nein",
@@ -91,7 +260,58 @@
             "after": "Ja, ich wohne in Berlin.",
             "label_en": "In the answer the subject comes first and du wohnst becomes ich wohne"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Answer with yes or no, then a comma, then a normal sentence with the subject first.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Kommst du aus Indien? Ja, ich komme aus Indien.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Sprechen Sie Deutsch? Nein, ich spreche Englisch.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Notice the verb. The question uses the form for you, and the answer uses the form for I. {de:Wohnst du in Berlin? Ja, ich wohne in Berlin.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now you say it. {de:Ja, ich komme aus Indien.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Listen to the question: {de:Kommst du aus Indien?} Answer yes.",
+              "expected": [
+                "Ja, ich komme aus Indien."
+              ]
+            },
+            {
+              "question": "Listen to the question: {de:Sprechen Sie Deutsch?} Answer no, and say you speak English.",
+              "expected": [
+                "Nein, ich spreche Englisch."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Yes to a negative question: doch",
@@ -107,7 +327,59 @@
             "tone": "warning",
             "text_en": "Ja after a negative question sounds wrong to Germans. Kommst du nicht? Doch! means Yes, I am coming."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some questions contain the word for not. To say yes to those, use a special word instead of the usual yes.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Kommst du nicht? Doch, ich komme!}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Bist du nicht müde? Doch, ich bin müde.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The plain yes after a negative question sounds confusing to Germans. Use the special word.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Doch, ich komme!}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Answer yes to this question: {de:Kommst du nicht?}",
+              "expected": [
+                "Doch, ich komme!",
+                "Doch, ich komme."
+              ]
+            },
+            {
+              "question": "Answer yes to this question: {de:Bist du nicht müde?}",
+              "expected": [
+                "Doch, ich bin müde."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "W-question or yes/no question?",
@@ -138,7 +410,65 @@
             "highlight_position": 1,
             "caption_en": "Yes/no question: the verb is in position 1."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Compare the two kinds of question.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "A question with a question word keeps the verb in second place.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Woher kommst du?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "A question without a question word starts with the verb.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Kommst du aus Spanien?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you say it. {de:Kommst du aus Spanien?}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask a friend: Where do you come from?",
+              "expected": [
+                "Woher kommst du?"
+              ]
+            },
+            {
+              "question": "Ask a friend: Do you come from Spain?",
+              "expected": [
+                "Kommst du aus Spanien?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Meeting someone new",
@@ -161,7 +491,56 @@
               {"speaker": "Lisa", "avatar": "woman", "de": "Nein, ich bin Lehrerin hier!", "en": "No, I'm a teacher here!", "highlight": []}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to the dialogue. Lisa and Arjun get to know each other with yes or no questions.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Bist du neu hier?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lisa asks more. {de:Kommst du aus Indien? Wohnst du in Berlin?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Arjun asks back. {de:Sprichst du Englisch? Lernst du auch Deutsch?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Notice that every question starts with the verb."
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask someone new: Are you new here?",
+              "expected": [
+                "Bist du neu hier?"
+              ]
+            },
+            {
+              "question": "Ask a friend: Do you speak English?",
+              "expected": [
+                "Sprichst du Englisch?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -189,7 +568,65 @@
             "right": {"de": "Ist das dein Handy?", "en": "Is that your phone?"},
             "note_en": "Handy is neuter (das Handy), so dein has no ending."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These mistakes are common: the verb in the wrong place, and the wrong verb form or article.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "A statement with a question mark is understandable, but a neutral question starts with the verb.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Kommst du aus Indien?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The verb must match the subject. With you, it takes its own form. {de:Sprichst du Englisch?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "And a neuter noun takes the possessive word without an ending. {de:Ist das dein Handy?}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Sprichst du Englisch?}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask: Is that your phone?",
+              "expected": [
+                "Ist das dein Handy?"
+              ]
+            },
+            {
+              "question": "Ask a friend: Do you live in Berlin?",
+              "expected": [
+                "Wohnst du in Berlin?"
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

@@ -26,7 +26,20 @@
             "tone": "culture",
             "text_en": "A bare imperative can sound rude. Germans add bitte, and often a friendly tone, to a request."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The imperative is the form for requests, instructions and advice. German has three versions, one for each kind of you.", "cue": {"target": "explanation"}},
+            {"say": "For one friend. {de:Komm bitte!}", "cue": {"target": "example", "index": 0}},
+            {"say": "For several friends. {de:Kommt bitte!}", "cue": {"target": "example", "index": 1}},
+            {"say": "For the formal you. {de:Kommen Sie bitte!}", "cue": {"target": "example", "index": 2}},
+            {"say": "In all three, the verb comes first.", "cue": {"target": "block", "index": 0}},
+            {"say": "A bare command can sound rude. So add the word for please, and keep a friendly tone.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say formally: Come, please?", "expected": ["Kommen Sie bitte!"], "hint_en": "Verb first, then the formal word for you."}
+          ]
+        }
       },
       {
         "title": "The Sie form: verb first, then Sie",
@@ -37,7 +50,19 @@
           {"de": "Sprechen Sie bitte langsam!", "en": "Please speak slowly!", "highlight": ["Sprechen", "Sie"]}
         ],
         "say_it": "Warten Sie bitte hier!",
-        "blocks": [{"type": "transform", "before": "Sie warten hier.", "after": "Warten Sie hier!", "label_en": "Sie form: the verb moves to the front"}]
+        "blocks": [{"type": "transform", "before": "Sie warten hier.", "after": "Warten Sie hier!", "label_en": "Sie form: the verb moves to the front"}],
+        "narration": {
+          "steps": [
+            {"say": "For people you address formally, take the infinitive, put it first and add the formal word for you.", "cue": {"target": "explanation"}},
+            {"say": "It looks like a yes or no question, but it ends with an exclamation mark.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Warten Sie bitte hier!}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Nehmen Sie den Bus!}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Sprechen Sie bitte langsam!}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say politely: Please wait here?", "expected": ["Warten Sie bitte hier!", "Bitte warten Sie hier!"]}
+          ]
+        }
       },
       {
         "title": "The du form: drop -st and du",
@@ -61,7 +86,21 @@
             "after": "Trink einen Tee!",
             "label_en": "The object stays as it is"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "For a friend, start from the form for you. Drop the word for you, and drop the ending.", "cue": {"target": "explanation"}},
+            {"say": "See the change. Only the stem is left.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Komm bitte!}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Trink einen Tee!}", "cue": {"target": "example", "index": 1}},
+            {"say": "The rest of the sentence stays as it is.", "cue": {"target": "block", "index": 1}},
+            {"say": "If the stem ends in t or d, keep an e at the end. {de:Warte bitte!}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say to a friend: Come, please?", "expected": ["Komm bitte!"], "hint_en": "Drop the pronoun and the ending."},
+            {"question": "How do you say to a friend: Wait, please?", "expected": ["Warte bitte!"], "hint_en": "Keep the e."}
+          ]
+        }
       },
       {
         "title": "Stem changes: e to i stays, ä loses its dots",
@@ -87,7 +126,21 @@
             "tone": "memory_trick",
             "text_en": "e to i stays (Nimm! Sprich! Iss!), a to ä goes (Fahr! Schlaf!)."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Some verbs change their vowel in the du form. There are two cases.", "cue": {"target": "explanation"}},
+            {"say": "If the vowel changes from e to i, the change stays.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Nimm das Buch!}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Sprich bitte langsam!}", "cue": {"target": "example", "index": 1}},
+            {"say": "But if the vowel gets an umlaut, the umlaut disappears.", "cue": {"target": "block", "index": 1}},
+            {"say": "{de:Fahr nicht so schnell!}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say to a friend: Take the book?", "expected": ["Nimm das Buch!"], "hint_en": "The i stays."},
+            {"question": "How do you say to a friend: Don't drive so fast?", "expected": ["Fahr nicht so schnell!"], "hint_en": "No umlaut."}
+          ]
+        }
       },
       {
         "title": "The ihr form: just drop ihr",
@@ -98,7 +151,20 @@
           {"de": "Esst bitte langsam!", "en": "Please eat slowly!", "highlight": ["Esst"]}
         ],
         "say_it": "Kommt bitte herein!",
-        "blocks": [{"type": "transform", "before": "Ihr kommt mit.", "after": "Kommt mit!", "label_en": "ihr form: drop ihr, the verb moves to the front"}]
+        "blocks": [{"type": "transform", "before": "Ihr kommt mit.", "after": "Kommt mit!", "label_en": "ihr form: drop ihr, the verb moves to the front"}],
+        "narration": {
+          "steps": [
+            {"say": "For several friends or children, take the form for you all and drop the pronoun.", "cue": {"target": "explanation"}},
+            {"say": "See the change. The verb moves to the front.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Kommt bitte herein!}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Macht bitte die Bücher auf!}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Esst bitte langsam!}", "cue": {"target": "example", "index": 2}},
+            {"say": "There are no stem changes in this form.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you say to friends: Come in, please?", "expected": ["Kommt bitte herein!"]}
+          ]
+        }
       },
       {
         "title": "sein and separable verbs",
@@ -123,7 +189,22 @@
             "prefix": "an",
             "sentence": "Ruf mich morgen an!"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The verb to be is irregular in the imperative. Learn it as it is.", "cue": {"target": "explanation"}},
+            {"say": "{de:Sei bitte leise!}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Seid bitte pünktlich!}", "cue": {"target": "example", "index": 1}},
+            {"say": "A separable verb keeps its prefix at the very end, just like in a statement.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Steh auf!}", "cue": {"target": "example", "index": 2}},
+            {"say": "{de:Mach bitte das Fenster zu!}", "cue": {"target": "example", "index": 3}},
+            {"say": "Here is one more. Listen. {de:Ruf mich morgen an!}", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say to a friend: Please get up?", "expected": ["Steh bitte auf!", "Bitte steh auf!"], "hint_en": "The prefix goes last."},
+            {"question": "How do you say to a friend: Please be quiet?", "expected": ["Sei bitte leise!", "Bitte sei leise!"]}
+          ]
+        }
       },
       {
         "title": "A busy morning",
@@ -169,7 +250,17 @@
               {"speaker": "Mama", "avatar": "woman", "de": "Tschüss! Fahr vorsichtig mit dem Fahrrad!", "en": "Bye! Ride your bike carefully!", "highlight": ["Fahr"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Listen to a busy morning at home. A mother talks to her son.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Lukas, steh bitte auf!}", "cue": {"target": "example", "index": 0}},
+            {"say": "She uses the form for one friend. His father uses the form for several people. Notice the separable verbs, with the prefix at the end.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you say to Lukas: Get up, please?", "expected": ["Steh bitte auf!", "Lukas, steh bitte auf!"]}
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -195,7 +286,19 @@
             "right": {"de": "Kommen Sie bitte!", "en": "Please come!"},
             "note_en": "In the Sie imperative the verb comes first."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are the typical mistakes.", "cue": {"target": "explanation"}},
+            {"say": "With the formal you, the verb comes first. {de:Kommen Sie bitte!}", "cue": {"target": "example", "index": 0}},
+            {"say": "With a friend, drop the ending. {de:Komm bitte!}", "cue": {"target": "block", "index": 0}},
+            {"say": "Now keep the vowel. {de:Nimm das Buch!}", "cue": {"target": "say_it"}},
+            {"say": "Don't lose the vowel from the verb for take.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say to a friend: Take the book?", "expected": ["Nimm das Buch!"], "hint_en": "The i stays."}
+          ]
+        }
       }
     ],
     "key_points": [

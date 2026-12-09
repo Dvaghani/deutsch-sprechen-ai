@@ -25,7 +25,67 @@
             "tone": "memory_trick",
             "text_en": "If you can say eine, say meine and deine. If you can say ein, say mein and dein."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Possessive words say who owns something: my, and your to a friend. They take the same endings as the word for a.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the table. There is no ending for masculine and neuter nouns, and an e for feminine and plural nouns.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Mein Bruder wohnt in Hamburg.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist deine Tasche.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das ist dein Handy.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Here is the memory trick. If you can use the longer a-form, use the longer possessive form too.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is your bag, to a friend?",
+              "expected": [
+                "Das ist deine Tasche."
+              ],
+              "hint_en": "This noun is feminine."
+            },
+            {
+              "question": "How do you say: My brother lives in Hamburg?",
+              "expected": [
+                "Mein Bruder wohnt in Hamburg."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "The noun decides the ending",
@@ -50,7 +110,73 @@
             "after": "Wo sind meine Schlüssel?",
             "label_en": "Plural noun: mein becomes meine"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Look at the noun, not at the owner. The noun decides the ending.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Das ist mein Schlüssel.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist meine Lampe.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das ist mein Auto.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Wo sind meine Schlüssel?}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "Look at the first correction. A feminine noun needs the e. {de:Das ist meine Mutter.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "A plural noun needs it too. {de:Wo sind meine Schlüssel?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is my lamp?",
+              "expected": [
+                "Das ist meine Lampe."
+              ]
+            },
+            {
+              "question": "How do you say: Where are my keys?",
+              "expected": [
+                "Wo sind meine Schlüssel?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "His and her: sein and ihr",
@@ -74,7 +200,73 @@
             "tone": "warning",
             "text_en": "English his and her follow the owner only. German does both: sein or ihr for the owner, and -e for a feminine or plural noun."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Two words matter here: his and her. The owner picks the word. A man's things get one, a woman's things get the other.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Sein Auto ist neu.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ihre Kinder sind klein.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Tom ist hier. Seine Schwester heißt Anna.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Anna ist hier. Ihr Bruder heißt Tom.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "You can replace a name with a possessive word. {de:Das ist seine Schwester.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "English looks only at the owner. German looks at the owner and at the noun.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Anna talks about her brother. Say: Her brother is called Tom.",
+              "expected": [
+                "Ihr Bruder heißt Tom."
+              ]
+            },
+            {
+              "question": "How do you say: His sister is called Anna?",
+              "expected": [
+                "Seine Schwester heißt Anna."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Our, your, their: unser, euer, ihr, Ihr",
@@ -106,7 +298,73 @@
             "tone": "tip",
             "text_en": "Formal Ihr is always written with a capital I, like Sie: Wie ist Ihre Adresse?"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are the rest: our, your to several friends, their, and the formal your. They all take the same endings.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the grid. Each person has its own possessive word.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Unsere Wohnung ist groß.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Unser Lehrer kommt aus Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Eure Kinder sind nett.} The word for your to several friends loses an e before an ending.",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Wie ist Ihr Name?}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "The formal word is always written with a capital letter, like the formal word for you. {de:Wie ist Ihre Adresse?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Our flat is big?",
+              "expected": [
+                "Unsere Wohnung ist groß."
+              ]
+            },
+            {
+              "question": "Ask formally: What is your name?",
+              "expected": [
+                "Wie ist Ihr Name?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Things that belong to you",
@@ -137,7 +395,58 @@
               {"de": "das Haus", "en": "house", "picture": "house"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are everyday things to practise with.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Check the article first. Masculine and neuter nouns get no ending, and feminine nouns get an e.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Mein Handy ist neu.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Deine Brille ist hier.} The word for glasses is feminine, so the e is there.",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you try. {de:Mein Handy ist neu.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My phone is new?",
+              "expected": [
+                "Mein Handy ist neu."
+              ]
+            },
+            {
+              "question": "Say to a friend: Your glasses are here.",
+              "expected": [
+                "Deine Brille ist hier."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Name, address, phone number",
@@ -159,7 +468,66 @@
             "highlight_position": 3,
             "caption_en": "Adresse is feminine, so formal Ihr becomes Ihre."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "At a reception or on a form, people ask for your details. Use the formal word with strangers and the friendly word with friends.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Wie ist Ihr Name? Mein Name ist Ravi Kumar.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Wie ist Ihre Adresse?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the word order. The question word comes first, then the verb. The address is feminine, so the formal word gets an e.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Wie ist deine Telefonnummer?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Your turn. {de:Wie ist Ihre Adresse?}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "A receptionist asks for your name. Say: My name is Ravi Kumar.",
+              "expected": [
+                "Mein Name ist Ravi Kumar."
+              ],
+              "hint_en": "This noun is masculine."
+            },
+            {
+              "question": "Ask a friend for their phone number.",
+              "expected": [
+                "Wie ist deine Telefonnummer?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "After class",
@@ -182,7 +550,67 @@
               {"speaker": "Anna", "avatar": "woman_student", "de": "Das ist der Schlüssel von Tom. Ja, das ist sein Schlüssel.", "en": "That is Tom's key. Yes, that is his key.", "highlight": ["sein"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to the dialogue. The teacher finds things in the classroom.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ravi, das ist deine Tasche, oder?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ravi says no. {de:Nein, meine Tasche ist hier.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist meine Tasche.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Notice the difference. The bag takes the e, but the phone does not. {de:Das ist dein Handy, Ravi, oder?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ravi answers. {de:Ja, das ist mein Handy.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "The teacher asks: {de:Das ist dein Handy, oder?} Answer yes.",
+              "expected": [
+                "Ja, das ist mein Handy.",
+                "Ja, mein Handy."
+              ]
+            },
+            {
+              "question": "How do you say: That is my bag?",
+              "expected": [
+                "Das ist meine Tasche."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -210,7 +638,65 @@
             "right": {"de": "Deine Schwester ist nett.", "en": "Your sister is nice."},
             "note_en": "Schwester is feminine, so dein becomes deine."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These mistakes are common. Each time the noun is feminine or plural, so the possessive word needs an e.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Mutter is feminine, so the word for my needs the e.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist meine Mutter.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "A plural noun needs the e too. {de:Wo sind meine Schlüssel?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "And again with a feminine noun. {de:Deine Schwester ist nett.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Deine Schwester ist nett.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say to a friend: Your sister is nice.",
+              "expected": [
+                "Deine Schwester ist nett."
+              ]
+            },
+            {
+              "question": "How do you say: This is my mother?",
+              "expected": [
+                "Das ist meine Mutter."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

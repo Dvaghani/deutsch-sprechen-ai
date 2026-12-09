@@ -18,7 +18,77 @@
           {"type": "noun_card", "noun": "Hund", "article": "der", "plural": "Hunde", "en": "dog", "picture": "dog"},
           {"type": "noun_card", "noun": "Katze", "article": "die", "plural": "Katzen", "en": "cat", "picture": "cat"},
           {"type": "noun_card", "noun": "Haus", "article": "das", "plural": "Häuser", "en": "house", "picture": "house"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Every German noun is masculine, feminine or neuter. You can't guess the gender from the meaning.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the first card. A masculine noun is shown in blue.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Hund ist klein.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The next card is a feminine noun, shown in red.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Die Katze schläft.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The last card is a neuter noun, shown in green.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Das Haus ist groß.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "So always learn a noun together with its article."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The dog is small?",
+              "expected": [
+                "Der Hund ist klein."
+              ],
+              "hint_en": "This noun is masculine."
+            },
+            {
+              "question": "How do you say: The house is big?",
+              "expected": [
+                "Das Haus ist groß."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "The: der, die, das",
@@ -40,7 +110,66 @@
             "tone": "memory_trick",
             "text_en": "Learn the colour with the word: der is blue, die is red, das is green. Say the article every time you say the noun."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The English word the has three forms in German, one for each gender.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the table. Masculine, feminine and neuter nouns each take their own form.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Mann kommt aus Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Die Frau wohnt in Wien.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das Kind ist fünf Jahre alt.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Here is a trick. Learn the colour with the word: blue, red, green. In the plural, the form is the same for every gender.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The woman lives in Vienna?",
+              "expected": [
+                "Die Frau wohnt in Wien."
+              ]
+            },
+            {
+              "question": "How do you say: The child is five years old?",
+              "expected": [
+                "Das Kind ist fünf Jahre alt."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "A, an: ein and eine",
@@ -63,7 +192,63 @@
             "after": "Das ist eine Lampe.",
             "label_en": "Feminine noun: ein becomes eine"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The word a or an also depends on the gender. Masculine and neuter nouns share one form, and feminine nouns take a longer one.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Das ist ein Hund.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist eine Katze.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das ist ein Buch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the correction. A feminine noun needs the longer form. {de:Das ist eine Lampe.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "In the plural there is no form for a or an. You simply leave the article out."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is a cat?",
+              "expected": [
+                "Das ist eine Katze."
+              ],
+              "hint_en": "This noun is feminine."
+            },
+            {
+              "question": "How do you say: That is a book?",
+              "expected": [
+                "Das ist ein Buch."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "First ein, then der",
@@ -80,7 +265,54 @@
             "tone": "tip",
             "text_en": "ein and der go together, eine and die go together, ein and das go together: ein Tisch, der Tisch; eine Uhr, die Uhr; ein Buch, das Buch."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "It works like English. You say a or an when you mention something for the first time. After that, you say the.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Das ist ein Tisch. Der Tisch ist neu.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist eine Frau. Die Frau heißt Anna.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Notice which forms go together. The a-form and the the-form always match the same gender.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Ein Mann kommt.} The man is new in the story, so we use the a-form.",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say: That is a table. The table is new.",
+              "expected": [
+                "Das ist ein Tisch. Der Tisch ist neu."
+              ],
+              "hint_en": "First a, then the."
+            }
+          ]
+        }
       },
       {
         "title": "Things around you",
@@ -112,7 +344,58 @@
               {"de": "das Fenster", "en": "window", "picture": "window"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are everyday things. Say each one aloud with its article.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the list. Check the pictures and say the article with every noun.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Die Lampe ist neu.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das Handy ist klein.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you say it. {de:Das Handy ist klein.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The phone is small?",
+              "expected": [
+                "Das Handy ist klein."
+              ]
+            },
+            {
+              "question": "How do you say: The lamp is new?",
+              "expected": [
+                "Die Lampe ist neu."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "People: gender is grammar",
@@ -147,7 +430,69 @@
             "en": "girl",
             "picture": "girl"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "For people the article usually matches the person. But gender in German is grammar, not biology.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the list of people and animals.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Lehrer kommt aus Deutschland.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Die Lehrerin heißt Frau Weber.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now the surprise. The word for a girl is neuter.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das Mädchen ist fünf Jahre alt.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The article belongs to the word, not to the person."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The girl is five years old?",
+              "expected": [
+                "Das Mädchen ist fünf Jahre alt."
+              ]
+            },
+            {
+              "question": "How do you say: The teacher comes from Germany? Talk about a man.",
+              "expected": [
+                "Der Lehrer kommt aus Deutschland."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "In the classroom",
@@ -171,7 +516,66 @@
               {"speaker": "Ravi", "avatar": "man_student", "de": "Die Tasche ist hier.", "en": "The bag is here.", "highlight": ["Die"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to the dialogue. The teacher points at things and asks what they are.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Was ist das?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ravi answers. {de:Das ist ein Stift.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist eine Lampe.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Once the thing is known, Ravi uses the the-form. {de:Das ist ein Handy. Das Handy ist neu.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Your turn. {de:Das ist ein Stift.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "The teacher points at a pen and asks what it is. Answer.",
+              "expected": [
+                "Das ist ein Stift."
+              ]
+            },
+            {
+              "question": "How do you say: That is a lamp?",
+              "expected": [
+                "Das ist eine Lampe."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -199,7 +603,65 @@
             "right": {"de": "Eine Frau kommt.", "en": "A woman is coming."},
             "note_en": "Frau is feminine, so the indefinite article is eine."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These mistakes are common. Each time the article does not match the gender of the noun.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "The dog is masculine, so it can't take the neuter article.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Hund ist klein.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "A feminine noun can't take the masculine article. {de:Die Katze schläft.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "And a feminine noun needs the longer a-form. {de:Eine Frau kommt.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Eine Frau kommt.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: A woman is coming?",
+              "expected": [
+                "Eine Frau kommt."
+              ]
+            },
+            {
+              "question": "How do you say: The cat is sleeping?",
+              "expected": [
+                "Die Katze schläft."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [

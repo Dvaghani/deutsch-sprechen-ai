@@ -36,7 +36,46 @@
             "tone": "memory_trick",
             "text_en": "The change lives only in the du and er/sie/es forms. ich, wir, ihr and sie/Sie stay normal."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some very common verbs change the vowel of their stem, but only in two forms: the one for you, and the one for he, she or it.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "First, no change at all. {de:Ich spreche Deutsch.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here the vowel changes. {de:Du sprichst Englisch.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Er spricht gut Deutsch.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "The forms for I, we, you all and they keep the normal stem. The change lives only in two forms.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Er spricht gut Deutsch.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: You speak English?",
+              "expected": ["Du sprichst Englisch."],
+              "hint_en": "The du form changes."
+            },
+            {
+              "question": "How do you say: He speaks German well?",
+              "expected": ["Er spricht gut Deutsch."]
+            }
+          ]
+        }
       },
       {
         "title": "e becomes i: essen, nehmen, helfen",
@@ -73,7 +112,50 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": "nehmen also changes h to mm: du nimmst, er nimmt."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The first group changes a short e to an i. It includes the verbs to speak, to eat, to take and to help.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Was isst du gern?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the table for eating. The forms for you and he are the same, because the s of the stem and the s of the ending melt together.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "{de:Er nimmt den Bus.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Taking also changes its consonants. Look at the table.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "{de:Sie hilft gern.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Was isst du gern?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: What do you like to eat?",
+              "expected": ["Was isst du gern?"]
+            },
+            {
+              "question": "How do you say: He takes the bus?",
+              "expected": ["Er nimmt den Bus."],
+              "hint_en": "He form of the verb to take."
+            }
+          ]
+        }
       },
       {
         "title": "e becomes ie: lesen, sehen",
@@ -103,7 +185,50 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": "e becomes ie in the du and er/sie/es forms."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Two verbs change e to ie, which is a long i sound.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Sie liest ein Buch.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Reading has the same short form as eating. There is no extra s.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "{de:Siehst du den Hund?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Er sieht einen Film.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "The second table shows seeing.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Sie liest ein Buch.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She reads a book?",
+              "expected": ["Sie liest ein Buch."]
+            },
+            {
+              "question": "How do you ask: Do you see the dog?",
+              "expected": ["Siehst du den Hund?"],
+              "hint_en": "The du form of the verb to see."
+            }
+          ]
+        }
       },
       {
         "title": "a becomes ä: fahren, schlafen",
@@ -136,7 +261,46 @@
             "tone": "warning",
             "text_en": "er fährt but ihr fahrt. The umlaut belongs only to du and er/sie/es."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Two verbs change a to a with an umlaut: to drive and to sleep.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Du fährst zu schnell.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Das Baby schläft.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Er fährt nach Berlin.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Watch out for the form for you all. It sounds almost the same as the form for he, but it has no umlaut. Only two forms get the umlaut.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Du fährst zu schnell.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: You drive too fast?",
+              "expected": ["Du fährst zu schnell."]
+            },
+            {
+              "question": "How do you say: The baby is sleeping?",
+              "expected": ["Das Baby schläft."],
+              "hint_en": "Sleeping takes an umlaut."
+            }
+          ]
+        }
       },
       {
         "title": "All the verbs at a glance",
@@ -171,7 +335,41 @@
             "after": "Er spricht Deutsch.",
             "label_en": "sprechen: e becomes i"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are all eight verbs of this lesson, each with its form for he.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "If you know that form, you know the form for you too. Listen. {de:Er spricht Spanisch und du sprichst Englisch.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Sie schläft lange.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Here is a typical mistake. Don't use the regular stem. Look at the correction.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Er spricht Spanisch und du sprichst Englisch.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She sleeps late?",
+              "expected": ["Sie schläft lange."]
+            },
+            {
+              "question": "How do you say: He speaks German?",
+              "expected": ["Er spricht Deutsch."]
+            }
+          ]
+        }
       },
       {
         "title": "Questions with du",
@@ -193,7 +391,46 @@
             "highlight_position": 1,
             "caption_en": "Yes/no question: the verb comes first, with its stem change."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In yes or no questions, the verb comes first. So the stem change is the first thing you hear.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Sprichst du Deutsch?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Fährst du nach Hause?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "{de:Isst du gern Fisch?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "You will use these questions all the time, so practise them.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "Now say it yourself. {de:Sprichst du Deutsch?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: Do you speak German?",
+              "expected": ["Sprichst du Deutsch?"]
+            },
+            {
+              "question": "How do you ask: Are you going home?",
+              "expected": ["Fährst du nach Hause?"],
+              "hint_en": "The du form of the verb to drive."
+            }
+          ]
+        }
       },
       {
         "title": "A slow morning",
@@ -250,7 +487,49 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "It is Saturday morning, and Max's mother asks everyone what they are doing.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "She asks Max first. {de:Max, schläfst du noch?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Max answers. {de:Nein, Mama. Ich lese.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Then she asks him. {de:Was liest du?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "She tells him about his father. {de:Papa schläft. Er fährt heute nicht zur Arbeit.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "And about his sister. {de:Lena isst ein Brötchen. Und du nimmst heute den Bus!}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now say it yourself. {de:Was liest du?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: What are you reading?",
+              "expected": ["Was liest du?"]
+            },
+            {
+              "question": "How do you say: Dad is asleep?",
+              "expected": ["Papa schläft.", "Der Papa schläft."]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -282,7 +561,46 @@
             "right": {"de": "Du isst Brot.", "en": "You are eating bread."},
             "note_en": "essen changes e to i: du isst."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "There are four typical mistakes. Either the regular stem is used, or the umlaut is missing.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "First, speaking changes e to i. {de:Er spricht Deutsch.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Second, driving needs its umlaut. {de:Du fährst nach Hause.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, reading changes e to ie. {de:Sie liest ein Buch.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Fourth, eating. {de:Du isst Brot.}",
+              "cue": {"target": "block", "index": 3}
+            },
+            {
+              "say": "Now say it yourself. {de:Sie liest ein Buch.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He speaks German?",
+              "expected": ["Er spricht Deutsch."]
+            },
+            {
+              "question": "How do you say: You eat bread?",
+              "expected": ["Du isst Brot."],
+              "hint_en": "The du form of the verb to eat."
+            }
+          ]
+        }
       }
     ],
     "key_points": [

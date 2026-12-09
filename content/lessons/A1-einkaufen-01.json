@@ -31,7 +31,47 @@
             "tone": "tip",
             "text_en": "Ich nehme ... (I'll have ...) is also fine when you order. All three phrases are followed by what you want."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's learn to order politely in a café or a shop. There are three handy ways.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "The first one is polite and common. {de:Ich möchte einen Kaffee, bitte.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The second is a fixed phrase, so learn it as one piece. {de:Ich hätte gern ein Wasser.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Look at the word order. The verb stays in second place, the small word follows it, and the thing you want comes at the end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The third way is the simplest. {de:Ich nehme einen Tee.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Add please at the end and you sound friendly. Now say it yourself. {de:Ich hätte gern einen Kaffee, bitte.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I would like a coffee, please?",
+              "expected": ["Ich möchte einen Kaffee, bitte.", "Ich hätte gern einen Kaffee, bitte."],
+              "hint_en": "Use one of the two polite phrases and add the polite word at the end."
+            },
+            {
+              "question": "How do you say: I'll have a tea?",
+              "expected": ["Ich nehme einen Tee."],
+              "hint_en": "Use the simplest phrase."
+            }
+          ]
+        }
       },
       {
         "title": "What you order is an accusative object",
@@ -55,7 +95,47 @@
             "after": "Ich hätte gern einen Kaffee.",
             "label_en": "Masculine order: ein becomes einen"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "What you order is the object of the sentence, so it takes the accusative case.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Look at the table. Only the masculine form changes.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is a masculine example. {de:Ich hätte gern einen Saft.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Feminine nouns stay the same. {de:Ich möchte eine Brezel.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Neuter nouns stay the same too. {de:Ich nehme ein Stück Kuchen.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "This is the mistake to avoid. The masculine article needs its extra ending, because the coffee is the object. Here is the correct version. {de:Ich hätte gern einen Kaffee.}",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I would like a juice?",
+              "expected": ["Ich hätte gern einen Saft.", "Ich möchte einen Saft.", "Ich nehme einen Saft."],
+              "hint_en": "Juice is masculine."
+            },
+            {
+              "question": "How do you say: I'd like a pretzel?",
+              "expected": ["Ich möchte eine Brezel.", "Ich hätte gern eine Brezel.", "Ich nehme eine Brezel."],
+              "hint_en": "Pretzel is feminine, so the article doesn't change."
+            }
+          ]
+        }
       },
       {
         "title": "Asking the price: kostet or kosten",
@@ -87,7 +167,51 @@
             "highlight_position": 2,
             "caption_en": "Several things: kosten."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask a price, use the verb that means to cost. It has to match what you ask about.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "One thing takes the singular form. {de:Was kostet das Brot?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the first block. The question word comes first, and the verb is in second place.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Several things take the plural form. {de:Was kosten die Äpfel?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The second block shows the plural. The verb follows the thing you ask about.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "And here is an answer. {de:Der Käse kostet vier Euro.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Was kosten die Äpfel?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: How much is the cheese?",
+              "expected": ["Was kostet der Käse?"],
+              "hint_en": "One thing."
+            },
+            {
+              "question": "How do you ask: How much are the tomatoes?",
+              "expected": ["Was kosten die Tomaten?"],
+              "hint_en": "Several things."
+            }
+          ]
+        }
       },
       {
         "title": "Prices and paying",
@@ -115,7 +239,45 @@
             "tone": "culture",
             "text_en": "In German cafés you usually pay at the table. The waiter may ask \"Zusammen oder getrennt?\" (together or separately?). Many people round up the bill as a tip."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Prices are read as euros first, then cents. Listen to the price three euros fifty. {de:Das macht drei Euro fünfzig.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "To ask for the bill, say this. {de:Zahlen, bitte!}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Then say how you pay. {de:Mit Karte, bitte.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "The grid shows useful words for paying. Learn each one with its article.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "In German cafés you usually pay at the table, and many people round up the bill as a tip.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now you say it. {de:Zahlen, bitte!}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask for the bill?",
+              "expected": ["Zahlen, bitte!", "Zahlen, bitte."]
+            },
+            {
+              "question": "How do you say: By card, please?",
+              "expected": ["Mit Karte, bitte."]
+            }
+          ]
+        }
       },
       {
         "title": "Things to buy",
@@ -149,7 +311,47 @@
               {"de": "das Ei", "en": "egg", "picture": "egg"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are everyday things you buy at the bakery, at the market and in the café.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Always learn each noun with its article, so you know which form to use when you order.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to an order with two different articles. {de:Ich hätte gern ein Brötchen und einen Kaffee.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The bread roll is neuter and the coffee is masculine, so the two articles are different.",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is a feminine one. {de:Ich nehme eine Banane.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Ich nehme eine Banane.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'll take an apple?",
+              "expected": ["Ich nehme einen Apfel."],
+              "hint_en": "Apple is masculine."
+            },
+            {
+              "question": "How do you say: I would like a bread roll?",
+              "expected": ["Ich hätte gern ein Brötchen.", "Ich möchte ein Brötchen.", "Ich nehme ein Brötchen."],
+              "hint_en": "Bread roll is neuter."
+            }
+          ]
+        }
       },
       {
         "title": "In the café",
@@ -220,7 +422,46 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to two friends in a café. They order, ask for the bill and pay by card.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The waitress starts. {de:Guten Tag! Was möchten Sie?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Ben orders a coffee and a cake. {de:Ich hätte gern einen Kaffee und ein Stück Kuchen.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "When they are done, Ben asks for the bill. {de:Zahlen, bitte!}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The waitress asks whether they pay together or separately. {de:Zusammen oder getrennt?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now you order the same. {de:Ich hätte gern einen Kaffee und ein Stück Kuchen.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I would like a coffee and a piece of cake?",
+              "expected": ["Ich hätte gern einen Kaffee und ein Stück Kuchen.", "Ich möchte einen Kaffee und ein Stück Kuchen."],
+              "hint_en": "Coffee is masculine, piece is neuter."
+            },
+            {
+              "question": "The waitress asks if you pay together or separately. Say: Together, please.",
+              "expected": ["Zusammen, bitte."]
+            }
+          ]
+        }
       },
       {
         "title": "At the market",
@@ -286,7 +527,46 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "At a market stall you ask the price first, then say what you will take.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Tomatoes are plural, so use the plural verb. {de:Was kosten die Tomaten?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Then say how much you take. A kilo is neuter, so the article stays the same. {de:Ich nehme ein Kilo Äpfel.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The seller may ask if you want anything else. {de:Sonst noch etwas?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "You can finish politely. {de:Nein, danke. Das ist alles.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now ask the price yourself. {de:Was kosten die Tomaten?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'll take a kilo of apples?",
+              "expected": ["Ich nehme ein Kilo Äpfel."],
+              "hint_en": "A kilo is neuter."
+            },
+            {
+              "question": "How do you say: That's all?",
+              "expected": ["Das ist alles.", "Nein, danke. Das ist alles."]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -312,7 +592,43 @@
             "right": {"de": "Was kostet das Brot?", "en": "How much is the bread?"},
             "note_en": "Brot is one thing, so the verb is kostet."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's look at the three most common mistakes when shopping.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "First, the gender. The coffee is masculine and it is the object, so the article takes an extra ending. {de:Ich hätte gern einen Kaffee.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Second, one thing or several. Apples are plural, so the verb takes the plural form. {de:Was kosten die Äpfel?}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, the other way round. The bread is one thing, so the verb takes the singular form. {de:Was kostet das Brot?}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Before you speak, ask yourself two questions. Is it masculine? Is it one thing or several?",
+              "cue": {"target": "explanation"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: How much are the apples?",
+              "expected": ["Was kosten die Äpfel?"],
+              "hint_en": "Apples are plural."
+            },
+            {
+              "question": "How do you ask: How much is the bread?",
+              "expected": ["Was kostet das Brot?"],
+              "hint_en": "One thing."
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -646,7 +962,10 @@
         "Ich hätte gern einen Kaffee.",
         "Ich hätte gern einen Tee.",
         "Ich möchte einen Saft.",
-        "Ich hätte gern ein Wasser."
+        "Ich hätte gern ein Wasser.",
+        "Ich möchte einen Kaffee.",
+        "Ich nehme einen Kaffee.",
+        "Ich nehme einen Tee."
       ],
       "wrong_answers": [
         "Ich hätte gern ein Kaffee.",
@@ -689,7 +1008,7 @@
       "mode": "speak",
       "type": "describe_picture",
       "prompt_en": "You are at a market stall. Ask for these three things. Start with \"Ich hätte gern ...\".",
-      "expected": ["Ich hätte gern einen Apfel, eine Banane und ein Brot."],
+      "expected": ["Ich hätte gern einen Apfel, eine Banane und ein Brot.", "Ich möchte einen Apfel, eine Banane und ein Brot."],
       "wrong_answers": ["Ich hätte gern ein Apfel, eine Banane und ein Brot."],
       "accept_rule": "Ich hätte gern (or Ich möchte) + the three things with a correct accusative article: einen Apfel, eine Banane, ein Brot.",
       "hint_en": "der Apfel, die Banane, das Brot.",

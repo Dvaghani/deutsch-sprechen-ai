@@ -32,7 +32,21 @@
             "formal_de": "sechs Uhr dreißig",
             "informal_de": "halb sieben"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Let's talk about a normal morning.", "cue": {"target": "title"}},
+            {"say": "Here are the everyday actions for the start of your day. Each one is a verb.", "cue": {"target": "block", "index": 0}},
+            {"say": "Listen. {de:Ich stehe um halb sieben auf.} That means: I get up at half past six.", "cue": {"target": "example", "index": 0}},
+            {"say": "Look at the clock. Germans say half seven for six thirty, because they count toward the next hour.", "cue": {"target": "block", "index": 1}},
+            {"say": "{de:Ich dusche und frühstücke.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Ich trinke einen Kaffee.}", "cue": {"target": "example", "index": 2}},
+            {"say": "The verb for getting up is separable. Its little prefix jumps to the end of the sentence.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you say: I get up at half past six?", "expected": ["Ich stehe um halb sieben auf."], "hint_en": "The prefix goes to the end."}
+          ]
+        }
       },
       {
         "title": "First, then, after that",
@@ -60,7 +74,21 @@
             "after": "Dann frühstücke ich.",
             "label_en": "dann goes first: the verb stays second, ich moves behind it"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "To tell your day in order, you need three little words: first, then and after that.", "cue": {"target": "explanation"}},
+            {"say": "{de:Zuerst stehe ich auf.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Dann frühstücke ich.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Danach fahre ich zur Arbeit.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Each of these words takes the first position. So the verb has to stay in second place, and the subject moves behind it.", "cue": {"target": "block", "index": 0}},
+            {"say": "See the change. The verb stays second, and the word for I steps back.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: Then I have breakfast?", "expected": ["Dann frühstücke ich."], "hint_en": "Verb first, then the subject."},
+            {"question": "How do you say: First I get up?", "expected": ["Zuerst stehe ich auf."]}
+          ]
+        }
       },
       {
         "title": "Work and shopping",
@@ -91,7 +119,20 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": "a becomes ä in the du and er/sie/es forms."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "These verbs cover the middle of your day.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Um acht Uhr fahre ich zur Arbeit.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Ich arbeite bis fünf Uhr.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Um sechs Uhr komme ich nach Hause.}", "cue": {"target": "example", "index": 2}},
+            {"say": "The verb for going by vehicle changes its vowel with you and with he, she and it. The a gets an umlaut.", "cue": {"target": "block", "index": 1}},
+            {"say": "Learn the phrases for going to work and coming home as whole pieces. Don't build them word by word.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you say: At six o'clock I come home?", "expected": ["Um sechs Uhr komme ich nach Hause.", "Ich komme um sechs Uhr nach Hause."], "hint_en": "Time first, then the verb."}
+          ]
+        }
       },
       {
         "title": "In the evening",
@@ -121,7 +162,20 @@
             "formal_de": "dreiundzwanzig Uhr",
             "informal_de": "elf Uhr"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "In the evening, people cook, eat, watch TV and read.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Am Abend koche ich.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Dann sehe ich fern.} Watching TV is separable, so the prefix goes to the end.", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Um elf Uhr gehe ich schlafen.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Eleven at night is formally twenty-three hundred. In daily speech people just say eleven.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: Then I watch TV?", "expected": ["Dann sehe ich fern."], "hint_en": "Separable verb: the prefix goes last."},
+            {"question": "How do you say: At eleven o'clock I go to bed?", "expected": ["Um elf Uhr gehe ich schlafen.", "Ich gehe um elf Uhr schlafen."]}
+          ]
+        }
       },
       {
         "title": "Times of the day",
@@ -155,7 +209,20 @@
             "highlight_position": 2,
             "caption_en": "Time in position 1, verb in position 2."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are the parts of the day. Most of them go with this little word for at or in.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Am Morgen trinke ich Kaffee.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Am Nachmittag kaufe ich ein.}", "cue": {"target": "example", "index": 1}},
+            {"say": "The night is the odd one out. It uses a different phrase. {de:In der Nacht schlafe ich.}", "cue": {"target": "example", "index": 2}},
+            {"say": "When the time comes first, the verb still comes second. Listen. {de:Am Abend lese ich ein Buch.}", "cue": {"target": "block", "index": 1}},
+            {"say": "Now say it yourself.", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "How do you say: In the evening I read a book?", "expected": ["Am Abend lese ich ein Buch.", "Ich lese am Abend ein Buch."], "hint_en": "Time first, verb second."}
+          ]
+        }
       },
       {
         "title": "Talking about someone else",
@@ -181,7 +248,21 @@
             "tone": "tip",
             "text_en": "The stem change only happens with du and er/sie/es: ich schlafe, but er schläft; ich esse, but sie isst."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "To talk about someone else, use the form for he or she.", "cue": {"target": "explanation"}},
+            {"say": "{de:Anna steht um sechs Uhr auf.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Dann fährt sie zur Arbeit.}", "cue": {"target": "example", "index": 1}},
+            {"say": "Look at the table. Some verbs change their vowel with you and with he, she and it. Here the e becomes ie.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Am Abend liest sie ein Buch.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Remember: this change only happens in those two forms. With I and we, the verb stays regular.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: Then she goes to work?", "expected": ["Dann fährt sie zur Arbeit.", "Sie fährt dann zur Arbeit."], "hint_en": "The a gets an umlaut."},
+            {"question": "How do you say: He reads a book?", "expected": ["Er liest ein Buch."]}
+          ]
+        }
       },
       {
         "title": "A normal day",
@@ -205,7 +286,18 @@
               {"speaker": "Sara", "avatar": "woman", "de": "Ich lese am Abend. Um zehn Uhr gehe ich schlafen.", "en": "I read in the evening. At ten o'clock I go to bed.", "highlight": ["lese", "schlafen"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Listen to Sara and Jonas. They compare their days.", "cue": {"target": "block", "index": 0}},
+            {"say": "Notice how Sara orders her morning. {de:Zuerst dusche ich, dann frühstücke ich.}", "cue": {"target": "example", "index": 0}},
+            {"say": "After each of these words, the verb comes straight away. Listen for it as the dialogue plays.", "cue": {"target": "block", "index": 0}},
+            {"say": "Then try to ask the questions yourself.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "Ask a friend: When do you get up?", "expected": ["Wann stehst du auf?"], "hint_en": "Separable verb."}
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -233,7 +325,19 @@
             "right": {"de": "Am Abend sehe ich fern.", "en": "In the evening I watch TV."},
             "note_en": "A time in position 1 also pushes the subject behind the verb."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are the most common mistakes. After a word like then, the verb comes next. The subject follows the verb.", "cue": {"target": "block", "index": 0}},
+            {"say": "Say it the right way. {de:Dann frühstücke ich.}", "cue": {"target": "example", "index": 0}},
+            {"say": "It's the same after the word for first. {de:Zuerst stehe ich auf.}", "cue": {"target": "block", "index": 1}},
+            {"say": "Say it with me.", "cue": {"target": "say_it"}},
+            {"say": "And it's the same when a time comes first. {de:Am Abend sehe ich fern.}", "cue": {"target": "block", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: In the evening I watch TV?", "expected": ["Am Abend sehe ich fern.", "Ich sehe am Abend fern."], "hint_en": "Verb second."}
+          ]
+        }
       }
     ],
     "key_points": [

@@ -33,7 +33,47 @@
               {"de": "das Museum", "en": "museum", "picture": "classical_building"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Welcome to the city! Look at the places on the screen. In German, every place has a grammatical gender, so always learn the article together with the noun.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is a masculine place, the station. Listen. {de:Wo ist der Bahnhof?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is a feminine place, the pharmacy. {de:Die Apotheke ist hier.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And a neuter place, the hospital. {de:Das Krankenhaus ist groß.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "A handy trick: compound words take the gender of their last part. That's why hospital is neuter, just like house. Listen. {de:Das Haus. Das Krankenhaus.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Your turn to ask for the station. Say it aloud. {de:Wo ist der Bahnhof?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: Where is the station?",
+              "expected": ["Wo ist der Bahnhof?"],
+              "hint_en": "Station is masculine."
+            },
+            {
+              "question": "How do you say: The pharmacy is here?",
+              "expected": ["Die Apotheke ist hier."],
+              "hint_en": "Pharmacy is feminine."
+            }
+          ]
+        }
       },
       {
         "title": "Getting around",
@@ -65,7 +105,47 @@
             "tone": "memory_trick",
             "text_en": "Bahn words are feminine: die Bahn, die U-Bahn, die Straßenbahn."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now let's look at how to get around town. Just like places, every vehicle has its own article.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Bus and train are masculine. Listen. {de:Der Bus kommt.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The underground is feminine. {de:Die U-Bahn ist schnell.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Car, bicycle, taxi, and plane are all neuter. Listen. {de:Das Taxi wartet.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here is one easy rule to keep in mind. Every transport word built with the word for rail is feminine. Listen. {de:Die Bahn. Die U-Bahn. Die Straßenbahn.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this one aloud to lock in the masculine article. {de:Der Bus kommt.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The underground is fast?",
+              "expected": ["Die U-Bahn ist schnell."],
+              "hint_en": "Words ending in the word for rail are feminine."
+            },
+            {
+              "question": "How do you say: The taxi is waiting?",
+              "expected": ["Das Taxi wartet."],
+              "hint_en": "Taxi is neuter."
+            }
+          ]
+        }
       },
       {
         "title": "Asking where something is",
@@ -94,7 +174,47 @@
               {"de": "dort", "en": "there", "picture": null}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When you stop someone in the street, start with a polite excuse me. Listen. {de:Entschuldigung, wo ist die Post?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the word order here. The question word comes first, the verb comes right after it in position two, and the place comes last.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Answers usually use these direction words. Listen to left, right, and straight on. {de:Links. Rechts. Geradeaus.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Put it into a full sentence. {de:Die Post ist dort links.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "To ask if a place exists nearby, use this phrase with the accusative, so a masculine noun changes its article. Listen. {de:Gibt es hier einen Supermarkt?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Practise the polite question aloud. {de:Entschuldigung, wo ist die Post?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask politely: Excuse me, where is the post office?",
+              "expected": ["Entschuldigung, wo ist die Post?"],
+              "hint_en": "Start with the polite word for excuse me, and remember post office is feminine."
+            },
+            {
+              "question": "How do you ask: Is there a supermarket here?",
+              "expected": ["Gibt es hier einen Supermarkt?"],
+              "hint_en": "Supermarket is masculine and takes the accusative."
+            }
+          ]
+        }
       },
       {
         "title": "How do you travel? mit dem Bus",
@@ -121,7 +241,47 @@
             "tone": "warning",
             "text_en": "Don't drop the article: Ich fahre mit dem Bus, not Ich fahre mit Bus."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To say how you travel by vehicle, use the verb for driving or riding with the word for by. For now, learn these phrases as chunks. Listen. {de:Ich fahre mit dem Bus.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Masculine and neuter vehicles use that same chunk. Listen to bicycle. {de:Er fährt mit dem Fahrrad.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Notice the vowel change in the table! With informal singular you and with he, she, or it, the vowel changes. Listen. {de:Ich fahre. Du fährst. Er fährt.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Feminine vehicles take a different chunk. Listen to underground. {de:Wir fahren mit der U-Bahn.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "And when you walk, switch to the verb for walking. {de:Sie geht zu Fuß.}",
+              "cue": {"target": "example", "index": 3}
+            },
+            {
+              "say": "One thing to watch out for: in English you say by bus with no article, but in German you must keep the article in there.",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I go by bus?",
+              "expected": ["Ich fahre mit dem Bus."],
+              "hint_en": "Keep the article after the word for by."
+            },
+            {
+              "question": "How do you say: She walks?",
+              "expected": ["Sie geht zu Fuß."],
+              "hint_en": "Use the verb for going on foot."
+            }
+          ]
+        }
       },
       {
         "title": "Taking the bus: nehmen",
@@ -145,7 +305,43 @@
             "after": "Ich fahre mit dem Zug.",
             "label_en": "After mit, der Zug becomes dem Zug"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Instead of saying you go by bus, you can also say you take it. Here the vehicle is the direct object, so masculine articles change. Listen. {de:Ich nehme den Bus.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Watch the masculine article change in this sentence. Listen to the right form. {de:Ich nehme den Zug.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Feminine nouns stay unchanged. Notice the verb also shifts its vowel for informal you. {de:Nimmst du die U-Bahn?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Neuter nouns stay unchanged too. {de:Wir nehmen ein Taxi.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Compare that with our earlier travel phrase. Don't drop the article after the preposition here either. {de:Ich fahre mit dem Zug.}",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I take the bus?",
+              "expected": ["Ich nehme den Bus."],
+              "hint_en": "Bus is masculine and is the direct object."
+            },
+            {
+              "question": "How do you say: We are taking a taxi?",
+              "expected": ["Wir nehmen ein Taxi."],
+              "hint_en": "Taxi is neuter, so the article does not change."
+            }
+          ]
+        }
       },
       {
         "title": "How do I get to ...? zum and zur",
@@ -168,7 +364,47 @@
             "after": "Wie komme ich zur Post?",
             "label_en": "die Post is feminine, so zur"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask for directions to a place, use this handy question. Listen. {de:Wie komme ich zum Bahnhof?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "You use the exact same short word for neuter places like the hospital. {de:Der Bus fährt zum Krankenhaus.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "For feminine places, the ending changes to an r sound. Listen to post office. {de:Wie komme ich zur Post?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Here is the one trick to remember: masculine and neuter places take the m ending, and feminine places take the r ending.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Look at the fix on screen. Because post office is feminine, it needs the r ending. {de:Wie komme ich zur Post?}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Try asking how to get to the station aloud. {de:Wie komme ich zum Bahnhof?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: How do I get to the station?",
+              "expected": ["Wie komme ich zum Bahnhof?"],
+              "hint_en": "Station is masculine, so use the m ending."
+            },
+            {
+              "question": "How do you ask: How do I get to the post office?",
+              "expected": ["Wie komme ich zur Post?"],
+              "hint_en": "Post office is feminine, so use the r ending."
+            }
+          ]
+        }
       },
       {
         "title": "Asking the way",
@@ -208,7 +444,38 @@
               {"speaker": "Frau Berg", "avatar": "woman", "de": "Bitte schön!", "en": "You're welcome!", "highlight": []}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's hear everything in a real street conversation. First, listen to how the tourist opens politely. {de:Entschuldigung, wo ist der Bahnhof?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Read through the dialogue and listen out for the direction words and the travel chunks we just learned.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Notice how the local woman uses the formal you when giving directions. Listen. {de:Sie gehen hier geradeaus und dann links.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Then the tourist asks about the bus, and she answers with the right chunk for the station. {de:Kann ich auch mit dem Bus fahren? Ja, der Bus Nummer zwölf fährt zum Bahnhof.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Say the opening question aloud once more. {de:Entschuldigung, wo ist der Bahnhof?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "You are in the street. Ask: Can I also go by bus?",
+              "expected": ["Kann ich auch mit dem Bus fahren?", "Kann ich mit dem Bus fahren?"],
+              "hint_en": "Keep the article after the word for by, and put the second verb at the end."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -234,7 +501,43 @@
             "right": {"de": "Er fährt mit dem Zug.", "en": "He goes by train."},
             "note_en": "fahren changes a to ä: du fährst, er fährt."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Before the exercises, let's catch the three mistakes learners make most often with city and transport.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "First, check the article of every place. Station is masculine, not feminine. Listen to the right sentence. {de:Wo ist der Bahnhof?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Second, never drop the article after the preposition for by. Listen closely. {de:Ich fahre mit dem Bus.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, remember the vowel change in the verb for driving when talking about he or she. {de:Er fährt mit dem Zug.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Lock in this clean sentence before you move on. {de:Ich fahre mit dem Bus.}",
+              "cue": {"target": "example", "index": 0}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say the right German sentence: He goes by train.",
+              "expected": ["Er fährt mit dem Zug."],
+              "hint_en": "Remember the vowel change on the verb, and keep the article."
+            },
+            {
+              "question": "How do you ask: Where is the station?",
+              "expected": ["Wo ist der Bahnhof?"],
+              "hint_en": "Station is masculine."
+            }
+          ]
+        }
       }
     ],
     "key_points": [

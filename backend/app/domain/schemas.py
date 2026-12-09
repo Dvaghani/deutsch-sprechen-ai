@@ -11,10 +11,11 @@ level, while pronunciation is a 0..1 score (the SPEC example has ``"pronunciatio
 from datetime import date as Date
 from typing import Annotated, Literal, Self
 
-from pydantic import Field, StringConstraints, model_validator
+from pydantic import Field, StringConstraints, field_validator, model_validator
 
 from app.domain.base import DomainModel, PictureId, Text
 from app.domain.blocks import Block, DialogueBlock
+from app.domain.speech_markup import SpeechMarkupError, parse_speech_markup
 from app.domain.text import normalize_answer
 
 # Ids are used in file names, URLs and (hashed) keys, so the charset is restricted. Dots, colons
@@ -62,6 +63,70 @@ class Example(DomainModel):
     highlight: tuple[Text, ...] = ()
 
 
+CueTarget = Literal["title", "explanation", "example", "say_it", "block"]
+_INDEXED_CUE_TARGETS: tuple[CueTarget, ...] = ("example", "block")
+MIN_CHECKS_PER_NARRATION = 1
+MAX_CHECKS_PER_NARRATION = 2
+
+
+def _require_speech_markup(value: str) -> str:
+    try:
+        parse_speech_markup(value)
+    except SpeechMarkupError as exc:
+        raise ValueError(f"invalid speech markup: {exc}") from exc
+    return value
+
+
+class NarrationCue(DomainModel):
+    """What the slide highlights while a narration step plays.
+
+    ``index`` is required for ``example`` and ``block`` (position in the slide's list, from 0)
+    and forbidden for the other targets.
+    """
+
+    target: CueTarget
+    index: Annotated[int, Field(ge=0)] | None = None
+
+    @model_validator(mode="after")
+    def _index_matches_target(self) -> Self:
+        if self.target in _INDEXED_CUE_TARGETS and self.index is None:
+            raise ValueError(f"a {self.target!r} cue needs an index")
+        if self.target not in _INDEXED_CUE_TARGETS and self.index is not None:
+            raise ValueError(f"a {self.target!r} cue takes no index")
+        return self
+
+
+class NarrationStep(DomainModel):
+    say: Text  # speech markup: English by default, German inside {de:...}
+    cue: NarrationCue | None = None
+
+    @field_validator("say")
+    @classmethod
+    def _say_is_speech_markup(cls, value: str) -> str:
+        return _require_speech_markup(value)
+
+
+class QuickCheck(DomainModel):
+    question: Text  # speech markup, spoken to the learner
+    expected: Annotated[tuple[Text, ...], Field(min_length=1)]  # accepted German answers
+    hint_en: Text | None = None
+
+    @field_validator("question")
+    @classmethod
+    def _question_is_speech_markup(cls, value: str) -> str:
+        return _require_speech_markup(value)
+
+
+class Narration(DomainModel):
+    """The scripted voice-over of one slide, followed by one or two quick-check questions."""
+
+    steps: Annotated[tuple[NarrationStep, ...], Field(min_length=1)]
+    checks: Annotated[
+        tuple[QuickCheck, ...],
+        Field(min_length=MIN_CHECKS_PER_NARRATION, max_length=MAX_CHECKS_PER_NARRATION),
+    ]
+
+
 class Slide(DomainModel):
     title: Text
     explanation_en: Text
@@ -69,6 +134,8 @@ class Slide(DomainModel):
     say_it: Text | None = None
     # Interactive blocks shown after the explanation and examples (see ``domain.blocks``).
     blocks: tuple[Block, ...] = ()
+    # Spoken script with highlight cues and quick checks; ``make content-check`` requires it.
+    narration: Narration | None = None
 
 
 class VocabItem(DomainModel):

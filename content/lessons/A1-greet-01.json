@@ -38,7 +38,47 @@
             "tone": "culture",
             "text_en": "In southern Germany and Austria you will also hear Grüß Gott, and in Switzerland Grüezi. Both mean hello."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In German, how you say hello depends on who you're talking to. With friends, family and children, keep it casual.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Hallo, Anna!}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "With adults you don't know, greet by the time of day, and add their title and family name. In the morning, say this. {de:Guten Morgen, Herr Braun!}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "During the day, use the afternoon greeting. Try it out. {de:Guten Tag!}",
+              "cue": {"target": "say_it"}
+            },
+            {
+              "say": "And in the evening, switch to this one. {de:Guten Abend, Frau Weber!}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "One nice cultural note: in southern Germany, Austria and Switzerland, you'll hear warm regional greetings too. {de:Grüß Gott! Grüezi!}",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "It's eight in the morning and you meet your neighbour Mister Braun. How do you greet him?",
+              "expected": ["Guten Morgen, Herr Braun!", "Guten Morgen!"],
+              "hint_en": "Use the formal morning greeting."
+            },
+            {
+              "question": "How do you say a casual hello to your friend Anna?",
+              "expected": ["Hallo, Anna!", "Hallo!"],
+              "hint_en": "Use the informal greeting for friends."
+            }
+          ]
+        }
       },
       {
         "title": "Saying your name",
@@ -69,7 +109,42 @@
             "tone": "warning",
             "text_en": "Ich heiße Anna or Ich bin Anna, but never Ich bin heiße Anna."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "There are two easy ways to introduce yourself in German, and both sound completely natural.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "First, you can use the verb for being called. Notice the verb sits right in second position. {de:Ich heiße Anna.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the word order here. Subject first, verb second, then your name.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Or you can simply say I am, followed by your name. {de:Ich bin Tom.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And to bounce the question right back to a new friend, add the short follow-up at the end. {de:Hallo, ich heiße Ravi. Und du?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Just remember this one trap: pick one verb or the other, never both together.",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My name is Anna?",
+              "expected": ["Ich heiße Anna.", "Ich bin Anna."],
+              "hint_en": "Use either the verb for being called or the verb for to be."
+            }
+          ]
+        }
       },
       {
         "title": "du or Sie?",
@@ -91,7 +166,43 @@
             "tone": "tip",
             "text_en": "Not sure? Use Sie. If people want du, they will tell you."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "English only has one word for you, but German has two: an informal one and a formal one.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Use the informal form with friends, family, children and classmates. Listen to the verb ending. {de:Wie heißt du?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "With adults you don't know, at work or in shops, switch to the formal form. In writing, it always starts with a capital letter. {de:Wie heißen Sie?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Watch how both the pronoun and the verb ending change together from informal to formal.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Whenever you're unsure which one to pick, choose the formal form. People will happily invite you to switch if they prefer the informal one.",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "You meet a new colleague at the office. Ask politely: What is your name?",
+              "expected": ["Wie heißen Sie?"],
+              "hint_en": "Use the formal form for you."
+            },
+            {
+              "question": "Now ask a new classmate your own age: What's your name?",
+              "expected": ["Wie heißt du?"],
+              "hint_en": "Use the informal form for you."
+            }
+          ]
+        }
       },
       {
         "title": "How are you?",
@@ -119,7 +230,47 @@
               {"de": "nicht so gut", "en": "not so good", "picture": "slightly_frowning_face"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask how someone is, German literally asks how it goes for you. That's why the word for you changes form here.",
+              "cue": {"target": "explanation"}
+            },
+            {
+              "say": "With a friend, ask like this. {de:Wie geht es dir?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "With someone you address formally, the last word changes. {de:Wie geht es Ihnen?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Watch that one word swap at the end. Never use the plain subject pronoun here.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "To reply, say how you're doing and ask back using the matching form. {de:Gut, danke. Und Ihnen?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here are four handy answers from great down to not so great. {de:Sehr gut. Gut. Es geht. Nicht so gut.}",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask a friend in German: How are you?",
+              "expected": ["Wie geht es dir?", "Wie geht's?", "Wie geht's dir?"],
+              "hint_en": "Use the informal form at the end."
+            },
+            {
+              "question": "Someone asks you formally: {de:Wie geht es Ihnen?} Reply that you're fine, thank them, and ask back politely.",
+              "expected": ["Gut, danke. Und Ihnen?", "Sehr gut, danke. Und Ihnen?"],
+              "hint_en": "Match the formal form when you ask back."
+            }
+          ]
+        }
       },
       {
         "title": "Saying goodbye",
@@ -151,7 +302,43 @@
             "tone": "warning",
             "text_en": "Guten Abend is a greeting when you arrive in the evening. Gute Nacht is a goodbye before bed."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Goodbyes follow the same informal and formal split as hellos.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "With friends, use the short casual goodbye. You can add when you'll see them next. {de:Tschüss, bis morgen!}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "In formal situations, say this. It literally means until we see each other again. {de:Auf Wiedersehen, Frau Weber!}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Late at night, when someone is heading to sleep, wish them a good night. {de:Gute Nacht, Lena!}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Keep the evening greeting and the bedtime goodbye apart. Use the evening one when you arrive, and the night one only before bed.",
+              "cue": {"target": "block", "index": 1}
+            }
+          ],
+          "checks": [
+            {
+              "question": "You leave a friend after class and will see them tomorrow. Say: Bye, see you tomorrow!",
+              "expected": ["Tschüss, bis morgen!"],
+              "hint_en": "Use the informal goodbye plus the phrase for until tomorrow."
+            },
+            {
+              "question": "You're leaving an office meeting with Mister Braun. Say goodbye formally.",
+              "expected": ["Auf Wiedersehen, Herr Braun!", "Auf Wiedersehen!"],
+              "hint_en": "Use the formal goodbye."
+            }
+          ]
+        }
       },
       {
         "title": "Small polite words",
@@ -181,7 +368,43 @@
               {"de": "die Frau", "en": "Mrs, Ms, woman", "picture": "woman"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A handful of small polite words will make every German conversation feel much warmer.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Right after someone tells you their name, say this friendly phrase. {de:Freut mich!}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Thank you and you're welcome make an easy pair. Notice that the second word also means please. {de:Danke! Bitte!}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And to politely get someone's attention or say sorry, start with this word. {de:Entschuldigung, wie heißen Sie?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Practice the nice-to-meet-you phrase aloud so it comes out naturally. {de:Freut mich!}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Someone just told you their name. How do you say: Nice to meet you?",
+              "expected": ["Freut mich!"],
+              "hint_en": "It is a short two-word phrase."
+            },
+            {
+              "question": "Someone says: {de:Danke!} How do you answer: You're welcome?",
+              "expected": ["Bitte!", "Bitte sehr!", "Gern geschehen!"],
+              "hint_en": "It is the same word as please."
+            }
+          ]
+        }
       },
       {
         "title": "Two first meetings",
@@ -291,7 +514,38 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's hear everything in action in two first meetings side by side.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "First, two classmates meet at a language course. Because they're students together, they use the informal forms all the way through.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now look at the second conversation at an office. The speakers don't know each other yet, so every greeting, question and goodbye is formal.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Listen to how polite and smooth this line from the office dialogue sounds. {de:Freut mich, Frau Novak. Wie geht es Ihnen?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Notice that once you pick formal or informal, you stick with it for the whole conversation. Try the formal question yourself. {de:Wie geht es Ihnen?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "You meet a colleague at work. Say: Good afternoon! What is your name?",
+              "expected": ["Guten Tag! Wie heißen Sie?", "Guten Tag, wie heißen Sie?"],
+              "hint_en": "Use the formal daytime greeting and the formal word for you."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -317,7 +571,43 @@
             "right": {"de": "Ich heiße Anna.", "en": "My name is Anna."},
             "note_en": "Use either Ich heiße Anna or Ich bin Anna, not both verbs."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Before you practice, watch out for three mistakes almost every beginner makes.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "First, match the verb ending to the informal pronoun. The right question sounds like this. {de:Wie heißt du?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Notice the short ending here, not the long formal ending.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Second, when asking how someone is formally, change the last word. {de:Wie geht es Ihnen?}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, never mix the two name verbs together. Choose just one. {de:Ich heiße Anna. Ich bin Anna.}",
+              "cue": {"target": "block", "index": 2}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Fix this mistake. Say it the right way: What's your name, to a friend?",
+              "expected": ["Wie heißt du?"],
+              "hint_en": "Use the short verb ending with the informal you."
+            },
+            {
+              "question": "Now fix the formal version: How are you?",
+              "expected": ["Wie geht es Ihnen?"],
+              "hint_en": "Change the final pronoun to the formal form."
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -680,7 +970,7 @@
       "mode": "speak",
       "type": "translate",
       "prompt_en": "Ask a friend in German: How are you?",
-      "expected": ["Wie geht es dir?", "Wie geht's?"],
+      "expected": ["Wie geht es dir?", "Wie geht's?", "Wie geht's dir?"],
       "wrong_answers": ["Wie geht es du?"],
       "hint_en": "du becomes dir after Wie geht es.",
       "difficulty": 2

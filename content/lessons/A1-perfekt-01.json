@@ -31,7 +31,47 @@
             "tone": "tip",
             "text_en": "In everyday conversation the Perfekt is the normal way to talk about the past. You can use it for almost every verb."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When Germans talk about the past in everyday speech, they use a two-part tense. Think of it as a frame around the sentence.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Look at how the sentence fits together. The helper verb for to have sits in position two, and the past participle goes to the very end. Listen. {de:Ich habe gestern Pizza gegessen.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is our first example. Notice how the two verb parts hug the middle word. {de:Ich habe Deutsch gelernt.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And here is another one. The helper verb comes second, and the action word waits until the end. {de:Wir haben einen Film gesehen.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "In daily conversation, you'll use this past tense for almost every verb. Just remember: helper second, participle last.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now try saying this one aloud. {de:Ich habe Deutsch gelernt.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I learned German?",
+              "expected": ["Ich habe Deutsch gelernt."],
+              "hint_en": "Put the helper verb second and the participle at the end."
+            },
+            {
+              "question": "How do you say: We watched a film?",
+              "expected": ["Wir haben einen Film gesehen."],
+              "hint_en": "Use the plural helper verb and put the participle last."
+            }
+          ]
+        }
       },
       {
         "title": "haben does the work",
@@ -51,7 +91,43 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": "du hast and er/sie/es hat drop the b. The participle gemacht never changes."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here is the good news about this past tense. Only the helper verb changes for each person. Look at the table: the participle at the end never changes at all.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Watch the two highlighted forms closely, because they drop a letter. Listen to them. {de:Du hast gemacht. Er hat gemacht.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "In a yes-or-no question, that helper verb jumps to the front. {de:Hast du schon gegessen?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And in a normal statement, it stays in position two. {de:Sie hat viel gearbeitet.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Match the helper verb to the person, and leave the participle alone. Repeat this question. {de:Was hast du gemacht?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: What did you do?",
+              "expected": ["Was hast du gemacht?"],
+              "hint_en": "Use the informal you form of the helper verb in position two."
+            },
+            {
+              "question": "How do you say: She worked a lot?",
+              "expected": ["Sie hat viel gearbeitet."],
+              "hint_en": "Use the third-person helper verb and put the participle at the end."
+            }
+          ]
+        }
       },
       {
         "title": "Regular verbs: ge- + stem + -t",
@@ -82,7 +158,47 @@
               {"de": "arbeiten – gearbeitet", "en": "to work – worked", "picture": "briefcase"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Building a regular past participle is like making a sandwich. Take the verb stem, add a short prefix at the front, and finish with a t sound. Watch the sentence change. {de:Ich kaufe Brot. Ich habe Brot gekauft.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen again to that pattern. {de:Ich habe Brot gekauft.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is another regular verb using the exact same rule. {de:Wir haben Fußball gespielt.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "If the stem already ends in a t or d sound, German adds an extra vowel so you can pronounce it smoothly. Listen. {de:Er hat gestern gearbeitet.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Check the list on screen for seven everyday regular verbs. Here are three more. {de:Gemacht. Gekocht. Gehört.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this sentence aloud to lock in the rhythm. {de:Ich habe Brot gekauft.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I bought bread?",
+              "expected": ["Ich habe Brot gekauft."],
+              "hint_en": "Build the regular participle and put it at the end."
+            },
+            {
+              "question": "How do you say: He worked yesterday?",
+              "expected": ["Er hat gestern gearbeitet.", "Gestern hat er gearbeitet."],
+              "hint_en": "Remember the extra syllable before the final t sound."
+            }
+          ]
+        }
       },
       {
         "title": "Irregular verbs: the participle ends in -en",
@@ -112,7 +228,47 @@
             "tone": "memory_trick",
             "text_en": "Learn three forms at once: essen, er isst, er hat gegessen."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Many of the most common verbs in German are irregular. Instead of ending in a t sound, their past participle ends in the same two letters as the dictionary form, and the middle vowel often shifts.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to the vowel shift in this first example. {de:Ich habe einen Kaffee getrunken.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is another vowel change, in the verb for to write. {de:Sie hat eine E-Mail geschrieben.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Sometimes the vowel stays the same, as in the verb for to read. {de:Hast du das Buch gelesen?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Since you can't guess irregular forms, learn each verb with its past form right away. Listen to this handy trio. {de:Essen. Er isst. Er hat gegessen.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now repeat this sentence aloud. {de:Ich habe einen Kaffee getrunken.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I drank a coffee?",
+              "expected": ["Ich habe einen Kaffee getrunken."],
+              "hint_en": "The verb for to drink is irregular and changes its vowel."
+            },
+            {
+              "question": "How do you ask a friend: Have you read the book?",
+              "expected": ["Hast du das Buch gelesen?"],
+              "hint_en": "Start with the helper verb and use the irregular participle at the end."
+            }
+          ]
+        }
       },
       {
         "title": "Separable verbs and -ieren verbs",
@@ -135,7 +291,47 @@
             "tone": "warning",
             "text_en": "No ge- for -ieren verbs: telefoniert, fotografiert, studiert. Never getelefoniert."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Two groups of verbs treat the participle prefix differently. First, separable verbs split open and tuck that little syllable right between the prefix and the stem. Watch how it transforms. {de:Er kauft heute ein. Er hat heute eingekauft.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to that separable verb in a sentence about yesterday. {de:Er hat gestern eingekauft.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is another separable verb, meaning to watch TV. Notice the syllable right in the middle. {de:Wir haben am Abend ferngesehen.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Second, verbs with the long ending borrowed from French or Latin take no front prefix at all. They just end in a t sound. Listen. {de:Telefoniert. Fotografiert. Studiert.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Hear one of them in a full sentence. {de:Sie hat mit ihrer Mutter telefoniert.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Try saying this sentence aloud. {de:Er hat gestern eingekauft.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He went shopping yesterday?",
+              "expected": ["Er hat gestern eingekauft.", "Gestern hat er eingekauft."],
+              "hint_en": "Put the participle syllable in the middle of the separable verb."
+            },
+            {
+              "question": "How do you say: We watched TV in the evening?",
+              "expected": ["Wir haben am Abend ferngesehen.", "Am Abend haben wir ferngesehen."],
+              "hint_en": "Put the separable participle for watching TV at the end."
+            }
+          ]
+        }
       },
       {
         "title": "Questions and time words",
@@ -159,7 +355,43 @@
             "highlight_position": 2,
             "caption_en": "The question word comes first, hast second, the participle last."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Questions keep the exact same verb frame. With a question word at the start, the helper verb stays in position two, and the participle stays last.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to the rhythm of this everyday question. {de:Was hast du am Wochenende gemacht?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "If you start a statement with a past time phrase, the helper verb still holds position two, so the subject steps behind it. {de:Gestern Abend habe ich gekocht.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And in a yes-or-no question, the helper verb moves to position one, while the participle stays right at the end. {de:Habt ihr schon eingekauft?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "One rule covers it all: the participle never leaves the end. Say this question aloud. {de:Was hast du am Wochenende gemacht?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: What did you do at the weekend?",
+              "expected": ["Was hast du am Wochenende gemacht?"],
+              "hint_en": "Question word first, helper verb second, participle last."
+            },
+            {
+              "question": "How do you say: Yesterday evening I cooked?",
+              "expected": ["Gestern Abend habe ich gekocht.", "Ich habe gestern Abend gekocht."],
+              "hint_en": "If you start with yesterday evening, put the helper verb next."
+            }
+          ]
+        }
       },
       {
         "title": "Monday morning at work",
@@ -183,7 +415,43 @@
               {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Nein, am Sonntag habe ich nur ferngesehen.", "en": "No, on Sunday I only watched TV.", "highlight": ["habe", "ferngesehen"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now let's hear the past tense in a real Monday morning chat between two colleagues. Every past action puts the helper verb early and saves the participle for the end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to how Lena opens the conversation. {de:Hallo Max! Was hast du am Wochenende gemacht?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is Max's answer. Notice how the helper verb comes right after Saturday. {de:Am Samstag habe ich lange geschlafen.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "As you follow the rest of the chat, spot all the participle types we just learned: regular, irregular, separable, and a verb with no front prefix at all.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Practice saying Max's sentence aloud. {de:Am Samstag habe ich lange geschlafen.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: On Saturday I slept in?",
+              "expected": ["Am Samstag habe ich lange geschlafen.", "Ich habe am Samstag lange geschlafen."],
+              "hint_en": "Use the word for long plus the irregular participle of to sleep."
+            },
+            {
+              "question": "How do you say: I cooked?",
+              "expected": ["Ich habe gekocht."],
+              "hint_en": "Use the helper verb for I plus the regular participle of to cook."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -211,7 +479,43 @@
             "right": {"de": "Er hat gestern eingekauft.", "en": "He went shopping yesterday."},
             "note_en": "In separable verbs ge goes between the prefix and the stem."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Before you jump into the exercises, watch out for three classic traps. First, never put the participle right next to the helper verb when there is an object. Push it all the way to the end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to the right word order. {de:Ich habe Deutsch gelernt.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Second, don't force a regular ending onto an irregular verb like to eat. Listen to the correct form. {de:Ich habe Pizza gegessen.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, with separable verbs, never stick the extra syllable in front of the prefix. It belongs in the middle. Listen. {de:Er hat gestern eingekauft.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Keep those three habits in mind and your past tense will sound natural right away. Say this sentence aloud. {de:Ich habe Pizza gegessen.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I ate pizza?",
+              "expected": ["Ich habe Pizza gegessen."],
+              "hint_en": "Remember the irregular participle of to eat, and put it last."
+            },
+            {
+              "question": "How do you say: I learned German?",
+              "expected": ["Ich habe Deutsch gelernt."],
+              "hint_en": "Put the object in the middle and the participle at the very end."
+            }
+          ]
+        }
       }
     ],
     "key_points": [

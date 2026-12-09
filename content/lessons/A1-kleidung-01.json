@@ -35,7 +35,60 @@
               {"de": "das Kleid", "en": "dress", "picture": "dress"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's learn clothes. There is no rule for the gender, so learn each piece together with its article. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "First, a masculine one. {de:Der Pullover ist warm.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now a feminine one. {de:Die Jacke ist neu.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And a neuter one. {de:Das Kleid ist schön.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The one thing to remember: the article and the noun are one unit. Learn them together.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The dress is pretty?",
+              "expected": [
+                "Das Kleid ist schön."
+              ]
+            },
+            {
+              "question": "How do you say: The jacket is new?",
+              "expected": [
+                "Die Jacke ist neu."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "One shoe, two shoes: plurals",
@@ -50,7 +103,69 @@
           {"type": "noun_card", "noun": "Schuh", "article": "der", "plural": "Schuhe", "en": "shoe", "picture": "running_shoe"},
           {"type": "noun_card", "noun": "Kleid", "article": "das", "plural": "Kleider", "en": "dress", "picture": "dress"},
           {"type": "noun_card", "noun": "Hose", "article": "die", "plural": "Hosen", "en": "trousers (one pair)", "picture": "jeans"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Many clothes come in pairs, so learn the plural too. Look at the shoe card.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The plural just adds an ending. {de:Die Schuhe sind neu.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The dress takes a different plural ending, so learn it by heart. Look at its card.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Ich habe zwei Kleider.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now a surprise. Trousers is plural in English, but in German it is singular. Look at the card.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen. {de:Die Hose ist zu lang.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The shoes are new?",
+              "expected": [
+                "Die Schuhe sind neu."
+              ]
+            },
+            {
+              "question": "How do you say: The trousers are too long?",
+              "expected": [
+                "Die Hose ist zu lang.",
+                "Die Hosen sind zu lang."
+              ],
+              "hint_en": "In German, the word for trousers is singular."
+            }
+          ]
+        }
       },
       {
         "title": "tragen: what are you wearing?",
@@ -71,7 +186,61 @@
             "highlight": ["du", "er_sie_es"],
             "irregular_note_en": "a becomes ä in the du and er/sie/es forms, just like fahren."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To say what someone wears, use the verb for wearing. It is like the verb for driving: the a becomes an a with two dots, but only for you and for he, she and it. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "With I there is no change. {de:Ich trage heute eine Jacke.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "With he, the two dots appear. {de:Er trägt ein Hemd.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And with you. {de:Was trägst du heute?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Remember: the two dots show up in just two forms.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He is wearing a shirt?",
+              "expected": [
+                "Er trägt ein Hemd."
+              ],
+              "hint_en": "Add the two dots to the a."
+            },
+            {
+              "question": "How do you ask a friend: What are you wearing today?",
+              "expected": [
+                "Was trägst du heute?"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Clothes as objects: einen Pullover",
@@ -95,7 +264,61 @@
             "after": "Ich trage einen Mantel.",
             "label_en": "Masculine object: ein becomes einen"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "After verbs like wear and buy, clothes are objects, so they are in the accusative. Look at the table. Only the masculine column changes.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Masculine changes. {de:Sie trägt einen Rock.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Feminine stays the same. {de:Ich kaufe eine Hose.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The negative follows the same pattern. {de:Er trägt keinen Mantel.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the fix. A masculine object needs the longer form of the article.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She is wearing a skirt?",
+              "expected": [
+                "Sie trägt einen Rock."
+              ],
+              "hint_en": "Skirt is masculine."
+            },
+            {
+              "question": "How do you say: He is not wearing a coat?",
+              "expected": [
+                "Er trägt keinen Mantel."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "anziehen and ausziehen",
@@ -118,7 +341,63 @@
             "tone": "culture",
             "text_en": "In many German homes people take off their shoes at the door. A host might say: Zieh bitte die Schuhe aus!"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The verbs for putting on and taking off clothes are separable. Look at the block.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The prefix jumps to the end. {de:Ich ziehe eine Jacke an.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The imperative works the same way. {de:Zieh einen Pullover an!}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And for taking off. {de:Zieh bitte die Schuhe aus!}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "In many German homes, people take their shoes off at the door. Look at the note.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am putting on a jacket?",
+              "expected": [
+                "Ich ziehe eine Jacke an."
+              ],
+              "hint_en": "The prefix goes to the end."
+            },
+            {
+              "question": "How do you say: Please take off your shoes?",
+              "expected": [
+                "Zieh bitte die Schuhe aus!",
+                "Zieh bitte die Schuhe aus.",
+                "Zieh bitte deine Schuhe aus!"
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Too big, too small: your opinion",
@@ -149,7 +428,68 @@
             "after": "Die Schuhe sind zu klein.",
             "label_en": "Plural: ist becomes sind"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Give an opinion with the verb for being and an adjective. {de:Die Hose ist zu groß.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "For a plural, the verb changes too. Look at the fix.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Die Schuhe sind zu klein.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "You can also use a phrase that means I think. {de:Ich finde den Mantel schön.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Colours work the same way. Look at the colours.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Der Pullover ist rot.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The shoes are too small?",
+              "expected": [
+                "Die Schuhe sind zu klein."
+              ],
+              "hint_en": "Shoes are plural."
+            },
+            {
+              "question": "How do you say: The jumper is red?",
+              "expected": [
+                "Der Pullover ist rot."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "In a clothes shop",
@@ -191,7 +531,62 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to a shop dialogue. Max is looking for a jumper.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "He says what he wants. {de:Ich suche einen Pullover.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The seller asks about the colour. {de:Welche Farbe möchten Sie?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Max wants to try it on. The prefix goes to the end. {de:Kann ich den Pullover anprobieren?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "It is too small, so he asks for a bigger size. {de:Haben Sie auch Größe L?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am looking for a jumper?",
+              "expected": [
+                "Ich suche einen Pullover."
+              ],
+              "hint_en": "Jumper is masculine."
+            },
+            {
+              "question": "How do you ask: Can I try the jumper on?",
+              "expected": [
+                "Kann ich den Pullover anprobieren?"
+              ],
+              "hint_en": "The prefix goes to the end."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -217,7 +612,67 @@
             "right": {"de": "Ich ziehe eine Jacke an.", "en": "I am putting on a jacket."},
             "note_en": "anziehen is separable: an goes to the end."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are three typical mistakes. First, do not forget the two dots on the a with he. Look at the first pair.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Er trägt ein Hemd.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, check the gender. Look at the second pair.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The jacket is feminine. {de:Er trägt eine Jacke.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Third, the prefix goes to the end. Look at the last pair.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it with me. {de:Ich ziehe eine Jacke an.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am putting on a jacket?",
+              "expected": [
+                "Ich ziehe eine Jacke an."
+              ]
+            },
+            {
+              "question": "How do you say: He is wearing a jacket?",
+              "expected": [
+                "Er trägt eine Jacke."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -392,7 +847,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: The trousers are too expensive.",
-      "expected": ["Die Hose ist zu teuer."],
+      "expected": ["Die Hose ist zu teuer.", "Die Hosen sind zu teuer."],
       "wrong_answers": ["Die Hose sind zu teuer."],
       "hint_en": "In German, die Hose is singular.",
       "difficulty": 2
@@ -558,7 +1013,7 @@
       "type": "answer_question",
       "prompt_en": "Give your opinion about the jacket.",
       "prompt_de": "Wie findest du die Jacke?",
-      "expected": ["Die Jacke ist schön.", "Ich finde die Jacke schön.", "Die Jacke ist zu teuer.", "Die Jacke ist zu groß.", "Sie ist schön."],
+      "expected": ["Die Jacke ist schön.", "Ich finde die Jacke schön.", "Die Jacke ist zu teuer.", "Die Jacke ist zu groß.", "Sie ist schön.", "Ich finde sie schön."],
       "wrong_answers": ["Der Jacke ist schön.", "Ich finde der Jacke schön."],
       "accept_rule": "An opinion with sein + adjective (Die Jacke ist ...) or Ich finde die Jacke + adjective; the adjective has no ending.",
       "hint_en": "Jacke is feminine.",
@@ -583,7 +1038,7 @@
       "mode": "speak",
       "type": "describe_picture",
       "prompt_en": "Say what Tom is wearing. Start with \"Tom trägt ...\".",
-      "expected": ["Tom trägt ein T-Shirt, eine Hose und Schuhe."],
+      "expected": ["Tom trägt ein T-Shirt, eine Hose und Schuhe.", "Tom trägt ein T-Shirt, eine Jeans und Schuhe."],
       "wrong_answers": ["Tom trägt einen T-Shirt, ein Hose und Schuhe.", "Tom tragt ein T-Shirt, eine Hose und Schuhe."],
       "accept_rule": "Tom trägt + the three items with correct accusative forms: ein T-Shirt, eine Hose (or Jeans), Schuhe (plural, no article); any order.",
       "hint_en": "T-Shirt is neuter, Hose is feminine, Schuhe is plural.",
@@ -598,7 +1053,7 @@
       "type": "roleplay",
       "prompt_en": "You are in a clothes shop. Say that you are looking for a coat, then ask if you can try the coat on.",
       "prompt_de": "Guten Tag! Kann ich Ihnen helfen?",
-      "expected": ["Ich suche einen Mantel. Kann ich den Mantel anprobieren?"],
+      "expected": ["Ich suche einen Mantel. Kann ich den Mantel anprobieren?", "Ich suche einen Mantel. Kann ich ihn anprobieren?"],
       "wrong_answers": ["Ich suche ein Mantel. Kann ich den Mantel anprobieren?", "Ich suche einen Mantel. Kann ich anprobieren den Mantel?"],
       "accept_rule": "Ich suche einen Mantel (masculine accusative) and a question with kann ich ... anprobieren, with anprobieren at the end.",
       "hint_en": "Mantel is masculine; after kann the infinitive goes to the end.",

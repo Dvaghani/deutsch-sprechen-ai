@@ -35,7 +35,21 @@
             "highlight_position": 4,
             "caption_en": "muss in position 2, the infinitive arbeiten at the end."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "This verb means to have to. It works like the verb for can: modal verb second, main verb in its basic form at the end.", "cue": {"target": "explanation"}},
+            {"say": "In the singular, the vowel loses its dots. And with I and he, she or it, there is no ending.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Ich muss heute arbeiten.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Du musst viel lernen.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Wir müssen einkaufen.}", "cue": {"target": "example", "index": 2}},
+            {"say": "See the order. The modal verb is in position two, and the infinitive is last.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: I have to work today?", "expected": ["Ich muss heute arbeiten."], "hint_en": "No ending after ich."},
+            {"question": "How do you say: You have to study a lot?", "expected": ["Du musst viel lernen."]}
+          ]
+        }
       },
       {
         "title": "dürfen: may, to be allowed to",
@@ -61,7 +75,20 @@
             "tone": "tip",
             "text_en": "Darf ich ...? is the polite way to ask for permission: Darf ich das Fenster öffnen?"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "This verb means may, or to be allowed to. Use it to ask for permission and to talk about rules.", "cue": {"target": "explanation"}},
+            {"say": "In the singular, the vowel changes, and again there is no ending with I and he, she or it.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Darf ich das Fenster öffnen?}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Du darfst heute lange fernsehen.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Darf ich hier parken?}", "cue": {"target": "example", "index": 2}},
+            {"say": "This is the polite way to ask for permission. Remember it as a ready-made pattern.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you ask: May I open the window?", "expected": ["Darf ich das Fenster öffnen?"], "hint_en": "Modal verb first."}
+          ]
+        }
       },
       {
         "title": "man: rules for everyone",
@@ -94,7 +121,20 @@
             "highlight_position": 2,
             "caption_en": "Hier in position 1, darf in position 2, man after it, the infinitive at the end."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Rules and signs use a word for people in general. It always takes the form for he, she or it.", "cue": {"target": "explanation"}},
+            {"say": "Look at these signs. Each one tells you what you must not do.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Hier darf man nicht rauchen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Hier muss man leise sein.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Hier darf man parken.}", "cue": {"target": "example", "index": 2}},
+            {"say": "See the word order. Place first, then the modal verb, then the general subject.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "Say: You must not smoke here.", "expected": ["Hier darf man nicht rauchen.", "Man darf hier nicht rauchen."], "hint_en": "Use the verb for may, plus not."}
+          ]
+        }
       },
       {
         "title": "Separable verbs after a modal verb",
@@ -123,7 +163,20 @@
             "highlight_position": 4,
             "caption_en": "The whole infinitive aufstehen comes last."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "A separable verb does not split after a modal verb. It stays in one piece at the end.", "cue": {"target": "explanation"}},
+            {"say": "{de:Wir müssen früh aufstehen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Compare the two sentences. Without a modal verb, the prefix is at the end. With a modal verb, the whole verb is at the end.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Ich muss heute einkaufen.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Du musst dein Zimmer aufräumen.}", "cue": {"target": "example", "index": 2}},
+            {"say": "The whole infinitive comes last.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: We have to get up early?", "expected": ["Wir müssen früh aufstehen."], "hint_en": "Keep the verb in one piece."}
+          ]
+        }
       },
       {
         "title": "nicht müssen or nicht dürfen?",
@@ -146,7 +199,21 @@
             "tone": "warning",
             "text_en": "Du musst nicht kommen = You don't have to come. Du darfst nicht kommen = You are not allowed to come. Don't translate \"must not\" with müssen!"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Be careful with the negative. The two modal verbs mean very different things with not.", "cue": {"target": "explanation"}},
+            {"say": "Not having to means it isn't necessary. {de:Du musst nicht kommen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "See the change. You can come, but you don't need to.", "cue": {"target": "block", "index": 0}},
+            {"say": "Not being allowed means it is forbidden. {de:Hier darf man nicht parken.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Morgen muss ich nicht arbeiten.}", "cue": {"target": "example", "index": 2}},
+            {"say": "In English, must not means forbidden. In German, use the verb for may, plus not.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: You don't have to come?", "expected": ["Du musst nicht kommen."]},
+            {"question": "How do you say: Tomorrow I don't have to work?", "expected": ["Morgen muss ich nicht arbeiten.", "Ich muss morgen nicht arbeiten."]}
+          ]
+        }
       },
       {
         "title": "Duties and rules",
@@ -173,7 +240,18 @@
               {"de": "leise sein", "en": "to be quiet", "picture": "shushing_face"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "These verbs often go with the two modal verbs. They all go to the end in their basic form.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Wir müssen zehn Minuten warten.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Muss ich jetzt bezahlen?}", "cue": {"target": "example", "index": 1}},
+            {"say": "Try to build your own sentences with these verbs.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you ask: Do I have to pay now?", "expected": ["Muss ich jetzt bezahlen?"], "hint_en": "Modal verb first."}
+          ]
+        }
       },
       {
         "title": "Can I go to the cinema?",
@@ -196,7 +274,18 @@
               {"speaker": "Lukas", "avatar": "boy", "de": "Okay. Danke, Mama!", "en": "Okay. Thanks, Mum!", "highlight": []}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Listen to Lukas and his mother. He asks for permission.", "cue": {"target": "block", "index": 0}},
+            {"say": "Lukas asks: {de:Darf ich ins Kino gehen?}", "cue": {"target": "example", "index": 0}},
+            {"say": "Here is the full question. {de:Darf ich heute Abend ins Kino gehen?}", "cue": {"target": "say_it"}},
+            {"say": "Notice the verb for may when he asks for permission, and the verb for must when she says what he has to do.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you ask: May I go to the cinema?", "expected": ["Darf ich ins Kino gehen?"]}
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -224,7 +313,18 @@
             "right": {"de": "Er muss heute lernen.", "en": "He has to study today."},
             "note_en": "er muss has no ending, just like er kann."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are some typical mistakes. The second verb must be the full basic form, ending in en. Listen. {de:Wir müssen heute früh aufstehen.}", "cue": {"target": "block", "index": 0}},
+            {"say": "Say it with me.", "cue": {"target": "say_it"}},
+            {"say": "It's the same with this one. {de:Er muss arbeiten.}", "cue": {"target": "example", "index": 0}},
+            {"say": "And remember, the form for he has no ending. {de:Er muss heute lernen.}", "cue": {"target": "block", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: He has to work?", "expected": ["Er muss arbeiten."], "hint_en": "No ending after er."}
+          ]
+        }
       }
     ],
     "key_points": [
@@ -532,7 +632,7 @@
       "type": "answer_question",
       "prompt_en": "A guest wants to smoke in your flat. Say no: smoking is not allowed here.",
       "prompt_de": "Darf man hier rauchen?",
-      "expected": ["Nein, hier darf man nicht rauchen.", "Nein, man darf hier nicht rauchen."],
+      "expected": ["Nein, hier darf man nicht rauchen.", "Nein, man darf hier nicht rauchen.", "Nein, hier darfst du nicht rauchen.", "Nein, du darfst hier nicht rauchen."],
       "wrong_answers": ["Nein, hier muss man nicht rauchen.", "Nein, hier man darf nicht rauchen."],
       "accept_rule": "A negative answer with darf + nicht + rauchen at the end; muss nicht is wrong because it means don't have to.",
       "hint_en": "must not = nicht dürfen.",

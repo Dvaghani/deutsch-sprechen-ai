@@ -33,7 +33,46 @@
             "tone": "memory_trick",
             "text_en": "Mittwoch is literally mid-week. Montag is the day of the moon (der Mond), Sonntag the day of the sun (die Sonne)."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's start with the seven days of the week. They are all masculine.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "To say which day it is, use no article. {de:Heute ist Montag.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "{de:Morgen ist Samstag.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "To ask the question, use this. {de:Welcher Tag ist heute?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here is a memory trick. The middle day of the week really means mid-week. The first day is named after the moon, and the last one after the sun.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Heute ist Montag.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Today is Monday?",
+              "expected": ["Heute ist Montag."],
+              "hint_en": "No article before the day."
+            },
+            {
+              "question": "How do you say: Tomorrow is Saturday?",
+              "expected": ["Morgen ist Samstag."]
+            }
+          ]
+        }
       },
       {
         "title": "Today, tomorrow, the week",
@@ -66,7 +105,41 @@
             "picture": "tear_off_calendar"
           },
           {"type": "noun_card", "noun": "Jahr", "article": "das", "plural": "Jahre", "en": "year", "picture": null}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Two small words are very useful: today and tomorrow. {de:Heute ist Mittwoch und morgen ist Donnerstag.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Now some bigger units of time. The week is feminine. {de:Die Woche hat sieben Tage.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Look at the cards. The month is masculine and the year is neuter.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "{de:Das Jahr hat zwölf Monate.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Heute ist Mittwoch und morgen ist Donnerstag.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The week has seven days?",
+              "expected": ["Die Woche hat sieben Tage."]
+            },
+            {
+              "question": "How do you say: The year has twelve months?",
+              "expected": ["Das Jahr hat zwölf Monate."]
+            }
+          ]
+        }
       },
       {
         "title": "Wie spät ist es? Full hours",
@@ -85,7 +158,49 @@
             "tone": "warning",
             "text_en": "acht Uhr, zehn Uhr, zwölf Uhr: never Uhren. And ein Uhr, never eins Uhr."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "There are two ways to ask the time. Here is the most common one. {de:Wie spät ist es?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "For a full hour, say the number and then the word for o'clock. {de:Es ist acht Uhr.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Look at the first clock. It shows eight o'clock.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "For one o'clock, use the number one on its own. {de:Es ist ein Uhr.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "The second clock shows thirteen hundred, which is also one o'clock.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Remember: the word for o'clock never takes a plural ending, even after a big number.",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Es ist acht Uhr.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is eight o'clock?",
+              "expected": ["Es ist acht Uhr."]
+            },
+            {
+              "question": "How do you ask: What time is it?",
+              "expected": ["Wie spät ist es?", "Wie viel Uhr ist es?"]
+            }
+          ]
+        }
       },
       {
         "title": "Official time: 24 hours",
@@ -99,7 +214,49 @@
         "blocks": [
           {"type": "clock", "time": "14:30", "formal_de": "vierzehn Uhr dreißig", "informal_de": "halb drei"},
           {"type": "clock", "time": "20:05", "formal_de": "zwanzig Uhr fünf", "informal_de": "fünf nach acht"}
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Timetables, the radio and the TV use the 24-hour clock. You say the hour, the word for o'clock, then the minutes.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen to half past two in the afternoon. {de:Es ist vierzehn Uhr dreißig.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The first clock shows it, with the everyday way to say it too.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "{de:Es ist neun Uhr fünfzehn.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Now a few minutes after eight in the evening. {de:Es ist zwanzig Uhr fünf.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "The second clock shows this one.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now say it yourself. {de:Es ist vierzehn Uhr dreißig.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say, in official time: It is 14:30?",
+              "expected": ["Es ist vierzehn Uhr dreißig."]
+            },
+            {
+              "question": "How do you say, in official time: It is 9:15?",
+              "expected": ["Es ist neun Uhr fünfzehn."]
+            }
+          ]
+        }
       },
       {
         "title": "Everyday time: Viertel and halb",
@@ -119,7 +276,54 @@
             "formal_de": "fünfzehn Uhr fünfundvierzig",
             "informal_de": "Viertel vor vier"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In everyday speech people use the 12-hour clock, with a quarter and a half.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Look at the first clock. It shows a quarter past three.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "{de:Es ist Viertel nach drei.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Now the half hour. The half points to the next hour, so this one counts toward four.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "{de:Es ist halb vier.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "A quarter before four is three forty-five.",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "{de:Es ist Viertel vor vier.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Es ist halb vier.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is half past three?",
+              "expected": ["Es ist halb vier."],
+              "hint_en": "Half counts toward the next hour."
+            },
+            {
+              "question": "How do you say: It is a quarter to four?",
+              "expected": ["Es ist Viertel vor vier."]
+            }
+          ]
+        }
       },
       {
         "title": "Minutes: nach and vor",
@@ -138,7 +342,53 @@
             "tone": "tip",
             "text_en": "nach = past the hour, vor = before the next hour. Viertel nach and Viertel vor work the same way."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "For other minutes, use the word for past and the word for to. In everyday speech, you leave out the word for o'clock.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Look at the first clock. It is ten minutes past ten.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "{de:Es ist zehn nach zehn.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Now ten minutes before eleven. {de:Es ist zehn vor elf.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The second clock shows it.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Five minutes before twelve. {de:Es ist fünf vor zwölf.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here is the trick. Past counts from the hour that just went by, and to counts toward the next hour.",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Es ist zehn nach zehn.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is ten past ten?",
+              "expected": ["Es ist zehn nach zehn."]
+            },
+            {
+              "question": "How do you say: It is five to twelve?",
+              "expected": ["Es ist fünf vor zwölf."]
+            }
+          ]
+        }
       },
       {
         "title": "What time is it?",
@@ -194,7 +444,45 @@
               }
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Listen to Lena at the bus stop. She asks a stranger for the time and the day.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "She starts politely. {de:Entschuldigung, wie spät ist es?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The stranger answers with half past eight. {de:Es ist halb neun.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Then she asks about the day. {de:Danke! Und welcher Tag ist heute?}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "He answers. {de:Heute ist Freitag.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Now say it yourself. {de:Entschuldigung, wie spät ist es?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Excuse me, what time is it?",
+              "expected": ["Entschuldigung, wie spät ist es?"]
+            },
+            {
+              "question": "How do you say: Today is Friday?",
+              "expected": ["Heute ist Freitag."]
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -220,7 +508,42 @@
             "right": {"de": "Es ist Viertel vor vier.", "en": "It is quarter to four. (3:45)"},
             "note_en": "3:45 is a quarter before four: Viertel vor vier."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are three common mistakes with times.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "The half hour points to the next hour. For three thirty, you say it counts toward four. {de:Es ist halb vier.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The word for o'clock never takes a plural. {de:Es ist acht Uhr.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "And three forty-five is a quarter before four, not a quarter past. {de:Es ist Viertel vor vier.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Now say it yourself. {de:Es ist halb vier.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is eight o'clock?",
+              "expected": ["Es ist acht Uhr."]
+            },
+            {
+              "question": "How do you say: It is a quarter to four?",
+              "expected": ["Es ist Viertel vor vier."],
+              "hint_en": "A quarter before the hour."
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -533,7 +856,7 @@
       "type": "answer_question",
       "prompt_en": "It is 10:15. Answer the question.",
       "prompt_de": "Wie spät ist es?",
-      "expected": ["Es ist Viertel nach zehn.", "Es ist zehn Uhr fünfzehn."],
+      "expected": ["Es ist Viertel nach zehn.", "Es ist zehn Uhr fünfzehn.", "Viertel nach zehn."],
       "wrong_answers": ["Es ist Viertel vor zehn.", "Es ist Viertel nach elf."],
       "accept_rule": "Es ist + 10:15, either everyday (Viertel nach zehn) or official (zehn Uhr fünfzehn).",
       "hint_en": "15 minutes past: Viertel nach.",
@@ -590,7 +913,7 @@
       "mode": "speak",
       "type": "describe_picture",
       "prompt_en": "Say what time the clock shows. Start with \"Es ist ...\".",
-      "expected": ["Es ist halb acht.", "Es ist sieben Uhr dreißig."],
+      "expected": ["Es ist halb acht.", "Es ist sieben Uhr dreißig.", "Halb acht."],
       "wrong_answers": ["Es ist halb sieben."],
       "accept_rule": "Es ist + 7:30, either everyday (halb acht) or official (sieben Uhr dreißig).",
       "hint_en": "halb + the next hour.",
@@ -611,7 +934,7 @@
       "type": "roleplay",
       "prompt_en": "Someone at the bus stop asks you the time. It is 8:50. Answer.",
       "prompt_de": "Entschuldigung, wie spät ist es?",
-      "expected": ["Es ist zehn vor neun.", "Es ist acht Uhr fünfzig."],
+      "expected": ["Es ist zehn vor neun.", "Es ist acht Uhr fünfzig.", "Zehn vor neun."],
       "wrong_answers": ["Es ist zehn nach neun.", "Es ist zehn vor acht."],
       "accept_rule": "Es ist + 8:50, either everyday (zehn vor neun) or official (acht Uhr fünfzig).",
       "hint_en": "Ten minutes before nine.",

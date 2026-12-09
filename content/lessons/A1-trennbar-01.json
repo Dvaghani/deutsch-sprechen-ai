@@ -31,7 +31,43 @@
             "highlight_position": 4,
             "caption_en": "stehe stays in position 2; the prefix auf goes to the very end."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some German verbs are built in two parts, with a small prefix in front. In a sentence, the verb splits right open. Watch how this verb splits.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to the full sentence. {de:Ich stehe um sieben Uhr auf.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The main verb part stays in position two, right after the subject. The little prefix jumps all the way to the very end.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Here is another one for going shopping. {de:Wir kaufen im Supermarkt ein.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "You have to wait until the very last word to hear the whole verb. Now say this sentence aloud. {de:Ich stehe um sieben Uhr auf.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I get up at seven o'clock?",
+              "expected": ["Ich stehe um sieben Uhr auf.", "Um sieben Uhr stehe ich auf."],
+              "hint_en": "Put the main verb in position two and the prefix at the very end."
+            },
+            {
+              "question": "How do you say: We shop at the supermarket?",
+              "expected": ["Wir kaufen im Supermarkt ein."],
+              "hint_en": "Split the verb for shopping and put the prefix last."
+            }
+          ]
+        }
       },
       {
         "title": "The prefix always comes last",
@@ -59,7 +95,43 @@
             "after": "Ich stehe heute um sechs Uhr auf.",
             "label_en": "More words in the middle, auf still comes last"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "No matter how much information you add to the sentence, the prefix refuses to move from the end. Watch how the middle grows while the last word stays put.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Listen to this sentence with an object in the middle. {de:Er ruft seine Mutter an.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The main verb and the prefix wrap around the rest of the sentence like a bracket. Times, places, and objects all sit inside.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Hear it again in a longer sentence. {de:Wir kaufen heute im Supermarkt ein.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Remember the bracket: verb in position two, prefix at the very end. Say this one aloud. {de:Er ruft seine Mutter an.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He calls his mother?",
+              "expected": ["Er ruft seine Mutter an."],
+              "hint_en": "Put the object in the middle and the prefix at the end."
+            },
+            {
+              "question": "How do you say: I get up at six o'clock today?",
+              "expected": ["Ich stehe heute um sechs Uhr auf.", "Heute stehe ich um sechs Uhr auf."],
+              "hint_en": "Keep the time words in the middle and the prefix last."
+            }
+          ]
+        }
       },
       {
         "title": "Common separable verbs",
@@ -91,7 +163,43 @@
             "tone": "tip",
             "text_en": "Say the prefix with stress: AUFstehen, ANrufen. It helps you remember that the prefix is a separate word."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are ten everyday separable verbs you will use all the time. In the dictionary, they are written as one word.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is a great listening trick: in a separable verb, your voice always stresses the prefix. Listen closely to the first beat of each word. {de:Aufstehen. Anrufen. Einkaufen.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "That stress reminds you that the prefix breaks off in a sentence. Listen to this short question. {de:Kommst du mit?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And here is one for tidying up. {de:Ich räume mein Zimmer auf.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Try asking a friend to come along. Say it aloud. {de:Kommst du mit?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Are you coming along?",
+              "expected": ["Kommst du mit?"],
+              "hint_en": "Start with the verb and put the prefix at the end."
+            },
+            {
+              "question": "How do you say: I tidy up my room?",
+              "expected": ["Ich räume mein Zimmer auf."],
+              "hint_en": "Split the verb for tidying up so the prefix comes last."
+            }
+          ]
+        }
       },
       {
         "title": "Conjugate only the verb part",
@@ -117,7 +225,43 @@
             "prefix": "fern",
             "sentence": "Am Abend sieht er fern."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When you conjugate a separable verb, the prefix never changes. Only the main verb gets the ending and any vowel change.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "In the verb for watching TV, the vowel changes for you singular and for he, she, or it. Listen to the difference. {de:Ich sehe fern. Er sieht fern.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Now hear it in a full sentence. {de:Am Abend sieht er fern.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The verb for starting also changes its vowel. Listen. {de:Der Film fängt um acht Uhr an.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Just conjugate the base verb as usual and send the prefix to the end. Now repeat this sentence. {de:Am Abend sieht er fern.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: In the evening he watches TV?",
+              "expected": ["Am Abend sieht er fern.", "Er sieht am Abend fern."],
+              "hint_en": "Remember the vowel change in the verb and put the prefix last."
+            },
+            {
+              "question": "How do you say: The film starts at eight o'clock?",
+              "expected": ["Der Film fängt um acht Uhr an.", "Um acht Uhr fängt der Film an."],
+              "hint_en": "The verb gets an umlaut and the prefix goes to the end."
+            }
+          ]
+        }
       },
       {
         "title": "Time first: the verb stays in position 2",
@@ -145,7 +289,43 @@
             "after": "Am Samstag kaufen wir ein.",
             "label_en": "Time moves to the front; verb and prefix stay where they are"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "German speakers love starting a sentence with a time expression. Watch what happens when the time moves to position one.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "The conjugated verb never leaves position two, so the subject steps right behind it. And the prefix still waits at the very end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to how smooth this sounds. {de:Am Samstag kaufen wir ein.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is another one starting with today. {de:Heute rufe ich meine Oma an.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Time first, verb second, subject third, prefix last. Say this sentence aloud. {de:Am Samstag kaufen wir ein.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Start with on Saturday. How do you say: On Saturday we go shopping?",
+              "expected": ["Am Samstag kaufen wir ein."],
+              "hint_en": "Put the verb right after the time, then the subject."
+            },
+            {
+              "question": "Start with today. How do you say: Today I am calling my grandma?",
+              "expected": ["Heute rufe ich meine Oma an."],
+              "hint_en": "Verb second, subject third, prefix at the end."
+            }
+          ]
+        }
       },
       {
         "title": "Questions with separable verbs",
@@ -178,7 +358,47 @@
             "highlight_position": 1,
             "caption_en": "Yes/no question: verb in position 1, prefix at the end."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Questions follow the exact same rule for the prefix: it always stays at the very end. With a question word first, the verb takes position two.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to this question. {de:Wann stehst du auf?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is another one with a question word. {de:Wann kommt der Zug an?}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "For a yes or no question, there is no question word, so the conjugated verb jumps right into position one.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Listen to how the prefix still closes the question. {de:Rufst du Anna an?}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Now practice asking when someone gets up. {de:Wann stehst du auf?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask a friend: When do you get up?",
+              "expected": ["Wann stehst du auf?"],
+              "hint_en": "Question word, verb, subject, then the prefix."
+            },
+            {
+              "question": "Ask a friend: Are you calling Anna?",
+              "expected": ["Rufst du Anna an?"],
+              "hint_en": "Start with the verb and finish with the prefix."
+            }
+          ]
+        }
       },
       {
         "title": "Plans for Saturday",
@@ -200,7 +420,43 @@
               {"speaker": "Max", "avatar": "man", "de": "Super, ich komme mit!", "en": "Great, I'm coming along!", "highlight": ["komme", "mit"]}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now let's hear separable verbs in a real conversation. Lena and Max are talking about their plans for Saturday.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "As you listen, notice how every single separable verb splits open, with its prefix landing at the end of each clause.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to how Lena invites Max along. {de:Kommst du mit?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Max answers with the same verb split apart. {de:Super, ich komme mit!} And Lena says when the film starts and ends. {de:Er fängt um acht Uhr an und hört um zehn Uhr auf.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Try asking when the film starts. {de:Wann fängt der Film an?}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask: When does the film start?",
+              "expected": ["Wann fängt der Film an?"],
+              "hint_en": "Remember the vowel change and put the prefix at the end."
+            },
+            {
+              "question": "How do you say: Great, I am coming along?",
+              "expected": ["Super, ich komme mit!", "Ich komme mit."],
+              "hint_en": "Split the verb for coming along so the prefix comes last."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -228,7 +484,43 @@
             "right": {"de": "Er ruft seine Mutter an.", "en": "He calls his mother."},
             "note_en": "The prefix an comes last, after the object."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Watch out for the two most common traps with separable verbs. First, do not leave the prefix glued to the front of the verb.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Always split it and send the prefix to the end. Listen to the right sentence. {de:Ich stehe um sieben Uhr auf.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The same goes for shopping. Split the verb right away, even in a short sentence. {de:Wir kaufen heute ein.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Second, do not put the prefix right after the verb before the object. The object goes in the middle, and the prefix waits until the very end. {de:Er ruft seine Mutter an.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "One rule saves you from both mistakes: prefix always last. Say this one aloud. {de:Wir kaufen heute ein.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We are going shopping today?",
+              "expected": ["Wir kaufen heute ein.", "Heute kaufen wir ein."],
+              "hint_en": "Split the verb and put the prefix at the end."
+            },
+            {
+              "question": "How do you say: He calls his mother?",
+              "expected": ["Er ruft seine Mutter an."],
+              "hint_en": "Put the prefix after the object, at the very end."
+            }
+          ]
+        }
       }
     ],
     "key_points": [

@@ -105,9 +105,12 @@ def _files(
     return found, wrong
 
 
-def read_content_dir(root: Path) -> ContentReport:
+def read_content_dir(root: Path, *, require_narration: bool = True) -> ContentReport:
     """Parse and validate everything under ``root`` (``skills/*.yaml``, ``lessons/*.json``, and the
-    picture manifest ``pictures/manifest.json`` that picture ids are checked against)."""
+    picture manifest ``pictures/manifest.json`` that picture ids are checked against).
+
+    ``require_narration=False`` tolerates slides without a narration script (see
+    ``validate_content``)."""
     issues: list[ContentIssue] = []
     if not root.is_dir():
         return ContentReport((), (), (error(str(root), "", "content folder does not exist"),))
@@ -146,7 +149,9 @@ def read_content_dir(root: Path) -> ContentReport:
         picture_ids = frozenset(read_manifest(manifest_path(root)).pictures)
     except ManifestFileError as exc:
         issues.append(error(str(MANIFEST_RELATIVE_PATH), "", str(exc)))
-    issues.extend(validate_content(skills, bundles, picture_ids))
+    issues.extend(
+        validate_content(skills, bundles, picture_ids, require_narration=require_narration)
+    )
     logger.info(
         "read content: %d skills, %d lessons, %d issues", len(skills), len(bundles), len(issues)
     )

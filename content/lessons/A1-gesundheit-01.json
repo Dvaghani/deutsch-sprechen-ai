@@ -34,7 +34,61 @@
               {"de": "der Fuß", "en": "foot", "picture": "foot"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's learn the body, because you need it at the doctor's. Always learn each part together with its article.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the first one. {de:Das ist meine Nase.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now the stomach. {de:Mein Bauch ist voll.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And the arm. {de:Mein Arm ist stark.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The article is part of the word, so learn the two as one unit. Then you will always know which small word goes in front.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: This is my nose?",
+              "expected": [
+                "Das ist meine Nase."
+              ],
+              "hint_en": "Nose is feminine, so the possessive ends in an e."
+            },
+            {
+              "question": "How do you say: My arm is strong?",
+              "expected": [
+                "Mein Arm ist stark."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "Two eyes, two hands: the plurals",
@@ -53,7 +107,68 @@
             "tone": "tip",
             "text_en": "More plurals: das Auge, die Augen; das Ohr, die Ohren; das Bein, die Beine; der Zahn, die Zähne."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Many body parts come in pairs, so the plural matters. Two very common ones add an umlaut. Look at the first card.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich habe zwei Hände.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The foot also gets an umlaut, and a new ending. Look at its card.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Meine Füße sind kalt.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Most other parts simply add an ending, with no umlaut. {de:Seine Augen sind blau.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Check the tip box for more plurals. Notice that the possessive also changes: in the plural it ends in an e, whatever the gender.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I have two hands?",
+              "expected": [
+                "Ich habe zwei Hände."
+              ],
+              "hint_en": "The plural of this word has an umlaut."
+            },
+            {
+              "question": "How do you say: My feet are cold?",
+              "expected": [
+                "Meine Füße sind kalt."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "What hurts? ... tut weh",
@@ -77,7 +192,65 @@
             "after": "Meine Füße tun weh.",
             "label_en": "Plural: tut becomes tun"
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To say something hurts, use a separable verb. The main part sits in second position and the small part jumps to the end. Look at the word order block.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Mein Kopf tut weh.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "One thing hurts, so the verb ends in a t. Several things hurt, so it ends in an n. Compare them in the box.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen to the plural. {de:Meine Füße tun weh.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "In a question, the verb jumps to the front, but the small part still stays at the end. {de:Tut dein Bauch weh?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Remember: the body part is the subject, so the verb agrees with it."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My head hurts?",
+              "expected": [
+                "Mein Kopf tut weh."
+              ],
+              "hint_en": "Head is one thing."
+            },
+            {
+              "question": "How do you say: My feet hurt?",
+              "expected": [
+                "Meine Füße tun weh."
+              ],
+              "hint_en": "Feet are plural."
+            }
+          ]
+        }
       },
       {
         "title": "Kopfschmerzen, Bauchschmerzen ...",
@@ -100,7 +273,61 @@
             "tone": "memory_trick",
             "text_en": "Kopf + Schmerzen = Kopfschmerzen: one word, always plural, no article."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "There is a second way to say what hurts. Look at the two sentences side by side.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich habe Kopfschmerzen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "You join the body part and the word for pain into one long word. It is always plural and has no article. That is the memory trick.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Same pattern with he. {de:Er hat Rückenschmerzen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And as a question. {de:Hast du Halsschmerzen?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I have a headache?",
+              "expected": [
+                "Ich habe Kopfschmerzen."
+              ]
+            },
+            {
+              "question": "How do you say: Do you have a sore throat?",
+              "expected": [
+                "Hast du Halsschmerzen?"
+              ],
+              "hint_en": "Start with the verb."
+            }
+          ]
+        }
       },
       {
         "title": "How do you feel? sein or haben",
@@ -131,7 +358,64 @@
               {"de": "die Kopfschmerzen", "en": "headache", "picture": "face_with_head_bandage"}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "There are two patterns for how you feel. Adjectives like ill, tired and healthy go with the verb for being. Look at the first grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich bin krank.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Symptoms are things you have, so they go with the verb for having. Look at the second grid.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Ich habe Fieber.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "You can list several symptoms with and. {de:Sie hat Husten und Schnupfen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Here is the one thing to remember. An adjective describes you, so you are it. A symptom is a thing, so you have it."
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am ill?",
+              "expected": [
+                "Ich bin krank."
+              ]
+            },
+            {
+              "question": "How do you say: I have a fever?",
+              "expected": [
+                "Ich habe Fieber."
+              ],
+              "hint_en": "A fever is a symptom."
+            }
+          ]
+        }
       },
       {
         "title": "At the doctor's: instructions",
@@ -150,7 +434,76 @@
             "tone": "culture",
             "text_en": "In Germany you usually phone your doctor's practice (die Arztpraxis) for an appointment. If you are ill, you need a sick note from the doctor for work."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "At the doctor's you will hear instructions. The polite form puts the verb first, then the formal word for you.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "First instruction. {de:Bleiben Sie zwei Tage im Bett!}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Next. {de:Trinken Sie viel Tee!}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And the pills. {de:Nehmen Sie dreimal am Tag eine Tablette!}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "At the end, the doctor wishes you well. {de:Gute Besserung!}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "Look at the card for tablet. It is feminine, and the plural adds an n.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "In Germany you usually phone the practice for an appointment, and you need a sick note for work.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Stay in bed?",
+              "expected": [
+                "Bleiben Sie im Bett!",
+                "Bleiben Sie im Bett."
+              ],
+              "hint_en": "Verb first, then the formal word for you."
+            },
+            {
+              "question": "How do you say: Get well soon?",
+              "expected": [
+                "Gute Besserung!",
+                "Gute Besserung."
+              ]
+            }
+          ]
+        }
       },
       {
         "title": "At the doctor's",
@@ -191,7 +544,55 @@
               {"speaker": "Ärztin", "avatar": "woman_health_worker", "de": "Gute Besserung!", "en": "Get well soon!", "highlight": []}
             ]
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now listen to a conversation at the doctor's. Mr Weber is ill.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "He tells the doctor what is wrong. {de:Mein Kopf tut weh und ich habe Husten.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Notice that he uses both patterns in one sentence: a verb for hurting, and a verb for having a symptom.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then the doctor gives two instructions. {de:Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My head hurts and I have a cough?",
+              "expected": [
+                "Mein Kopf tut weh und ich habe Husten."
+              ]
+            },
+            {
+              "question": "How do you say: Do you have a fever too?",
+              "expected": [
+                "Haben Sie auch Fieber?",
+                "Hast du auch Fieber?"
+              ],
+              "hint_en": "The doctor uses the polite form."
+            }
+          ]
+        }
       },
       {
         "title": "Typical mistakes",
@@ -217,7 +618,68 @@
             "right": {"de": "Mein Kopf tut weh.", "en": "My head hurts."},
             "note_en": "tut is the verb in position 2; weh goes to the end."
           }
-        ]
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are the three most common mistakes. First, a plural body part needs the plural verb. Look at the first pair.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the right version. {de:Meine Füße tun weh.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, never use the verb for being with a symptom. Look at the second pair.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "You have a fever, you are not a fever. {de:Ich habe Fieber.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, the small part of the verb stays at the end. Look at the third pair.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it with me. {de:Mein Kopf tut weh.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My feet hurt?",
+              "expected": [
+                "Meine Füße tun weh."
+              ],
+              "hint_en": "Feet are plural."
+            },
+            {
+              "question": "How do you say: I have a fever?",
+              "expected": [
+                "Ich habe Fieber."
+              ]
+            }
+          ]
+        }
       }
     ],
     "key_points": [
@@ -543,7 +1005,7 @@
       "type": "answer_question",
       "prompt_en": "Say how you feel today.",
       "prompt_de": "Wie geht es dir heute?",
-      "expected": ["Ich bin krank.", "Ich bin müde.", "Ich bin gesund.", "Ich habe Kopfschmerzen.", "Mein Kopf tut weh.", "Ich habe Fieber."],
+      "expected": ["Ich bin krank.", "Ich bin müde.", "Ich bin gesund.", "Ich habe Kopfschmerzen.", "Mein Kopf tut weh.", "Ich habe Fieber.", "Mir geht es gut.", "Es geht mir gut."],
       "wrong_answers": ["Ich bin Kopfschmerzen.", "Ich habe krank.", "Ich habe müde.", "Ich bin Fieber."],
       "accept_rule": "sein + an adjective (krank, müde, gesund), haben + a symptom (Fieber, Husten, ...schmerzen), or a body part + tut/tun weh. Mir geht es gut is also fine.",
       "hint_en": "sein for adjectives, haben for symptoms.",

@@ -22,7 +22,8 @@ GUIDE = """\
 A lesson is a JSON file `content/lessons/<lesson_id>.json`: `{"lesson": {...}, "exercises": [...]}`
 (see `content/lessons/README.md`). A **slide** is an explanation plus examples plus blocks:
 `title`, `explanation_en`, `examples` (German sentence, English, highlighted words), optionally
-`say_it` (a sentence the learner repeats) and `blocks` (the interactive parts listed below).
+`say_it` (a sentence the learner repeats), `blocks` (the interactive parts listed below) and
+`narration` (the spoken script, see "Narration").
 Exercises may carry `blocks` too, for example a `picture_scene` for `describe_picture` or a
 `dialogue` for listening.
 
@@ -52,6 +53,131 @@ with `grep -o '"[a-z0-9_]*dog[a-z0-9_]*"' content/pictures/manifest.json`. An id
 manifest is a validation error. `make pictures` downloads the SVGs the content uses into
 `frontend/public/pictures/`.
 """
+
+NARRATION_EXAMPLE: _ExampleJson = {
+    "title": "The object takes a different article",
+    "explanation_en": "The man does the seeing, the dog is seen.",
+    "examples": [
+        {"de": "Der Mann sieht den Hund.", "en": "The man sees the dog.", "highlight": ["den"]},
+        {"de": "Ich kaufe einen Kuchen.", "en": "I buy a cake.", "highlight": ["einen"]},
+    ],
+    "blocks": [
+        {
+            "type": "transform",
+            "before": "Der Hund ist groß.",
+            "after": "Ich sehe den Hund.",
+            "label_en": "subject becomes object",
+        }
+    ],
+    "narration": {
+        "steps": [
+            {
+                "say": "Look at this sentence.",
+                "cue": {"target": "example", "index": 0},
+            },
+            {
+                "say": "{de:Der Mann sieht den Hund.}",
+                "cue": {"target": "example", "index": 0},
+            },
+            {
+                "say": (
+                    "The man is doing the seeing, so he is the subject. The dog is the one "
+                    "being seen. That's the object."
+                ),
+                "cue": {"target": "block", "index": 0},
+            },
+            {
+                "say": (
+                    "With a masculine noun, the article changes when it is the object. "
+                    "Listen. {de:Der Hund. Den Hund.}"
+                ),
+            },
+            {
+                "say": "Here's another one. {de:Ich kaufe einen Kuchen.}",
+                "cue": {"target": "example", "index": 1},
+            },
+        ],
+        "checks": [
+            {
+                "question": "How do you say: I see the dog?",
+                "expected": ["Ich sehe den Hund."],
+                "hint_en": "The dog is the object.",
+            }
+        ],
+    },
+}
+
+_NARRATION_FIELDS = """\
+`narration` is an object on the slide. Every slide must have one (an error otherwise).
+
+- `steps` (1 or more): played in order. Each step has `say` (speech markup, see below) and
+  optionally `cue`, what the slide highlights while that step plays.
+- `cue` is `{"target": ..., "index": ...}`. `target` is one of `title`, `explanation`, `example`,
+  `say_it`, `block`. `index` (counting from 0) is required for `example` and `block` and not
+  allowed for the others. `example` points at `examples[index]`, `block` at `blocks[index]`,
+  `say_it` needs the slide to have `say_it`. An index past the end is an error.
+- `checks` (1 or 2): quick-check questions played after the steps. Each has `question` (speech
+  markup, spoken to the learner), `expected` (1 or more accepted German answers, plain text with
+  no markup; the learner may say or type one) and optionally `hint_en` (plain English).
+"""
+
+_NARRATION_STYLE = """\
+Style, in short: a friendly English teacher explains and a German native voice speaks the German.
+
+- English is the default. German goes inside `{de:...}`.
+- The two voices hand over only between sentences. A `{de:...}` segment is one or more whole
+  sentences or phrases that end with `.`, `!` or `?`. What comes before it is nothing or an
+  English sentence ending in `.`, `!`, `?` or `:`. What comes after it is nothing or a new English
+  sentence that starts with a capital letter or digit.
+- Never put a German word inside an English sentence. Refer to a German word in English indirectly
+  ("this article", "the masculine form", "the ending"), or let the German voice say it in its own
+  sentence.
+- The German voice reads every example on the slide aloud, with a `cue` to that example. Quote the
+  example exactly as in `examples[].de`.
+- Use `cue` to point at blocks (`{"target": "block", "index": 0}`) while you talk about them.
+- Keep it short and spoken: at most 8 steps and about 150 English words per slide. Contractions
+  are fine. Do not use markdown, brackets, lists, emoji or IPA, and do not read symbols aloud.
+  Do not leave 3 or more steps in a row with no German and no cue.
+- Quick checks ask for a short German answer the learner can say or type. `expected` lists every
+  natural correct variant (for example with and without a pronoun).
+
+Good and bad:
+
+- Bad: `Hund is masculine, so {de:der} becomes {de:den}.` (German word inside an English
+  sentence). Good: `Listen. {de:Der Hund. Den Hund.}`
+- Bad: `Say {de:Guten Morgen} to a friend.` (no end punctuation, English continues after it).
+  Good: `Say this to a friend. {de:Guten Morgen!}`
+- Bad: `{de:Ich sehe den Hund.} means I see the dog.` (the English after it starts lowercase).
+  Good: `{de:Ich sehe den Hund.} That means: I see the dog.`
+- Bad: `Check the table (columns 1-3) -> only one form changes!` (brackets and symbols).
+  Good: `Look at the table. Only one form changes.`
+- Bad: a check with `"expected": ["{de:Ich sehe den Hund.}"]` (markup in an answer).
+  Good: `"expected": ["Ich sehe den Hund."]`
+- Bad: an example on the slide that no `{de:...}` segment reads. Good: a step that says it in
+  `{de:...}` with a cue to that example.
+"""
+
+
+def _narration_section() -> str:
+    example = json.dumps(NARRATION_EXAMPLE, indent=2, ensure_ascii=False)
+    return "\n".join(
+        [
+            "## Narration",
+            "",
+            _NARRATION_FIELDS,
+            "Speech markup: English by default, German inside `{de:...}`. It is spoken aloud.",
+            "",
+            _NARRATION_STYLE,
+            "A complete slide (its examples are read aloud, one block is pointed at, one quick "
+            "check follows):",
+            "",
+            "```json",
+            example,
+            "```",
+            "",
+        ]
+    )
+
 
 _JSON_TYPES = {
     "string": "text",
@@ -207,7 +333,16 @@ def render_blocks_markdown() -> str:
         "schema is `content/schema/lesson-bundle.schema.json`.\n"
     )
     return (
-        "\n".join([header, _size_rules(), GUIDE, "## Blocks\n", "\n\n".join(sections)]).rstrip()
+        "\n".join(
+            [
+                header,
+                _size_rules(),
+                GUIDE,
+                _narration_section(),
+                "## Blocks\n",
+                "\n\n".join(sections),
+            ]
+        ).rstrip()
         + "\n"
     )
 
