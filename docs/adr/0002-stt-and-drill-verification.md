@@ -1,6 +1,6 @@
 # 0002: Parakeet for open transcription, a phoneme CTC for drill answers
 
-Status: accepted
+Status: superseded by [0003](0003-whisper-open-transcription-verified-clips.md). The numbers below came from recordings that were never checked by ear; several did not contain the form they were meant to. Kept for history only.
 
 ## Context
 

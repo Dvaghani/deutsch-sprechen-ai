@@ -34,7 +34,7 @@ Update the status column at the end of each phase.
 
 **Done when** both scripts run on my laptop and report latency per stage. I then record the clips, and we choose the STT model from the numbers.
 
-Chosen: Parakeet for open transcription, and the phoneme CTC (`wav2vec2-lv-60-espeak-cv-ft`) to verify drill answers by scoring the expected and known-wrong answers; see `docs/adr/0002-stt-and-drill-verification.md`.
+Chosen (on verified clips): faster-whisper `small` for open transcription, and the phoneme CTC (`wav2vec2-lv-60-espeak-cv-ft`) with soft feedback to verify drill answers; see `docs/adr/0003-whisper-open-transcription-verified-clips.md` (supersedes 0002).
 
 ## Phase 2: LLM adapter
 

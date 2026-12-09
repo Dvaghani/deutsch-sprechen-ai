@@ -62,7 +62,7 @@ lands on the internal disk.
 ```bash
 make models        # idempotent; downloads Parakeet int8 (~670 MB), faster-whisper small (~490 MB), Piper Thorsten (~63 MB), wav2vec2 espeak-phoneme CTC (~635 MB)
 make roundtrip                                      # mic -> STT -> Piper -> speakers, seconds per stage
-make roundtrip ARGS="--stt whisper --once"           # other backend (parakeet, whisper), one turn
+make roundtrip ARGS="--stt parakeet --once"          # comparison backend (default whisper), one turn
 make roundtrip ARGS="--input-wav some.wav --once --no-playback"   # measure latency without speaking
 make test-integration                               # slow tests with the real models
 ```
@@ -73,7 +73,12 @@ The STT error test measures whether deliberate learner mistakes survive transcri
 2. `make record-clip N=01` for each clip (writes `eval/stt_errors/01.wav`, 16 kHz mono). The recordings are your own voice, so they
    stay local: `*.wav` is gitignored and never committed. Later, `make record-clip N=01 ARGS=--correct`
    records the corrected sentence as `01-correct.wav` (see below); `stt-eval` ignores those files.
-3. `make stt-eval` reports per clip and in total: survived / corrected / other, WER and
+3. `make review-clips` (verify what you recorded): plays each clip with its sentence and the target
+   word highlighted; you answer matches / doesn't match. Verdicts go to the local, gitignored
+   `eval/stt_errors/review.json`. Evals skip mismatches and, once `review.json` exists, use only
+   verified clips (`ARGS=--include-unreviewed` to override). `make record-clip` plays each take back
+   (keep / redo) and marks kept takes verified; `ARGS=--no-playback` skips that.
+4. `make stt-eval` reports per clip and in total: survived / corrected / other, WER and
    real-time factor per backend, then one comparison table (with a count of transcripts that
    drifted into another language). The two backends (`parakeet`, `whisper`) are loaded
    one after the other, never together. Pick one with `make stt-eval ARGS="--backends parakeet"`.
@@ -85,7 +90,7 @@ checked differently: `make stt-candidates` scores a short list of candidate sent
 (`[spoken, corrected]`, built from each clip's `mistakes[0]`) as log P(candidate | audio) with a
 wav2vec2 CTC phoneme model that has no language model, and the highest wins. Candidates are
 phonemized with the `espeak-ng` command line. Why this model and not Parakeet or a character
-model: [docs/adr/0002-stt-and-drill-verification.md](docs/adr/0002-stt-and-drill-verification.md).
+model: [docs/adr/0002-stt-and-drill-verification.md](docs/adr/0002-stt-and-drill-verification.md); results on verified clips and the current decision: [docs/adr/0003-whisper-open-transcription-verified-clips.md](docs/adr/0003-whisper-open-transcription-verified-clips.md).
 
 Sets: **A** your real clips (the sentence with the mistake: expect "spoken"); **B-real** your
 `NN-correct.wav` clips (expect "corrected"); **B** Piper saying the corrected sentence and **C**

@@ -20,7 +20,7 @@ logger = logging.getLogger("speech_roundtrip")
 
 def parse_args(argv: list[str] | None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--stt", choices=STT_BACKENDS, default="parakeet")
+    parser.add_argument("--stt", choices=STT_BACKENDS, default="whisper")
     parser.add_argument("--once", action="store_true", help="run one turn, then exit")
     parser.add_argument("--input-wav", type=Path, help="use this file instead of the microphone")
     parser.add_argument("--no-playback", action="store_true", help="do not play the audio")
