@@ -1,0 +1,592 @@
+{
+  "lesson": {
+    "lesson_id": "A1-modal-02",
+    "skill_ids": ["grammar.modal_verbs_2"],
+    "level": "A1",
+    "goal": "Talk about duties and rules with müssen and dürfen",
+    "slides": [
+      {
+        "title": "müssen: to have to",
+        "explanation_en": "müssen means must or to have to. It works like können: the modal verb in position 2, the second verb in the infinitive at the end. In the singular the ü loses its dots: ich muss, du musst, er muss. ich muss and er muss have no ending.",
+        "examples": [
+          {"de": "Ich muss heute arbeiten.", "en": "I have to work today.", "highlight": ["muss", "arbeiten"]},
+          {"de": "Du musst viel lernen.", "en": "You have to study a lot.", "highlight": ["musst", "lernen"]},
+          {"de": "Wir müssen einkaufen.", "en": "We have to go shopping.", "highlight": ["müssen", "einkaufen"]}
+        ],
+        "say_it": "Ich muss heute arbeiten.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "müssen",
+            "en": "must, to have to",
+            "tense": "present",
+            "forms": {"ich": "muss", "du": "musst", "er_sie_es": "muss", "wir": "müssen", "ihr": "müsst", "sie_Sie": "müssen"},
+            "highlight": ["ich", "du", "er_sie_es"],
+            "irregular_note_en": "ü becomes u in the singular; ich muss and er/sie/es muss have no ending."
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "muss", "role": "verb"},
+              {"text": "heute", "role": "time"},
+              {"text": "arbeiten", "role": "verb_part"}
+            ],
+            "highlight_position": 4,
+            "caption_en": "muss in position 2, the infinitive arbeiten at the end."
+          }
+        ]
+      },
+      {
+        "title": "dürfen: may, to be allowed to",
+        "explanation_en": "dürfen means may or to be allowed to. Use it to ask for permission and to talk about what is allowed. In the singular ü becomes a: ich darf, du darfst, er darf.",
+        "examples": [
+          {"de": "Darf ich das Fenster öffnen?", "en": "May I open the window?", "highlight": ["Darf", "öffnen"]},
+          {"de": "Du darfst heute lange fernsehen.", "en": "You may watch TV for a long time today.", "highlight": ["darfst", "fernsehen"]},
+          {"de": "Darf ich hier parken?", "en": "May I park here?", "highlight": ["Darf", "parken"]}
+        ],
+        "say_it": "Darf ich das Fenster öffnen?",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "dürfen",
+            "en": "may, to be allowed to",
+            "tense": "present",
+            "forms": {"ich": "darf", "du": "darfst", "er_sie_es": "darf", "wir": "dürfen", "ihr": "dürft", "sie_Sie": "dürfen"},
+            "highlight": ["ich", "du", "er_sie_es"],
+            "irregular_note_en": "ü becomes a in the singular; ich darf and er/sie/es darf have no ending."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Darf ich ...? is the polite way to ask for permission: Darf ich das Fenster öffnen?"
+          }
+        ]
+      },
+      {
+        "title": "man: rules for everyone",
+        "explanation_en": "Rules and signs often use man (one, you, people in general) with dürfen or müssen. man always takes the er/sie/es form: man darf, man muss.",
+        "examples": [
+          {"de": "Hier darf man nicht rauchen.", "en": "You must not smoke here.", "highlight": ["darf", "man"]},
+          {"de": "Hier muss man leise sein.", "en": "You have to be quiet here.", "highlight": ["muss", "man"]},
+          {"de": "Hier darf man parken.", "en": "You may park here.", "highlight": ["darf", "man"]}
+        ],
+        "say_it": "Hier darf man nicht rauchen.",
+        "blocks": [
+          {
+            "type": "picture_scene",
+            "pictures": [
+              {"picture": "no_smoking", "label_de": "Hier darf man nicht rauchen."},
+              {"picture": "no_mobile_phones", "label_de": "Hier darf man nicht telefonieren."},
+              {"picture": "no_bicycles", "label_de": "Hier darf man nicht Rad fahren."}
+            ],
+            "caption_en": "Signs: what you must not do here"
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Hier", "role": "place"},
+              {"text": "darf", "role": "verb"},
+              {"text": "man", "role": "subject"},
+              {"text": "nicht", "role": "negation"},
+              {"text": "rauchen", "role": "verb_part"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Hier in position 1, darf in position 2, man after it, the infinitive at the end."
+          }
+        ]
+      },
+      {
+        "title": "Separable verbs after a modal verb",
+        "explanation_en": "After müssen or dürfen a separable verb does not split. It stays in one piece, in the infinitive, at the end of the sentence.",
+        "examples": [
+          {"de": "Wir müssen früh aufstehen.", "en": "We have to get up early.", "highlight": ["müssen", "aufstehen"]},
+          {"de": "Ich muss heute einkaufen.", "en": "I have to go shopping today.", "highlight": ["muss", "einkaufen"]},
+          {"de": "Du musst dein Zimmer aufräumen.", "en": "You have to tidy up your room.", "highlight": ["musst", "aufräumen"]}
+        ],
+        "say_it": "Wir müssen früh aufstehen.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich stehe um sechs Uhr auf.",
+            "after": "Ich muss um sechs Uhr aufstehen.",
+            "label_en": "With müssen, aufstehen goes to the end in one piece"
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Wir", "role": "subject"},
+              {"text": "müssen", "role": "verb"},
+              {"text": "früh", "role": "time"},
+              {"text": "aufstehen", "role": "verb_part"}
+            ],
+            "highlight_position": 4,
+            "caption_en": "The whole infinitive aufstehen comes last."
+          }
+        ]
+      },
+      {
+        "title": "nicht müssen or nicht dürfen?",
+        "explanation_en": "Be careful with the negative. nicht müssen means \"don't have to\": it is not necessary, but you can. nicht dürfen means \"must not\": it is forbidden. English \"must not\" is dürfen + nicht in German.",
+        "examples": [
+          {"de": "Du musst nicht kommen.", "en": "You don't have to come.", "highlight": ["musst", "nicht"]},
+          {"de": "Hier darf man nicht parken.", "en": "You must not park here.", "highlight": ["darf", "nicht"]},
+          {"de": "Morgen muss ich nicht arbeiten.", "en": "Tomorrow I don't have to work.", "highlight": ["muss", "nicht"]}
+        ],
+        "say_it": "Du musst nicht kommen.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Du musst heute arbeiten.",
+            "after": "Du musst heute nicht arbeiten.",
+            "label_en": "nicht müssen: you don't have to (but you can)"
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Du musst nicht kommen = You don't have to come. Du darfst nicht kommen = You are not allowed to come. Don't translate \"must not\" with müssen!"
+          }
+        ]
+      },
+      {
+        "title": "Duties and rules",
+        "explanation_en": "These verbs often come with müssen and dürfen. They all go to the end of the sentence in the infinitive.",
+        "examples": [
+          {"de": "Wir müssen zehn Minuten warten.", "en": "We have to wait ten minutes.", "highlight": ["müssen", "warten"]},
+          {"de": "Muss ich jetzt bezahlen?", "en": "Do I have to pay now?", "highlight": ["Muss", "bezahlen"]}
+        ],
+        "say_it": "Muss ich jetzt bezahlen?",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Duties and rules",
+            "items": [
+              {"de": "arbeiten", "en": "to work", "picture": "briefcase"},
+              {"de": "lernen", "en": "to learn, to study", "picture": "books"},
+              {"de": "aufräumen", "en": "to tidy up", "picture": "broom"},
+              {"de": "warten", "en": "to wait", "picture": "hourglass_not_done"},
+              {"de": "bezahlen", "en": "to pay", "picture": "credit_card"},
+              {"de": "parken", "en": "to park", "picture": "p_button"},
+              {"de": "rauchen", "en": "to smoke", "picture": "cigarette"},
+              {"de": "telefonieren", "en": "to make a phone call", "picture": "telephone_receiver"},
+              {"de": "das Fenster öffnen", "en": "to open the window", "picture": "window"},
+              {"de": "leise sein", "en": "to be quiet", "picture": "shushing_face"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Can I go to the cinema?",
+        "explanation_en": "Listen to the dialogue. Lukas asks his mother for permission. Notice darf for permission and muss for what he has to do.",
+        "examples": [
+          {"de": "Darf ich ins Kino gehen?", "en": "May I go to the cinema?", "highlight": ["Darf", "gehen"]}
+        ],
+        "say_it": "Darf ich heute Abend ins Kino gehen?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Asking for permission",
+            "lines": [
+              {"speaker": "Lukas", "avatar": "boy", "de": "Mama, darf ich heute Abend ins Kino gehen?", "en": "Mum, may I go to the cinema this evening?", "highlight": ["darf", "gehen"]},
+              {"speaker": "Mama", "avatar": "woman", "de": "Musst du nicht lernen? Du hast morgen einen Test.", "en": "Don't you have to study? You have a test tomorrow.", "highlight": ["Musst", "lernen"]},
+              {"speaker": "Lukas", "avatar": "boy", "de": "Ich lerne am Nachmittag. Bitte!", "en": "I'll study in the afternoon. Please!", "highlight": []},
+              {"speaker": "Mama", "avatar": "woman", "de": "Okay, du darfst gehen. Aber du musst um zehn Uhr zu Hause sein.", "en": "Okay, you may go. But you have to be home at ten o'clock.", "highlight": ["darfst", "musst", "sein"]},
+              {"speaker": "Lukas", "avatar": "boy", "de": "Darf ich bis elf Uhr bleiben?", "en": "May I stay until eleven o'clock?", "highlight": ["Darf", "bleiben"]},
+              {"speaker": "Mama", "avatar": "woman", "de": "Nein. Morgen musst du früh aufstehen.", "en": "No. Tomorrow you have to get up early.", "highlight": ["musst", "aufstehen"]},
+              {"speaker": "Lukas", "avatar": "boy", "de": "Okay. Danke, Mama!", "en": "Okay. Thanks, Mum!", "highlight": []}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with müssen and dürfen. The second verb is always the full infinitive with -en, and it stands at the very end.",
+        "examples": [
+          {"de": "Er muss arbeiten.", "en": "He has to work.", "highlight": ["muss", "arbeiten"]}
+        ],
+        "say_it": "Wir müssen heute früh aufstehen.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wir müssen heute früh aufstehe.", "en": null},
+            "right": {"de": "Wir müssen heute früh aufstehen.", "en": "We have to get up early today."},
+            "note_en": "After a modal verb use the full infinitive with -en."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er muss arbeitet.", "en": null},
+            "right": {"de": "Er muss arbeiten.", "en": "He has to work."},
+            "note_en": "The second verb is an infinitive at the end."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er musst heute lernen.", "en": null},
+            "right": {"de": "Er muss heute lernen.", "en": "He has to study today."},
+            "note_en": "er muss has no ending, just like er kann."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "müssen: muss, musst, muss, müssen, müsst, müssen",
+      "dürfen: darf, darfst, darf, dürfen, dürft, dürfen",
+      "Modal verb in position 2, the second verb in the infinitive at the end; separable verbs stay together: Ich muss früh aufstehen",
+      "man takes the er/sie/es form: Hier darf man nicht rauchen",
+      "nicht müssen = don't have to; nicht dürfen = must not"
+    ],
+    "vocab": [
+      {"de": "müssen", "en": "must, to have to", "audio": true},
+      {"de": "dürfen", "en": "may, to be allowed to", "audio": true},
+      {"de": "man", "en": "one, you (people in general)", "audio": true},
+      {"de": "arbeiten", "en": "to work", "audio": true, "picture": "briefcase"},
+      {"de": "lernen", "en": "to learn, to study", "audio": true, "picture": "books"},
+      {"de": "aufstehen", "en": "to get up", "audio": true, "picture": "alarm_clock"},
+      {"de": "aufräumen", "en": "to tidy up", "audio": true, "picture": "broom"},
+      {"de": "einkaufen", "en": "to go shopping", "audio": true, "picture": "shopping_cart"},
+      {"de": "warten", "en": "to wait", "audio": true, "picture": "hourglass_not_done"},
+      {"de": "bezahlen", "en": "to pay", "audio": true, "picture": "credit_card"},
+      {"de": "parken", "en": "to park", "audio": true, "picture": "p_button"},
+      {"de": "rauchen", "en": "to smoke", "audio": true, "picture": "cigarette"},
+      {"de": "telefonieren", "en": "to make a phone call", "audio": true, "picture": "telephone_receiver"},
+      {"de": "öffnen", "en": "to open", "audio": true},
+      {"de": "bleiben", "en": "to stay", "audio": true},
+      {"de": "das Fenster", "en": "window", "audio": true, "picture": "window"},
+      {"de": "die Tür", "en": "door", "audio": true, "picture": "door"},
+      {"de": "das Handy", "en": "mobile phone", "audio": true, "picture": "mobile_phone"},
+      {"de": "die Minute", "en": "minute", "audio": true, "picture": "stopwatch"},
+      {"de": "der Test", "en": "test", "audio": true, "picture": "memo"},
+      {"de": "die Hausaufgaben", "en": "homework", "audio": true, "picture": "notebook"},
+      {"de": "leise", "en": "quiet", "audio": true, "picture": "shushing_face"},
+      {"de": "hier", "en": "here", "audio": true},
+      {"de": "morgen", "en": "tomorrow", "audio": true},
+      {"de": "früh", "en": "early", "audio": true},
+      {"de": "viel", "en": "a lot, much", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-modal-02-01",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of müssen.",
+      "prompt_de": "Er ___ heute arbeiten.",
+      "expected": ["Er muss heute arbeiten."],
+      "wrong_answers": ["Er musst heute arbeiten.", "Er müsst heute arbeiten."],
+      "hint_en": "er muss has no ending.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-02",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of dürfen.",
+      "prompt_de": "___ du heute ins Kino gehen?",
+      "expected": ["Darfst du heute ins Kino gehen?"],
+      "wrong_answers": ["Dürfst du heute ins Kino gehen?"],
+      "hint_en": "ü becomes a in the singular.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-03",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of aufstehen.",
+      "prompt_de": "Wir müssen heute früh ___.",
+      "expected": ["Wir müssen heute früh aufstehen."],
+      "wrong_answers": ["Wir müssen heute früh aufstehe.", "Wir müssen heute früh stehen auf."],
+      "hint_en": "After a modal verb: the full infinitive, in one piece.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-04",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of arbeiten.",
+      "prompt_de": "Er muss am Samstag ___.",
+      "expected": ["Er muss am Samstag arbeiten."],
+      "wrong_answers": ["Er muss am Samstag arbeitet."],
+      "hint_en": "The second verb is an infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-05",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of dürfen.",
+      "prompt_de": "Hier ___ man nicht rauchen.",
+      "choices": ["darf", "darfst", "dürfen"],
+      "expected": ["darf"],
+      "wrong_answers": ["dürfen", "darfst"],
+      "hint_en": "man takes the er/sie/es form.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-06",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "What does \"Du musst nicht kommen\" mean?",
+      "choices": ["You don't have to come.", "You must not come.", "You can't come."],
+      "expected": ["You don't have to come."],
+      "wrong_answers": ["You must not come."],
+      "hint_en": "nicht müssen is not the same as English must not.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-07",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: muss / einkaufen / heute / ich",
+      "expected": ["Ich muss heute einkaufen.", "Heute muss ich einkaufen."],
+      "wrong_answers": ["Ich muss einkaufen heute.", "Heute ich muss einkaufen."],
+      "hint_en": "The infinitive goes to the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-08",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Make a question: ich / öffnen / das Fenster / darf",
+      "expected": ["Darf ich das Fenster öffnen?"],
+      "wrong_answers": ["Darf ich öffnen das Fenster?"],
+      "hint_en": "Modal verb first, infinitive last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-09",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: nicht / man / hier / parken / darf",
+      "expected": ["Hier darf man nicht parken.", "Man darf hier nicht parken."],
+      "wrong_answers": ["Hier man darf nicht parken.", "Hier darf man parken nicht."],
+      "hint_en": "Verb in position 2, nicht before the infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-10",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: You (du) have to study a lot.",
+      "expected": ["Du musst viel lernen."],
+      "wrong_answers": ["Du muss viel lernen.", "Du musst lernen viel."],
+      "hint_en": "du musst, lernen at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-11",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Tomorrow I don't have to work.",
+      "expected": ["Morgen muss ich nicht arbeiten.", "Ich muss morgen nicht arbeiten."],
+      "wrong_answers": ["Morgen darf ich nicht arbeiten.", "Morgen ich muss nicht arbeiten."],
+      "hint_en": "don't have to = nicht müssen.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-12",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Morgen muss ich früh aufstehen.",
+      "expected": ["Morgen muss ich früh aufstehen."],
+      "wrong_answers": ["Morgen muss ich früh aufstehe.", "Morgen ich muss früh aufstehen."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-13",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Paul have to do today?",
+      "audio_de": "Paul muss heute einkaufen und kochen.",
+      "choices": ["einkaufen und kochen", "arbeiten und lernen", "aufräumen und kochen"],
+      "expected": ["einkaufen und kochen"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-14",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Can you park here?",
+      "audio_de": "Hier darf man nicht parken.",
+      "choices": ["Yes, you may park here.", "No, you must not park here.", "You have to park here."],
+      "expected": ["No, you must not park here."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-15",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does the teacher tell Mia?",
+      "audio_de": "Mia, du musst morgen nicht kommen.",
+      "choices": ["She has to come tomorrow.", "She doesn't have to come tomorrow.", "She is not allowed to come tomorrow."],
+      "expected": ["She doesn't have to come tomorrow."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-16",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. When does Lukas have to be home?",
+      "choices": ["um sechs Uhr", "um sieben Uhr", "um acht Uhr"],
+      "expected": ["um sieben Uhr"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Football after school",
+          "lines": [
+            {"speaker": "Lukas", "avatar": "boy", "de": "Papa, darf ich heute Fußball spielen?", "en": "Dad, may I play football today?", "highlight": ["darf", "spielen"]},
+            {"speaker": "Papa", "avatar": "man", "de": "Ja, aber du musst um sieben Uhr zu Hause sein.", "en": "Yes, but you have to be home at seven o'clock.", "highlight": ["musst", "sein"]},
+            {"speaker": "Lukas", "avatar": "boy", "de": "Muss ich vorher aufräumen?", "en": "Do I have to tidy up before?", "highlight": ["Muss", "aufräumen"]},
+            {"speaker": "Papa", "avatar": "man", "de": "Nein, das musst du nicht. Aber morgen musst du aufräumen.", "en": "No, you don't have to. But tomorrow you have to tidy up.", "highlight": ["musst", "aufräumen"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-17",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich muss heute arbeiten.",
+      "expected": ["Ich muss heute arbeiten."],
+      "wrong_answers": ["Ich musst heute arbeiten.", "Ich muss arbeiten heute."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-18",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Hier darf man nicht rauchen.",
+      "expected": ["Hier darf man nicht rauchen."],
+      "wrong_answers": ["Hier man darf nicht rauchen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-19",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er muss am Samstag arbeiten.",
+      "expected": ["Er muss am Samstag arbeiten."],
+      "wrong_answers": ["Er muss am Samstag arbeitet.", "Er musst am Samstag arbeiten."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-20",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say one thing you have to do today.",
+      "prompt_de": "Was musst du heute machen?",
+      "expected": ["Ich muss heute arbeiten.", "Ich muss heute einkaufen.", "Ich muss heute lernen."],
+      "wrong_answers": ["Ich muss arbeiten heute.", "Ich muss heute arbeitet.", "Ich musst heute einkaufen."],
+      "accept_rule": "Ich muss + any activity as an infinitive at the very end; separable verbs in one piece (einkaufen, aufräumen).",
+      "hint_en": "Ich muss heute + infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-21",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "A guest wants to smoke in your flat. Say no: smoking is not allowed here.",
+      "prompt_de": "Darf man hier rauchen?",
+      "expected": ["Nein, hier darf man nicht rauchen.", "Nein, man darf hier nicht rauchen."],
+      "wrong_answers": ["Nein, hier muss man nicht rauchen.", "Nein, hier man darf nicht rauchen."],
+      "accept_rule": "A negative answer with darf + nicht + rauchen at the end; muss nicht is wrong because it means don't have to.",
+      "hint_en": "must not = nicht dürfen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-22",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: We have to get up early.",
+      "expected": ["Wir müssen früh aufstehen."],
+      "wrong_answers": ["Wir müssen früh stehen auf.", "Wir müssen aufstehen früh."],
+      "hint_en": "aufstehen stays together at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-23",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "These signs are at the entrance of a museum. Say what you must not do here. Start with \"Hier darf man nicht ...\".",
+      "expected": ["Hier darf man nicht rauchen, nicht telefonieren und nicht Rad fahren.", "Hier darf man nicht rauchen. Hier darf man nicht telefonieren. Hier darf man nicht Rad fahren."],
+      "wrong_answers": ["Hier muss man nicht rauchen, nicht telefonieren und nicht Rad fahren.", "Hier man darf nicht rauchen, nicht telefonieren und nicht Rad fahren."],
+      "accept_rule": "Hier darf man nicht + the three activities (rauchen, telefonieren, Rad fahren or Fahrrad fahren) as infinitives, in any order; muss nicht is wrong.",
+      "hint_en": "rauchen, telefonieren, Rad fahren.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "no_smoking", "label_de": null},
+            {"picture": "no_mobile_phones", "label_de": null},
+            {"picture": "no_bicycles", "label_de": null}
+          ],
+          "caption_en": "What must you not do here?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-modal-02-24",
+      "lesson_id": "A1-modal-02",
+      "skill_id": "grammar.modal_verbs_2",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are visiting a friend. It is very warm. Ask politely if you may open the window.",
+      "prompt_de": "Möchtest du etwas trinken?",
+      "expected": ["Darf ich das Fenster öffnen?", "Darf ich bitte das Fenster öffnen?", "Darf ich das Fenster aufmachen?"],
+      "wrong_answers": ["Darf ich öffnen das Fenster?", "Muss ich das Fenster öffnen?"],
+      "accept_rule": "A yes/no question starting with Darf ich, with das Fenster and the infinitive (öffnen or aufmachen) at the end.",
+      "hint_en": "Darf ich ... + infinitive at the end?",
+      "difficulty": 3
+    }
+  ]
+}

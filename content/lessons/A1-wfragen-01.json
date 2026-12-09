@@ -1,0 +1,683 @@
+{
+  "lesson": {
+    "lesson_id": "A1-wfragen-01",
+    "skill_ids": ["grammar.w_questions"],
+    "level": "A1",
+    "goal": "Ask W-questions with the verb directly after the question word",
+    "slides": [
+      {
+        "title": "Question word first, verb second",
+        "explanation_en": "A W-question starts with a question word. The conjugated verb comes directly after it, in position 2, and the subject follows the verb. Your voice goes down at the end.",
+        "examples": [
+          {"de": "Woher kommst du?", "en": "Where are you from?", "highlight": ["Woher", "kommst"]},
+          {"de": "Wie heißen Sie?", "en": "What is your name?", "highlight": ["Wie", "heißen"]}
+        ],
+        "say_it": "Woher kommst du?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Woher", "role": "question_word"},
+              {"text": "kommst", "role": "verb"},
+              {"text": "du", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Question word in position 1, verb in position 2, then the subject."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "The verb is in position 2 in statements too: Ich komme aus Indien. In a W-question the question word simply takes position 1."
+          }
+        ]
+      },
+      {
+        "title": "The question words",
+        "explanation_en": "Almost all question words start with w. Learn them together with a typical answer.",
+        "examples": [
+          {"de": "Wer ist das?", "en": "Who is that?", "highlight": ["Wer"]},
+          {"de": "Was machst du?", "en": "What are you doing?", "highlight": ["Was"]},
+          {"de": "Wie viel kostet das?", "en": "How much does that cost?", "highlight": ["Wie", "viel"]}
+        ],
+        "say_it": "Wer ist das?",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Question words",
+            "items": [
+              {"de": "wer", "en": "who", "picture": "bust_in_silhouette"},
+              {"de": "was", "en": "what", "picture": "red_question_mark"},
+              {"de": "wo", "en": "where", "picture": "round_pushpin"},
+              {"de": "woher", "en": "where from", "picture": "airplane_arrival"},
+              {"de": "wohin", "en": "where to", "picture": "airplane_departure"},
+              {"de": "wie", "en": "how", "picture": null},
+              {"de": "wann", "en": "when", "picture": "spiral_calendar"},
+              {"de": "warum", "en": "why", "picture": null},
+              {"de": "wie viel", "en": "how much", "picture": "coin"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "wo, woher, wohin",
+        "explanation_en": "These three are easy to mix up. wo asks for a place: In Berlin. woher asks where someone comes from: Aus Indien. wohin asks for a direction: Nach Hause.",
+        "examples": [
+          {"de": "Wo wohnst du? – In Berlin.", "en": "Where do you live? – In Berlin.", "highlight": ["Wo"]},
+          {
+            "de": "Woher kommst du? – Aus Indien.",
+            "en": "Where are you from? – From India.",
+            "highlight": ["Woher"]
+          },
+          {
+            "de": "Wohin gehst du? – Nach Hause.",
+            "en": "Where are you going? – Home.",
+            "highlight": ["Wohin"]
+          }
+        ],
+        "say_it": "Wo wohnst du?",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "her means towards the speaker, hin means away: woher = from where, wohin = to where. Plain wo is just where."
+          }
+        ]
+      },
+      {
+        "title": "wie, wann, warum, wie viel",
+        "explanation_en": "wie asks how, and is also used for names: Wie heißt du? wann asks for a time, warum asks for a reason and wie viel asks for an amount or a price.",
+        "examples": [
+          {"de": "Wie geht es dir?", "en": "How are you?", "highlight": ["Wie"]},
+          {
+            "de": "Wann beginnt der Kurs? – Morgen.",
+            "en": "When does the course start? – Tomorrow.",
+            "highlight": ["Wann"]
+          },
+          {"de": "Warum lernst du Deutsch?", "en": "Why are you learning German?", "highlight": ["Warum"]}
+        ],
+        "say_it": "Wann beginnt der Kurs?",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "What is your name? is Wie heißt du? or Wie heißen Sie?, with wie, not was."
+          }
+        ]
+      },
+      {
+        "title": "The verb matches the subject",
+        "explanation_en": "The question word doesn't change the verb ending. The verb still matches the subject that comes after it: du takes -st, er/sie/es -t, Sie -en.",
+        "examples": [
+          {"de": "Woher kommt er?", "en": "Where is he from?", "highlight": ["kommt"]},
+          {"de": "Was macht ihr?", "en": "What are you (all) doing?", "highlight": ["macht"]},
+          {"de": "Wo wohnen Sie?", "en": "Where do you live?", "highlight": ["wohnen"]}
+        ],
+        "say_it": "Wo wohnst du?",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Wo wohnen du?",
+            "after": "Wo wohnst du?",
+            "label_en": "du takes the ending -st"
+          },
+          {
+            "type": "conjugation_table",
+            "verb": "kommen",
+            "en": "to come",
+            "tense": "present",
+            "forms": {
+              "ich": "komme",
+              "du": "kommst",
+              "er_sie_es": "kommt",
+              "wir": "kommen",
+              "ihr": "kommt",
+              "sie_Sie": "kommen"
+            },
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": null
+          }
+        ]
+      },
+      {
+        "title": "From statement to question",
+        "explanation_en": "To make a W-question from a statement, put the question word in position 1. The verb stays in position 2 and the subject moves behind it. English uses do or does here; German doesn't.",
+        "examples": [
+          {"de": "Du kommst aus Indien.", "en": "You come from India.", "highlight": ["kommst"]},
+          {"de": "Woher kommst du?", "en": "Where do you come from?", "highlight": ["Woher", "kommst"]}
+        ],
+        "say_it": "Wo wohnt Anna?",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Du kommst aus Indien.",
+            "after": "Woher kommst du?",
+            "label_en": "Question word in position 1, verb stays in position 2"
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Wo", "role": "question_word"},
+              {"text": "wohnt", "role": "verb"},
+              {"text": "Anna", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Wo wohnt Anna? The subject comes after the verb."
+          }
+        ]
+      },
+      {
+        "title": "At the language school",
+        "explanation_en": "Listen to the dialogue. The secretary asks Ravi many W-questions with Sie. Each time the verb comes right after the question word.",
+        "examples": [
+          {
+            "de": "Wann beginnt der Kurs?",
+            "en": "When does the course start?",
+            "highlight": ["Wann", "beginnt"]
+          }
+        ],
+        "say_it": "Woher kommen Sie?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Signing up for a course",
+            "lines": [
+              {
+                "speaker": "Sekretärin",
+                "avatar": "woman_office_worker",
+                "de": "Guten Tag! Wie heißen Sie?",
+                "en": "Good afternoon! What is your name?",
+                "highlight": ["Wie", "heißen"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man",
+                "de": "Ich heiße Ravi Kumar.",
+                "en": "My name is Ravi Kumar.",
+                "highlight": []
+              },
+              {
+                "speaker": "Sekretärin",
+                "avatar": "woman_office_worker",
+                "de": "Woher kommen Sie, Herr Kumar?",
+                "en": "Where are you from, Mr Kumar?",
+                "highlight": ["Woher", "kommen"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man",
+                "de": "Ich komme aus Indien.",
+                "en": "I come from India.",
+                "highlight": []
+              },
+              {
+                "speaker": "Sekretärin",
+                "avatar": "woman_office_worker",
+                "de": "Und wo wohnen Sie?",
+                "en": "And where do you live?",
+                "highlight": ["wo", "wohnen"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man",
+                "de": "Ich wohne in Berlin.",
+                "en": "I live in Berlin.",
+                "highlight": []
+              },
+              {
+                "speaker": "Sekretärin",
+                "avatar": "woman_office_worker",
+                "de": "Was machen Sie in Berlin?",
+                "en": "What do you do in Berlin?",
+                "highlight": ["Was", "machen"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man",
+                "de": "Ich bin Ingenieur. Wann beginnt der Kurs?",
+                "en": "I'm an engineer. When does the course start?",
+                "highlight": ["Wann", "beginnt"]
+              },
+              {
+                "speaker": "Sekretärin",
+                "avatar": "woman_office_worker",
+                "de": "Der Kurs beginnt morgen.",
+                "en": "The course starts tomorrow.",
+                "highlight": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with W-questions. Put the verb right after the question word, and give it the ending that matches the subject.",
+        "examples": [{"de": "Woher kommst du?", "en": "Where are you from?", "highlight": ["kommst"]}],
+        "say_it": "Woher kommst du?",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Woher du kommst?", "en": null},
+            "right": {"de": "Woher kommst du?", "en": "Where are you from?"},
+            "note_en": "The verb comes right after the question word."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wo wohnen du?", "en": null},
+            "right": {"de": "Wo wohnst du?", "en": "Where do you live?"},
+            "note_en": "du takes the ending -st."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wie du heißt?", "en": null},
+            "right": {"de": "Wie heißt du?", "en": "What's your name?"},
+            "note_en": "The verb comes right after the question word."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "W-questions start with a question word: wer, was, wo, woher, wohin, wie, wann, warum, wie viel",
+      "The conjugated verb comes directly after the question word, then the subject",
+      "wo = where, woher = where from, wohin = where to",
+      "The verb ending still matches the subject: Wo wohnst du? Wo wohnen Sie?"
+    ],
+    "vocab": [
+      {"de": "wer", "en": "who", "audio": true, "picture": "bust_in_silhouette"},
+      {"de": "was", "en": "what", "audio": true, "picture": "red_question_mark"},
+      {"de": "wo", "en": "where", "audio": true, "picture": "round_pushpin"},
+      {"de": "woher", "en": "where from", "audio": true, "picture": "airplane_arrival"},
+      {"de": "wohin", "en": "where to", "audio": true, "picture": "airplane_departure"},
+      {"de": "wie", "en": "how", "audio": true},
+      {"de": "wann", "en": "when", "audio": true, "picture": "spiral_calendar"},
+      {"de": "warum", "en": "why", "audio": true},
+      {"de": "wie viel", "en": "how much", "audio": true, "picture": "coin"},
+      {"de": "heißen", "en": "to be called", "audio": true},
+      {"de": "kommen", "en": "to come", "audio": true},
+      {"de": "wohnen", "en": "to live", "audio": true, "picture": "house"},
+      {"de": "machen", "en": "to do, to make", "audio": true},
+      {"de": "gehen", "en": "to go, to walk", "audio": true, "picture": "person_walking"},
+      {"de": "beginnen", "en": "to begin, to start", "audio": true},
+      {"de": "kosten", "en": "to cost", "audio": true, "picture": "euro_banknote"},
+      {"de": "arbeiten", "en": "to work", "audio": true, "picture": "briefcase"},
+      {"de": "lernen", "en": "to learn", "audio": true, "picture": "open_book"},
+      {"de": "der Kurs", "en": "course, class", "audio": true, "picture": "teacher"},
+      {"de": "nach Hause", "en": "home (going home)", "audio": true, "picture": "house_with_garden"},
+      {"de": "heute", "en": "today", "audio": true},
+      {"de": "morgen", "en": "tomorrow", "audio": true, "picture": "tear_off_calendar"},
+      {"de": "die Frage", "en": "question", "audio": true, "picture": "red_question_mark"},
+      {"de": "die Antwort", "en": "answer", "audio": true, "picture": "speech_balloon"},
+      {"de": "der Ingenieur", "en": "engineer (man)", "audio": true, "picture": "man_technologist"},
+      {"de": "die Ingenieurin", "en": "engineer (woman)", "audio": true, "picture": "woman_technologist"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-wfragen-01-01",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the question word (wo, woher or wie). The answer is: Aus Spanien.",
+      "prompt_de": "___ kommst du?",
+      "expected": ["Woher kommst du?"],
+      "wrong_answers": ["Wo kommst du?"],
+      "hint_en": "The answer says where someone comes from.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-02",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the question word (wo, woher or wie). The answer is: In Berlin.",
+      "prompt_de": "___ wohnst du?",
+      "expected": ["Wo wohnst du?"],
+      "wrong_answers": ["Woher wohnst du?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-03",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the question word (was or wie). The answer is: Ich heiße Tom.",
+      "prompt_de": "___ heißt du?",
+      "expected": ["Wie heißt du?"],
+      "wrong_answers": ["Was heißt du?"],
+      "hint_en": "German asks how you are called.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-04",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of machen.",
+      "prompt_de": "Was ___ du heute?",
+      "expected": ["Was machst du heute?"],
+      "wrong_answers": ["Was machen du heute?", "Was macht du heute?"],
+      "hint_en": "du takes -st.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-05",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of wohnen.",
+      "prompt_de": "Wo ___ ihr?",
+      "expected": ["Wo wohnt ihr?"],
+      "wrong_answers": ["Wo wohnen ihr?"],
+      "hint_en": "ihr takes -t.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-06",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which question is correct?",
+      "choices": ["Woher du kommst?", "Woher kommst du?", "Woher kommen du?"],
+      "expected": ["Woher kommst du?"],
+      "wrong_answers": ["Woher du kommst?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-07",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the question word. The answer is: Morgen.",
+      "prompt_de": "___ beginnt der Kurs?",
+      "choices": ["Wann", "Wo", "Wer"],
+      "expected": ["Wann"],
+      "wrong_answers": ["Wo"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-08",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the question word. The answer is: Nach Hause.",
+      "prompt_de": "___ gehst du?",
+      "choices": ["Wo", "Woher", "Wohin"],
+      "expected": ["Wohin"],
+      "wrong_answers": ["Wo"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-09",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: wohnst / du / wo",
+      "expected": ["Wo wohnst du?"],
+      "wrong_answers": ["Wo du wohnst?"],
+      "hint_en": "The verb comes right after the question word.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-10",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Sie / heißen / wie",
+      "expected": ["Wie heißen Sie?"],
+      "wrong_answers": ["Wie Sie heißen?"],
+      "hint_en": "The verb comes right after the question word.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-11",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (du): What are you learning?",
+      "expected": ["Was lernst du?"],
+      "wrong_answers": ["Was du lernst?", "Was lernen du?"],
+      "hint_en": "German has no extra word for are ...ing.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-12",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (Sie): Where do you work?",
+      "expected": ["Wo arbeiten Sie?"],
+      "wrong_answers": ["Wo Sie arbeiten?", "Wo arbeitet Sie?"],
+      "hint_en": "German has no do in questions. The verb comes second.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-13",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the question.",
+      "audio_de": "Was machst du heute?",
+      "expected": ["Was machst du heute?"],
+      "wrong_answers": ["Was machen du heute?"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-14",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the question. What does the person want to know?",
+      "audio_de": "Woher kommst du?",
+      "choices": ["where you are from", "where you live", "where you are going"],
+      "expected": ["where you are from"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-15",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the question. Which answer fits?",
+      "audio_de": "Wo wohnen Sie?",
+      "choices": ["In Hamburg.", "Aus Hamburg.", "Morgen."],
+      "expected": ["In Hamburg."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-16",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the question. Which answer fits?",
+      "audio_de": "Wie viel kostet das?",
+      "choices": ["Zwei Euro.", "Aus Spanien.", "Ich heiße Max."],
+      "expected": ["Zwei Euro."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-17",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Where does Sara live now?",
+      "choices": ["in Wien", "in Italien", "in Berlin"],
+      "expected": ["in Wien"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Meeting at a party",
+          "lines": [
+            {
+              "speaker": "Tom",
+              "avatar": "man",
+              "de": "Hallo! Wie heißt du?",
+              "en": "Hi! What's your name?",
+              "highlight": ["Wie", "heißt"]
+            },
+            {
+              "speaker": "Sara",
+              "avatar": "woman",
+              "de": "Ich heiße Sara. Und du?",
+              "en": "My name is Sara. And you?",
+              "highlight": []
+            },
+            {
+              "speaker": "Tom",
+              "avatar": "man",
+              "de": "Ich bin Tom. Woher kommst du, Sara?",
+              "en": "I'm Tom. Where are you from, Sara?",
+              "highlight": ["Woher", "kommst"]
+            },
+            {
+              "speaker": "Sara",
+              "avatar": "woman",
+              "de": "Ich komme aus Italien.",
+              "en": "I come from Italy.",
+              "highlight": []
+            },
+            {
+              "speaker": "Tom",
+              "avatar": "man",
+              "de": "Und wo wohnst du jetzt?",
+              "en": "And where do you live now?",
+              "highlight": ["wo", "wohnst"]
+            },
+            {
+              "speaker": "Sara",
+              "avatar": "woman",
+              "de": "Ich wohne jetzt in Wien.",
+              "en": "I live in Vienna now.",
+              "highlight": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-18",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud.",
+      "prompt_de": "Woher kommst du?",
+      "expected": ["Woher kommst du?"],
+      "wrong_answers": ["Woher du kommst?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-19",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud.",
+      "prompt_de": "Wo wohnst du?",
+      "expected": ["Wo wohnst du?"],
+      "wrong_answers": ["Wo wohnen du?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-20",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud.",
+      "prompt_de": "Was machen Sie?",
+      "expected": ["Was machen Sie?"],
+      "wrong_answers": ["Was Sie machen?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-21",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Ask a friend in German: Where do you live?",
+      "expected": ["Wo wohnst du?"],
+      "wrong_answers": ["Wo du wohnst?", "Wo wohnen du?"],
+      "hint_en": "The verb comes right after wo.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-22",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Ask a new colleague (Sie): Where are you from?",
+      "expected": ["Woher kommen Sie?", "Wo kommen Sie her?"],
+      "wrong_answers": ["Woher Sie kommen?"],
+      "hint_en": "Use woher and the Sie form of kommen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-23",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question.",
+      "prompt_de": "Woher kommst du?",
+      "expected": ["Ich komme aus Indien."],
+      "wrong_answers": ["Ich kommst aus Indien."],
+      "accept_rule": "Ich komme aus + any country or city.",
+      "hint_en": "Answer with ich komme.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-24",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "The picture shows Anna's home. Ask Anna (du) where she lives.",
+      "expected": ["Wo wohnst du?", "Wo wohnst du, Anna?"],
+      "wrong_answers": ["Wo du wohnst?", "Wo wohnen du?"],
+      "accept_rule": "A question with wo and the du form of wohnen, with the verb right after wo.",
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [{"picture": "woman", "label_de": "Anna"}, {"picture": "house_with_garden", "label_de": null}],
+          "caption_en": "Ask Anna a question."
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-wfragen-01-25",
+      "lesson_id": "A1-wfragen-01",
+      "skill_id": "grammar.w_questions",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You meet a new neighbour and say Sie. Ask her name, where she comes from and what she does.",
+      "prompt_de": "Guten Tag!",
+      "expected": ["Wie heißen Sie? Woher kommen Sie? Was machen Sie?"],
+      "wrong_answers": [
+        "Wie Sie heißen? Woher Sie kommen? Was Sie machen?",
+        "Wie heißen Sie? Woher kommen Sie? Was macht Sie?"
+      ],
+      "accept_rule": "Three W-questions with Sie (Wie heißen Sie? Woher kommen Sie? Was machen Sie?), each with the verb right after the question word.",
+      "difficulty": 3
+    }
+  ]
+}

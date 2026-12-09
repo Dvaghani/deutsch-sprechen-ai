@@ -1,0 +1,605 @@
+{
+  "lesson": {
+    "lesson_id": "A1-gesundheit-01",
+    "skill_ids": ["vocab.body_health"],
+    "level": "A1",
+    "goal": "Name parts of the body, say what hurts and understand the doctor",
+    "slides": [
+      {
+        "title": "The body",
+        "explanation_en": "Learn the parts of the body with their article. You need them to tell a doctor what hurts.",
+        "examples": [
+          {"de": "Das ist meine Nase.", "en": "This is my nose.", "highlight": ["Nase"]},
+          {"de": "Mein Bauch ist voll.", "en": "My stomach is full.", "highlight": ["Bauch"]},
+          {"de": "Mein Arm ist stark.", "en": "My arm is strong.", "highlight": ["Arm"]}
+        ],
+        "say_it": "Das ist meine Nase.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "The body",
+            "items": [
+              {"de": "der Kopf", "en": "head", "picture": null},
+              {"de": "das Auge", "en": "eye", "picture": "eye"},
+              {"de": "das Ohr", "en": "ear", "picture": "ear"},
+              {"de": "die Nase", "en": "nose", "picture": "nose"},
+              {"de": "der Mund", "en": "mouth", "picture": "mouth"},
+              {"de": "der Zahn", "en": "tooth", "picture": "tooth"},
+              {"de": "der Hals", "en": "neck, throat", "picture": null},
+              {"de": "der Arm", "en": "arm", "picture": "flexed_biceps"},
+              {"de": "die Hand", "en": "hand", "picture": "raised_hand"},
+              {"de": "der Bauch", "en": "belly, stomach", "picture": null},
+              {"de": "der Rücken", "en": "back", "picture": null},
+              {"de": "das Bein", "en": "leg", "picture": "leg"},
+              {"de": "der Fuß", "en": "foot", "picture": "foot"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Two eyes, two hands: the plurals",
+        "explanation_en": "Many parts of the body come in pairs, so you often need the plural: die Augen, die Ohren, die Arme, die Beine. Two very common ones add an umlaut: die Hand becomes die Hände, der Fuß becomes die Füße. The possessive becomes meine in the plural.",
+        "examples": [
+          {"de": "Ich habe zwei Hände.", "en": "I have two hands.", "highlight": ["Hände"]},
+          {"de": "Meine Füße sind kalt.", "en": "My feet are cold.", "highlight": ["Füße"]},
+          {"de": "Seine Augen sind blau.", "en": "His eyes are blue.", "highlight": ["Augen"]}
+        ],
+        "say_it": "Ich habe zwei Hände.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Hand", "article": "die", "plural": "Hände", "en": "hand", "picture": "raised_hand"},
+          {"type": "noun_card", "noun": "Fuß", "article": "der", "plural": "Füße", "en": "foot", "picture": "foot"},
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "More plurals: das Auge, die Augen; das Ohr, die Ohren; das Bein, die Beine; der Zahn, die Zähne."
+          }
+        ]
+      },
+      {
+        "title": "What hurts? ... tut weh",
+        "explanation_en": "To say that something hurts, use wehtun. It is separable: tut goes in position 2 and weh goes to the end. One thing takes tut, several things take tun.",
+        "examples": [
+          {"de": "Mein Kopf tut weh.", "en": "My head hurts.", "highlight": ["tut", "weh"]},
+          {"de": "Meine Füße tun weh.", "en": "My feet hurt.", "highlight": ["tun", "weh"]},
+          {"de": "Tut dein Bauch weh?", "en": "Does your stomach hurt?", "highlight": ["Tut", "weh"]}
+        ],
+        "say_it": "Mein Kopf tut weh.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [{"text": "Mein Kopf", "role": "subject"}, {"text": "tut", "role": "verb"}, {"text": "weh", "role": "verb_part"}],
+            "highlight_position": 2,
+            "caption_en": "tut in position 2, weh at the end."
+          },
+          {
+            "type": "transform",
+            "before": "Mein Fuß tut weh.",
+            "after": "Meine Füße tun weh.",
+            "label_en": "Plural: tut becomes tun"
+          }
+        ]
+      },
+      {
+        "title": "Kopfschmerzen, Bauchschmerzen ...",
+        "explanation_en": "Another way to say what hurts: Ich habe + body part + Schmerzen, written as one word and without an article: Kopfschmerzen (headache), Bauchschmerzen (stomach ache), Rückenschmerzen (backache), Halsschmerzen (sore throat), Zahnschmerzen (toothache).",
+        "examples": [
+          {"de": "Ich habe Kopfschmerzen.", "en": "I have a headache.", "highlight": ["Kopfschmerzen"]},
+          {"de": "Er hat Rückenschmerzen.", "en": "He has backache.", "highlight": ["Rückenschmerzen"]},
+          {"de": "Hast du Halsschmerzen?", "en": "Do you have a sore throat?", "highlight": ["Halsschmerzen"]}
+        ],
+        "say_it": "Ich habe Kopfschmerzen.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Mein Kopf tut weh.",
+            "after": "Ich habe Kopfschmerzen.",
+            "label_en": "Two ways to say the same thing"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Kopf + Schmerzen = Kopfschmerzen: one word, always plural, no article."
+          }
+        ]
+      },
+      {
+        "title": "How do you feel? sein or haben",
+        "explanation_en": "Say how you feel with sein and an adjective: Ich bin krank, müde or gesund. Say what symptom you have with haben and a noun: Ich habe Fieber, Husten or Schnupfen. Symptoms usually take no article.",
+        "examples": [
+          {"de": "Ich bin krank.", "en": "I am ill.", "highlight": ["bin", "krank"]},
+          {"de": "Ich habe Fieber.", "en": "I have a fever.", "highlight": ["habe", "Fieber"]},
+          {"de": "Sie hat Husten und Schnupfen.", "en": "She has a cough and a cold.", "highlight": ["hat", "Husten", "Schnupfen"]}
+        ],
+        "say_it": "Ich habe Fieber.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "sein + adjective",
+            "items": [
+              {"de": "krank", "en": "ill, sick", "picture": "face_with_thermometer"},
+              {"de": "müde", "en": "tired", "picture": "sleepy_face"},
+              {"de": "gesund", "en": "healthy, well", "picture": "slightly_smiling_face"}
+            ]
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "haben + symptom",
+            "items": [
+              {"de": "das Fieber", "en": "fever", "picture": "thermometer"},
+              {"de": "der Husten", "en": "cough", "picture": "face_with_medical_mask"},
+              {"de": "der Schnupfen", "en": "runny nose, cold", "picture": "sneezing_face"},
+              {"de": "die Kopfschmerzen", "en": "headache", "picture": "face_with_head_bandage"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the doctor's: instructions",
+        "explanation_en": "The doctor tells you what to do with the Sie imperative: verb first, then Sie. At the end you often hear Gute Besserung! (get well soon).",
+        "examples": [
+          {"de": "Bleiben Sie zwei Tage im Bett!", "en": "Stay in bed for two days!", "highlight": ["Bleiben", "Sie"]},
+          {"de": "Trinken Sie viel Tee!", "en": "Drink a lot of tea!", "highlight": ["Trinken", "Sie"]},
+          {"de": "Nehmen Sie dreimal am Tag eine Tablette!", "en": "Take one tablet three times a day!", "highlight": ["Nehmen", "Sie"]},
+          {"de": "Gute Besserung!", "en": "Get well soon!", "highlight": []}
+        ],
+        "say_it": "Bleiben Sie im Bett!",
+        "blocks": [
+          {"type": "noun_card", "noun": "Tablette", "article": "die", "plural": "Tabletten", "en": "tablet, pill", "picture": "pill"},
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "In Germany you usually phone your doctor's practice (die Arztpraxis) for an appointment. If you are ill, you need a sick note from the doctor for work."
+          }
+        ]
+      },
+      {
+        "title": "At the doctor's",
+        "explanation_en": "Listen to the dialogue. Mr Weber tells the doctor what hurts and what symptoms he has, and the doctor gives instructions.",
+        "examples": [{"de": "Mein Kopf tut weh und ich habe Husten.", "en": "My head hurts and I have a cough.", "highlight": ["tut", "weh", "habe"]}],
+        "say_it": "Mein Kopf tut weh und ich habe Husten.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "At the doctor's",
+            "lines": [
+              {
+                "speaker": "Ärztin",
+                "avatar": "woman_health_worker",
+                "de": "Guten Tag, Herr Weber. Was kann ich für Sie tun?",
+                "en": "Good afternoon, Mr Weber. What can I do for you?",
+                "highlight": []
+              },
+              {
+                "speaker": "Herr Weber",
+                "avatar": "man",
+                "de": "Ich bin krank. Mein Kopf tut weh und ich habe Husten.",
+                "en": "I'm ill. My head hurts and I have a cough.",
+                "highlight": ["krank", "tut weh", "Husten"]
+              },
+              {"speaker": "Ärztin", "avatar": "woman_health_worker", "de": "Haben Sie auch Fieber?", "en": "Do you have a fever too?", "highlight": ["Fieber"]},
+              {"speaker": "Herr Weber", "avatar": "man", "de": "Ja, achtunddreißig Grad.", "en": "Yes, thirty-eight degrees.", "highlight": []},
+              {"speaker": "Ärztin", "avatar": "woman_health_worker", "de": "Tut der Hals auch weh?", "en": "Does your throat hurt too?", "highlight": ["Tut", "weh"]},
+              {"speaker": "Herr Weber", "avatar": "man", "de": "Ja, ein bisschen.", "en": "Yes, a little.", "highlight": []},
+              {
+                "speaker": "Ärztin",
+                "avatar": "woman_health_worker",
+                "de": "Sie haben eine Erkältung. Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.",
+                "en": "You have a cold. Stay in bed for three days and drink a lot of tea.",
+                "highlight": ["Bleiben Sie", "trinken Sie"]
+              },
+              {"speaker": "Herr Weber", "avatar": "man", "de": "Danke, Frau Doktor.", "en": "Thank you, doctor.", "highlight": []},
+              {"speaker": "Ärztin", "avatar": "woman_health_worker", "de": "Gute Besserung!", "en": "Get well soon!", "highlight": []}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often when they talk about health: tut instead of tun with a plural, sein instead of haben with a symptom, and weh in the wrong place.",
+        "examples": [{"de": "Meine Füße tun weh.", "en": "My feet hurt.", "highlight": ["tun"]}],
+        "say_it": "Ich habe Fieber.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Meine Füße tut weh.", "en": null},
+            "right": {"de": "Meine Füße tun weh.", "en": "My feet hurt."},
+            "note_en": "Füße is plural, so the verb is tun."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich bin Fieber.", "en": null},
+            "right": {"de": "Ich habe Fieber.", "en": "I have a fever."},
+            "note_en": "Symptoms go with haben: Ich habe Fieber."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Mein Kopf weh tut.", "en": null},
+            "right": {"de": "Mein Kopf tut weh.", "en": "My head hurts."},
+            "note_en": "tut is the verb in position 2; weh goes to the end."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Learn body parts with their article and plural: die Hand, die Hände; der Fuß, die Füße",
+      "One thing: Mein Kopf tut weh. Several: Meine Füße tun weh",
+      "Ich habe Kopfschmerzen, Bauchschmerzen, Rückenschmerzen: one word, no article",
+      "sein + adjective (Ich bin krank), haben + symptom (Ich habe Fieber)",
+      "The doctor uses the Sie imperative: Bleiben Sie im Bett!"
+    ],
+    "vocab": [
+      {"de": "der Kopf", "en": "head", "audio": true},
+      {"de": "das Auge", "en": "eye", "audio": true, "picture": "eye"},
+      {"de": "das Ohr", "en": "ear", "audio": true, "picture": "ear"},
+      {"de": "die Nase", "en": "nose", "audio": true, "picture": "nose"},
+      {"de": "der Mund", "en": "mouth", "audio": true, "picture": "mouth"},
+      {"de": "der Zahn", "en": "tooth", "audio": true, "picture": "tooth"},
+      {"de": "der Hals", "en": "neck, throat", "audio": true},
+      {"de": "der Arm", "en": "arm", "audio": true, "picture": "flexed_biceps"},
+      {"de": "die Hand", "en": "hand", "audio": true, "picture": "raised_hand"},
+      {"de": "der Bauch", "en": "belly, stomach", "audio": true},
+      {"de": "der Rücken", "en": "back", "audio": true},
+      {"de": "das Bein", "en": "leg", "audio": true, "picture": "leg"},
+      {"de": "der Fuß", "en": "foot", "audio": true, "picture": "foot"},
+      {"de": "der Arzt", "en": "doctor (man)", "audio": true, "picture": "man_health_worker"},
+      {"de": "die Ärztin", "en": "doctor (woman)", "audio": true, "picture": "woman_health_worker"},
+      {"de": "krank", "en": "ill, sick", "audio": true, "picture": "face_with_thermometer"},
+      {"de": "gesund", "en": "healthy, well", "audio": true},
+      {"de": "müde", "en": "tired", "audio": true, "picture": "sleepy_face"},
+      {"de": "das Fieber", "en": "fever", "audio": true, "picture": "thermometer"},
+      {"de": "der Husten", "en": "cough", "audio": true, "picture": "face_with_medical_mask"},
+      {"de": "der Schnupfen", "en": "runny nose, cold", "audio": true, "picture": "sneezing_face"},
+      {"de": "die Erkältung", "en": "cold (illness)", "audio": true},
+      {"de": "die Kopfschmerzen", "en": "headache", "audio": true, "picture": "face_with_head_bandage"},
+      {"de": "die Tablette", "en": "tablet, pill", "audio": true, "picture": "pill"},
+      {"de": "wehtun", "en": "to hurt", "audio": true},
+      {"de": "bleiben", "en": "to stay", "audio": true, "picture": "bed"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-gesundheit-01-01",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of tun.",
+      "prompt_de": "Mein Kopf ___ weh.",
+      "expected": ["Mein Kopf tut weh."],
+      "wrong_answers": ["Mein Kopf tun weh."],
+      "hint_en": "Kopf is one thing.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-02",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of tun.",
+      "prompt_de": "Meine Füße ___ weh.",
+      "expected": ["Meine Füße tun weh."],
+      "wrong_answers": ["Meine Füße tut weh."],
+      "hint_en": "Füße is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-03",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein or haben.",
+      "prompt_de": "Ich ___ Fieber.",
+      "expected": ["Ich habe Fieber."],
+      "wrong_answers": ["Ich bin Fieber."],
+      "hint_en": "Fieber is a symptom.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-04",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein or haben.",
+      "prompt_de": "Er ___ sehr müde.",
+      "expected": ["Er ist sehr müde."],
+      "wrong_answers": ["Er hat sehr müde."],
+      "hint_en": "müde is an adjective.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-05",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the plural of die Hand.",
+      "prompt_de": "Ich habe zwei ___.",
+      "expected": ["Ich habe zwei Hände."],
+      "wrong_answers": ["Ich habe zwei Hand.", "Ich habe zwei Hande.", "Ich habe zwei Händen."],
+      "hint_en": "The plural has an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-06",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "___ Bauch tut weh.",
+      "choices": ["Der", "Die", "Das"],
+      "expected": ["Der"],
+      "wrong_answers": ["Das"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-07",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich habe Kopfschmerzen.", "Ich bin Kopfschmerzen.", "Ich habe Kopf Schmerzen."],
+      "expected": ["Ich habe Kopfschmerzen."],
+      "wrong_answers": ["Ich bin Kopfschmerzen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-08",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "What does the doctor say? Choose the right form.",
+      "prompt_de": "___ Sie viel Tee!",
+      "choices": ["Trinken", "Trinkt", "Trink"],
+      "expected": ["Trinken"],
+      "wrong_answers": ["Trinkt"],
+      "hint_en": "Sie imperative: the infinitive comes first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-09",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: weh / tut / mein / Rücken",
+      "expected": ["Mein Rücken tut weh."],
+      "wrong_answers": ["Mein Rücken weh tut."],
+      "hint_en": "tut comes second, weh at the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-10",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Bett / Sie / im / bleiben",
+      "expected": ["Bleiben Sie im Bett!"],
+      "wrong_answers": ["Sie bleiben im Bett!"],
+      "hint_en": "It is an instruction: the verb comes first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-11",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: My eyes hurt.",
+      "expected": ["Meine Augen tun weh."],
+      "wrong_answers": ["Meine Augen tut weh.", "Mein Augen tun weh."],
+      "hint_en": "Augen is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-12",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She has a cough and a fever.",
+      "expected": ["Sie hat Husten und Fieber."],
+      "wrong_answers": ["Sie ist Husten und Fieber."],
+      "hint_en": "Symptoms go with haben, usually without an article.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-13",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich habe Bauchschmerzen.",
+      "expected": ["Ich habe Bauchschmerzen."],
+      "wrong_answers": ["Ich habe Bauch Schmerzen."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-14",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What hurts?",
+      "audio_de": "Mein Hals tut weh.",
+      "choices": ["der Hals", "der Kopf", "der Bauch"],
+      "expected": ["der Hals"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-15",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the problem?",
+      "audio_de": "Ich bin krank. Ich habe Fieber und Schnupfen.",
+      "choices": ["Fieber und Schnupfen", "Husten und Kopfschmerzen", "Rückenschmerzen"],
+      "expected": ["Fieber und Schnupfen"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-16",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the doctor. What should you do?",
+      "audio_de": "Nehmen Sie dreimal am Tag eine Tablette!",
+      "choices": ["eine Tablette nehmen", "viel Wasser trinken", "im Bett bleiben"],
+      "expected": ["eine Tablette nehmen"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-17",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What is wrong with Jonas?",
+      "choices": ["Sein Bauch tut weh.", "Sein Kopf tut weh.", "Er hat Fieber."],
+      "expected": ["Sein Bauch tut weh."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In the morning",
+          "lines": [
+            {
+              "speaker": "Mama",
+              "avatar": "woman",
+              "de": "Jonas, steh auf! Es ist schon sieben Uhr.",
+              "en": "Jonas, get up! It's already seven o'clock.",
+              "highlight": ["steh", "auf"]
+            },
+            {
+              "speaker": "Jonas",
+              "avatar": "boy",
+              "de": "Mama, ich bin krank. Mein Bauch tut weh.",
+              "en": "Mum, I'm ill. My stomach hurts.",
+              "highlight": ["krank", "tut weh"]
+            },
+            {"speaker": "Mama", "avatar": "woman", "de": "Oh nein! Hast du auch Fieber?", "en": "Oh no! Do you have a fever too?", "highlight": ["Fieber"]},
+            {"speaker": "Jonas", "avatar": "boy", "de": "Nein, aber ich bin sehr müde.", "en": "No, but I'm very tired.", "highlight": ["müde"]},
+            {
+              "speaker": "Mama",
+              "avatar": "woman",
+              "de": "Dann bleib heute im Bett. Ich rufe die Ärztin an.",
+              "en": "Then stay in bed today. I'll call the doctor.",
+              "highlight": ["bleib"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-18",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Mein Kopf tut weh.",
+      "expected": ["Mein Kopf tut weh."],
+      "wrong_answers": ["Mein Kopf tun weh.", "Mein Kopf weh tut."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-19",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich habe Fieber.",
+      "expected": ["Ich habe Fieber."],
+      "wrong_answers": ["Ich bin Fieber."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-20",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Meine Füße tun weh.",
+      "expected": ["Meine Füße tun weh."],
+      "wrong_answers": ["Meine Füße tut weh."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-21",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say how you feel today.",
+      "prompt_de": "Wie geht es dir heute?",
+      "expected": ["Ich bin krank.", "Ich bin müde.", "Ich bin gesund.", "Ich habe Kopfschmerzen.", "Mein Kopf tut weh.", "Ich habe Fieber."],
+      "wrong_answers": ["Ich bin Kopfschmerzen.", "Ich habe krank.", "Ich habe müde.", "Ich bin Fieber."],
+      "accept_rule": "sein + an adjective (krank, müde, gesund), haben + a symptom (Fieber, Husten, ...schmerzen), or a body part + tut/tun weh. Mir geht es gut is also fine.",
+      "hint_en": "sein for adjectives, haben for symptoms.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-22",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: My back hurts.",
+      "expected": ["Mein Rücken tut weh.", "Ich habe Rückenschmerzen."],
+      "wrong_answers": ["Mein Rücken tun weh.", "Ich bin Rückenschmerzen."],
+      "hint_en": "Rücken is one thing.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-23",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "You are the doctor. Say: Stay in bed!",
+      "expected": ["Bleiben Sie im Bett!"],
+      "wrong_answers": ["Sie bleiben im Bett!"],
+      "hint_en": "Sie imperative: the verb comes first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-24",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "This is Tom. Say how he is and what he has. Start with \"Tom ist ...\".",
+      "expected": ["Tom ist krank. Er hat Fieber und Schnupfen."],
+      "wrong_answers": ["Tom hat krank. Er ist Fieber und Schnupfen.", "Tom ist krank. Er ist Fieber und Schnupfen."],
+      "accept_rule": "Tom ist krank (sein + adjective) and er hat + at least one symptom such as Fieber or Schnupfen (haben + noun).",
+      "hint_en": "sein for krank, haben for Fieber and Schnupfen.",
+      "difficulty": 3,
+      "blocks": [{"type": "picture_scene", "pictures": [{"picture": "face_with_thermometer"}, {"picture": "sneezing_face"}], "caption_en": "Poor Tom!"}]
+    },
+    {
+      "exercise_id": "ex-a1-gesundheit-01-25",
+      "lesson_id": "A1-gesundheit-01",
+      "skill_id": "vocab.body_health",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are at the doctor's. Say that your head hurts and that you have a fever.",
+      "prompt_de": "Was kann ich für Sie tun?",
+      "expected": ["Mein Kopf tut weh und ich habe Fieber.", "Ich habe Kopfschmerzen und Fieber."],
+      "wrong_answers": ["Mein Kopf tun weh und ich bin Fieber.", "Ich bin Kopfschmerzen und Fieber."],
+      "accept_rule": "Mein Kopf tut weh or Ich habe Kopfschmerzen, plus ich habe Fieber; Ich bin krank at the start is welcome.",
+      "hint_en": "Kopf is one thing; Fieber goes with haben.",
+      "difficulty": 3
+    }
+  ]
+}

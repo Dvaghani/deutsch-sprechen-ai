@@ -1,0 +1,724 @@
+{
+  "lesson": {
+    "lesson_id": "A1-plural-01",
+    "skill_ids": ["grammar.plural_nouns"],
+    "level": "A1",
+    "goal": "Form the plural of common nouns and use die and a plural verb with them",
+    "slides": [
+      {
+        "title": "One article for every plural: die",
+        "explanation_en": "In the plural every noun takes die, whether it is der, die or das in the singular. The verb changes too: a plural subject takes the plural verb form, like sind or spielen. The noun itself also changes, and you have to learn each plural with the noun.",
+        "examples": [
+          {
+            "de": "Das Buch ist neu. Die Bücher sind neu.",
+            "en": "The book is new. The books are new.",
+            "highlight": ["Bücher", "sind"]
+          },
+          {
+            "de": "Der Tisch ist alt. Die Tische sind alt.",
+            "en": "The table is old. The tables are old.",
+            "highlight": ["Tische", "sind"]
+          },
+          {
+            "de": "Die Lampe ist schön. Die Lampen sind schön.",
+            "en": "The lamp is nice. The lamps are nice.",
+            "highlight": ["Lampen", "sind"]
+          }
+        ],
+        "say_it": "Die Bücher sind neu.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "nominative",
+            "rows": ["definite", "negative"],
+            "highlight_changes_from": null
+          },
+          {
+            "type": "transform",
+            "before": "Das Buch ist neu.",
+            "after": "Die Bücher sind neu.",
+            "label_en": "Plural: article, noun and verb all change"
+          }
+        ]
+      },
+      {
+        "title": "Feminine nouns: add -n or -en",
+        "explanation_en": "Most feminine nouns form the plural with -n or -en. Nouns ending in -e add -n, the others usually add -en. This is the easiest group.",
+        "examples": [
+          {"de": "Ich habe zwei Katzen.", "en": "I have two cats.", "highlight": ["Katzen"]},
+          {"de": "Die Frauen arbeiten in Berlin.", "en": "The women work in Berlin.", "highlight": ["Frauen"]},
+          {"de": "Wir brauchen drei Lampen.", "en": "We need three lamps.", "highlight": ["Lampen"]}
+        ],
+        "say_it": "Ich habe zwei Katzen.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Katze", "article": "die", "plural": "Katzen", "en": "cat", "picture": "cat"},
+          {
+            "type": "noun_card",
+            "noun": "Frau",
+            "article": "die",
+            "plural": "Frauen",
+            "en": "woman",
+            "picture": "woman"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "-e adds -n: die Lampe, die Lampen; die Banane, die Bananen. A consonant adds -en: die Frau, die Frauen; die Uhr, die Uhren."
+          }
+        ]
+      },
+      {
+        "title": "Masculine nouns: often -e, sometimes with an umlaut",
+        "explanation_en": "Many masculine nouns add -e. Some also put an umlaut on the vowel: a becomes ä, o becomes ö, u becomes ü. You can't always guess which ones, so learn them with the plural.",
+        "examples": [
+          {"de": "Wir haben zwei Hunde.", "en": "We have two dogs.", "highlight": ["Hunde"]},
+          {"de": "Die Stühle sind neu.", "en": "The chairs are new.", "highlight": ["Stühle"]},
+          {"de": "Er hat zwei Söhne.", "en": "He has two sons.", "highlight": ["Söhne"]}
+        ],
+        "say_it": "Wir haben zwei Hunde.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Hund", "article": "der", "plural": "Hunde", "en": "dog", "picture": "dog"},
+          {
+            "type": "noun_card",
+            "noun": "Stuhl",
+            "article": "der",
+            "plural": "Stühle",
+            "en": "chair",
+            "picture": "chair"
+          },
+          {
+            "type": "noun_card",
+            "noun": "Schuh",
+            "article": "der",
+            "plural": "Schuhe",
+            "en": "shoe",
+            "picture": "mans_shoe"
+          }
+        ]
+      },
+      {
+        "title": "Short neuter nouns: -er with an umlaut",
+        "explanation_en": "Many short neuter nouns add -er, and a, o or u gets an umlaut when it can. Some neuter nouns add -e instead, like das Brot, die Brote.",
+        "examples": [
+          {
+            "de": "Die Kinder spielen im Garten.",
+            "en": "The children are playing in the garden.",
+            "highlight": ["Kinder"]
+          },
+          {"de": "Die Bücher sind neu.", "en": "The books are new.", "highlight": ["Bücher"]},
+          {"de": "Die Häuser sind groß.", "en": "The houses are big.", "highlight": ["Häuser"]}
+        ],
+        "say_it": "Die Kinder spielen im Garten.",
+        "blocks": [
+          {
+            "type": "noun_card",
+            "noun": "Kind",
+            "article": "das",
+            "plural": "Kinder",
+            "en": "child",
+            "picture": "child"
+          },
+          {
+            "type": "noun_card",
+            "noun": "Buch",
+            "article": "das",
+            "plural": "Bücher",
+            "en": "book",
+            "picture": "open_book"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Short neuter word, a, o or u inside: think -er plus umlaut. Buch, Bücher; Haus, Häuser; Glas, Gläser. Without a, o or u there is no umlaut: Kind, Kinder; Ei, Eier."
+          }
+        ]
+      },
+      {
+        "title": "Plural with -s, and nouns that hardly change",
+        "explanation_en": "Words from English and nouns ending in -a, -i, -o or -u add -s. Masculine and neuter nouns ending in -er, -el or -en often stay the same, or only take an umlaut. With these nouns, only die and the verb show that you mean more than one.",
+        "examples": [
+          {"de": "Die Autos sind teuer.", "en": "The cars are expensive.", "highlight": ["Autos"]},
+          {"de": "Die Lehrer sind nett.", "en": "The teachers are nice.", "highlight": ["Lehrer"]},
+          {"de": "Wir kaufen drei Äpfel.", "en": "We are buying three apples.", "highlight": ["Äpfel"]}
+        ],
+        "say_it": "Wir kaufen drei Äpfel.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Plural with -s",
+            "items": [
+              {"de": "das Auto, die Autos", "en": "car, cars", "picture": "automobile"},
+              {"de": "das Handy, die Handys", "en": "mobile phone, mobile phones", "picture": "mobile_phone"},
+              {"de": "das Foto, die Fotos", "en": "photo, photos", "picture": "camera"}
+            ]
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Same, or only an umlaut",
+            "items": [
+              {"de": "der Lehrer, die Lehrer", "en": "teacher, teachers", "picture": "man_teacher"},
+              {"de": "der Schlüssel, die Schlüssel", "en": "key, keys", "picture": "key"},
+              {"de": "der Apfel, die Äpfel", "en": "apple, apples", "picture": "red_apple"},
+              {"de": "der Bruder, die Brüder", "en": "brother, brothers", "picture": "boy"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "der Apfel, die Äpfel: the only change is the umlaut. Listen for it and write it."
+          }
+        ]
+      },
+      {
+        "title": "Counting, kein and mein in the plural",
+        "explanation_en": "After a number the noun is plural and there is no article: zwei Katzen, drei Äpfel. The negative is keine, and my is meine, for every plural. In the accusative, plural articles don't change: Ich habe keine Kinder.",
+        "examples": [
+          {"de": "Ich habe zwei Brüder.", "en": "I have two brothers.", "highlight": ["Brüder"]},
+          {"de": "Wir haben keine Kinder.", "en": "We don't have any children.", "highlight": ["keine", "Kinder"]},
+          {
+            "de": "Meine Schwestern wohnen in Köln.",
+            "en": "My sisters live in Cologne.",
+            "highlight": ["Meine", "Schwestern"]
+          }
+        ],
+        "say_it": "Ich habe zwei Brüder.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich habe einen Bruder.",
+            "after": "Ich habe zwei Brüder.",
+            "label_en": "One becomes two: einen goes, the plural comes"
+          },
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "columns": ["masculine", "plural"],
+            "rows": ["indefinite", "negative", "possessive_mein"],
+            "highlight_changes_from": null
+          }
+        ]
+      },
+      {
+        "title": "At the market",
+        "explanation_en": "Listen to the dialogue. At the market you almost always buy more than one: drei Äpfel, sechs Eier, fünf Tomaten.",
+        "examples": [
+          {
+            "de": "Ich hätte gern drei Äpfel und zwei Bananen.",
+            "en": "I would like three apples and two bananas.",
+            "highlight": ["Äpfel", "Bananen"]
+          }
+        ],
+        "say_it": "Ich hätte gern drei Äpfel und zwei Bananen.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Shopping at the market",
+            "lines": [
+              {
+                "speaker": "Verkäuferin",
+                "avatar": "woman",
+                "de": "Guten Tag! Was möchten Sie?",
+                "en": "Hello! What would you like?",
+                "highlight": []
+              },
+              {
+                "speaker": "Kunde",
+                "avatar": "man",
+                "de": "Ich hätte gern drei Äpfel und zwei Bananen.",
+                "en": "I would like three apples and two bananas.",
+                "highlight": ["Äpfel", "Bananen"]
+              },
+              {
+                "speaker": "Verkäuferin",
+                "avatar": "woman",
+                "de": "Gern. Sonst noch etwas?",
+                "en": "Sure. Anything else?",
+                "highlight": []
+              },
+              {
+                "speaker": "Kunde",
+                "avatar": "man",
+                "de": "Ja, sechs Eier, bitte.",
+                "en": "Yes, six eggs, please.",
+                "highlight": ["Eier"]
+              },
+              {
+                "speaker": "Verkäuferin",
+                "avatar": "woman",
+                "de": "Die Tomaten sind heute sehr gut.",
+                "en": "The tomatoes are very good today.",
+                "highlight": ["Tomaten", "sind"]
+              },
+              {
+                "speaker": "Kunde",
+                "avatar": "man",
+                "de": "Gut, ich nehme auch fünf Tomaten.",
+                "en": "Good, I'll take five tomatoes too.",
+                "highlight": ["Tomaten"]
+              },
+              {
+                "speaker": "Verkäuferin",
+                "avatar": "woman",
+                "de": "Das macht sechs Euro zwanzig.",
+                "en": "That comes to six euros twenty.",
+                "highlight": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with plurals: the noun stays singular, the umlaut is missing, or the verb stays singular.",
+        "examples": [{"de": "Wir haben zwei Katzen zu Hause.", "en": "We have two cats at home.", "highlight": ["Katzen"]}],
+        "say_it": "Die Kinder spielen im Garten.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Die Kind spielen im Garten.", "en": null},
+            "right": {"de": "Die Kinder spielen im Garten.", "en": "The children are playing in the garden."},
+            "note_en": "The plural of Kind is Kinder."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wir haben zwei Katze zu Hause.", "en": null},
+            "right": {"de": "Wir haben zwei Katzen zu Hause.", "en": "We have two cats at home."},
+            "note_en": "The plural of Katze is Katzen."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wir kaufen drei Apfel.", "en": null},
+            "right": {"de": "Wir kaufen drei Äpfel.", "en": "We are buying three apples."},
+            "note_en": "The plural of Apfel is Äpfel, with an umlaut."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Die Bücher ist neu.", "en": null},
+            "right": {"de": "Die Bücher sind neu.", "en": "The books are new."},
+            "note_en": "A plural subject takes a plural verb: sind, not ist."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Every plural takes die (keine, meine), and a plural subject takes a plural verb",
+      "Feminine nouns mostly add -n or -en: die Lampen, die Frauen",
+      "Masculine nouns often add -e, sometimes with an umlaut: die Tische, die Stühle",
+      "Short neuter nouns often add -er with an umlaut: die Kinder, die Bücher",
+      "English words and nouns in -a, -i, -o, -u add -s; nouns in -er, -el, -en often stay the same"
+    ],
+    "vocab": [
+      {"de": "das Kind, die Kinder", "en": "child, children", "audio": true, "picture": "child"},
+      {"de": "die Katze, die Katzen", "en": "cat, cats", "audio": true, "picture": "cat"},
+      {"de": "der Hund, die Hunde", "en": "dog, dogs", "audio": true, "picture": "dog"},
+      {"de": "die Frau, die Frauen", "en": "woman, women", "audio": true, "picture": "woman"},
+      {"de": "der Mann, die Männer", "en": "man, men", "audio": true, "picture": "man"},
+      {"de": "die Lampe, die Lampen", "en": "lamp, lamps", "audio": true, "picture": "light_bulb"},
+      {"de": "der Tisch, die Tische", "en": "table, tables", "audio": true},
+      {"de": "der Stuhl, die Stühle", "en": "chair, chairs", "audio": true, "picture": "chair"},
+      {"de": "der Schuh, die Schuhe", "en": "shoe, shoes", "audio": true, "picture": "mans_shoe"},
+      {"de": "der Sohn, die Söhne", "en": "son, sons", "audio": true},
+      {"de": "das Buch, die Bücher", "en": "book, books", "audio": true, "picture": "open_book"},
+      {"de": "das Haus, die Häuser", "en": "house, houses", "audio": true, "picture": "house"},
+      {"de": "das Ei, die Eier", "en": "egg, eggs", "audio": true, "picture": "egg"},
+      {"de": "das Brot, die Brote", "en": "bread, loaves of bread", "audio": true, "picture": "bread"},
+      {"de": "der Apfel, die Äpfel", "en": "apple, apples", "audio": true, "picture": "red_apple"},
+      {"de": "die Banane, die Bananen", "en": "banana, bananas", "audio": true, "picture": "banana"},
+      {"de": "die Tomate, die Tomaten", "en": "tomato, tomatoes", "audio": true, "picture": "tomato"},
+      {"de": "das Auto, die Autos", "en": "car, cars", "audio": true, "picture": "automobile"},
+      {"de": "das Handy, die Handys", "en": "mobile phone, mobile phones", "audio": true, "picture": "mobile_phone"},
+      {"de": "das Foto, die Fotos", "en": "photo, photos", "audio": true, "picture": "camera"},
+      {"de": "der Lehrer, die Lehrer", "en": "teacher, teachers", "audio": true, "picture": "man_teacher"},
+      {"de": "der Schlüssel, die Schlüssel", "en": "key, keys", "audio": true, "picture": "key"},
+      {"de": "der Bruder, die Brüder", "en": "brother, brothers", "audio": true, "picture": "boy"},
+      {"de": "die Schwester, die Schwestern", "en": "sister, sisters", "audio": true, "picture": "girl"},
+      {"de": "die Uhr, die Uhren", "en": "clock, clocks", "audio": true, "picture": "watch"},
+      {"de": "die Tasche, die Taschen", "en": "bag, bags", "audio": true, "picture": "handbag"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-plural-01-01",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the plural of Kind.",
+      "prompt_de": "Die ___ spielen im Garten.",
+      "expected": ["Die Kinder spielen im Garten."],
+      "wrong_answers": ["Die Kind spielen im Garten."],
+      "hint_en": "das Kind: neuter, add -er.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-02",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the plural of Katze.",
+      "prompt_de": "Wir haben zwei ___.",
+      "expected": ["Wir haben zwei Katzen."],
+      "wrong_answers": ["Wir haben zwei Katze."],
+      "hint_en": "die Katze ends in -e, so add -n.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-03",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Die Autos ___ teuer.",
+      "expected": ["Die Autos sind teuer."],
+      "wrong_answers": ["Die Autos ist teuer."],
+      "hint_en": "Autos is plural.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-04",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the plural of Apfel.",
+      "prompt_de": "Ich kaufe drei ___.",
+      "expected": ["Ich kaufe drei Äpfel."],
+      "wrong_answers": ["Ich kaufe drei Apfel.", "Ich kaufe drei Apfeln."],
+      "hint_en": "Apfel ends in -el: no ending, but an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-05",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the plural of Buch.",
+      "prompt_de": "Die ___ sind neu.",
+      "expected": ["Die Bücher sind neu."],
+      "wrong_answers": ["Die Buchs sind neu.", "Die Bucher sind neu."],
+      "hint_en": "Short neuter noun: -er and an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-06",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the plural of Stuhl.",
+      "prompt_de": "Wir brauchen vier ___.",
+      "expected": ["Wir brauchen vier Stühle."],
+      "wrong_answers": ["Wir brauchen vier Stuhle.", "Wir brauchen vier Stühlen."],
+      "hint_en": "der Stuhl: -e and an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-07",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "___ Tische sind neu.",
+      "choices": ["Der", "Die", "Das"],
+      "expected": ["Die"],
+      "wrong_answers": ["Der"],
+      "hint_en": "Every plural takes the same article.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-08",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right plural.",
+      "prompt_de": "Ich habe zwei ___.",
+      "choices": ["Bruder", "Brüder", "Bruders"],
+      "expected": ["Brüder"],
+      "wrong_answers": ["Bruder"],
+      "hint_en": "der Bruder ends in -er: no ending, but an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-09",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: spielen / Kinder / die / im Garten",
+      "expected": ["Die Kinder spielen im Garten."],
+      "wrong_answers": ["Die Kinder im Garten spielen."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-10",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We are buying three apples.",
+      "expected": ["Wir kaufen drei Äpfel."],
+      "wrong_answers": ["Wir kaufen drei Apfel."],
+      "hint_en": "der Apfel, die Äpfel.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-11",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The houses are big.",
+      "expected": ["Die Häuser sind groß."],
+      "wrong_answers": ["Die Hause sind groß.", "Die Häuser ist groß."],
+      "hint_en": "das Haus, die Häuser.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-12",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I don't have any children.",
+      "expected": ["Ich habe keine Kinder."],
+      "wrong_answers": ["Ich habe keine Kind.", "Ich habe keinen Kinder."],
+      "hint_en": "The plural negative is keine.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-13",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Die Bücher sind neu.",
+      "expected": ["Die Bücher sind neu."],
+      "wrong_answers": ["Die Bucher sind neu.", "Das Buch ist neu."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-14",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How many cats does Lena have?",
+      "audio_de": "Lena hat drei Katzen und einen Hund.",
+      "choices": ["drei Katzen", "zwei Katzen", "eine Katze"],
+      "expected": ["drei Katzen"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-15",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does the family have?",
+      "audio_de": "Wir haben zwei Kinder und drei Katzen.",
+      "choices": ["zwei Kinder und drei Katzen", "drei Kinder und zwei Katzen", "zwei Kinder und eine Katze"],
+      "expected": ["zwei Kinder und drei Katzen"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-16",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is new?",
+      "audio_de": "Die Stühle sind neu, aber der Tisch ist alt.",
+      "choices": ["die Stühle", "der Tisch", "die Lampen"],
+      "expected": ["die Stühle"],
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-17",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does the customer buy?",
+      "choices": ["vier Tomaten und sechs Eier", "vier Äpfel und sechs Eier", "sechs Tomaten und vier Eier"],
+      "expected": ["vier Tomaten und sechs Eier"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At the market stall",
+          "lines": [
+            {
+              "speaker": "Verkäufer",
+              "avatar": "man",
+              "de": "Guten Morgen! Was möchten Sie?",
+              "en": "Good morning! What would you like?",
+              "highlight": []
+            },
+            {
+              "speaker": "Kundin",
+              "avatar": "woman",
+              "de": "Ich hätte gern vier Tomaten.",
+              "en": "I would like four tomatoes.",
+              "highlight": ["Tomaten"]
+            },
+            {
+              "speaker": "Verkäufer",
+              "avatar": "man",
+              "de": "Gern. Sonst noch etwas?",
+              "en": "Sure. Anything else?",
+              "highlight": []
+            },
+            {
+              "speaker": "Kundin",
+              "avatar": "woman",
+              "de": "Ja, sechs Eier, bitte. Die Äpfel sind heute sehr schön.",
+              "en": "Yes, six eggs, please. The apples look very nice today.",
+              "highlight": ["Eier", "Äpfel"]
+            },
+            {
+              "speaker": "Verkäufer",
+              "avatar": "man",
+              "de": "Möchten Sie auch Äpfel?",
+              "en": "Would you like apples too?",
+              "highlight": ["Äpfel"]
+            },
+            {
+              "speaker": "Kundin",
+              "avatar": "woman",
+              "de": "Nein, danke. Das ist alles.",
+              "en": "No, thank you. That's all.",
+              "highlight": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-18",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Die Kinder spielen im Garten.",
+      "expected": ["Die Kinder spielen im Garten."],
+      "wrong_answers": ["Die Kind spielen im Garten."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-19",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Die Bücher sind neu.",
+      "expected": ["Die Bücher sind neu."],
+      "wrong_answers": ["Die Bücher ist neu."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-20",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich habe zwei Brüder und drei Schwestern.",
+      "expected": ["Ich habe zwei Brüder und drei Schwestern."],
+      "wrong_answers": ["Ich habe zwei Bruder und drei Schwester."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-21",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say how many brothers and sisters you have.",
+      "prompt_de": "Hast du Geschwister?",
+      "expected": [
+        "Ich habe zwei Brüder.",
+        "Ich habe zwei Schwestern.",
+        "Ich habe einen Bruder und zwei Schwestern.",
+        "Ich habe keine Geschwister."
+      ],
+      "wrong_answers": ["Ich habe zwei Bruder.", "Ich habe zwei Schwester.", "Ich habe einen Bruder und zwei Schwester."],
+      "accept_rule": "Any true answer about siblings; with a number above one the noun is plural (Brüder, Schwestern); keine Geschwister is also correct.",
+      "hint_en": "der Bruder, die Brüder; die Schwester, die Schwestern.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-22",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: The cars are expensive.",
+      "expected": ["Die Autos sind teuer."],
+      "wrong_answers": ["Die Autos ist teuer.", "Die Auto sind teuer."],
+      "hint_en": "das Auto, die Autos.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-23",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: We need four chairs.",
+      "expected": ["Wir brauchen vier Stühle."],
+      "wrong_answers": ["Wir brauchen vier Stuhl."],
+      "hint_en": "der Stuhl, die Stühle.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-24",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what you see. Start with \"Ich sehe ...\" and count.",
+      "expected": ["Ich sehe zwei Hunde, drei Katzen und einen Apfel."],
+      "wrong_answers": ["Ich sehe zwei Hund, drei Katze und einen Apfel."],
+      "accept_rule": "Ich sehe + the number and the right form of each noun: zwei Hunde, drei Katzen, einen Apfel; any order.",
+      "hint_en": "der Hund, die Hunde; die Katze, die Katzen.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "dog", "label_de": null},
+            {"picture": "dog", "label_de": null},
+            {"picture": "cat", "label_de": null},
+            {"picture": "cat", "label_de": null},
+            {"picture": "cat", "label_de": null},
+            {"picture": "red_apple", "label_de": null}
+          ],
+          "caption_en": "How many of each do you see?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-plural-01-25",
+      "lesson_id": "A1-plural-01",
+      "skill_id": "grammar.plural_nouns",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are at the market. Ask for three apples and six eggs.",
+      "prompt_de": "Guten Tag! Was möchten Sie?",
+      "expected": ["Ich hätte gern drei Äpfel und sechs Eier.", "Ich möchte drei Äpfel und sechs Eier."],
+      "wrong_answers": ["Ich hätte gern drei Apfel und sechs Ei.", "Ich möchte drei Apfel und sechs Ei."],
+      "accept_rule": "A polite request with both plurals: drei Äpfel and sechs Eier.",
+      "hint_en": "der Apfel, die Äpfel; das Ei, die Eier.",
+      "difficulty": 3
+    }
+  ]
+}

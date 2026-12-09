@@ -1,0 +1,608 @@
+{
+  "lesson": {
+    "lesson_id": "A1-kleidung-01",
+    "skill_ids": ["vocab.clothing"],
+    "level": "A1",
+    "goal": "Name clothes, say what people wear and give your opinion about clothes",
+    "slides": [
+      {
+        "title": "Clothes",
+        "explanation_en": "Learn every piece of clothing with its article. There is no rule that tells you the gender, so der, die or das is part of the word.",
+        "examples": [
+          {"de": "Der Pullover ist warm.", "en": "The jumper is warm.", "highlight": ["Pullover"]},
+          {"de": "Die Jacke ist neu.", "en": "The jacket is new.", "highlight": ["Jacke"]},
+          {"de": "Das Kleid ist schön.", "en": "The dress is pretty.", "highlight": ["Kleid"]}
+        ],
+        "say_it": "Das Kleid ist schön.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Clothes",
+            "items": [
+              {"de": "der Pullover", "en": "jumper, sweater", "picture": null},
+              {"de": "der Mantel", "en": "coat", "picture": "coat"},
+              {"de": "der Rock", "en": "skirt", "picture": null},
+              {"de": "der Schuh", "en": "shoe", "picture": "running_shoe"},
+              {"de": "der Hut", "en": "hat", "picture": "top_hat"},
+              {"de": "der Schal", "en": "scarf", "picture": "scarf"},
+              {"de": "die Hose", "en": "trousers", "picture": "jeans"},
+              {"de": "die Jacke", "en": "jacket", "picture": null},
+              {"de": "die Mütze", "en": "cap, woolly hat", "picture": "billed_cap"},
+              {"de": "die Socken", "en": "socks", "picture": "socks"},
+              {"de": "die Handschuhe", "en": "gloves", "picture": "gloves"},
+              {"de": "das Hemd", "en": "shirt", "picture": null},
+              {"de": "das T-Shirt", "en": "T-shirt", "picture": "t_shirt"},
+              {"de": "das Kleid", "en": "dress", "picture": "dress"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "One shoe, two shoes: plurals",
+        "explanation_en": "Many clothes come in pairs, so learn the plural too: der Schuh, die Schuhe. Socks and gloves are almost always plural: die Socken, die Handschuhe. Careful: die Hose is singular in German, even though trousers is plural in English.",
+        "examples": [
+          {"de": "Die Schuhe sind neu.", "en": "The shoes are new.", "highlight": ["Schuhe", "sind"]},
+          {"de": "Ich habe zwei Kleider.", "en": "I have two dresses.", "highlight": ["Kleider"]},
+          {"de": "Die Hose ist zu lang.", "en": "The trousers are too long.", "highlight": ["Hose", "ist"]}
+        ],
+        "say_it": "Die Schuhe sind neu.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Schuh", "article": "der", "plural": "Schuhe", "en": "shoe", "picture": "running_shoe"},
+          {"type": "noun_card", "noun": "Kleid", "article": "das", "plural": "Kleider", "en": "dress", "picture": "dress"},
+          {"type": "noun_card", "noun": "Hose", "article": "die", "plural": "Hosen", "en": "trousers (one pair)", "picture": "jeans"}
+        ]
+      },
+      {
+        "title": "tragen: what are you wearing?",
+        "explanation_en": "To say what someone is wearing, use tragen. Like fahren, it changes a to ä in the du and er/sie/es forms: du trägst, er trägt.",
+        "examples": [
+          {"de": "Ich trage heute eine Jacke.", "en": "I am wearing a jacket today.", "highlight": ["trage"]},
+          {"de": "Er trägt ein Hemd.", "en": "He is wearing a shirt.", "highlight": ["trägt"]},
+          {"de": "Was trägst du heute?", "en": "What are you wearing today?", "highlight": ["trägst"]}
+        ],
+        "say_it": "Er trägt ein Hemd.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "tragen",
+            "en": "to wear, to carry",
+            "tense": "present",
+            "forms": {"ich": "trage", "du": "trägst", "er_sie_es": "trägt", "wir": "tragen", "ihr": "tragt", "sie_Sie": "tragen"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "a becomes ä in the du and er/sie/es forms, just like fahren."
+          }
+        ]
+      },
+      {
+        "title": "Clothes as objects: einen Pullover",
+        "explanation_en": "Clothes after tragen, kaufen, brauchen, suchen or anziehen are accusative objects. Only masculine changes: einen Pullover, einen Mantel, keinen Schal. Feminine eine Jacke and neuter ein Hemd stay the same.",
+        "examples": [
+          {"de": "Sie trägt einen Rock.", "en": "She is wearing a skirt.", "highlight": ["einen"]},
+          {"de": "Ich kaufe eine Hose.", "en": "I am buying a pair of trousers.", "highlight": ["eine"]},
+          {"de": "Er trägt keinen Mantel.", "en": "He isn't wearing a coat.", "highlight": ["keinen"]}
+        ],
+        "say_it": "Sie trägt einen Rock.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "rows": ["indefinite", "negative"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Ich trage ein Mantel.",
+            "after": "Ich trage einen Mantel.",
+            "label_en": "Masculine object: ein becomes einen"
+          }
+        ]
+      },
+      {
+        "title": "anziehen and ausziehen",
+        "explanation_en": "anziehen (to put on) and ausziehen (to take off) are separable: the prefix goes to the end. In the imperative it goes to the end too: Zieh einen Pullover an!",
+        "examples": [
+          {"de": "Ich ziehe eine Jacke an.", "en": "I am putting on a jacket.", "highlight": ["ziehe", "an"]},
+          {"de": "Zieh einen Pullover an!", "en": "Put on a jumper!", "highlight": ["Zieh", "an"]},
+          {"de": "Zieh bitte die Schuhe aus!", "en": "Please take off your shoes!", "highlight": ["Zieh", "aus"]}
+        ],
+        "say_it": "Zieh einen Pullover an!",
+        "blocks": [
+          {
+            "type": "separable_verb",
+            "infinitive": "anziehen",
+            "prefix": "an",
+            "sentence": "Ich ziehe eine Jacke an."
+          },
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "In many German homes people take off their shoes at the door. A host might say: Zieh bitte die Schuhe aus!"
+          }
+        ]
+      },
+      {
+        "title": "Too big, too small: your opinion",
+        "explanation_en": "Give your opinion with sein and an adjective: Die Hose ist zu groß. Use sind for a plural: Die Schuhe sind zu klein. You can also say \"Ich finde ... schön\". Colours work the same way: Die Jacke ist blau.",
+        "examples": [
+          {"de": "Die Hose ist zu groß.", "en": "The trousers are too big.", "highlight": ["zu groß"]},
+          {"de": "Die Schuhe sind zu klein.", "en": "The shoes are too small.", "highlight": ["sind", "zu klein"]},
+          {"de": "Ich finde den Mantel schön.", "en": "I think the coat is nice.", "highlight": ["finde", "schön"]},
+          {"de": "Der Pullover ist rot.", "en": "The jumper is red.", "highlight": ["rot"]}
+        ],
+        "say_it": "Die Schuhe sind zu klein.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Colours",
+            "items": [
+              {"de": "rot", "en": "red", "picture": "red_circle"},
+              {"de": "blau", "en": "blue", "picture": "blue_circle"},
+              {"de": "grün", "en": "green", "picture": "green_circle"},
+              {"de": "gelb", "en": "yellow", "picture": "yellow_circle"},
+              {"de": "schwarz", "en": "black", "picture": "black_circle"},
+              {"de": "weiß", "en": "white", "picture": "white_circle"}
+            ]
+          },
+          {
+            "type": "transform",
+            "before": "Die Schuhe ist zu klein.",
+            "after": "Die Schuhe sind zu klein.",
+            "label_en": "Plural: ist becomes sind"
+          }
+        ]
+      },
+      {
+        "title": "In a clothes shop",
+        "explanation_en": "Listen to the dialogue. Max is looking for a jumper. Notice the accusative objects and the separable verb anprobieren (to try on).",
+        "examples": [{"de": "Ich suche einen Pullover.", "en": "I am looking for a jumper.", "highlight": ["einen"]}],
+        "say_it": "Ich suche einen Pullover.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Buying a jumper",
+            "lines": [
+              {"speaker": "Verkäuferin", "avatar": "woman", "de": "Guten Tag! Kann ich Ihnen helfen?", "en": "Good afternoon! Can I help you?", "highlight": []},
+              {"speaker": "Max", "avatar": "man", "de": "Ja, ich suche einen Pullover.", "en": "Yes, I'm looking for a jumper.", "highlight": ["einen Pullover"]},
+              {"speaker": "Verkäuferin", "avatar": "woman", "de": "Welche Farbe möchten Sie?", "en": "What colour would you like?", "highlight": ["Farbe"]},
+              {"speaker": "Max", "avatar": "man", "de": "Blau oder schwarz, bitte.", "en": "Blue or black, please.", "highlight": ["Blau", "schwarz"]},
+              {
+                "speaker": "Verkäuferin",
+                "avatar": "woman",
+                "de": "Hier ist ein Pullover in Blau. Er kostet vierzig Euro.",
+                "en": "Here is a jumper in blue. It costs forty euros.",
+                "highlight": []
+              },
+              {"speaker": "Max", "avatar": "man", "de": "Kann ich den Pullover anprobieren?", "en": "Can I try the jumper on?", "highlight": ["anprobieren"]},
+              {"speaker": "Verkäuferin", "avatar": "woman", "de": "Ja, natürlich.", "en": "Yes, of course.", "highlight": []},
+              {
+                "speaker": "Max",
+                "avatar": "man",
+                "de": "Hm, er ist zu klein. Haben Sie auch Größe L?",
+                "en": "Hmm, it's too small. Do you also have size L?",
+                "highlight": ["zu klein"]
+              },
+              {"speaker": "Verkäuferin", "avatar": "woman", "de": "Ja, hier, bitte.", "en": "Yes, here you are.", "highlight": []},
+              {
+                "speaker": "Max",
+                "avatar": "man",
+                "de": "Super, der passt. Ich nehme den Pullover.",
+                "en": "Great, this one fits. I'll take the jumper.",
+                "highlight": ["den Pullover"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with clothes: tragen without the umlaut, the wrong article for a feminine word, and the prefix of anziehen in the wrong place.",
+        "examples": [{"de": "Er trägt eine Jacke.", "en": "He is wearing a jacket.", "highlight": ["trägt", "eine"]}],
+        "say_it": "Ich ziehe eine Jacke an.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er tragt ein Hemd.", "en": null},
+            "right": {"de": "Er trägt ein Hemd.", "en": "He is wearing a shirt."},
+            "note_en": "tragen changes a to ä: er trägt."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich trage ein Jacke.", "en": null},
+            "right": {"de": "Ich trage eine Jacke.", "en": "I am wearing a jacket."},
+            "note_en": "Jacke is feminine: eine Jacke."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich ziehe an eine Jacke.", "en": null},
+            "right": {"de": "Ich ziehe eine Jacke an.", "en": "I am putting on a jacket."},
+            "note_en": "anziehen is separable: an goes to the end."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Learn clothes with article and plural: der Schuh, die Schuhe; die Hose is singular",
+      "tragen changes a to ä: du trägst, er trägt",
+      "Clothes after tragen, kaufen or anziehen are accusative: einen Pullover, eine Jacke, ein Hemd",
+      "anziehen and ausziehen are separable: Ich ziehe eine Jacke an",
+      "Opinions with sein: Die Hose ist zu groß. Die Schuhe sind zu klein"
+    ],
+    "vocab": [
+      {"de": "die Kleidung", "en": "clothes, clothing", "audio": true},
+      {"de": "der Pullover", "en": "jumper, sweater", "audio": true},
+      {"de": "der Mantel", "en": "coat", "audio": true, "picture": "coat"},
+      {"de": "der Rock", "en": "skirt", "audio": true},
+      {"de": "der Schuh", "en": "shoe", "audio": true, "picture": "running_shoe"},
+      {"de": "der Hut", "en": "hat", "audio": true, "picture": "top_hat"},
+      {"de": "der Schal", "en": "scarf", "audio": true, "picture": "scarf"},
+      {"de": "die Hose", "en": "trousers", "audio": true, "picture": "jeans"},
+      {"de": "die Jacke", "en": "jacket", "audio": true},
+      {"de": "die Mütze", "en": "cap, woolly hat", "audio": true, "picture": "billed_cap"},
+      {"de": "die Socken", "en": "socks", "audio": true, "picture": "socks"},
+      {"de": "die Handschuhe", "en": "gloves", "audio": true, "picture": "gloves"},
+      {"de": "das Hemd", "en": "shirt", "audio": true},
+      {"de": "das T-Shirt", "en": "T-shirt", "audio": true, "picture": "t_shirt"},
+      {"de": "das Kleid", "en": "dress", "audio": true, "picture": "dress"},
+      {"de": "die Größe", "en": "size", "audio": true},
+      {"de": "tragen", "en": "to wear, to carry", "audio": true},
+      {"de": "anziehen", "en": "to put on", "audio": true},
+      {"de": "ausziehen", "en": "to take off", "audio": true},
+      {"de": "anprobieren", "en": "to try on", "audio": true},
+      {"de": "groß", "en": "big", "audio": true},
+      {"de": "klein", "en": "small", "audio": true},
+      {"de": "rot", "en": "red", "audio": true, "picture": "red_circle"},
+      {"de": "blau", "en": "blue", "audio": true, "picture": "blue_circle"},
+      {"de": "schwarz", "en": "black", "audio": true, "picture": "black_circle"},
+      {"de": "weiß", "en": "white", "audio": true, "picture": "white_circle"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-kleidung-01-01",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of tragen.",
+      "prompt_de": "Er ___ ein Hemd.",
+      "expected": ["Er trägt ein Hemd."],
+      "wrong_answers": ["Er tragt ein Hemd.", "Er trage ein Hemd."],
+      "hint_en": "a becomes ä.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-02",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Ich trage ___ Jacke.",
+      "expected": ["Ich trage eine Jacke."],
+      "wrong_answers": ["Ich trage ein Jacke.", "Ich trage einen Jacke."],
+      "hint_en": "Jacke is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-03",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Sie kauft ___ Rock.",
+      "expected": ["Sie kauft einen Rock."],
+      "wrong_answers": ["Sie kauft ein Rock."],
+      "hint_en": "Rock is masculine and the object.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-04",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of tragen.",
+      "prompt_de": "Was ___ du heute?",
+      "expected": ["Was trägst du heute?"],
+      "wrong_answers": ["Was tragst du heute?", "Was trägt du heute?"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-05",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with ist or sind.",
+      "prompt_de": "Die Schuhe ___ zu klein.",
+      "expected": ["Die Schuhe sind zu klein."],
+      "wrong_answers": ["Die Schuhe ist zu klein."],
+      "hint_en": "Schuhe is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-06",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "___ Kleid ist schön.",
+      "choices": ["Der", "Die", "Das"],
+      "expected": ["Das"],
+      "wrong_answers": ["Die"],
+      "hint_en": "Kleid is neuter.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-07",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich ziehe an einen Pullover.", "Ich ziehe einen Pullover an.", "Ich anziehe einen Pullover."],
+      "expected": ["Ich ziehe einen Pullover an."],
+      "wrong_answers": ["Ich ziehe an einen Pullover."],
+      "hint_en": "The prefix goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-08",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right plural.",
+      "prompt_de": "Ich brauche zwei ___.",
+      "choices": ["Hemd", "Hemden", "Hemde"],
+      "expected": ["Hemden"],
+      "wrong_answers": ["Hemde"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-09",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: trägt / eine / sie / Hose",
+      "expected": ["Sie trägt eine Hose."],
+      "wrong_answers": ["Sie eine Hose trägt."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-10",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: die / aus / Schuhe / zieh / bitte",
+      "expected": ["Zieh bitte die Schuhe aus!", "Bitte zieh die Schuhe aus!"],
+      "wrong_answers": ["Zieh bitte aus die Schuhe!"],
+      "hint_en": "Imperative: verb first, prefix at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-11",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The trousers are too expensive.",
+      "expected": ["Die Hose ist zu teuer."],
+      "wrong_answers": ["Die Hose sind zu teuer."],
+      "hint_en": "In German, die Hose is singular.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-12",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He is wearing a coat and a scarf.",
+      "expected": ["Er trägt einen Mantel und einen Schal."],
+      "wrong_answers": ["Er tragt einen Mantel und einen Schal.", "Er trägt ein Mantel und ein Schal."],
+      "hint_en": "Mantel and Schal are masculine; tragen changes a to ä.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-13",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich trage heute eine Jacke.",
+      "expected": ["Ich trage heute eine Jacke."],
+      "wrong_answers": ["Ich trage heute ein Jacke."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-14",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Anna wearing?",
+      "audio_de": "Anna trägt heute ein Kleid und einen Hut.",
+      "choices": ["ein Kleid und einen Hut", "eine Hose und eine Jacke", "einen Rock und einen Schal"],
+      "expected": ["ein Kleid und einen Hut"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-15",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the problem with the shoes?",
+      "audio_de": "Die Schuhe sind schön, aber zu klein.",
+      "choices": ["zu klein", "zu groß", "zu teuer"],
+      "expected": ["zu klein"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-16",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What should Tim put on?",
+      "audio_de": "Tim, es ist kalt. Zieh bitte die Handschuhe an!",
+      "choices": ["die Handschuhe", "die Mütze", "den Mantel"],
+      "expected": ["die Handschuhe"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-17",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does Lena buy?",
+      "choices": ["eine Jacke", "einen Mantel", "einen Pullover"],
+      "expected": ["einen Mantel"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In a shop",
+          "lines": [
+            {"speaker": "Verkäufer", "avatar": "man", "de": "Guten Tag! Was suchen Sie?", "en": "Good afternoon! What are you looking for?", "highlight": []},
+            {
+              "speaker": "Lena",
+              "avatar": "woman",
+              "de": "Ich suche eine Jacke für den Winter.",
+              "en": "I'm looking for a jacket for the winter.",
+              "highlight": ["eine Jacke"]
+            },
+            {"speaker": "Verkäufer", "avatar": "man", "de": "Wie finden Sie die Jacke hier?", "en": "What do you think of this jacket?", "highlight": []},
+            {"speaker": "Lena", "avatar": "woman", "de": "Sie ist schön, aber zu teuer.", "en": "It's nice, but too expensive.", "highlight": ["zu teuer"]},
+            {
+              "speaker": "Verkäufer",
+              "avatar": "man",
+              "de": "Und der Mantel hier? Er kostet nur sechzig Euro.",
+              "en": "And this coat? It only costs sixty euros.",
+              "highlight": []
+            },
+            {
+              "speaker": "Lena",
+              "avatar": "woman",
+              "de": "Der Mantel ist super. Ich nehme den Mantel.",
+              "en": "The coat is great. I'll take the coat.",
+              "highlight": ["den Mantel"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-18",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich trage einen Pullover.",
+      "expected": ["Ich trage einen Pullover."],
+      "wrong_answers": ["Ich trage ein Pullover."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-19",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Zieh einen Mantel an!",
+      "expected": ["Zieh einen Mantel an!"],
+      "wrong_answers": ["Zieh an einen Mantel!", "Zieh ein Mantel an!"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-20",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Die Schuhe sind zu klein.",
+      "expected": ["Die Schuhe sind zu klein."],
+      "wrong_answers": ["Die Schuhe ist zu klein."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-21",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you are wearing today.",
+      "prompt_de": "Was trägst du heute?",
+      "expected": ["Ich trage eine Hose und einen Pullover.", "Ich trage ein T-Shirt und eine Jacke.", "Ich trage ein Kleid.", "Ich trage einen Rock und ein Hemd."],
+      "wrong_answers": ["Ich trage ein Hose und ein Pullover.", "Ich trage ein Pullover.", "Ich trage einen T-Shirt."],
+      "accept_rule": "Ich trage + one or more clothes with correct accusative articles: einen for masculine, eine for feminine, ein for neuter; plurals (Schuhe, Socken) without an article.",
+      "hint_en": "Pullover is masculine: einen Pullover.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-22",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Give your opinion about the jacket.",
+      "prompt_de": "Wie findest du die Jacke?",
+      "expected": ["Die Jacke ist schön.", "Ich finde die Jacke schön.", "Die Jacke ist zu teuer.", "Die Jacke ist zu groß.", "Sie ist schön."],
+      "wrong_answers": ["Der Jacke ist schön.", "Ich finde der Jacke schön."],
+      "accept_rule": "An opinion with sein + adjective (Die Jacke ist ...) or Ich finde die Jacke + adjective; the adjective has no ending.",
+      "hint_en": "Jacke is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-23",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: He is wearing a jumper.",
+      "expected": ["Er trägt einen Pullover."],
+      "wrong_answers": ["Er trägt ein Pullover.", "Er tragt einen Pullover."],
+      "hint_en": "Pullover is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-24",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Tom is wearing. Start with \"Tom trägt ...\".",
+      "expected": ["Tom trägt ein T-Shirt, eine Hose und Schuhe."],
+      "wrong_answers": ["Tom trägt einen T-Shirt, ein Hose und Schuhe.", "Tom tragt ein T-Shirt, eine Hose und Schuhe."],
+      "accept_rule": "Tom trägt + the three items with correct accusative forms: ein T-Shirt, eine Hose (or Jeans), Schuhe (plural, no article); any order.",
+      "hint_en": "T-Shirt is neuter, Hose is feminine, Schuhe is plural.",
+      "difficulty": 3,
+      "blocks": [{"type": "picture_scene", "pictures": [{"picture": "t_shirt"}, {"picture": "jeans"}, {"picture": "running_shoe"}], "caption_en": "Tom's clothes today"}]
+    },
+    {
+      "exercise_id": "ex-a1-kleidung-01-25",
+      "lesson_id": "A1-kleidung-01",
+      "skill_id": "vocab.clothing",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are in a clothes shop. Say that you are looking for a coat, then ask if you can try the coat on.",
+      "prompt_de": "Guten Tag! Kann ich Ihnen helfen?",
+      "expected": ["Ich suche einen Mantel. Kann ich den Mantel anprobieren?"],
+      "wrong_answers": ["Ich suche ein Mantel. Kann ich den Mantel anprobieren?", "Ich suche einen Mantel. Kann ich anprobieren den Mantel?"],
+      "accept_rule": "Ich suche einen Mantel (masculine accusative) and a question with kann ich ... anprobieren, with anprobieren at the end.",
+      "hint_en": "Mantel is masculine; after kann the infinitive goes to the end.",
+      "difficulty": 3
+    }
+  ]
+}

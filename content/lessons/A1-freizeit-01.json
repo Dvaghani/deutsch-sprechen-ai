@@ -1,0 +1,602 @@
+{
+  "lesson": {
+    "lesson_id": "A1-freizeit-01",
+    "skill_ids": ["vocab.free_time"],
+    "level": "A1",
+    "goal": "Talk about your hobbies with gern, lieber, am liebsten and how often",
+    "slides": [
+      {
+        "title": "What do you do in your free time?",
+        "explanation_en": "Ask \"Was machst du in deiner Freizeit?\" or \"Was sind deine Hobbys?\". To say you like doing something, put gern right after the verb: Ich spiele gern Fußball. There is no separate verb for \"like\" here.",
+        "examples": [
+          {"de": "Was machst du in deiner Freizeit?", "en": "What do you do in your free time?", "highlight": ["Freizeit"]},
+          {"de": "Ich spiele gern Gitarre.", "en": "I like playing the guitar.", "highlight": ["gern"]},
+          {"de": "Sie liest gern.", "en": "She likes reading.", "highlight": ["gern"]}
+        ],
+        "say_it": "Ich spiele gern Gitarre.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "spiele", "role": "verb"},
+              {"text": "gern", "role": "manner"},
+              {"text": "Fußball", "role": "object"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "gern comes right after the verb."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "\"I like swimming\" is simply Ich schwimme gern: the activity is the verb, gern adds the liking."
+          }
+        ]
+      },
+      {
+        "title": "Hobbies",
+        "explanation_en": "Here are popular hobbies. Many are a noun plus a verb: Fußball spielen, Musik hören, Rad fahren. In a sentence the verb moves to position 2 and the noun stays at the end: Ich höre gern Musik.",
+        "examples": [
+          {"de": "Ich höre gern Musik.", "en": "I like listening to music.", "highlight": ["höre", "Musik"]},
+          {"de": "Wir fahren gern Rad.", "en": "We like cycling.", "highlight": ["fahren", "Rad"]}
+        ],
+        "say_it": "Ich höre gern Musik.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Hobbies",
+            "items": [
+              {"de": "Fußball spielen", "en": "to play football", "picture": "soccer_ball"},
+              {"de": "Gitarre spielen", "en": "to play the guitar", "picture": "guitar"},
+              {"de": "schwimmen", "en": "to swim", "picture": "person_swimming"},
+              {"de": "lesen", "en": "to read", "picture": "open_book"},
+              {"de": "tanzen", "en": "to dance", "picture": "woman_dancing"},
+              {"de": "kochen", "en": "to cook", "picture": "cook"},
+              {"de": "Rad fahren", "en": "to cycle", "picture": "bicycle"},
+              {"de": "ins Kino gehen", "en": "to go to the cinema", "picture": "film_projector"},
+              {"de": "Musik hören", "en": "to listen to music", "picture": "headphone"},
+              {"de": "fotografieren", "en": "to take photos", "picture": "camera"},
+              {"de": "wandern", "en": "to hike", "picture": "hiking_boot"},
+              {"de": "reisen", "en": "to travel", "picture": "airplane"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "gern, lieber, am liebsten",
+        "explanation_en": "gern means you like doing something, lieber means you prefer it, and am liebsten means you like it most of all. If am liebsten starts the sentence, the verb still comes second. nicht gern means you don't like it.",
+        "examples": [
+          {"de": "Ich lese gern, aber ich schwimme lieber.", "en": "I like reading, but I prefer swimming.", "highlight": ["gern", "lieber"]},
+          {"de": "Am liebsten tanze ich.", "en": "Most of all I like dancing.", "highlight": ["liebsten"]},
+          {"de": "Er kocht nicht gern.", "en": "He doesn't like cooking.", "highlight": ["nicht", "gern"]}
+        ],
+        "say_it": "Am liebsten tanze ich.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Am liebsten", "role": "manner"},
+              {"text": "tanze", "role": "verb"},
+              {"text": "ich", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Am liebsten in position 1, so the verb comes next and ich follows it."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "gern, lieber, am liebsten works like good, better, best."
+          }
+        ]
+      },
+      {
+        "title": "How often? oft, manchmal, nie",
+        "explanation_en": "Say how often you do something with oft (often), manchmal (sometimes) and nie (never). They usually go after the verb, like gern. They can also start the sentence; then the verb comes next.",
+        "examples": [
+          {"de": "Wir gehen manchmal ins Kino.", "en": "We sometimes go to the cinema.", "highlight": ["manchmal"]},
+          {"de": "Ich koche oft.", "en": "I often cook.", "highlight": ["oft"]},
+          {"de": "Manchmal spiele ich Tennis.", "en": "Sometimes I play tennis.", "highlight": ["Manchmal"]},
+          {"de": "Er tanzt nie.", "en": "He never dances.", "highlight": ["nie"]}
+        ],
+        "say_it": "Wir gehen manchmal ins Kino.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich spiele Tennis.",
+            "after": "Ich spiele oft Tennis.",
+            "label_en": "oft goes right after the verb"
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Manchmal", "role": "time"},
+              {"text": "gehen", "role": "verb"},
+              {"text": "wir", "role": "subject"},
+              {"text": "ins Kino", "role": "place"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Manchmal first, the verb second."
+          }
+        ]
+      },
+      {
+        "title": "spielen, fahren, gehen",
+        "explanation_en": "Games, sports and instruments take spielen: Fußball spielen, Tennis spielen, Klavier spielen. Cycling takes fahren: Rad fahren. Remember that fahren and lesen change their stem with du and er/sie/es: er fährt, sie liest.",
+        "examples": [
+          {"de": "Mein Bruder fährt gern Rad.", "en": "My brother likes cycling.", "highlight": ["fährt"]},
+          {"de": "Liest du gern?", "en": "Do you like reading?", "highlight": ["Liest"]},
+          {"de": "Sie spielt Klavier.", "en": "She plays the piano.", "highlight": ["spielt"]}
+        ],
+        "say_it": "Mein Bruder fährt gern Rad.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "fahren",
+            "en": "to go (by vehicle), to ride",
+            "tense": "present",
+            "forms": {"ich": "fahre", "du": "fährst", "er_sie_es": "fährt", "wir": "fahren", "ihr": "fahrt", "sie_Sie": "fahren"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "a becomes ä in the du and er/sie/es forms."
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "More hobbies",
+            "items": [
+              {"de": "Tennis spielen", "en": "to play tennis", "picture": "tennis"},
+              {"de": "Klavier spielen", "en": "to play the piano", "picture": "musical_keyboard"},
+              {"de": "Computerspiele spielen", "en": "to play computer games", "picture": "video_game"},
+              {"de": "malen", "en": "to paint", "picture": "artist_palette"},
+              {"de": "singen", "en": "to sing", "picture": "microphone"},
+              {"de": "joggen", "en": "to jog", "picture": "person_running"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What did you do last weekend?",
+        "explanation_en": "To talk about your free time in the past, use the Perfekt: spielen, lesen and hören take haben, while schwimmen, wandern, Rad fahren and ins Kino gehen usually take sein.",
+        "examples": [
+          {"de": "Ich habe Tennis gespielt.", "en": "I played tennis.", "highlight": ["habe", "gespielt"]},
+          {"de": "Wir sind am Sonntag gewandert.", "en": "We went hiking on Sunday.", "highlight": ["sind", "gewandert"]},
+          {"de": "Er ist Rad gefahren.", "en": "He went cycling.", "highlight": ["ist", "gefahren"]}
+        ],
+        "say_it": "Ich habe Tennis gespielt.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich spiele Tennis.",
+            "after": "Ich habe Tennis gespielt.",
+            "label_en": "Present to Perfekt"
+          }
+        ]
+      },
+      {
+        "title": "Getting to know each other",
+        "explanation_en": "Listen to Lea and Sam talking about their hobbies. Notice where gern, lieber and am liebsten go.",
+        "examples": [
+          {"de": "Ich mache nicht so gern Sport.", "en": "I don't really like doing sport.", "highlight": ["nicht", "gern"]}
+        ],
+        "say_it": "Was machst du in deiner Freizeit?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Hobbies",
+            "lines": [
+              {"speaker": "Lea", "avatar": "woman", "de": "Was machst du in deiner Freizeit, Sam?", "en": "What do you do in your free time, Sam?", "highlight": ["Freizeit"]},
+              {"speaker": "Sam", "avatar": "man", "de": "Ich spiele gern Fußball. Und am Wochenende fahre ich oft Rad.", "en": "I like playing football. And at the weekend I often go cycling.", "highlight": ["gern", "oft"]},
+              {"speaker": "Lea", "avatar": "woman", "de": "Ich mache nicht so gern Sport. Ich lese lieber.", "en": "I don't really like doing sport. I prefer reading.", "highlight": ["gern", "lieber"]},
+              {"speaker": "Sam", "avatar": "man", "de": "Was liest du gern?", "en": "What do you like reading?", "highlight": ["gern"]},
+              {"speaker": "Lea", "avatar": "woman", "de": "Krimis. Aber am liebsten koche ich mit Freunden.", "en": "Crime novels. But most of all I like cooking with friends.", "highlight": ["am liebsten"]},
+              {"speaker": "Sam", "avatar": "man", "de": "Kochst du oft?", "en": "Do you cook often?", "highlight": ["oft"]},
+              {"speaker": "Lea", "avatar": "woman", "de": "Ja, fast jeden Samstag. Kommst du am Samstag auch?", "en": "Yes, almost every Saturday. Are you coming on Saturday too?", "highlight": []},
+              {"speaker": "Sam", "avatar": "man", "de": "Gern! Ich koche nie, aber ich esse sehr gern!", "en": "I'd love to! I never cook, but I really like eating!", "highlight": ["nie", "gern"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often when talking about what they like doing.",
+        "examples": [
+          {"de": "Ich spiele gern Gitarre.", "en": "I like playing the guitar.", "highlight": ["gern"]}
+        ],
+        "say_it": "Ich tanze sehr gern.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich gern spiele Gitarre.", "en": null},
+            "right": {"de": "Ich spiele gern Gitarre.", "en": "I like playing the guitar."},
+            "note_en": "gern comes after the verb."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich liebe zu tanzen.", "en": null},
+            "right": {"de": "Ich tanze sehr gern.", "en": "I love dancing."},
+            "note_en": "German says what you like with gern, not \"lieben zu\"."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Am liebsten ich tanze.", "en": null},
+            "right": {"de": "Am liebsten tanze ich.", "en": "Most of all I like dancing."},
+            "note_en": "Am liebsten is in position 1, so the verb comes next."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Ask \"Was machst du in deiner Freizeit?\" or \"Was sind deine Hobbys?\"",
+      "gern comes right after the verb: Ich spiele gern Fußball; nicht gern = don't like",
+      "gern, lieber, am liebsten = like, prefer, like most of all; Am liebsten tanze ich",
+      "oft, manchmal and nie say how often; games and instruments take spielen, cycling takes fahren"
+    ],
+    "vocab": [
+      {"de": "die Freizeit", "en": "free time", "audio": true},
+      {"de": "das Hobby", "en": "hobby", "audio": true},
+      {"de": "der Sport", "en": "sport", "audio": true, "picture": "running_shoe"},
+      {"de": "Fußball spielen", "en": "to play football", "audio": true, "picture": "soccer_ball"},
+      {"de": "Gitarre spielen", "en": "to play the guitar", "audio": true, "picture": "guitar"},
+      {"de": "Tennis spielen", "en": "to play tennis", "audio": true, "picture": "tennis"},
+      {"de": "Klavier spielen", "en": "to play the piano", "audio": true, "picture": "musical_keyboard"},
+      {"de": "Computerspiele spielen", "en": "to play computer games", "audio": true, "picture": "video_game"},
+      {"de": "schwimmen", "en": "to swim", "audio": true, "picture": "person_swimming"},
+      {"de": "lesen", "en": "to read", "audio": true, "picture": "open_book"},
+      {"de": "tanzen", "en": "to dance", "audio": true, "picture": "woman_dancing"},
+      {"de": "kochen", "en": "to cook", "audio": true, "picture": "cook"},
+      {"de": "Rad fahren", "en": "to cycle", "audio": true, "picture": "bicycle"},
+      {"de": "ins Kino gehen", "en": "to go to the cinema", "audio": true, "picture": "film_projector"},
+      {"de": "Musik hören", "en": "to listen to music", "audio": true, "picture": "headphone"},
+      {"de": "fotografieren", "en": "to take photos", "audio": true, "picture": "camera"},
+      {"de": "wandern", "en": "to hike", "audio": true, "picture": "hiking_boot"},
+      {"de": "reisen", "en": "to travel", "audio": true, "picture": "airplane"},
+      {"de": "malen", "en": "to paint", "audio": true, "picture": "artist_palette"},
+      {"de": "singen", "en": "to sing", "audio": true, "picture": "microphone"},
+      {"de": "joggen", "en": "to jog", "audio": true, "picture": "person_running"},
+      {"de": "der Krimi", "en": "crime novel, crime film", "audio": true},
+      {"de": "gern", "en": "gladly (I like doing ...)", "audio": true, "picture": "thumbs_up"},
+      {"de": "lieber", "en": "rather (I prefer ...)", "audio": true},
+      {"de": "am liebsten", "en": "most of all (I like ... best)", "audio": true},
+      {"de": "oft", "en": "often", "audio": true},
+      {"de": "manchmal", "en": "sometimes", "audio": true},
+      {"de": "nie", "en": "never", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-freizeit-01-01",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gaps with spielen and gern: I like playing football.",
+      "prompt_de": "Ich ___ ___ Fußball.",
+      "expected": ["Ich spiele gern Fußball."],
+      "wrong_answers": ["Ich gern spiele Fußball."],
+      "hint_en": "gern comes after the verb.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-02",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of fahren.",
+      "prompt_de": "Er ___ gern Rad.",
+      "expected": ["Er fährt gern Rad."],
+      "wrong_answers": ["Er fahrt gern Rad."],
+      "hint_en": "fahren changes its stem with er.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-03",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with gern, lieber or am liebsten: you like reading, but you prefer swimming.",
+      "prompt_de": "Ich lese gern, aber ich schwimme ___.",
+      "expected": ["Ich lese gern, aber ich schwimme lieber."],
+      "wrong_answers": ["Ich lese gern, aber ich schwimme mehr gern.", "Ich lese gern, aber ich schwimme gerner."],
+      "hint_en": "Which word means \"prefer\"?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-04",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with gern, lieber or am liebsten: most of all you like dancing.",
+      "prompt_de": "___ tanze ich.",
+      "expected": ["Am liebsten tanze ich."],
+      "wrong_answers": ["Am lieber tanze ich.", "Lieber tanze ich."],
+      "hint_en": "Two words: am ...",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-05",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of lesen.",
+      "prompt_de": "Meine Schwester ___ gern Krimis.",
+      "expected": ["Meine Schwester liest gern Krimis."],
+      "wrong_answers": ["Meine Schwester lest gern Krimis.", "Meine Schwester lesen gern Krimis."],
+      "hint_en": "lesen changes e to ie with er/sie/es.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-06",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which word means \"sometimes\"?",
+      "choices": ["manchmal", "nie", "oft"],
+      "expected": ["manchmal"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-07",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich gern spiele Gitarre.", "Ich spiele gern Gitarre.", "Gern ich spiele Gitarre."],
+      "expected": ["Ich spiele gern Gitarre."],
+      "wrong_answers": ["Ich gern spiele Gitarre."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-08",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right verb.",
+      "prompt_de": "Wir ___ am Wochenende Rad.",
+      "choices": ["fahren", "spielen", "gehen"],
+      "expected": ["fahren"],
+      "wrong_answers": ["spielen"],
+      "hint_en": "Rad fahren.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-09",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: tanzt / nicht gern / er",
+      "expected": ["Er tanzt nicht gern."],
+      "wrong_answers": ["Er nicht gern tanzt."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-10",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: liebsten / am / ich / koche",
+      "expected": ["Am liebsten koche ich.", "Ich koche am liebsten."],
+      "wrong_answers": ["Am liebsten ich koche."],
+      "hint_en": "If Am liebsten comes first, the verb comes next.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-11",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I like listening to music.",
+      "expected": ["Ich höre gern Musik."],
+      "wrong_answers": ["Ich liebe Musik zu hören.", "Ich gern höre Musik."],
+      "hint_en": "Use gern after the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-12",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We sometimes go to the cinema.",
+      "expected": ["Wir gehen manchmal ins Kino.", "Manchmal gehen wir ins Kino."],
+      "wrong_answers": ["Manchmal wir gehen ins Kino.", "Wir manchmal gehen ins Kino."],
+      "hint_en": "manchmal goes after the verb, or first with the verb next.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-13",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Am Wochenende fahre ich oft Rad.",
+      "expected": ["Am Wochenende fahre ich oft Rad."],
+      "wrong_answers": ["Am Wochenende ich fahre oft Rad."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-14",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Paul's hobby?",
+      "audio_de": "Paul fotografiert sehr gern.",
+      "choices": ["fotografieren", "kochen", "schwimmen"],
+      "expected": ["fotografieren"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-15",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How often does Maria go dancing?",
+      "audio_de": "Maria geht oft schwimmen, aber sie tanzt nie.",
+      "choices": ["oft", "manchmal", "nie"],
+      "expected": ["nie"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-16",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does Jonas like doing most of all?",
+      "choices": ["wandern", "Tennis spielen", "lesen"],
+      "expected": ["wandern"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Hobbies",
+          "lines": [
+            {"speaker": "Eva", "avatar": "woman", "de": "Jonas, was sind deine Hobbys?", "en": "Jonas, what are your hobbies?", "highlight": ["Hobbys"]},
+            {"speaker": "Jonas", "avatar": "man", "de": "Ich spiele gern Tennis und ich lese viel.", "en": "I like playing tennis and I read a lot.", "highlight": ["gern"]},
+            {"speaker": "Eva", "avatar": "woman", "de": "Spielst du auch Fußball?", "en": "Do you play football too?", "highlight": []},
+            {"speaker": "Jonas", "avatar": "man", "de": "Nein, Fußball spiele ich nicht so gern.", "en": "No, I don't really like playing football.", "highlight": ["nicht", "gern"]},
+            {"speaker": "Eva", "avatar": "woman", "de": "Und was machst du am liebsten?", "en": "And what do you like doing most of all?", "highlight": ["am liebsten"]},
+            {"speaker": "Jonas", "avatar": "man", "de": "Am liebsten wandere ich in den Bergen.", "en": "Most of all I like hiking in the mountains.", "highlight": ["Am liebsten"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-17",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did Anna do at the weekend?",
+      "audio_de": "Am Wochenende hat Anna Klavier gespielt und ist ins Kino gegangen.",
+      "choices": ["Klavier gespielt und ins Kino gegangen", "Gitarre gespielt und gekocht", "Tennis gespielt und gelesen"],
+      "expected": ["Klavier gespielt und ins Kino gegangen"],
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-18",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich spiele gern Fußball.",
+      "expected": ["Ich spiele gern Fußball."],
+      "wrong_answers": ["Ich gern spiele Fußball."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-19",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Am liebsten tanze ich.",
+      "expected": ["Am liebsten tanze ich."],
+      "wrong_answers": ["Am liebsten ich tanze."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-20",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir gehen manchmal ins Kino.",
+      "expected": ["Wir gehen manchmal ins Kino."],
+      "wrong_answers": ["Wir manchmal gehen ins Kino."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-21",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I don't like cooking.",
+      "expected": ["Ich koche nicht gern."],
+      "wrong_answers": ["Ich nicht gern koche.", "Ich liebe nicht zu kochen."],
+      "hint_en": "nicht gern after the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-22",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you like doing in your free time.",
+      "prompt_de": "Was machst du gern in deiner Freizeit?",
+      "expected": ["Ich lese gern.", "Ich spiele gern Fußball.", "Ich höre gern Musik.", "Ich koche gern."],
+      "wrong_answers": ["Ich gern lese.", "Ich gern spiele Fußball.", "Ich liebe zu lesen."],
+      "accept_rule": "Any hobby with the verb in position 2 and gern right after it.",
+      "hint_en": "Ich + verb + gern.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-23",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you like doing most of all.",
+      "prompt_de": "Was machst du am liebsten?",
+      "expected": ["Am liebsten lese ich.", "Am liebsten koche ich.", "Am liebsten spiele ich Fußball.", "Ich lese am liebsten."],
+      "wrong_answers": ["Am liebsten ich lese.", "Am liebsten ich koche.", "Am liebsten ich spiele Fußball."],
+      "accept_rule": "Any hobby with am liebsten; if Am liebsten starts the sentence, the verb comes next.",
+      "hint_en": "Am liebsten + verb + ich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-24",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Tom likes doing. Start with \"Tom spielt gern ...\".",
+      "expected": ["Tom spielt gern Fußball und Gitarre und fährt gern Rad.", "Tom spielt gern Fußball, spielt gern Gitarre und fährt gern Rad."],
+      "wrong_answers": ["Tom gern spielt Fußball und Gitarre und gern fährt Rad.", "Tom spielt gern Fußball und Gitarre und spielt gern Rad."],
+      "accept_rule": "Tom + spielt gern Fußball and Gitarre + fährt gern Rad; gern after each verb, cycling with fahren.",
+      "hint_en": "Football and guitar take spielen, cycling takes fahren.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "soccer_ball", "label_de": null},
+            {"picture": "guitar", "label_de": null},
+            {"picture": "bicycle", "label_de": null}
+          ],
+          "caption_en": "Tom's hobbies"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-freizeit-01-25",
+      "lesson_id": "A1-freizeit-01",
+      "skill_id": "vocab.free_time",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A new friend asks about your hobbies. Say that you like reading, you prefer swimming, but most of all you like travelling.",
+      "prompt_de": "Was sind deine Hobbys?",
+      "expected": ["Ich lese gern, ich schwimme lieber, aber am liebsten reise ich.", "Ich lese gern und ich schwimme lieber, aber am liebsten reise ich."],
+      "wrong_answers": ["Ich lese gern, ich schwimme lieber, aber am liebsten ich reise.", "Ich gern lese, ich lieber schwimme, aber am liebsten reise ich."],
+      "accept_rule": "Three hobbies with gern, lieber and am liebsten in the right places; after am liebsten the verb comes next.",
+      "hint_en": "aber does not change the word order: aber am liebsten reise ich.",
+      "difficulty": 3
+    }
+  ]
+}

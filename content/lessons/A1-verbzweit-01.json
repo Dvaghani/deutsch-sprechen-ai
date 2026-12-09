@@ -1,0 +1,685 @@
+{
+  "lesson": {
+    "lesson_id": "A1-verbzweit-01",
+    "skill_ids": ["grammar.word_order_v2"],
+    "level": "A1",
+    "goal": "Keep the verb in position 2 when a sentence starts with a time, a place or an object",
+    "slides": [
+      {
+        "title": "The verb is always number 2",
+        "explanation_en": "In a German statement the conjugated verb is always the second element. Usually the subject comes first, so the order looks like English: Ich arbeite heute zu Hause.",
+        "examples": [
+          {"de": "Ich arbeite heute zu Hause.", "en": "I am working from home today.", "highlight": ["arbeite"]},
+          {
+            "de": "Wir spielen am Wochenende Fußball.",
+            "en": "We play football at the weekend.",
+            "highlight": ["spielen"]
+          },
+          {"de": "Mein Bruder wohnt in Berlin.", "en": "My brother lives in Berlin.", "highlight": ["wohnt"]}
+        ],
+        "say_it": "Ich arbeite heute zu Hause.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "arbeite", "role": "verb"},
+              {"text": "heute", "role": "time"},
+              {"text": "zu Hause", "role": "place"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Subject in position 1, verb in position 2."
+          }
+        ]
+      },
+      {
+        "title": "Start with the time: the subject moves behind the verb",
+        "explanation_en": "You can start a sentence with something else, for example a time. The verb stays in position 2, so the subject moves directly behind the verb. In English the subject stays in front of the verb; in German it can't.",
+        "examples": [
+          {"de": "Heute arbeite ich zu Hause.", "en": "Today I am working from home.", "highlight": ["arbeite"]},
+          {"de": "Morgen kommt meine Mutter.", "en": "My mother is coming tomorrow.", "highlight": ["kommt"]},
+          {"de": "Jetzt lerne ich Deutsch.", "en": "Now I am learning German.", "highlight": ["lerne"]}
+        ],
+        "say_it": "Heute arbeite ich zu Hause.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Heute", "role": "time"},
+              {"text": "arbeite", "role": "verb"},
+              {"text": "ich", "role": "subject"},
+              {"text": "zu Hause", "role": "place"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Heute takes position 1, the verb stays in position 2, ich moves behind it."
+          },
+          {
+            "type": "transform",
+            "before": "Ich arbeite heute zu Hause.",
+            "after": "Heute arbeite ich zu Hause.",
+            "label_en": "heute moves to the front, ich moves behind the verb"
+          }
+        ]
+      },
+      {
+        "title": "One position can be several words",
+        "explanation_en": "The first position can be several words: Am Wochenende, Um acht Uhr, Im Sommer. Together they still count as one position, so the verb comes right after them.",
+        "examples": [
+          {
+            "de": "Am Wochenende spielen wir Fußball.",
+            "en": "At the weekend we play football.",
+            "highlight": ["spielen"]
+          },
+          {
+            "de": "Um acht Uhr beginnt der Kurs.",
+            "en": "The course starts at eight o'clock.",
+            "highlight": ["beginnt"]
+          },
+          {"de": "Im Sommer fahren wir nach Italien.", "en": "In summer we go to Italy.", "highlight": ["fahren"]}
+        ],
+        "say_it": "Am Wochenende spielen wir Fußball.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Am Wochenende", "role": "time"},
+              {"text": "spielen", "role": "verb"},
+              {"text": "wir", "role": "subject"},
+              {"text": "Fußball", "role": "object"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Am Wochenende is one block, so spielen is in position 2."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Count blocks, not words. Am Wochenende is one block, and the verb follows it."
+          }
+        ]
+      },
+      {
+        "title": "Start with a place or an object",
+        "explanation_en": "A place or an object can also take position 1, to put weight on it. The rule doesn't change: verb second, subject right behind it.",
+        "examples": [
+          {"de": "In Berlin wohnt mein Bruder.", "en": "My brother lives in Berlin.", "highlight": ["wohnt"]},
+          {"de": "Fußball spiele ich gern.", "en": "Football is what I like playing.", "highlight": ["spiele"]},
+          {
+            "de": "Kaffee trinke ich am Morgen.",
+            "en": "Coffee is what I drink in the morning.",
+            "highlight": ["trinke"]
+          }
+        ],
+        "say_it": "In Berlin wohnt mein Bruder.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "In Berlin", "role": "place"},
+              {"text": "wohnt", "role": "verb"},
+              {"text": "mein Bruder", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "In Berlin is position 1, wohnt is position 2, mein Bruder follows."
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Fußball", "role": "object"},
+              {"text": "spiele", "role": "verb"},
+              {"text": "ich", "role": "subject"},
+              {"text": "gern", "role": "manner"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "The object can start the sentence too."
+          }
+        ]
+      },
+      {
+        "title": "Little words that often start a sentence",
+        "explanation_en": "These time words very often take position 1. After each of them comes the verb, then the subject. und, aber and oder are different: they only join two sentences and don't take a position.",
+        "examples": [
+          {"de": "Dann koche ich.", "en": "Then I cook.", "highlight": ["koche"]},
+          {
+            "de": "Heute arbeite ich, aber morgen habe ich frei.",
+            "en": "Today I'm working, but tomorrow I'm off.",
+            "highlight": ["arbeite", "habe"]
+          }
+        ],
+        "say_it": "Heute arbeite ich, aber morgen habe ich frei.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Words for position 1",
+            "items": [
+              {"de": "heute", "en": "today", "picture": null},
+              {"de": "morgen", "en": "tomorrow", "picture": null},
+              {"de": "jetzt", "en": "now", "picture": null},
+              {"de": "dann", "en": "then", "picture": null},
+              {"de": "oft", "en": "often", "picture": null},
+              {"de": "am Wochenende", "en": "at the weekend", "picture": null}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "und, aber and oder don't count: Ich arbeite, aber morgen habe ich frei. After aber, morgen is position 1 and habe is position 2."
+          }
+        ]
+      },
+      {
+        "title": "W-questions follow the same rule",
+        "explanation_en": "In a W-question the question word is position 1 and the verb is position 2, just like in a statement. Only yes/no questions put the verb first.",
+        "examples": [
+          {"de": "Was machst du am Wochenende?", "en": "What are you doing at the weekend?", "highlight": ["machst"]},
+          {"de": "Wann kommt deine Mutter?", "en": "When is your mother coming?", "highlight": ["kommt"]},
+          {"de": "Kommt deine Mutter morgen?", "en": "Is your mother coming tomorrow?", "highlight": ["Kommt"]}
+        ],
+        "say_it": "Was machst du am Wochenende?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Was", "role": "question_word"},
+              {"text": "machst", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "am Wochenende", "role": "time"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "W-question: verb in position 2."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Statement and W-question: verb second. Yes/no question: verb first."
+          }
+        ]
+      },
+      {
+        "title": "Plans for the weekend",
+        "explanation_en": "Listen to the dialogue. Jana and Paul talk about their week. Almost every answer starts with a time, and the verb always comes next.",
+        "examples": [{"de": "Am Samstag spiele ich Fußball.", "en": "On Saturday I play football.", "highlight": ["spiele"]}],
+        "say_it": "Am Samstag spiele ich Fußball.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Talking about the weekend",
+            "lines": [
+              {
+                "speaker": "Jana",
+                "avatar": "woman",
+                "de": "Was machst du am Wochenende?",
+                "en": "What are you doing at the weekend?",
+                "highlight": ["machst"]
+              },
+              {
+                "speaker": "Paul",
+                "avatar": "man",
+                "de": "Am Samstag spiele ich Fußball.",
+                "en": "On Saturday I'm playing football.",
+                "highlight": ["spiele ich"]
+              },
+              {"speaker": "Jana", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
+              {
+                "speaker": "Paul",
+                "avatar": "man",
+                "de": "Am Sonntag kommt meine Mutter. Wir kochen zusammen.",
+                "en": "On Sunday my mother is coming. We're cooking together.",
+                "highlight": ["kommt meine Mutter"]
+              },
+              {
+                "speaker": "Jana",
+                "avatar": "woman",
+                "de": "Schön! Heute arbeite ich lange, aber morgen habe ich frei.",
+                "en": "Nice! Today I'm working late, but tomorrow I'm off.",
+                "highlight": ["arbeite ich", "habe ich"]
+              },
+              {
+                "speaker": "Paul",
+                "avatar": "man",
+                "de": "Trinken wir morgen einen Kaffee?",
+                "en": "Shall we have a coffee tomorrow?",
+                "highlight": ["Trinken wir"]
+              },
+              {
+                "speaker": "Jana",
+                "avatar": "woman",
+                "de": "Gern! Um drei Uhr?",
+                "en": "Gladly! At three o'clock?",
+                "highlight": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: they keep the English order and put the subject before the verb. In German the verb must come second.",
+        "examples": [{"de": "Heute arbeite ich zu Hause.", "en": "Today I am working from home.", "highlight": ["arbeite"]}],
+        "say_it": "Morgen kommt meine Mutter.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Heute ich arbeite zu Hause.", "en": null},
+            "right": {"de": "Heute arbeite ich zu Hause.", "en": "Today I am working from home."},
+            "note_en": "The verb comes second, so the subject moves behind it."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Am Montag wir spielen Fußball.", "en": null},
+            "right": {"de": "Am Montag spielen wir Fußball.", "en": "On Monday we play football."},
+            "note_en": "Am Montag is position 1, the verb is position 2."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Morgen meine Mutter kommt.", "en": null},
+            "right": {"de": "Morgen kommt meine Mutter.", "en": "My mother is coming tomorrow."},
+            "note_en": "The verb comes second, right after Morgen."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "In a statement the conjugated verb is always in position 2",
+      "If a time, place or object comes first, the subject moves directly behind the verb",
+      "Several words like Am Wochenende count as one position",
+      "und, aber and oder don't take a position"
+    ],
+    "vocab": [
+      {"de": "heute", "en": "today", "audio": true},
+      {"de": "morgen", "en": "tomorrow", "audio": true},
+      {"de": "jetzt", "en": "now", "audio": true},
+      {"de": "dann", "en": "then", "audio": true},
+      {"de": "oft", "en": "often", "audio": true},
+      {"de": "gern", "en": "gladly; like doing", "audio": true},
+      {"de": "zusammen", "en": "together", "audio": true},
+      {"de": "lange", "en": "for a long time; late", "audio": true},
+      {"de": "zu Hause", "en": "at home", "audio": true, "picture": "house"},
+      {"de": "das Wochenende", "en": "weekend", "audio": true},
+      {"de": "frei haben", "en": "to be off, to have free time", "audio": true},
+      {"de": "arbeiten", "en": "to work", "audio": true, "picture": "briefcase"},
+      {"de": "spielen", "en": "to play", "audio": true},
+      {"de": "lernen", "en": "to learn, to study", "audio": true, "picture": "books"},
+      {"de": "wohnen", "en": "to live", "audio": true},
+      {"de": "kommen", "en": "to come", "audio": true},
+      {"de": "kochen", "en": "to cook", "audio": true, "picture": "cooking"},
+      {"de": "machen", "en": "to do, to make", "audio": true},
+      {"de": "trinken", "en": "to drink", "audio": true},
+      {"de": "der Fußball", "en": "football", "audio": true, "picture": "soccer_ball"},
+      {"de": "das Tennis", "en": "tennis", "audio": true, "picture": "tennis"},
+      {"de": "die Mutter", "en": "mother", "audio": true, "picture": "woman"},
+      {"de": "der Bruder", "en": "brother", "audio": true, "picture": "boy"},
+      {"de": "die Schwester", "en": "sister", "audio": true, "picture": "girl"},
+      {"de": "das Büro", "en": "office", "audio": true, "picture": "office_building"},
+      {"de": "das Kino", "en": "cinema", "audio": true, "picture": "cinema"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-verbzweit-01-01",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order. Start with Heute: arbeite / heute / ich / zu Hause",
+      "expected": ["Heute arbeite ich zu Hause."],
+      "wrong_answers": ["Heute ich arbeite zu Hause."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-02",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order. Start with Am Montag: spielen / wir / am Montag / Fußball",
+      "expected": ["Am Montag spielen wir Fußball."],
+      "wrong_answers": ["Am Montag wir spielen Fußball."],
+      "hint_en": "Am Montag is position 1.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-03",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order. Start with Morgen: kommt / meine Mutter / morgen",
+      "expected": ["Morgen kommt meine Mutter."],
+      "wrong_answers": ["Morgen meine Mutter kommt."],
+      "hint_en": "The verb comes right after Morgen.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-04",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gaps with ich and lerne in the right order.",
+      "prompt_de": "Jetzt ___ ___ Deutsch.",
+      "expected": ["Jetzt lerne ich Deutsch."],
+      "wrong_answers": ["Jetzt ich lerne Deutsch."],
+      "hint_en": "Verb second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-05",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gaps with mein Bruder and wohnt in the right order.",
+      "prompt_de": "In Berlin ___ ___.",
+      "expected": ["In Berlin wohnt mein Bruder."],
+      "wrong_answers": ["In Berlin mein Bruder wohnt."],
+      "hint_en": "In Berlin is position 1.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-06",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Am Wochenende ich koche.", "Am Wochenende koche ich.", "Ich am Wochenende koche."],
+      "expected": ["Am Wochenende koche ich."],
+      "wrong_answers": ["Am Wochenende ich koche."],
+      "hint_en": "Verb second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-07",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Im Sommer wir fahren nach Italien.",
+        "Im Sommer fahren wir nach Italien.",
+        "Im Sommer fahren nach Italien wir."
+      ],
+      "expected": ["Im Sommer fahren wir nach Italien."],
+      "wrong_answers": ["Im Sommer wir fahren nach Italien."],
+      "hint_en": "The subject comes right after the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-08",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which word goes in position 2?",
+      "prompt_de": "Um acht Uhr ___ der Kurs.",
+      "choices": ["beginnt", "heute", "der Kurs"],
+      "expected": ["beginnt"],
+      "wrong_answers": ["der Kurs"],
+      "hint_en": "Um acht Uhr is position 1.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-09",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, starting with Heute: Today I am cooking.",
+      "expected": ["Heute koche ich."],
+      "wrong_answers": ["Heute ich koche."],
+      "hint_en": "Verb second.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-10",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, starting with Am Abend: In the evening we watch a film.",
+      "expected": ["Am Abend sehen wir einen Film."],
+      "wrong_answers": ["Am Abend wir sehen einen Film."],
+      "hint_en": "Am Abend is one block in position 1.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-11",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, starting with Fußball: I like playing football.",
+      "expected": ["Fußball spiele ich gern."],
+      "wrong_answers": ["Fußball ich spiele gern."],
+      "hint_en": "The object is position 1, the verb position 2.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-12",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, starting with Morgen: Tomorrow I'm off, but today I'm working.",
+      "expected": ["Morgen habe ich frei, aber heute arbeite ich."],
+      "wrong_answers": ["Morgen ich habe frei, aber heute ich arbeite.", "Morgen habe ich frei, aber heute ich arbeite."],
+      "hint_en": "aber doesn't count: heute is position 1 of the second part.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-13",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Am Wochenende spielen wir Fußball.",
+      "expected": ["Am Wochenende spielen wir Fußball."],
+      "wrong_answers": ["Am Wochenende wir spielen Fußball."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-14",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who lives in Hamburg?",
+      "audio_de": "In Hamburg wohnt meine Schwester.",
+      "choices": ["meine Schwester", "mein Bruder", "meine Mutter"],
+      "expected": ["meine Schwester"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-15",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When does Paul work from home?",
+      "audio_de": "Am Freitag arbeitet Paul zu Hause.",
+      "choices": ["am Freitag", "am Montag", "am Wochenende"],
+      "expected": ["am Freitag"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-16",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Anna do in the evening?",
+      "audio_de": "Am Abend kocht Anna, und dann lernt sie Deutsch.",
+      "choices": ["Sie kocht und lernt Deutsch.", "Sie arbeitet im Büro.", "Sie spielt Fußball."],
+      "expected": ["Sie kocht und lernt Deutsch."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-17",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does Lukas do on Sunday?",
+      "choices": ["Er spielt Tennis.", "Er arbeitet.", "Er kocht."],
+      "expected": ["Er spielt Tennis."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Weekend plans",
+          "lines": [
+            {
+              "speaker": "Mia",
+              "avatar": "woman",
+              "de": "Was machst du am Wochenende, Lukas?",
+              "en": "What are you doing at the weekend, Lukas?",
+              "highlight": ["machst"]
+            },
+            {
+              "speaker": "Lukas",
+              "avatar": "man",
+              "de": "Am Samstag arbeite ich.",
+              "en": "On Saturday I'm working.",
+              "highlight": ["arbeite ich"]
+            },
+            {"speaker": "Mia", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
+            {
+              "speaker": "Lukas",
+              "avatar": "man",
+              "de": "Am Sonntag spiele ich Tennis. Und du?",
+              "en": "On Sunday I'm playing tennis. And you?",
+              "highlight": ["spiele ich"]
+            },
+            {
+              "speaker": "Mia",
+              "avatar": "woman",
+              "de": "Am Sonntag kocht meine Mutter für uns.",
+              "en": "On Sunday my mother is cooking for us.",
+              "highlight": ["kocht meine Mutter"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-18",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Heute arbeite ich zu Hause.",
+      "expected": ["Heute arbeite ich zu Hause."],
+      "wrong_answers": ["Heute ich arbeite zu Hause."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-19",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Am Montag spielen wir Fußball.",
+      "expected": ["Am Montag spielen wir Fußball."],
+      "wrong_answers": ["Am Montag wir spielen Fußball."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-20",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Morgen kommt meine Mutter.",
+      "expected": ["Morgen kommt meine Mutter."],
+      "wrong_answers": ["Morgen meine Mutter kommt."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-21",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you do at the weekend. Start with \"Am Wochenende ...\".",
+      "prompt_de": "Was machst du am Wochenende?",
+      "expected": ["Am Wochenende spiele ich Fußball.", "Am Wochenende koche ich.", "Am Wochenende lerne ich Deutsch."],
+      "wrong_answers": ["Am Wochenende ich spiele Fußball.", "Am Wochenende ich koche.", "Am Wochenende ich lerne Deutsch."],
+      "accept_rule": "Starts with Am Wochenende, then the conjugated verb, then ich; any activity.",
+      "hint_en": "Am Wochenende + verb + ich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-22",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you are doing today. Start with \"Heute ...\".",
+      "prompt_de": "Was machst du heute?",
+      "expected": ["Heute arbeite ich.", "Heute lerne ich Deutsch.", "Heute koche ich."],
+      "wrong_answers": ["Heute ich arbeite.", "Heute ich lerne Deutsch.", "Heute ich koche."],
+      "accept_rule": "Starts with Heute, then the conjugated verb, then ich; any activity.",
+      "hint_en": "Heute + verb + ich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-23",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German, starting with Jetzt: Now I am learning German.",
+      "expected": ["Jetzt lerne ich Deutsch."],
+      "wrong_answers": ["Jetzt ich lerne Deutsch."],
+      "hint_en": "Verb second.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-24",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what you do on each day. Start each sentence with the day.",
+      "expected": ["Am Samstag spiele ich Fußball. Am Sonntag koche ich."],
+      "wrong_answers": ["Am Samstag ich spiele Fußball. Am Sonntag ich koche."],
+      "accept_rule": "Two sentences, each starting with am + the day, then the verb, then ich: Fußball spielen on Saturday, kochen on Sunday.",
+      "hint_en": "Am Samstag + verb + ich.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [{"picture": "soccer_ball", "label_de": "Samstag"}, {"picture": "cooking", "label_de": "Sonntag"}],
+          "caption_en": "What do you do on these days?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-verbzweit-01-25",
+      "lesson_id": "A1-verbzweit-01",
+      "skill_id": "grammar.word_order_v2",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A colleague asks about your week. Say that on Monday you work at home and on Tuesday in the office.",
+      "prompt_de": "Wo arbeitest du diese Woche?",
+      "expected": [
+        "Am Montag arbeite ich zu Hause und am Dienstag arbeite ich im Büro.",
+        "Am Montag arbeite ich zu Hause. Am Dienstag arbeite ich im Büro.",
+        "Am Montag arbeite ich zu Hause und am Dienstag im Büro."
+      ],
+      "wrong_answers": [
+        "Am Montag ich arbeite zu Hause und am Dienstag ich arbeite im Büro.",
+        "Am Montag ich arbeite zu Hause. Am Dienstag ich arbeite im Büro."
+      ],
+      "accept_rule": "Both days named; when a sentence starts with the day, the verb comes second and ich follows it.",
+      "hint_en": "Am Montag + arbeite + ich.",
+      "difficulty": 3
+    }
+  ]
+}

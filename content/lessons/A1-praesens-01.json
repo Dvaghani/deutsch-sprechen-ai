@@ -1,0 +1,670 @@
+{
+  "lesson": {
+    "lesson_id": "A1-praesens-01",
+    "skill_ids": ["grammar.present_regular"],
+    "level": "A1",
+    "goal": "Use regular verbs in the present tense to say where you live, what you learn and what you do",
+    "slides": [
+      {
+        "title": "Stem plus ending",
+        "explanation_en": "Most German verbs are regular. Take the infinitive, remove -en and you have the stem: wohnen becomes wohn-, lernen becomes lern-. Then add the ending that matches the person: ich wohne, du wohnst, er wohnt.",
+        "examples": [
+          {"de": "Ich wohne in Berlin.", "en": "I live in Berlin.", "highlight": ["wohne"]},
+          {"de": "Du lernst Deutsch.", "en": "You are learning German.", "highlight": ["lernst"]},
+          {"de": "Er kommt aus Spanien.", "en": "He comes from Spain.", "highlight": ["kommt"]}
+        ],
+        "say_it": "Ich wohne in Berlin.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "wohnen",
+            "after": "ich wohne",
+            "label_en": "Remove -en, then add the ending for ich: -e"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "German has only one present tense: Ich lerne Deutsch means both I learn German and I am learning German."
+          }
+        ]
+      },
+      {
+        "title": "The six endings",
+        "explanation_en": "Every regular verb takes the same endings: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. The wir, sie and Sie forms look exactly like the infinitive.",
+        "examples": [
+          {"de": "Wir wohnen in Hamburg.", "en": "We live in Hamburg.", "highlight": ["wohnen"]},
+          {"de": "Ihr wohnt in Wien.", "en": "You (all) live in Vienna.", "highlight": ["wohnt"]},
+          {"de": "Sie wohnen in Köln.", "en": "They live in Cologne.", "highlight": ["wohnen"]}
+        ],
+        "say_it": "Wir wohnen in Hamburg.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "wohnen",
+            "en": "to live",
+            "tense": "present",
+            "forms": {
+              "ich": "wohne",
+              "du": "wohnst",
+              "er_sie_es": "wohnt",
+              "wir": "wohnen",
+              "ihr": "wohnt",
+              "sie_Sie": "wohnen"
+            },
+            "highlight": [],
+            "irregular_note_en": null
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Say the endings as a chant: e, st, t, en, t, en."
+          }
+        ]
+      },
+      {
+        "title": "er, sie, es: always -t",
+        "explanation_en": "With er, sie, es or a name, the verb ends in -t. This is the ending learners forget most often. The verb is in position 2 in a statement.",
+        "examples": [
+          {"de": "Er spielt Gitarre.", "en": "He plays the guitar.", "highlight": ["spielt"]},
+          {"de": "Anna spielt Tennis.", "en": "Anna plays tennis.", "highlight": ["spielt"]},
+          {"de": "Das Kind lernt Englisch.", "en": "The child is learning English.", "highlight": ["lernt"]}
+        ],
+        "say_it": "Er spielt Gitarre.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Er spielen Gitarre.",
+            "after": "Er spielt Gitarre.",
+            "label_en": "er, sie and es take -t"
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Er", "role": "subject"},
+              {"text": "spielt", "role": "verb"},
+              {"text": "Gitarre", "role": "object"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "The conjugated verb is in position 2."
+          }
+        ]
+      },
+      {
+        "title": "Stems ending in -t or -d: an extra e",
+        "explanation_en": "If the stem ends in -t or -d, the ending would be hard to hear. So du, er/sie/es and ihr add an e before the ending: du arbeitest, er arbeitet, ihr arbeitet. The same happens with warten (to wait) and finden (to find).",
+        "examples": [
+          {"de": "Du arbeitest viel.", "en": "You work a lot.", "highlight": ["arbeitest"]},
+          {"de": "Sie arbeitet in München.", "en": "She works in Munich.", "highlight": ["arbeitet"]},
+          {"de": "Er wartet hier.", "en": "He is waiting here.", "highlight": ["wartet"]}
+        ],
+        "say_it": "Du arbeitest viel.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "arbeiten",
+            "en": "to work",
+            "tense": "present",
+            "forms": {
+              "ich": "arbeite",
+              "du": "arbeitest",
+              "er_sie_es": "arbeitet",
+              "wir": "arbeiten",
+              "ihr": "arbeitet",
+              "sie_Sie": "arbeiten"
+            },
+            "highlight": ["du", "er_sie_es", "ihr"],
+            "irregular_note_en": "The stem arbeit- ends in -t, so du, er/sie/es and ihr add an e: arbeitest, arbeitet."
+          }
+        ]
+      },
+      {
+        "title": "Stems ending in -s, -ß or -z: du only adds -t",
+        "explanation_en": "If the stem already ends in an s sound (-s, -ß, -z), du only adds -t, so du and er have the same form: du heißt, er heißt; du tanzt, er tanzt.",
+        "examples": [
+          {"de": "Wie heißt du?", "en": "What's your name?", "highlight": ["heißt"]},
+          {"de": "Du tanzt sehr gut.", "en": "You dance very well.", "highlight": ["tanzt"]},
+          {"de": "Du reist viel.", "en": "You travel a lot.", "highlight": ["reist"]}
+        ],
+        "say_it": "Du tanzt sehr gut.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "heißen",
+            "en": "to be called",
+            "tense": "present",
+            "forms": {
+              "ich": "heiße",
+              "du": "heißt",
+              "er_sie_es": "heißt",
+              "wir": "heißen",
+              "ihr": "heißt",
+              "sie_Sie": "heißen"
+            },
+            "highlight": ["du"],
+            "irregular_note_en": "The stem heiß- already ends in an s sound, so du only adds -t: du heißt."
+          }
+        ]
+      },
+      {
+        "title": "Everyday regular verbs",
+        "explanation_en": "All these verbs follow the same pattern. With them you can already say a lot about yourself. Things you play, learn or drink often need no article: Ich spiele Fußball, ich lerne Deutsch, ich trinke Kaffee.",
+        "examples": [
+          {"de": "Wir hören Musik.", "en": "We are listening to music.", "highlight": ["hören"]},
+          {"de": "Ich trinke Kaffee.", "en": "I drink coffee.", "highlight": ["trinke"]},
+          {"de": "Ihr kocht heute.", "en": "You (all) are cooking today.", "highlight": ["kocht"]}
+        ],
+        "say_it": "Wir hören Musik.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Regular verbs",
+            "items": [
+              {"de": "wohnen", "en": "to live", "picture": "house"},
+              {"de": "lernen", "en": "to learn", "picture": "open_book"},
+              {"de": "kommen", "en": "to come", "picture": null},
+              {"de": "spielen", "en": "to play", "picture": "soccer_ball"},
+              {"de": "arbeiten", "en": "to work", "picture": "briefcase"},
+              {"de": "machen", "en": "to do, to make", "picture": null},
+              {"de": "kochen", "en": "to cook", "picture": "cooking"},
+              {"de": "hören", "en": "to hear, to listen to", "picture": "headphone"},
+              {"de": "tanzen", "en": "to dance", "picture": "woman_dancing"},
+              {"de": "trinken", "en": "to drink", "picture": "hot_beverage"},
+              {"de": "schwimmen", "en": "to swim", "picture": "person_swimming"},
+              {"de": "reisen", "en": "to travel", "picture": "airplane"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "In the break",
+        "explanation_en": "Listen to the dialogue. Two classmates talk about themselves. Look at the verb endings: ich komme, du lernst, wir spielen.",
+        "examples": [{"de": "Ich wohne auch in Berlin.", "en": "I live in Berlin too.", "highlight": ["wohne"]}],
+        "say_it": "Ich wohne auch in Berlin.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "In the course break",
+            "lines": [
+              {
+                "speaker": "Lena",
+                "avatar": "woman_student",
+                "de": "Hallo, ich bin Lena. Ich komme aus Hamburg.",
+                "en": "Hi, I'm Lena. I come from Hamburg.",
+                "highlight": ["komme"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Hallo, Lena! Ich heiße Ravi. Ich komme aus Indien.",
+                "en": "Hi, Lena! My name is Ravi. I come from India.",
+                "highlight": ["heiße", "komme"]
+              },
+              {
+                "speaker": "Lena",
+                "avatar": "woman_student",
+                "de": "Ich wohne jetzt in Berlin. Und du?",
+                "en": "I live in Berlin now. And you?",
+                "highlight": ["wohne"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Ich wohne auch in Berlin. Ich arbeite hier.",
+                "en": "I live in Berlin too. I work here.",
+                "highlight": ["wohne", "arbeite"]
+              },
+              {
+                "speaker": "Lena",
+                "avatar": "woman_student",
+                "de": "Du lernst sehr schnell!",
+                "en": "You learn very fast!",
+                "highlight": ["lernst"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Danke! Ich lerne viel.",
+                "en": "Thanks! I study a lot.",
+                "highlight": ["lerne"]
+              },
+              {
+                "speaker": "Lena",
+                "avatar": "woman_student",
+                "de": "Tim und ich spielen heute Fußball.",
+                "en": "Tim and I are playing football today.",
+                "highlight": ["spielen"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Super! Ich komme auch.",
+                "en": "Great! I'll come too.",
+                "highlight": ["komme"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with regular verbs. Always check who the subject is, then pick the ending.",
+        "examples": [{"de": "Er spielt Gitarre.", "en": "He plays the guitar.", "highlight": ["spielt"]}],
+        "say_it": "Ich lerne Deutsch.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er spielen Gitarre.", "en": null},
+            "right": {"de": "Er spielt Gitarre.", "en": "He plays the guitar."},
+            "note_en": "er, sie and es take the ending -t."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich lernt Deutsch.", "en": null},
+            "right": {"de": "Ich lerne Deutsch.", "en": "I am learning German."},
+            "note_en": "ich takes the ending -e."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Du arbeitst viel.", "en": null},
+            "right": {"de": "Du arbeitest viel.", "en": "You work a lot."},
+            "note_en": "A stem ending in -t adds an e: du arbeitest."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Stem = infinitive minus -en: wohnen, wohn-",
+      "Endings: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en",
+      "Stems ending in -t or -d add an e: du arbeitest, er arbeitet",
+      "Stems ending in -s, -ß or -z only add -t for du: du heißt, du tanzt"
+    ],
+    "vocab": [
+      {"de": "wohnen", "en": "to live", "audio": true, "picture": "house"},
+      {"de": "lernen", "en": "to learn", "audio": true, "picture": "open_book"},
+      {"de": "kommen", "en": "to come", "audio": true},
+      {"de": "spielen", "en": "to play", "audio": true, "picture": "soccer_ball"},
+      {"de": "arbeiten", "en": "to work", "audio": true, "picture": "briefcase"},
+      {"de": "machen", "en": "to do, to make", "audio": true},
+      {"de": "kochen", "en": "to cook", "audio": true, "picture": "cooking"},
+      {"de": "hören", "en": "to hear, to listen to", "audio": true, "picture": "headphone"},
+      {"de": "tanzen", "en": "to dance", "audio": true, "picture": "woman_dancing"},
+      {"de": "trinken", "en": "to drink", "audio": true, "picture": "hot_beverage"},
+      {"de": "schwimmen", "en": "to swim", "audio": true, "picture": "person_swimming"},
+      {"de": "reisen", "en": "to travel", "audio": true, "picture": "airplane"},
+      {"de": "heißen", "en": "to be called", "audio": true},
+      {"de": "warten", "en": "to wait", "audio": true},
+      {"de": "kaufen", "en": "to buy", "audio": true, "picture": "shopping_cart"},
+      {"de": "die Musik", "en": "music", "audio": true, "picture": "musical_notes"},
+      {"de": "der Fußball", "en": "football", "audio": true, "picture": "soccer_ball"},
+      {"de": "die Gitarre", "en": "guitar", "audio": true, "picture": "guitar"},
+      {"de": "das Tennis", "en": "tennis", "audio": true, "picture": "tennis"},
+      {"de": "Deutsch", "en": "German (language)", "audio": true},
+      {"de": "der Kaffee", "en": "coffee", "audio": true, "picture": "hot_beverage"},
+      {"de": "der Tee", "en": "tea", "audio": true, "picture": "teacup_without_handle"},
+      {"de": "viel", "en": "a lot", "audio": true},
+      {"de": "jetzt", "en": "now", "audio": true},
+      {"de": "heute", "en": "today", "audio": true},
+      {"de": "schnell", "en": "fast", "audio": true},
+      {"de": "gut", "en": "well, good", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-praesens-01-01",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of wohnen.",
+      "prompt_de": "Ich ___ in Berlin.",
+      "expected": ["Ich wohne in Berlin."],
+      "wrong_answers": ["Ich wohnt in Berlin.", "Ich wohnen in Berlin."],
+      "hint_en": "ich takes -e.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-02",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of lernen.",
+      "prompt_de": "Du ___ Deutsch.",
+      "expected": ["Du lernst Deutsch."],
+      "wrong_answers": ["Du lernt Deutsch.", "Du lernen Deutsch."],
+      "hint_en": "du takes -st.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-03",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of spielen.",
+      "prompt_de": "Er ___ Gitarre.",
+      "expected": ["Er spielt Gitarre."],
+      "wrong_answers": ["Er spielen Gitarre."],
+      "hint_en": "er takes -t.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-04",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of kommen.",
+      "prompt_de": "Wir ___ aus Indien.",
+      "expected": ["Wir kommen aus Indien."],
+      "wrong_answers": ["Wir kommt aus Indien."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-05",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of machen.",
+      "prompt_de": "Ihr ___ Musik.",
+      "expected": ["Ihr macht Musik."],
+      "wrong_answers": ["Ihr machen Musik."],
+      "hint_en": "ihr takes -t.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-06",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of arbeiten.",
+      "prompt_de": "Du ___ viel.",
+      "expected": ["Du arbeitest viel."],
+      "wrong_answers": ["Du arbeitst viel."],
+      "hint_en": "The stem arbeit- ends in -t.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-07",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of tanzen.",
+      "prompt_de": "Du ___ sehr gut.",
+      "expected": ["Du tanzt sehr gut."],
+      "wrong_answers": ["Du tanzst sehr gut."],
+      "hint_en": "The stem tanz- already ends in an s sound.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-08",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of arbeiten.",
+      "prompt_de": "Anna ___ in München.",
+      "choices": ["arbeitet", "arbeitt", "arbeiten"],
+      "expected": ["arbeitet"],
+      "wrong_answers": ["arbeitt", "arbeiten"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-09",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich lernt Deutsch.", "Ich lerne Deutsch.", "Ich lernst Deutsch."],
+      "expected": ["Ich lerne Deutsch."],
+      "wrong_answers": ["Ich lernt Deutsch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-10",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Fußball / spielen / wir",
+      "expected": ["Wir spielen Fußball."],
+      "wrong_answers": ["Wir Fußball spielen."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-11",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Anna lives in Vienna.",
+      "expected": ["Anna wohnt in Wien."],
+      "wrong_answers": ["Anna wohnen in Wien."],
+      "hint_en": "Vienna is Wien.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-12",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Tom works in Hamburg and you (du) work in Berlin.",
+      "expected": ["Tom arbeitet in Hamburg und du arbeitest in Berlin."],
+      "wrong_answers": [
+        "Tom arbeitet in Hamburg und du arbeitst in Berlin.",
+        "Tom arbeit in Hamburg und du arbeitst in Berlin."
+      ],
+      "hint_en": "arbeiten adds an e for er and du.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-13",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Du arbeitest in Berlin.",
+      "expected": ["Du arbeitest in Berlin."],
+      "wrong_answers": ["Du arbeitst in Berlin."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-14",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Lisa play?",
+      "audio_de": "Lisa spielt Tennis.",
+      "choices": ["Tennis", "Fußball", "Gitarre"],
+      "expected": ["Tennis"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-15",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who is learning German?",
+      "audio_de": "Wir lernen Deutsch.",
+      "choices": ["we", "he", "you (du)"],
+      "expected": ["we"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-16",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where does Ravi work?",
+      "audio_de": "Ravi kommt aus Indien. Er arbeitet in Köln.",
+      "choices": ["in Köln", "in Indien", "in Berlin"],
+      "expected": ["in Köln"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-17",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Who is cooking today?",
+      "choices": ["Mia", "Jonas", "Paul und Sara"],
+      "expected": ["Mia"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Plans for today",
+          "lines": [
+            {
+              "speaker": "Mia",
+              "avatar": "woman",
+              "de": "Hallo, Jonas! Ich koche heute.",
+              "en": "Hi, Jonas! I'm cooking today.",
+              "highlight": ["koche"]
+            },
+            {
+              "speaker": "Jonas",
+              "avatar": "man",
+              "de": "Super! Ich komme gern.",
+              "en": "Great! I'd love to come.",
+              "highlight": ["komme"]
+            },
+            {
+              "speaker": "Mia",
+              "avatar": "woman",
+              "de": "Paul und Sara kommen auch.",
+              "en": "Paul and Sara are coming too.",
+              "highlight": ["kommen"]
+            },
+            {
+              "speaker": "Jonas",
+              "avatar": "man",
+              "de": "Toll! Ich kaufe Brot und Käse.",
+              "en": "Great! I'll buy bread and cheese.",
+              "highlight": ["kaufe"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-18",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er spielt Gitarre.",
+      "expected": ["Er spielt Gitarre."],
+      "wrong_answers": ["Er spielen Gitarre."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-19",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich lerne Deutsch.",
+      "expected": ["Ich lerne Deutsch."],
+      "wrong_answers": ["Ich lernt Deutsch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-20",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Du arbeitest viel.",
+      "expected": ["Du arbeitest viel."],
+      "wrong_answers": ["Du arbeitet viel.", "Du arbeitst viel."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-21",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say where you live.",
+      "prompt_de": "Wo wohnst du?",
+      "expected": ["Ich wohne in Berlin."],
+      "wrong_answers": ["Ich wohnt in Berlin."],
+      "accept_rule": "Ich wohne in + any town or country.",
+      "hint_en": "ich takes -e.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-22",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you drink: coffee or tea?",
+      "prompt_de": "Kaffee oder Tee?",
+      "expected": ["Ich trinke Kaffee.", "Ich trinke Tee."],
+      "wrong_answers": ["Ich trinkt Kaffee.", "Ich trinkt Tee."],
+      "accept_rule": "Ich trinke + any drink, without an article.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-23",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: We are playing football.",
+      "expected": ["Wir spielen Fußball."],
+      "wrong_answers": ["Wir spielt Fußball."],
+      "hint_en": "German has no extra word for are ...ing.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-24",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Anna and Tom are doing.",
+      "expected": ["Anna tanzt. Tom schwimmt.", "Anna tanzt und Tom schwimmt."],
+      "wrong_answers": ["Anna tanzen. Tom schwimmen."],
+      "accept_rule": "Each person with the right verb in the er/sie form: tanzt and schwimmt.",
+      "hint_en": "Use tanzen and schwimmen.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [{"picture": "woman_dancing", "label_de": "Anna"}, {"picture": "man_swimming", "label_de": "Tom"}],
+          "caption_en": "What are they doing?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-praesens-01-25",
+      "lesson_id": "A1-praesens-01",
+      "skill_id": "grammar.present_regular",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A new classmate asks about you. Say where you come from, where you live and what you are learning.",
+      "prompt_de": "Und du?",
+      "expected": ["Ich komme aus Indien. Ich wohne in Berlin. Ich lerne Deutsch."],
+      "wrong_answers": ["Ich kommt aus Indien. Ich wohnt in Berlin. Ich lernt Deutsch."],
+      "accept_rule": "Three sentences with ich and the -e ending (komme, wohne, lerne); any places.",
+      "difficulty": 3
+    }
+  ]
+}

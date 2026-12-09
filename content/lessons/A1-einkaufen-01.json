@@ -1,0 +1,730 @@
+{
+  "lesson": {
+    "lesson_id": "A1-einkaufen-01",
+    "skill_ids": ["chunk.shopping_ordering"],
+    "level": "A1",
+    "goal": "Order politely, ask what things cost and pay in a café or shop",
+    "slides": [
+      {
+        "title": "Ordering politely",
+        "explanation_en": "To order in a café or buy something in a shop, say \"Ich möchte ...\" or \"Ich hätte gern ...\". Both mean \"I would like ...\" and both are polite. Learn \"Ich hätte gern\" as one fixed phrase. Add bitte at the end to sound friendly.",
+        "examples": [
+          {"de": "Ich möchte einen Kaffee, bitte.", "en": "I would like a coffee, please.", "highlight": ["möchte"]},
+          {"de": "Ich hätte gern ein Wasser.", "en": "I would like a water.", "highlight": ["hätte", "gern"]},
+          {"de": "Ich nehme einen Tee.", "en": "I'll have a tea.", "highlight": ["nehme"]}
+        ],
+        "say_it": "Ich hätte gern einen Kaffee, bitte.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "hätte", "role": "verb"},
+              {"text": "gern", "role": "other"},
+              {"text": "einen Kaffee", "role": "object"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "hätte is the verb in position 2, gern follows it, and the order comes at the end."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Ich nehme ... (I'll have ...) is also fine when you order. All three phrases are followed by what you want."
+          }
+        ]
+      },
+      {
+        "title": "What you order is an accusative object",
+        "explanation_en": "What you would like is the object of the sentence, so it takes the accusative. Masculine ein becomes einen: einen Kaffee, einen Tee, einen Saft. Feminine eine and neuter ein stay the same: eine Brezel, ein Wasser, ein Stück Kuchen.",
+        "examples": [
+          {"de": "Ich hätte gern einen Saft.", "en": "I would like a juice.", "highlight": ["einen"]},
+          {"de": "Ich möchte eine Brezel.", "en": "I would like a pretzel.", "highlight": ["eine"]},
+          {"de": "Ich nehme ein Stück Kuchen.", "en": "I'll have a piece of cake.", "highlight": ["ein"]}
+        ],
+        "say_it": "Ich hätte gern einen Saft.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "rows": ["indefinite"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Ich hätte gern ein Kaffee.",
+            "after": "Ich hätte gern einen Kaffee.",
+            "label_en": "Masculine order: ein becomes einen"
+          }
+        ]
+      },
+      {
+        "title": "Asking the price: kostet or kosten",
+        "explanation_en": "Ask \"Was kostet ...?\" for one thing and \"Was kosten ...?\" for several things. The verb follows the thing: one thing takes kostet, several things take kosten. Die Äpfel, die Bananen and die Eier are plural forms; you will learn plurals properly in the next lesson.",
+        "examples": [
+          {"de": "Was kostet das Brot?", "en": "How much is the bread?", "highlight": ["kostet"]},
+          {"de": "Was kosten die Äpfel?", "en": "How much are the apples?", "highlight": ["kosten"]},
+          {"de": "Der Käse kostet vier Euro.", "en": "The cheese costs four euros.", "highlight": ["kostet"]}
+        ],
+        "say_it": "Was kosten die Äpfel?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Was", "role": "question_word"},
+              {"text": "kostet", "role": "verb"},
+              {"text": "der Käse", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "One thing: kostet."
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Was", "role": "question_word"},
+              {"text": "kosten", "role": "verb"},
+              {"text": "die Äpfel", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Several things: kosten."
+          }
+        ]
+      },
+      {
+        "title": "Prices and paying",
+        "explanation_en": "Prices are read as euros, then cents: 3,50 € is drei Euro fünfzig. The total is \"Das macht ... Euro\". In a café you ask for the bill with \"Zahlen, bitte!\" and say how you pay: \"Mit Karte, bitte.\" (by card) or \"Bar, bitte.\" (in cash).",
+        "examples": [
+          {"de": "Das macht drei Euro fünfzig.", "en": "That comes to three euros fifty.", "highlight": ["macht"]},
+          {"de": "Zahlen, bitte!", "en": "The bill, please!", "highlight": ["Zahlen"]},
+          {"de": "Mit Karte, bitte.", "en": "By card, please.", "highlight": ["Karte"]}
+        ],
+        "say_it": "Zahlen, bitte!",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Paying",
+            "items": [
+              {"de": "der Euro", "en": "euro", "picture": "euro_banknote"},
+              {"de": "der Cent", "en": "cent", "picture": "coin"},
+              {"de": "die Karte", "en": "card", "picture": "credit_card"},
+              {"de": "das Geld", "en": "money", "picture": "money_bag"},
+              {"de": "die Rechnung", "en": "bill", "picture": "receipt"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "In German cafés you usually pay at the table. The waiter may ask \"Zusammen oder getrennt?\" (together or separately?). Many people round up the bill as a tip."
+          }
+        ]
+      },
+      {
+        "title": "Things to buy",
+        "explanation_en": "Here are everyday things you buy at the bakery, at the market and in the café. Learn them with their article, so you know whether to say einen, eine or ein.",
+        "examples": [
+          {
+            "de": "Ich hätte gern ein Brötchen und einen Kaffee.",
+            "en": "I would like a bread roll and a coffee.",
+            "highlight": ["ein", "einen"]
+          },
+          {"de": "Ich nehme eine Banane.", "en": "I'll take a banana.", "highlight": ["eine"]}
+        ],
+        "say_it": "Ich nehme eine Banane.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "At the bakery, market and café",
+            "items": [
+              {"de": "der Kaffee", "en": "coffee", "picture": "hot_beverage"},
+              {"de": "der Tee", "en": "tea", "picture": "teacup_without_handle"},
+              {"de": "der Saft", "en": "juice", "picture": "beverage_box"},
+              {"de": "das Wasser", "en": "water", "picture": "droplet"},
+              {"de": "die Milch", "en": "milk", "picture": "glass_of_milk"},
+              {"de": "das Brot", "en": "bread", "picture": "bread"},
+              {"de": "die Brezel", "en": "pretzel", "picture": "pretzel"},
+              {"de": "der Kuchen", "en": "cake", "picture": "shortcake"},
+              {"de": "der Käse", "en": "cheese", "picture": "cheese_wedge"},
+              {"de": "der Apfel", "en": "apple", "picture": "red_apple"},
+              {"de": "die Banane", "en": "banana", "picture": "banana"},
+              {"de": "die Tomate", "en": "tomato", "picture": "tomato"},
+              {"de": "das Ei", "en": "egg", "picture": "egg"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "In the café",
+        "explanation_en": "Listen to the dialogue. Two friends order, then ask for the bill and pay by card. Notice einen Kaffee and ein Stück Kuchen, and the short phrases for paying.",
+        "examples": [{"de": "Zahlen, bitte!", "en": "The bill, please!", "highlight": ["Zahlen"]}],
+        "say_it": "Ich hätte gern einen Kaffee und ein Stück Kuchen.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Ordering and paying in a café",
+            "lines": [
+              {
+                "speaker": "Kellnerin",
+                "avatar": "woman",
+                "de": "Guten Tag! Was möchten Sie?",
+                "en": "Good afternoon! What would you like?",
+                "highlight": []
+              },
+              {
+                "speaker": "Ben",
+                "avatar": "man",
+                "de": "Ich hätte gern einen Kaffee und ein Stück Kuchen.",
+                "en": "I would like a coffee and a piece of cake.",
+                "highlight": ["hätte gern", "einen"]
+              },
+              {
+                "speaker": "Mia",
+                "avatar": "woman_student",
+                "de": "Ich möchte einen Tee, bitte.",
+                "en": "I would like a tea, please.",
+                "highlight": ["möchte", "einen"]
+              },
+              {"speaker": "Kellnerin", "avatar": "woman", "de": "Gern.", "en": "Sure.", "highlight": []},
+              {
+                "speaker": "Ben",
+                "avatar": "man",
+                "de": "Zahlen, bitte!",
+                "en": "The bill, please!",
+                "highlight": ["Zahlen"]
+              },
+              {
+                "speaker": "Kellnerin",
+                "avatar": "woman",
+                "de": "Zusammen oder getrennt?",
+                "en": "Together or separately?",
+                "highlight": []
+              },
+              {
+                "speaker": "Ben",
+                "avatar": "man",
+                "de": "Zusammen, bitte.",
+                "en": "Together, please.",
+                "highlight": []
+              },
+              {
+                "speaker": "Kellnerin",
+                "avatar": "woman",
+                "de": "Das macht neun Euro achtzig.",
+                "en": "That comes to nine euros eighty.",
+                "highlight": ["macht"]
+              },
+              {
+                "speaker": "Ben",
+                "avatar": "man",
+                "de": "Mit Karte, bitte.",
+                "en": "By card, please.",
+                "highlight": ["Karte"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the market",
+        "explanation_en": "At a market stall you ask for the price, then say what you will take. Ein Kilo (a kilo) is neuter, so it stays ein Kilo.",
+        "examples": [
+          {"de": "Was kosten die Tomaten?", "en": "How much are the tomatoes?", "highlight": ["kosten"]},
+          {"de": "Ich nehme ein Kilo Äpfel.", "en": "I'll take a kilo of apples.", "highlight": ["Kilo"]}
+        ],
+        "say_it": "Was kosten die Tomaten?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Buying fruit at the market",
+            "lines": [
+              {
+                "speaker": "Verkäufer",
+                "avatar": "man",
+                "de": "Guten Morgen! Was möchten Sie?",
+                "en": "Good morning! What would you like?",
+                "highlight": []
+              },
+              {
+                "speaker": "Kundin",
+                "avatar": "woman",
+                "de": "Was kosten die Äpfel?",
+                "en": "How much are the apples?",
+                "highlight": ["kosten"]
+              },
+              {
+                "speaker": "Verkäufer",
+                "avatar": "man",
+                "de": "Ein Kilo kostet zwei Euro.",
+                "en": "One kilo costs two euros.",
+                "highlight": ["kostet"]
+              },
+              {
+                "speaker": "Kundin",
+                "avatar": "woman",
+                "de": "Gut, ich nehme ein Kilo Äpfel und eine Banane.",
+                "en": "Good, I'll take a kilo of apples and a banana.",
+                "highlight": ["nehme"]
+              },
+              {
+                "speaker": "Verkäufer",
+                "avatar": "man",
+                "de": "Sonst noch etwas?",
+                "en": "Anything else?",
+                "highlight": []
+              },
+              {
+                "speaker": "Kundin",
+                "avatar": "woman",
+                "de": "Nein, danke. Das ist alles.",
+                "en": "No, thank you. That's all.",
+                "highlight": []
+              },
+              {
+                "speaker": "Verkäufer",
+                "avatar": "man",
+                "de": "Das macht zwei Euro vierzig.",
+                "en": "That comes to two euros forty.",
+                "highlight": ["macht"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often when they shop and order. Check the gender of what you order, and check whether you ask about one thing or several.",
+        "examples": [{"de": "Ich hätte gern einen Kaffee.", "en": "I would like a coffee.", "highlight": ["einen"]}],
+        "say_it": "Ich hätte gern einen Kaffee.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich hätte gern ein Kaffee.", "en": null},
+            "right": {"de": "Ich hätte gern einen Kaffee.", "en": "I would like a coffee."},
+            "note_en": "Kaffee is masculine and the object, so ein becomes einen."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Was kostet die Äpfel?", "en": null},
+            "right": {"de": "Was kosten die Äpfel?", "en": "How much are the apples?"},
+            "note_en": "Äpfel is plural, so the verb is kosten."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Was kosten das Brot?", "en": null},
+            "right": {"de": "Was kostet das Brot?", "en": "How much is the bread?"},
+            "note_en": "Brot is one thing, so the verb is kostet."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Order with \"Ich möchte ...\", \"Ich hätte gern ...\" or \"Ich nehme ...\"",
+      "What you order is an accusative object: einen Kaffee, eine Brezel, ein Wasser",
+      "\"Was kostet ...?\" for one thing, \"Was kosten ...?\" for several",
+      "\"Das macht ... Euro\" gives the total; pay with \"Zahlen, bitte!\" and \"Mit Karte, bitte.\""
+    ],
+    "vocab": [
+      {"de": "ich hätte gern", "en": "I would like", "audio": true},
+      {"de": "ich möchte", "en": "I would like", "audio": true},
+      {"de": "der Kaffee", "en": "coffee", "audio": true, "picture": "hot_beverage"},
+      {"de": "der Tee", "en": "tea", "audio": true, "picture": "teacup_without_handle"},
+      {"de": "der Saft", "en": "juice", "audio": true, "picture": "beverage_box"},
+      {"de": "das Wasser", "en": "water", "audio": true, "picture": "droplet"},
+      {"de": "die Milch", "en": "milk", "audio": true, "picture": "glass_of_milk"},
+      {"de": "das Brot", "en": "bread", "audio": true, "picture": "bread"},
+      {"de": "das Brötchen", "en": "bread roll", "audio": true},
+      {"de": "die Brezel", "en": "pretzel", "audio": true, "picture": "pretzel"},
+      {"de": "der Kuchen", "en": "cake", "audio": true, "picture": "shortcake"},
+      {"de": "das Stück", "en": "piece", "audio": true},
+      {"de": "der Käse", "en": "cheese", "audio": true, "picture": "cheese_wedge"},
+      {"de": "der Apfel", "en": "apple", "audio": true, "picture": "red_apple"},
+      {"de": "die Banane", "en": "banana", "audio": true, "picture": "banana"},
+      {"de": "die Tomate", "en": "tomato", "audio": true, "picture": "tomato"},
+      {"de": "das Ei", "en": "egg", "audio": true, "picture": "egg"},
+      {"de": "das Kilo", "en": "kilo", "audio": true},
+      {"de": "der Euro", "en": "euro", "audio": true, "picture": "euro_banknote"},
+      {"de": "der Cent", "en": "cent", "audio": true, "picture": "coin"},
+      {"de": "das Geld", "en": "money", "audio": true, "picture": "money_bag"},
+      {"de": "die Karte", "en": "card", "audio": true, "picture": "credit_card"},
+      {"de": "die Rechnung", "en": "bill", "audio": true, "picture": "receipt"},
+      {"de": "kosten", "en": "to cost", "audio": true},
+      {"de": "zahlen", "en": "to pay", "audio": true},
+      {"de": "Zahlen, bitte!", "en": "The bill, please!", "audio": true},
+      {"de": "bar", "en": "in cash", "audio": true},
+      {"de": "Das macht drei Euro.", "en": "That comes to three euros.", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-einkaufen-01-01",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Ich hätte gern ___ Kaffee.",
+      "expected": ["Ich hätte gern einen Kaffee."],
+      "wrong_answers": ["Ich hätte gern ein Kaffee."],
+      "hint_en": "Kaffee is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-02",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Ich möchte ___ Wasser, bitte.",
+      "expected": ["Ich möchte ein Wasser, bitte."],
+      "wrong_answers": ["Ich möchte einen Wasser, bitte."],
+      "hint_en": "Wasser is neuter: das Wasser.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-03",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of kosten.",
+      "prompt_de": "Was ___ der Käse?",
+      "expected": ["Was kostet der Käse?"],
+      "wrong_answers": ["Was kosten der Käse?"],
+      "hint_en": "One thing or several?",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-04",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of kosten.",
+      "prompt_de": "Was ___ die Äpfel?",
+      "expected": ["Was kosten die Äpfel?"],
+      "wrong_answers": ["Was kostet die Äpfel?"],
+      "hint_en": "die Äpfel is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-05",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "Ich hätte gern ___ Saft.",
+      "choices": ["ein", "einen", "eine"],
+      "expected": ["einen"],
+      "wrong_answers": ["ein"],
+      "hint_en": "Saft is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-06",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Was kostet die Tomaten?", "Was kosten die Tomaten?", "Was kostest die Tomaten?"],
+      "expected": ["Was kosten die Tomaten?"],
+      "wrong_answers": ["Was kostet die Tomaten?"],
+      "hint_en": "die Tomaten is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-07",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "You want to pay in a café. What do you say?",
+      "choices": ["Zahlen, bitte!", "Guten Appetit!", "Was möchten Sie?"],
+      "expected": ["Zahlen, bitte!"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-08",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: gern / einen / ich / Tee / hätte",
+      "expected": ["Ich hätte gern einen Tee."],
+      "wrong_answers": ["Ich gern hätte einen Tee."],
+      "hint_en": "hätte is the verb in position 2, gern comes right after it.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-09",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: kostet / was / Brot / das",
+      "expected": ["Was kostet das Brot?"],
+      "wrong_answers": ["Was das Brot kostet?"],
+      "hint_en": "The verb comes right after the question word.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-10",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I would like a coffee and a piece of cake.",
+      "expected": ["Ich hätte gern einen Kaffee und ein Stück Kuchen.", "Ich möchte einen Kaffee und ein Stück Kuchen."],
+      "wrong_answers": ["Ich hätte gern ein Kaffee und ein Stück Kuchen.", "Ich möchte ein Kaffee und ein Stück Kuchen."],
+      "hint_en": "Kaffee is masculine, Stück is neuter.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-11",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: How much are the bananas?",
+      "expected": ["Was kosten die Bananen?"],
+      "wrong_answers": ["Was kostet die Bananen?"],
+      "hint_en": "die Bananen is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-12",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: That comes to four euros twenty.",
+      "expected": ["Das macht vier Euro zwanzig."],
+      "wrong_answers": ["Das macht vier Euros zwanzig."],
+      "hint_en": "Euro has no plural ending in prices.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-13",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich hätte gern einen Tee.",
+      "expected": ["Ich hätte gern einen Tee."],
+      "wrong_answers": ["Ich hätte gern ein Tee."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-14",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How much is the bread?",
+      "audio_de": "Das Brot kostet zwei Euro dreißig.",
+      "choices": ["2,30 €", "3,20 €", "2,13 €"],
+      "expected": ["2,30 €"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-15",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does she order?",
+      "audio_de": "Ich möchte einen Saft und eine Brezel, bitte.",
+      "choices": ["einen Saft und eine Brezel", "einen Tee und ein Brötchen", "ein Wasser und einen Kuchen"],
+      "expected": ["einen Saft und eine Brezel"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-16",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How much does it come to?",
+      "audio_de": "Das macht neun Euro fünfzig.",
+      "choices": ["9,50 €", "5,90 €", "19,50 €"],
+      "expected": ["9,50 €"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-17",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. How does the customer pay?",
+      "choices": ["by card", "in cash", "He doesn't pay."],
+      "expected": ["by card"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Paying in a café",
+          "lines": [
+            {
+              "speaker": "Gast",
+              "avatar": "man_student",
+              "de": "Zahlen, bitte!",
+              "en": "The bill, please!",
+              "highlight": ["Zahlen"]
+            },
+            {
+              "speaker": "Kellner",
+              "avatar": "man",
+              "de": "Gern. Das macht zwölf Euro vierzig.",
+              "en": "Sure. That comes to twelve euros forty.",
+              "highlight": ["macht"]
+            },
+            {
+              "speaker": "Gast",
+              "avatar": "man_student",
+              "de": "Mit Karte, bitte.",
+              "en": "By card, please.",
+              "highlight": ["Karte"]
+            },
+            {
+              "speaker": "Kellner",
+              "avatar": "man",
+              "de": "Kein Problem. Vielen Dank!",
+              "en": "No problem. Thank you very much!",
+              "highlight": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-18",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich hätte gern einen Kaffee.",
+      "expected": ["Ich hätte gern einen Kaffee."],
+      "wrong_answers": ["Ich hätte gern ein Kaffee."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-19",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Was kosten die Äpfel?",
+      "expected": ["Was kosten die Äpfel?"],
+      "wrong_answers": ["Was kostet die Äpfel?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-20",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich nehme einen Tee und ein Brötchen.",
+      "expected": ["Ich nehme einen Tee und ein Brötchen."],
+      "wrong_answers": ["Ich nehme ein Tee und ein Brötchen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-21",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Order a drink in a café.",
+      "prompt_de": "Was möchten Sie trinken?",
+      "expected": [
+        "Ich hätte gern einen Kaffee.",
+        "Ich hätte gern einen Tee.",
+        "Ich möchte einen Saft.",
+        "Ich hätte gern ein Wasser."
+      ],
+      "wrong_answers": [
+        "Ich hätte gern ein Kaffee.",
+        "Ich hätte gern ein Tee.",
+        "Ich möchte ein Saft.",
+        "Ich hätte gern einen Wasser."
+      ],
+      "accept_rule": "Any drink order with möchte, hätte gern or nehme and a correct accusative article.",
+      "hint_en": "Kaffee, Tee and Saft are masculine; Wasser is neuter.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-22",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: How much is the cheese?",
+      "expected": ["Was kostet der Käse?"],
+      "wrong_answers": ["Was kosten der Käse?"],
+      "hint_en": "One thing: kostet.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-23",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: How much are the eggs?",
+      "expected": ["Was kosten die Eier?"],
+      "wrong_answers": ["Was kostet die Eier?"],
+      "hint_en": "die Eier (the eggs) is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-24",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "You are at a market stall. Ask for these three things. Start with \"Ich hätte gern ...\".",
+      "expected": ["Ich hätte gern einen Apfel, eine Banane und ein Brot."],
+      "wrong_answers": ["Ich hätte gern ein Apfel, eine Banane und ein Brot."],
+      "accept_rule": "Ich hätte gern (or Ich möchte) + the three things with a correct accusative article: einen Apfel, eine Banane, ein Brot.",
+      "hint_en": "der Apfel, die Banane, das Brot.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "red_apple", "label_de": null},
+            {"picture": "banana", "label_de": null},
+            {"picture": "bread", "label_de": null}
+          ],
+          "caption_en": "What would you like?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-einkaufen-01-25",
+      "lesson_id": "A1-einkaufen-01",
+      "skill_id": "chunk.shopping_ordering",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are at a bakery. Order a pretzel and a coffee, then ask what it costs.",
+      "prompt_de": "Guten Morgen! Was möchten Sie?",
+      "expected": [
+        "Ich hätte gern eine Brezel und einen Kaffee. Was kostet das?",
+        "Ich möchte eine Brezel und einen Kaffee. Was kostet das?"
+      ],
+      "wrong_answers": [
+        "Ich hätte gern eine Brezel und ein Kaffee. Was kostet das?",
+        "Ich möchte eine Brezel und ein Kaffee. Was kostet das?"
+      ],
+      "accept_rule": "A polite order naming both items with correct accusative articles (eine Brezel, einen Kaffee), then a price question with kostet.",
+      "hint_en": "Brezel is feminine, Kaffee is masculine.",
+      "difficulty": 3
+    }
+  ]
+}

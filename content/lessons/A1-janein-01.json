@@ -1,0 +1,565 @@
+{
+  "lesson": {
+    "lesson_id": "A1-janein-01",
+    "skill_ids": ["grammar.yes_no_questions"],
+    "level": "A1",
+    "goal": "Ask yes/no questions with the verb first and answer with ja, nein or doch",
+    "slides": [
+      {
+        "title": "The verb comes first",
+        "explanation_en": "A yes/no question is a question you can answer with ja or nein. It has no question word: the conjugated verb comes first and the subject second. Your voice goes up at the end.",
+        "examples": [
+          {"de": "Kommst du aus Indien?", "en": "Do you come from India?", "highlight": ["Kommst"]},
+          {"de": "Sprechen Sie Englisch?", "en": "Do you speak English?", "highlight": ["Sprechen"]},
+          {"de": "Wohnt ihr in Berlin?", "en": "Do you (all) live in Berlin?", "highlight": ["Wohnt"]}
+        ],
+        "say_it": "Kommst du aus Indien?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Kommst", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "aus Indien", "role": "place"}
+            ],
+            "highlight_position": 1,
+            "caption_en": "In a yes/no question the verb is in position 1."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "German has no extra word like English do. Kommst du ...? already means Do you come ...?"
+          }
+        ]
+      },
+      {
+        "title": "From statement to question",
+        "explanation_en": "To make a question from a statement, swap the subject and the verb. The verb keeps its ending: du wohnst becomes Wohnst du?",
+        "examples": [
+          {"de": "Du wohnst in Berlin. Wohnst du in Berlin?", "en": "You live in Berlin. Do you live in Berlin?", "highlight": ["Wohnst"]},
+          {"de": "Sie arbeitet in München. Arbeitet sie in München?", "en": "She works in Munich. Does she work in Munich?", "highlight": ["Arbeitet"]}
+        ],
+        "say_it": "Wohnst du in Berlin?",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Du wohnst in Berlin.",
+            "after": "Wohnst du in Berlin?",
+            "label_en": "Swap subject and verb"
+          },
+          {
+            "type": "transform",
+            "before": "Er lernt Deutsch.",
+            "after": "Lernt er Deutsch?",
+            "label_en": "The verb moves to the front"
+          }
+        ]
+      },
+      {
+        "title": "Questions with sein and haben",
+        "explanation_en": "sein and haben work the same way: the verb comes first. They are irregular, so check the form for each person.",
+        "examples": [
+          {"de": "Ist das dein Handy?", "en": "Is that your phone?", "highlight": ["Ist"]},
+          {"de": "Bist du müde?", "en": "Are you tired?", "highlight": ["Bist"]},
+          {"de": "Hast du heute Zeit?", "en": "Do you have time today?", "highlight": ["Hast"]}
+        ],
+        "say_it": "Hast du heute Zeit?",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "sein",
+            "en": "to be",
+            "tense": "present",
+            "forms": {"ich": "bin", "du": "bist", "er_sie_es": "ist", "wir": "sind", "ihr": "seid", "sie_Sie": "sind"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "sein is irregular in every form. Questions: Bist du ...? Ist er ...? Sind Sie ...?"
+          }
+        ]
+      },
+      {
+        "title": "Answering with ja or nein",
+        "explanation_en": "Answer with ja or nein, then a comma, then a normal sentence with the subject first. Don't forget to change the verb ending for ich.",
+        "examples": [
+          {"de": "Kommst du aus Indien? Ja, ich komme aus Indien.", "en": "Do you come from India? Yes, I come from India.", "highlight": ["Ja", "komme"]},
+          {"de": "Sprechen Sie Deutsch? Nein, ich spreche Englisch.", "en": "Do you speak German? No, I speak English.", "highlight": ["Nein", "spreche"]}
+        ],
+        "say_it": "Ja, ich komme aus Indien.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Wohnst du in Berlin?",
+            "after": "Ja, ich wohne in Berlin.",
+            "label_en": "In the answer the subject comes first and du wohnst becomes ich wohne"
+          }
+        ]
+      },
+      {
+        "title": "Yes to a negative question: doch",
+        "explanation_en": "Some questions contain nicht (not): Kommst du nicht? To answer yes to such a question, say doch, not ja. You will learn nicht properly in the next lesson.",
+        "examples": [
+          {"de": "Kommst du nicht? Doch, ich komme!", "en": "Aren't you coming? Yes, I am coming!", "highlight": ["Doch"]},
+          {"de": "Bist du nicht müde? Doch, ich bin müde.", "en": "Aren't you tired? Yes, I am tired.", "highlight": ["Doch"]}
+        ],
+        "say_it": "Doch, ich komme!",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Ja after a negative question sounds wrong to Germans. Kommst du nicht? Doch! means Yes, I am coming."
+          }
+        ]
+      },
+      {
+        "title": "W-question or yes/no question?",
+        "explanation_en": "Compare the two kinds of question. A W-question starts with a question word, and the verb comes second. A yes/no question has no question word, and the verb comes first.",
+        "examples": [
+          {"de": "Woher kommst du?", "en": "Where do you come from?", "highlight": ["kommst"]},
+          {"de": "Kommst du aus Spanien?", "en": "Do you come from Spain?", "highlight": ["Kommst"]}
+        ],
+        "say_it": "Kommst du aus Spanien?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Woher", "role": "question_word"},
+              {"text": "kommst", "role": "verb"},
+              {"text": "du", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "W-question: the verb is in position 2."
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Kommst", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "aus Spanien", "role": "place"}
+            ],
+            "highlight_position": 1,
+            "caption_en": "Yes/no question: the verb is in position 1."
+          }
+        ]
+      },
+      {
+        "title": "Meeting someone new",
+        "explanation_en": "Listen to the dialogue. Lisa and Arjun get to know each other with yes/no questions. Every question starts with the verb.",
+        "examples": [
+          {"de": "Bist du neu hier?", "en": "Are you new here?", "highlight": ["Bist"]}
+        ],
+        "say_it": "Bist du neu hier?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "At a language course party",
+            "lines": [
+              {"speaker": "Lisa", "avatar": "woman", "de": "Hallo! Bist du neu hier?", "en": "Hi! Are you new here?", "highlight": ["Bist"]},
+              {"speaker": "Arjun", "avatar": "man", "de": "Ja, ich bin neu. Ich heiße Arjun.", "en": "Yes, I'm new. My name is Arjun.", "highlight": []},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Kommst du aus Indien?", "en": "Do you come from India?", "highlight": ["Kommst"]},
+              {"speaker": "Arjun", "avatar": "man", "de": "Ja, ich komme aus Mumbai. Sprichst du Englisch?", "en": "Yes, I come from Mumbai. Do you speak English?", "highlight": ["Sprichst"]},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Ja, ein bisschen. Wohnst du in Berlin?", "en": "Yes, a little. Do you live in Berlin?", "highlight": ["Wohnst"]},
+              {"speaker": "Arjun", "avatar": "man", "de": "Nein, ich wohne in Potsdam. Und du? Lernst du auch Deutsch?", "en": "No, I live in Potsdam. And you? Are you learning German too?", "highlight": ["Lernst"]},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Nein, ich bin Lehrerin hier!", "en": "No, I'm a teacher here!", "highlight": []}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with yes/no questions: the verb in the wrong place, and the wrong verb form or article.",
+        "examples": [
+          {"de": "Kommst du aus Indien?", "en": "Do you come from India?", "highlight": ["Kommst"]}
+        ],
+        "say_it": "Sprichst du Englisch?",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Du kommst aus Indien?", "en": null},
+            "right": {"de": "Kommst du aus Indien?", "en": "Do you come from India?"},
+            "note_en": "In a neutral yes/no question the verb comes first."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Sprechen du Englisch?", "en": null},
+            "right": {"de": "Sprichst du Englisch?", "en": "Do you speak English?"},
+            "note_en": "du takes sprichst."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ist das deine Handy?", "en": null},
+            "right": {"de": "Ist das dein Handy?", "en": "Is that your phone?"},
+            "note_en": "Handy is neuter (das Handy), so dein has no ending."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Yes/no question: verb first, subject second, no question word",
+      "The verb keeps the ending of its subject: Wohnst du? Wohnt ihr? Wohnen Sie?",
+      "Answer with ja or nein plus a normal sentence: Ja, ich wohne in Berlin.",
+      "Answer yes to a negative question with doch",
+      "W-question: verb second; yes/no question: verb first"
+    ],
+    "vocab": [
+      {"de": "ja", "en": "yes", "audio": true, "picture": "thumbs_up"},
+      {"de": "nein", "en": "no", "audio": true, "picture": "thumbs_down"},
+      {"de": "doch", "en": "yes (to a negative question)", "audio": true},
+      {"de": "die Frage", "en": "question", "audio": true, "picture": "red_question_mark"},
+      {"de": "die Antwort", "en": "answer", "audio": true},
+      {"de": "kommen", "en": "to come", "audio": true},
+      {"de": "wohnen", "en": "to live", "audio": true, "picture": "house"},
+      {"de": "sprechen", "en": "to speak", "audio": true, "picture": "speaking_head"},
+      {"de": "arbeiten", "en": "to work", "audio": true, "picture": "briefcase"},
+      {"de": "lernen", "en": "to learn", "audio": true, "picture": "books"},
+      {"de": "spielen", "en": "to play", "audio": true},
+      {"de": "heißen", "en": "to be called", "audio": true},
+      {"de": "sein", "en": "to be", "audio": true},
+      {"de": "haben", "en": "to have", "audio": true},
+      {"de": "die Zeit", "en": "time", "audio": true, "picture": "hourglass_not_done"},
+      {"de": "heute", "en": "today", "audio": true, "picture": "calendar"},
+      {"de": "müde", "en": "tired", "audio": true, "picture": "sleepy_face"},
+      {"de": "neu", "en": "new", "audio": true},
+      {"de": "hier", "en": "here", "audio": true},
+      {"de": "auch", "en": "also, too", "audio": true},
+      {"de": "ein bisschen", "en": "a little", "audio": true},
+      {"de": "verheiratet", "en": "married", "audio": true, "picture": "ring"},
+      {"de": "das Handy", "en": "mobile phone", "audio": true, "picture": "mobile_phone"},
+      {"de": "die Gitarre", "en": "guitar", "audio": true, "picture": "guitar"},
+      {"de": "der Fußball", "en": "football", "audio": true, "picture": "soccer_ball"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-janein-01-01",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Make a yes/no question: du / Indien / kommst / aus",
+      "expected": ["Kommst du aus Indien?"],
+      "wrong_answers": ["Du kommst aus Indien?"],
+      "hint_en": "The verb comes first.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-02",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Make a yes/no question: Sie / Englisch / sprechen",
+      "expected": ["Sprechen Sie Englisch?"],
+      "wrong_answers": ["Sie sprechen Englisch?"],
+      "hint_en": "The verb comes first.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-03",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Make a yes/no question: in Berlin / ihr / wohnt",
+      "expected": ["Wohnt ihr in Berlin?"],
+      "wrong_answers": ["Ihr wohnt in Berlin?"],
+      "hint_en": "The verb comes first.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-04",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of kommen.",
+      "prompt_de": "___ du aus Spanien?",
+      "expected": ["Kommst du aus Spanien?"],
+      "wrong_answers": ["Kommt du aus Spanien?", "Kommen du aus Spanien?"],
+      "hint_en": "du takes the ending -st.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-05",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sprechen.",
+      "prompt_de": "___ du Englisch?",
+      "expected": ["Sprichst du Englisch?"],
+      "wrong_answers": ["Sprechen du Englisch?", "Sprechst du Englisch?"],
+      "hint_en": "sprechen changes e to i for du.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-06",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "___ Sie Frau Weber?",
+      "expected": ["Sind Sie Frau Weber?"],
+      "wrong_answers": ["Ist Sie Frau Weber?", "Bist Sie Frau Weber?"],
+      "hint_en": "Formal Sie takes sind.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-07",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "You are coming. Choose the right answer word.",
+      "prompt_de": "Kommst du nicht? ___, ich komme!",
+      "choices": ["Ja", "Doch", "Nein"],
+      "expected": ["Doch"],
+      "wrong_answers": ["Ja"],
+      "hint_en": "The question has nicht in it.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-08",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which question is correct?",
+      "choices": ["Du wohnst in Berlin?", "Wohnst du in Berlin?", "Wohnen du in Berlin?"],
+      "expected": ["Wohnst du in Berlin?"],
+      "wrong_answers": ["Du wohnst in Berlin?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-09",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which one is a yes/no question?",
+      "choices": ["Wo wohnst du?", "Wohnst du in Köln?", "Woher kommst du?"],
+      "expected": ["Wohnst du in Köln?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-10",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, speaking to a stranger (Sie): Do you speak German?",
+      "expected": ["Sprechen Sie Deutsch?"],
+      "wrong_answers": ["Sie sprechen Deutsch?"],
+      "hint_en": "The verb comes first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-11",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, speaking to a friend (du): Is that your phone?",
+      "expected": ["Ist das dein Handy?"],
+      "wrong_answers": ["Ist das deine Handy?", "Das ist dein Handy?"],
+      "hint_en": "Handy is neuter: das Handy.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-12",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, speaking to a friend (du): Do you have time today?",
+      "expected": ["Hast du heute Zeit?"],
+      "wrong_answers": ["Du hast heute Zeit?", "Hat du heute Zeit?"],
+      "hint_en": "haben: du hast.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-13",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Does she work in Munich?",
+      "expected": ["Arbeitet sie in München?"],
+      "wrong_answers": ["Sie arbeitet in München?", "Arbeit sie in München?"],
+      "hint_en": "A stem ending in -t adds an e: arbeitet.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-14",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the question.",
+      "audio_de": "Wohnt ihr in Berlin?",
+      "expected": ["Wohnt ihr in Berlin?"],
+      "wrong_answers": ["Ihr wohnt in Berlin?"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-15",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which sentence do you hear?",
+      "audio_de": "Kommt sie aus Österreich?",
+      "choices": ["Kommt sie aus Österreich?", "Sie kommt aus Österreich.", "Woher kommt sie?"],
+      "expected": ["Kommt sie aus Österreich?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-16",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which language does the man speak?",
+      "audio_de": "Sprechen Sie Englisch? Nein, aber ich spreche Spanisch.",
+      "choices": ["Spanisch", "Englisch", "Deutsch"],
+      "expected": ["Spanisch"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-17",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Where does Lena live?",
+      "choices": ["in Bonn", "in Köln", "in Berlin"],
+      "expected": ["in Bonn"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Meeting at the station",
+          "lines": [
+            {"speaker": "Tom", "avatar": "man", "de": "Hallo! Bist du Lena?", "en": "Hi! Are you Lena?", "highlight": ["Bist"]},
+            {"speaker": "Lena", "avatar": "woman", "de": "Ja! Und du bist Tom, oder?", "en": "Yes! And you are Tom, right?", "highlight": []},
+            {"speaker": "Tom", "avatar": "man", "de": "Ja. Wohnst du auch hier in Köln?", "en": "Yes. Do you live here in Cologne too?", "highlight": ["Wohnst"]},
+            {"speaker": "Lena", "avatar": "woman", "de": "Nein, ich wohne in Bonn. Arbeitest du in Köln?", "en": "No, I live in Bonn. Do you work in Cologne?", "highlight": ["Arbeitest"]},
+            {"speaker": "Tom", "avatar": "man", "de": "Ja, ich arbeite hier.", "en": "Yes, I work here.", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-18",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud. Let your voice go up at the end.",
+      "prompt_de": "Kommst du aus Indien?",
+      "expected": ["Kommst du aus Indien?"],
+      "wrong_answers": ["Du kommst aus Indien?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-19",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud. Let your voice go up at the end.",
+      "prompt_de": "Sprechen Sie Englisch?",
+      "expected": ["Sprechen Sie Englisch?"],
+      "wrong_answers": ["Sie sprechen Englisch?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-20",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud. Let your voice go up at the end.",
+      "prompt_de": "Hast du heute Zeit?",
+      "expected": ["Hast du heute Zeit?"],
+      "wrong_answers": ["Hat du heute Zeit?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-21",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer with ja or nein and a full sentence.",
+      "prompt_de": "Kommst du aus Indien?",
+      "expected": ["Ja, ich komme aus Indien.", "Nein, ich komme aus Deutschland."],
+      "wrong_answers": ["Ja, ich kommst aus Indien.", "Ja, komme ich aus Indien."],
+      "accept_rule": "Ja or nein, then a full sentence with ich komme aus + a country, subject first.",
+      "hint_en": "In the answer the subject comes first: ich komme.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-22",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "You ARE tired. Answer the negative question.",
+      "prompt_de": "Bist du nicht müde?",
+      "expected": ["Doch, ich bin müde."],
+      "wrong_answers": ["Ja, ich bin müde."],
+      "accept_rule": "Starts with doch, followed by ich bin müde or a similar yes-sentence.",
+      "hint_en": "Yes to a negative question is doch.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-23",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Ask a friend: Do you live in Berlin?",
+      "expected": ["Wohnst du in Berlin?"],
+      "wrong_answers": ["Du wohnst in Berlin?", "Wohnen du in Berlin?"],
+      "hint_en": "Verb first, with the du ending -st.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-24",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Ask your friend if he plays these. Ask two questions that start with \"Spielst du ...?\".",
+      "expected": ["Spielst du Gitarre? Spielst du Fußball?"],
+      "wrong_answers": ["Du spielst Gitarre? Du spielst Fußball?", "Spielen du Gitarre? Spielen du Fußball?"],
+      "accept_rule": "Two yes/no questions with Spielst du first: Spielst du Gitarre? and Spielst du Fußball?",
+      "hint_en": "Verb first, with the du ending -st.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "guitar"},
+            {"picture": "soccer_ball"}
+          ],
+          "caption_en": "Does your friend play these?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-janein-01-25",
+      "lesson_id": "A1-janein-01",
+      "skill_id": "grammar.yes_no_questions",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You meet a new classmate. Ask her two yes/no questions: does she come from Spain, and does she speak English?",
+      "prompt_de": "Hallo, ich bin Elena.",
+      "expected": ["Kommst du aus Spanien? Sprichst du Englisch?"],
+      "wrong_answers": ["Du kommst aus Spanien? Du sprichst Englisch?", "Kommst du aus Spanien? Sprechen du Englisch?"],
+      "accept_rule": "Two yes/no questions with the verb first and du forms: kommst and sprichst (Sie forms are also fine).",
+      "hint_en": "du takes kommst and sprichst.",
+      "difficulty": 3
+    }
+  ]
+}

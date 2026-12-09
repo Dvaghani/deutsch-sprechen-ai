@@ -1,0 +1,606 @@
+{
+  "lesson": {
+    "lesson_id": "A1-termine-01",
+    "skill_ids": ["chunk.appointments"],
+    "level": "A1",
+    "goal": "Ask if someone has time, suggest, accept or decline, and make an appointment",
+    "slides": [
+      {
+        "title": "Do you have time?",
+        "explanation_en": "To ask if someone is free, say \"Hast du ... Zeit?\" to a friend and \"Haben Sie ... Zeit?\" to someone you call Sie. It is a yes/no question, so the verb comes first. The time (am Samstag, morgen, heute Abend) goes before Zeit.",
+        "examples": [
+          {"de": "Hast du am Samstag Zeit?", "en": "Are you free on Saturday?", "highlight": ["Hast", "Zeit"]},
+          {"de": "Haben Sie morgen Zeit?", "en": "Are you free tomorrow?", "highlight": ["Haben", "Zeit"]},
+          {"de": "Hast du heute Abend Zeit?", "en": "Are you free this evening?", "highlight": ["Hast", "Zeit"]}
+        ],
+        "say_it": "Hast du am Samstag Zeit?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Hast", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "am Samstag", "role": "time"},
+              {"text": "Zeit", "role": "object"}
+            ],
+            "highlight_position": 1,
+            "caption_en": "A yes/no question starts with the verb; Zeit goes to the end."
+          },
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "Use Sie at the doctor's, at an office or with people you don't know well. Use du with friends and family."
+          }
+        ]
+      },
+      {
+        "title": "Making a suggestion",
+        "explanation_en": "Suggest something with \"Wollen wir ...?\" (Shall we ...?): wollen is in position 1 and the infinitive goes to the very end. To suggest a day or a time, use the fixed phrase \"Wie wäre es mit ...?\" (How about ...?).",
+        "examples": [
+          {"de": "Wollen wir ins Kino gehen?", "en": "Shall we go to the cinema?", "highlight": ["Wollen", "gehen"]},
+          {"de": "Wollen wir am Sonntag Fußball spielen?", "en": "Shall we play football on Sunday?", "highlight": ["Wollen", "spielen"]},
+          {"de": "Wie wäre es mit Freitag?", "en": "How about Friday?", "highlight": ["Wie wäre es mit"]}
+        ],
+        "say_it": "Wollen wir ins Kino gehen?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Wollen", "role": "verb"},
+              {"text": "wir", "role": "subject"},
+              {"text": "am Freitag", "role": "time"},
+              {"text": "ins Kino", "role": "place"},
+              {"text": "gehen", "role": "verb_part"}
+            ],
+            "highlight_position": 5,
+            "caption_en": "wollen comes first, the infinitive gehen goes to the end."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Learn \"Wie wäre es mit ...?\" as one block. Add a day or a time: Wie wäre es mit Samstag? Wie wäre es mit acht Uhr?"
+          }
+        ]
+      },
+      {
+        "title": "Saying yes and agreeing on a time",
+        "explanation_en": "To accept, say \"Gern!\", \"Gute Idee!\" or \"Das passt.\" (That works.). Then agree on a time with \"Um wie viel Uhr?\" and say goodbye with \"Bis dann!\" or \"Bis Samstag!\".",
+        "examples": [
+          {"de": "Gute Idee! Um wie viel Uhr?", "en": "Good idea! At what time?", "highlight": ["Gute Idee"]},
+          {"de": "Um acht Uhr? Ja, das passt.", "en": "At eight o'clock? Yes, that works.", "highlight": ["das passt"]},
+          {"de": "Super, bis Samstag!", "en": "Great, see you on Saturday!", "highlight": ["bis Samstag"]}
+        ],
+        "say_it": "Gute Idee! Um wie viel Uhr?",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Saying yes",
+            "items": [
+              {"de": "Gern!", "en": "Gladly! / I'd love to!", "picture": "thumbs_up"},
+              {"de": "Gute Idee!", "en": "Good idea!", "picture": "light_bulb"},
+              {"de": "Das passt.", "en": "That works for me.", "picture": "ok_hand"},
+              {"de": "Bis dann!", "en": "See you then!", "picture": "waving_hand"}
+            ]
+          },
+          {
+            "type": "clock",
+            "time": "20:00",
+            "formal_de": "zwanzig Uhr",
+            "informal_de": "acht Uhr"
+          }
+        ]
+      },
+      {
+        "title": "Saying no politely",
+        "explanation_en": "To decline, say \"Leider kann ich nicht.\" (Unfortunately I can't.). leider is in position 1, so the verb kann comes next and ich follows it. You can also say \"Ich kann leider nicht.\" \"Schade!\" means \"What a pity!\".",
+        "examples": [
+          {"de": "Leider kann ich nicht.", "en": "Unfortunately I can't.", "highlight": ["Leider", "kann"]},
+          {"de": "Am Samstag habe ich leider keine Zeit.", "en": "Unfortunately I'm not free on Saturday.", "highlight": ["leider", "keine Zeit"]},
+          {"de": "Schade! Und am Sonntag?", "en": "What a pity! And on Sunday?", "highlight": ["Schade"]}
+        ],
+        "say_it": "Leider kann ich nicht.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Leider", "role": "other"},
+              {"text": "kann", "role": "verb"},
+              {"text": "ich", "role": "subject"},
+              {"text": "nicht", "role": "negation"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "leider takes position 1, so the verb kann is in position 2."
+          },
+          {
+            "type": "transform",
+            "before": "Leider ich kann nicht.",
+            "after": "Leider kann ich nicht.",
+            "label_en": "After leider comes the verb"
+          }
+        ]
+      },
+      {
+        "title": "Giving a reason",
+        "explanation_en": "After saying no, give a short reason. Most reasons use müssen: muss is in position 2 and the infinitive goes to the end, without any ending. Other reasons: Ich habe keine Zeit. Ich habe schon einen Termin. Ich bin krank.",
+        "examples": [
+          {"de": "Ich muss arbeiten.", "en": "I have to work.", "highlight": ["muss", "arbeiten"]},
+          {"de": "Am Freitag muss ich lernen.", "en": "On Friday I have to study.", "highlight": ["muss", "lernen"]},
+          {"de": "Ich habe schon einen Termin.", "en": "I already have an appointment.", "highlight": ["Termin"]}
+        ],
+        "say_it": "Leider kann ich nicht. Ich muss arbeiten.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "muss", "role": "verb"},
+              {"text": "am Samstag", "role": "time"},
+              {"text": "arbeiten", "role": "verb_part"}
+            ],
+            "highlight_position": 4,
+            "caption_en": "After muss the second verb goes to the end in the infinitive: arbeiten."
+          },
+          {
+            "type": "transform",
+            "before": "Ich muss arbeite.",
+            "after": "Ich muss arbeiten.",
+            "label_en": "After muss: the infinitive"
+          }
+        ]
+      },
+      {
+        "title": "Making an appointment",
+        "explanation_en": "At a doctor's practice, a hairdresser's or an office, say \"Ich möchte einen Termin machen.\" Termin is masculine, so it is einen Termin. The other person suggests a time; answer with \"Ja, das passt.\" or \"Da kann ich leider nicht.\" and end the call with \"Auf Wiederhören!\".",
+        "examples": [
+          {"de": "Ich möchte einen Termin machen.", "en": "I would like to make an appointment.", "highlight": ["einen Termin"]},
+          {"de": "Geht es am Montag um zehn Uhr?", "en": "Is Monday at ten o'clock possible?", "highlight": ["Geht es"]},
+          {"de": "Ich muss den Termin leider absagen.", "en": "Unfortunately I have to cancel the appointment.", "highlight": ["absagen"]}
+        ],
+        "say_it": "Ich möchte einen Termin machen.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Termin", "article": "der", "plural": "Termine", "en": "appointment", "picture": "spiral_calendar"},
+          {
+            "type": "dialogue",
+            "title_en": "Calling the doctor's practice",
+            "lines": [
+              {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Praxis Dr. Weber, guten Tag!", "en": "Dr Weber's practice, good afternoon!", "highlight": []},
+              {"speaker": "Herr Klein", "avatar": "man", "de": "Guten Tag, hier ist Klein. Ich möchte einen Termin machen.", "en": "Good afternoon, this is Klein. I would like to make an appointment.", "highlight": ["einen Termin machen"]},
+              {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Können Sie am Montag um neun Uhr kommen?", "en": "Can you come on Monday at nine o'clock?", "highlight": []},
+              {"speaker": "Herr Klein", "avatar": "man", "de": "Am Montag kann ich leider nicht. Ich muss arbeiten.", "en": "Unfortunately I can't on Monday. I have to work.", "highlight": ["kann ich leider nicht", "muss arbeiten"]},
+              {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Wie wäre es mit Dienstag um vierzehn Uhr?", "en": "How about Tuesday at two p.m.?", "highlight": ["Wie wäre es mit"]},
+              {"speaker": "Herr Klein", "avatar": "man", "de": "Ja, das passt. Vielen Dank!", "en": "Yes, that works. Thank you very much!", "highlight": ["das passt"]},
+              {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Gern. Bis Dienstag, Herr Klein. Auf Wiederhören!", "en": "You're welcome. See you on Tuesday, Mr Klein. Goodbye!", "highlight": ["Auf Wiederhören"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Plans for the weekend",
+        "explanation_en": "Listen to the dialogue. Lisa asks, Max declines Saturday with a reason, and then they find a time that works for both.",
+        "examples": [
+          {"de": "Am Sonntag habe ich Zeit.", "en": "I'm free on Sunday.", "highlight": ["Zeit"]}
+        ],
+        "say_it": "Am Sonntag habe ich Zeit.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Making plans with a friend",
+            "lines": [
+              {"speaker": "Lisa", "avatar": "woman", "de": "Hallo Max! Hast du am Samstag Zeit?", "en": "Hi Max! Are you free on Saturday?", "highlight": ["Hast", "Zeit"]},
+              {"speaker": "Max", "avatar": "man", "de": "Leider kann ich nicht. Ich muss arbeiten.", "en": "Unfortunately I can't. I have to work.", "highlight": ["Leider kann ich nicht", "muss arbeiten"]},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Schade! Und am Sonntag?", "en": "What a pity! And on Sunday?", "highlight": ["Schade"]},
+              {"speaker": "Max", "avatar": "man", "de": "Am Sonntag habe ich Zeit.", "en": "I'm free on Sunday.", "highlight": ["habe ich Zeit"]},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Wollen wir ins Kino gehen?", "en": "Shall we go to the cinema?", "highlight": ["Wollen", "gehen"]},
+              {"speaker": "Max", "avatar": "man", "de": "Gute Idee! Um wie viel Uhr?", "en": "Good idea! At what time?", "highlight": ["Gute Idee", "Um wie viel Uhr"]},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Wie wäre es mit acht Uhr?", "en": "How about eight o'clock?", "highlight": ["Wie wäre es mit"]},
+              {"speaker": "Max", "avatar": "man", "de": "Das passt. Bis Sonntag!", "en": "That works. See you on Sunday!", "highlight": ["Das passt"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with appointments. All three are about where the verbs go and which form they take.",
+        "examples": [
+          {"de": "Leider kann ich nicht. Ich muss arbeiten.", "en": "Unfortunately I can't. I have to work.", "highlight": ["kann", "arbeiten"]}
+        ],
+        "say_it": "Leider kann ich nicht.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Leider ich kann nicht.", "en": null},
+            "right": {"de": "Leider kann ich nicht.", "en": "Unfortunately I can't."},
+            "note_en": "leider takes position 1, so the verb comes next."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich habe keine Zeit, ich muss arbeite.", "en": null},
+            "right": {"de": "Ich habe keine Zeit, ich muss arbeiten.", "en": "I don't have time, I have to work."},
+            "note_en": "After muss use the infinitive: arbeiten."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wollen wir gehen ins Kino?", "en": null},
+            "right": {"de": "Wollen wir ins Kino gehen?", "en": "Shall we go to the cinema?"},
+            "note_en": "After wollen the infinitive goes to the very end."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Ask: Hast du am Samstag Zeit? / Haben Sie morgen Zeit?",
+      "Suggest: Wollen wir ... gehen? (infinitive at the end) or Wie wäre es mit Freitag?",
+      "Accept: Gern! Gute Idee! Das passt. Decline: Leider kann ich nicht. + a reason (Ich muss arbeiten.)",
+      "At a doctor's or an office: Ich möchte einen Termin machen."
+    ],
+    "vocab": [
+      {"de": "der Termin", "en": "appointment", "audio": true, "picture": "spiral_calendar"},
+      {"de": "die Zeit", "en": "time", "audio": true, "picture": "hourglass_not_done"},
+      {"de": "Zeit haben", "en": "to be free, to have time", "audio": true},
+      {"de": "frei", "en": "free", "audio": true},
+      {"de": "leider", "en": "unfortunately", "audio": true},
+      {"de": "Schade!", "en": "What a pity!", "audio": true, "picture": "disappointed_face"},
+      {"de": "Gern!", "en": "Gladly! / I'd love to!", "audio": true, "picture": "thumbs_up"},
+      {"de": "die Idee", "en": "idea", "audio": true, "picture": "light_bulb"},
+      {"de": "Gute Idee!", "en": "Good idea!", "audio": true},
+      {"de": "Das passt.", "en": "That works for me.", "audio": true, "picture": "ok_hand"},
+      {"de": "Das geht.", "en": "That's possible.", "audio": true, "picture": "check_mark_button"},
+      {"de": "Wollen wir ...?", "en": "Shall we ...?", "audio": true},
+      {"de": "Wie wäre es mit ...?", "en": "How about ...?", "audio": true, "picture": "thinking_face"},
+      {"de": "Um wie viel Uhr?", "en": "At what time?", "audio": true, "picture": "alarm_clock"},
+      {"de": "Bis dann!", "en": "See you then!", "audio": true, "picture": "waving_hand"},
+      {"de": "Auf Wiederhören!", "en": "Goodbye! (on the phone)", "audio": true, "picture": "telephone_receiver"},
+      {"de": "der Arzt", "en": "doctor (male)", "audio": true, "picture": "man_health_worker"},
+      {"de": "die Ärztin", "en": "doctor (female)", "audio": true, "picture": "woman_health_worker"},
+      {"de": "die Praxis", "en": "doctor's practice", "audio": true, "picture": "hospital"},
+      {"de": "der Kalender", "en": "calendar, diary", "audio": true, "picture": "calendar"},
+      {"de": "das Kino", "en": "cinema", "audio": true, "picture": "cinema"},
+      {"de": "das Konzert", "en": "concert", "audio": true, "picture": "musical_notes"},
+      {"de": "das Restaurant", "en": "restaurant", "audio": true, "picture": "fork_and_knife_with_plate"},
+      {"de": "morgen", "en": "tomorrow", "audio": true},
+      {"de": "übermorgen", "en": "the day after tomorrow", "audio": true},
+      {"de": "heute Abend", "en": "this evening", "audio": true, "picture": "night_with_stars"},
+      {"de": "absagen", "en": "to cancel", "audio": true, "picture": "cross_mark"},
+      {"de": "arbeiten", "en": "to work", "audio": true, "picture": "briefcase"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-termine-01-01",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben.",
+      "prompt_de": "___ du am Samstag Zeit?",
+      "expected": ["Hast du am Samstag Zeit?"],
+      "wrong_answers": ["Hat du am Samstag Zeit?", "Habst du am Samstag Zeit?"],
+      "hint_en": "du hast.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-02",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of arbeiten.",
+      "prompt_de": "Leider kann ich nicht. Ich muss ___.",
+      "expected": ["Leider kann ich nicht. Ich muss arbeiten."],
+      "wrong_answers": ["Leider kann ich nicht. Ich muss arbeite."],
+      "hint_en": "After muss the verb stays in the infinitive.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-03",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of wollen.",
+      "prompt_de": "___ wir ins Kino gehen?",
+      "expected": ["Wollen wir ins Kino gehen?"],
+      "wrong_answers": ["Wollt wir ins Kino gehen?", "Will wir ins Kino gehen?"],
+      "hint_en": "The form for wir.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-04",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Leider ich kann nicht.", "Leider kann ich nicht.", "Leider ich nicht kann."],
+      "expected": ["Leider kann ich nicht."],
+      "wrong_answers": ["Leider ich kann nicht."],
+      "hint_en": "leider is in position 1. What comes in position 2?",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-05",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Your friend asks: \"Wollen wir am Freitag ins Kino gehen?\" You want to say yes. What do you say?",
+      "choices": ["Gute Idee!", "Leider kann ich nicht.", "Schade!"],
+      "expected": ["Gute Idee!"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-06",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Wollen wir gehen ins Kino?", "Wollen wir ins Kino gehen?", "Wir wollen gehen ins Kino?"],
+      "expected": ["Wollen wir ins Kino gehen?"],
+      "wrong_answers": ["Wollen wir gehen ins Kino?"],
+      "hint_en": "The infinitive goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-07",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order to make a question: Zeit / am / hast / Samstag / du",
+      "expected": ["Hast du am Samstag Zeit?"],
+      "wrong_answers": ["Am Samstag du hast Zeit?"],
+      "hint_en": "A yes/no question starts with the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-08",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: ich / einen / möchte / machen / Termin",
+      "expected": ["Ich möchte einen Termin machen."],
+      "wrong_answers": ["Ich möchte machen einen Termin."],
+      "hint_en": "The infinitive machen goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-09",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order, starting with leider: nicht / ich / kann / leider",
+      "expected": ["Leider kann ich nicht."],
+      "wrong_answers": ["Leider ich kann nicht."],
+      "hint_en": "After leider comes the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-10",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, using Sie: Are you free tomorrow?",
+      "expected": ["Haben Sie morgen Zeit?", "Sind Sie morgen frei?"],
+      "wrong_answers": ["Hast du morgen Zeit?"],
+      "hint_en": "Haben Sie ... Zeit?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-11",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Unfortunately I can't. I have to work.",
+      "expected": ["Leider kann ich nicht. Ich muss arbeiten.", "Ich kann leider nicht. Ich muss arbeiten."],
+      "wrong_answers": ["Leider ich kann nicht. Ich muss arbeiten.", "Leider kann ich nicht. Ich muss arbeite."],
+      "hint_en": "Two sentences: leider + verb, then muss + infinitive.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-12",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wie wäre es mit Freitag?",
+      "expected": ["Wie wäre es mit Freitag?"],
+      "wrong_answers": ["Wie war es mit Freitag?"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-13",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Tom suggest?",
+      "audio_de": "Wollen wir am Samstag schwimmen gehen?",
+      "choices": ["schwimmen gehen", "ins Kino gehen", "Fußball spielen"],
+      "expected": ["schwimmen gehen"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-14",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why can't Lisa come?",
+      "audio_de": "Leider kann ich nicht. Ich muss lernen.",
+      "choices": ["Sie muss lernen.", "Sie muss arbeiten.", "Sie ist krank."],
+      "expected": ["Sie muss lernen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-15",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When does Anna have time?",
+      "audio_de": "Am Montag kann ich nicht, aber am Dienstag habe ich Zeit.",
+      "choices": ["am Montag", "am Dienstag", "am Mittwoch"],
+      "expected": ["am Dienstag"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-16",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. When is the appointment?",
+      "choices": ["am Donnerstag um 10 Uhr", "am Donnerstag um 17 Uhr", "am Freitag um 17 Uhr"],
+      "expected": ["am Donnerstag um 17 Uhr"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Calling the hairdresser's",
+          "lines": [
+            {"speaker": "Friseurin", "avatar": "woman", "de": "Salon Schmidt, guten Tag!", "en": "Salon Schmidt, good afternoon!", "highlight": []},
+            {"speaker": "Kundin", "avatar": "woman_curly_hair", "de": "Guten Tag! Ich möchte einen Termin machen.", "en": "Good afternoon! I would like to make an appointment.", "highlight": ["einen Termin machen"]},
+            {"speaker": "Friseurin", "avatar": "woman", "de": "Gern. Geht es am Donnerstag um zehn Uhr?", "en": "Sure. Is Thursday at ten o'clock possible?", "highlight": ["Geht es"]},
+            {"speaker": "Kundin", "avatar": "woman_curly_hair", "de": "Um zehn Uhr kann ich leider nicht. Ich muss arbeiten.", "en": "Unfortunately I can't at ten. I have to work.", "highlight": ["kann ich leider nicht"]},
+            {"speaker": "Friseurin", "avatar": "woman", "de": "Wie wäre es mit siebzehn Uhr?", "en": "How about five p.m.?", "highlight": ["Wie wäre es mit"]},
+            {"speaker": "Kundin", "avatar": "woman_curly_hair", "de": "Ja, das passt. Danke!", "en": "Yes, that works. Thanks!", "highlight": ["das passt"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-17",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Hast du am Samstag Zeit?",
+      "expected": ["Hast du am Samstag Zeit?"],
+      "wrong_answers": ["Hat du am Samstag Zeit?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-18",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Leider kann ich nicht.",
+      "expected": ["Leider kann ich nicht."],
+      "wrong_answers": ["Leider ich kann nicht."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-19",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich möchte einen Termin machen.",
+      "expected": ["Ich möchte einen Termin machen."],
+      "wrong_answers": ["Ich möchte ein Termin machen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-20",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: Shall we go to the cinema?",
+      "expected": ["Wollen wir ins Kino gehen?"],
+      "wrong_answers": ["Wollen wir gehen ins Kino?"],
+      "hint_en": "Wollen wir ... gehen?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-21",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "A friend asks if you are free on Saturday. Say no politely and give a reason.",
+      "prompt_de": "Hast du am Samstag Zeit?",
+      "expected": [
+        "Leider kann ich nicht. Ich muss arbeiten.",
+        "Leider kann ich nicht. Ich muss lernen.",
+        "Leider habe ich keine Zeit. Ich muss arbeiten."
+      ],
+      "wrong_answers": ["Leider ich kann nicht. Ich muss arbeiten.", "Leider ich habe keine Zeit. Ich muss arbeiten."],
+      "accept_rule": "A polite no with leider (verb right after leider, or Ich kann leider nicht) plus any reason; after muss the verb is an infinitive at the end.",
+      "hint_en": "Leider kann ich nicht. Ich muss ...",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-22",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Your friend suggests Friday, but you can't. Say so and suggest Saturday instead.",
+      "prompt_de": "Wollen wir am Freitag Fußball spielen?",
+      "expected": [
+        "Am Freitag kann ich leider nicht. Wie wäre es mit Samstag?",
+        "Leider kann ich am Freitag nicht. Wie wäre es mit Samstag?",
+        "Am Freitag kann ich leider nicht. Hast du am Samstag Zeit?"
+      ],
+      "wrong_answers": ["Am Freitag ich kann leider nicht. Wie wäre es mit Samstag?", "Leider ich kann am Freitag nicht. Wie wäre es mit Samstag?"],
+      "accept_rule": "Declines Friday with the verb in position 2 and suggests Saturday with Wie wäre es mit Samstag?, Hast du am Samstag Zeit? or Wollen wir am Samstag ...?",
+      "hint_en": "Am Freitag kann ich ... Wie wäre es mit ...?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-23",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Look at the pictures and invite a friend: say what, when and at what time.",
+      "expected": [
+        "Wollen wir am Samstag um acht Uhr ins Kino gehen?",
+        "Hast du am Samstag Zeit? Wollen wir um acht Uhr ins Kino gehen?"
+      ],
+      "wrong_answers": ["Wollen wir am Samstag um acht Uhr gehen ins Kino?", "Wir wollen am Samstag um acht Uhr ins Kino gehen?"],
+      "accept_rule": "An invitation naming Samstag, acht Uhr and das Kino, with Wollen wir ... gehen? (infinitive at the end) or Hast du ... Zeit?",
+      "hint_en": "Wollen wir am ... um ... ins Kino gehen?",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "spiral_calendar", "label_de": "Samstag"},
+            {"picture": "eight_oclock", "label_de": "acht Uhr"},
+            {"picture": "cinema", "label_de": "das Kino"}
+          ],
+          "caption_en": "What, when and at what time?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-termine-01-24",
+      "lesson_id": "A1-termine-01",
+      "skill_id": "chunk.appointments",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You call a doctor's practice. Greet, ask for an appointment and ask if Tuesday is possible.",
+      "prompt_de": "Praxis Dr. Weber, guten Tag!",
+      "expected": [
+        "Guten Tag! Ich möchte einen Termin machen. Geht es am Dienstag?",
+        "Guten Tag! Ich möchte einen Termin machen. Haben Sie am Dienstag einen Termin frei?"
+      ],
+      "wrong_answers": ["Guten Tag! Ich möchte ein Termin machen. Geht es am Dienstag?", "Guten Tag! Ich möchte machen einen Termin. Geht es am Dienstag?"],
+      "accept_rule": "A greeting, Ich möchte einen Termin machen (einen, machen at the end) and a polite question about Tuesday with Sie or Geht es.",
+      "hint_en": "Termin is masculine: einen Termin.",
+      "difficulty": 3
+    }
+  ]
+}

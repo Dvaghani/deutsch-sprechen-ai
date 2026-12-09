@@ -1,0 +1,603 @@
+{
+  "lesson": {
+    "lesson_id": "A1-essen-01",
+    "skill_ids": ["vocab.food_drinks"],
+    "level": "A1",
+    "goal": "Name everyday food and drinks with their article and say what you eat and drink",
+    "slides": [
+      {
+        "title": "Drinks",
+        "explanation_en": "Learn every drink with its article. Many drinks are masculine: der Kaffee, der Tee, der Saft, der Wein. Three common ones are not: das Wasser, das Bier and die Milch.",
+        "examples": [
+          {"de": "Der Kaffee ist heiß.", "en": "The coffee is hot.", "highlight": ["Der", "Kaffee"]},
+          {"de": "Das Wasser ist kalt.", "en": "The water is cold.", "highlight": ["Das", "Wasser"]},
+          {"de": "Die Milch ist frisch.", "en": "The milk is fresh.", "highlight": ["Die", "Milch"]}
+        ],
+        "say_it": "Das Wasser ist kalt.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Drinks",
+            "items": [
+              {"de": "der Kaffee", "en": "coffee", "picture": "hot_beverage"},
+              {"de": "der Tee", "en": "tea", "picture": "teacup_without_handle"},
+              {"de": "der Saft", "en": "juice", "picture": "beverage_box"},
+              {"de": "der Wein", "en": "wine", "picture": "wine_glass"},
+              {"de": "das Wasser", "en": "water", "picture": "droplet"},
+              {"de": "das Bier", "en": "beer", "picture": "beer_mug"},
+              {"de": "die Milch", "en": "milk", "picture": "glass_of_milk"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Most drinks take der. Remember the three exceptions: das Wasser, das Bier, die Milch."
+          }
+        ]
+      },
+      {
+        "title": "Food",
+        "explanation_en": "Here is the food you need every day. Learn each noun together with der, die or das; the article is part of the word.",
+        "examples": [
+          {"de": "Das Brot ist frisch.", "en": "The bread is fresh.", "highlight": ["Brot"]},
+          {"de": "Der Käse ist sehr gut.", "en": "The cheese is very good.", "highlight": ["Käse"]},
+          {"de": "Die Pizza ist lecker.", "en": "The pizza is delicious.", "highlight": ["Pizza"]}
+        ],
+        "say_it": "Das Brot ist frisch.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Food",
+            "items": [
+              {"de": "das Brot", "en": "bread", "picture": "bread"},
+              {"de": "der Käse", "en": "cheese", "picture": "cheese_wedge"},
+              {"de": "das Ei", "en": "egg", "picture": "egg"},
+              {"de": "der Apfel", "en": "apple", "picture": "red_apple"},
+              {"de": "die Banane", "en": "banana", "picture": "banana"},
+              {"de": "die Tomate", "en": "tomato", "picture": "tomato"},
+              {"de": "der Salat", "en": "salad", "picture": "green_salad"},
+              {"de": "der Fisch", "en": "fish", "picture": "fish"},
+              {"de": "das Fleisch", "en": "meat", "picture": "cut_of_meat"},
+              {"de": "die Kartoffel", "en": "potato", "picture": "potato"},
+              {"de": "der Reis", "en": "rice", "picture": "cooked_rice"},
+              {"de": "die Suppe", "en": "soup", "picture": "pot_of_food"},
+              {"de": "die Pizza", "en": "pizza", "picture": "pizza"},
+              {"de": "der Kuchen", "en": "cake", "picture": "shortcake"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "essen: e becomes i",
+        "explanation_en": "essen (to eat) changes its stem: in the du and er/sie/es forms the e becomes i. Because the stem already ends in ss, du only adds -t: du isst, the same as er isst.",
+        "examples": [
+          {"de": "Du isst Brot.", "en": "You are eating bread.", "highlight": ["isst"]},
+          {"de": "Er isst einen Apfel.", "en": "He is eating an apple.", "highlight": ["isst"]},
+          {"de": "Wir essen Fisch.", "en": "We are eating fish.", "highlight": ["essen"]}
+        ],
+        "say_it": "Er isst einen Apfel.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "essen",
+            "en": "to eat",
+            "tense": "present",
+            "forms": {"ich": "esse", "du": "isst", "er_sie_es": "isst", "wir": "essen", "ihr": "esst", "sie_Sie": "essen"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "e becomes i in the du and er/sie/es forms, and both are isst."
+          },
+          {
+            "type": "transform",
+            "before": "Du esst Brot.",
+            "after": "Du isst Brot.",
+            "label_en": "du form: e becomes i"
+          }
+        ]
+      },
+      {
+        "title": "trinken is regular",
+        "explanation_en": "trinken (to drink) is a regular verb: the stem trink- stays the same and takes the normal endings.",
+        "examples": [
+          {"de": "Ich trinke Tee.", "en": "I am drinking tea.", "highlight": ["trinke"]},
+          {"de": "Trinkst du Milch?", "en": "Do you drink milk?", "highlight": ["Trinkst"]},
+          {"de": "Sie trinkt Wasser.", "en": "She is drinking water.", "highlight": ["trinkt"]}
+        ],
+        "say_it": "Ich trinke Tee.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "trinken",
+            "en": "to drink",
+            "tense": "present",
+            "forms": {"ich": "trinke", "du": "trinkst", "er_sie_es": "trinkt", "wir": "trinken", "ihr": "trinkt", "sie_Sie": "trinken"},
+            "highlight": [],
+            "irregular_note_en": null
+          }
+        ]
+      },
+      {
+        "title": "In general: no article",
+        "explanation_en": "When you talk about food or drink in general, use no article: Ich trinke Tee. To say you like something, put gern after the verb. To say you don't eat or drink something, use kein.",
+        "examples": [
+          {"de": "Ich trinke gern Tee.", "en": "I like drinking tea.", "highlight": ["gern"]},
+          {"de": "Er isst gern Pizza.", "en": "He likes eating pizza.", "highlight": ["gern"]},
+          {"de": "Ich esse kein Fleisch.", "en": "I don't eat meat.", "highlight": ["kein"]}
+        ],
+        "say_it": "Ich trinke gern Tee.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "trinke", "role": "verb"},
+              {"text": "gern", "role": "manner"},
+              {"text": "Tee", "role": "object"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "gern comes right after the verb: I like drinking tea."
+          },
+          {
+            "type": "transform",
+            "before": "Ich trinke gern das Kaffee.",
+            "after": "Ich trinke gern Kaffee.",
+            "label_en": "In general: no article"
+          }
+        ]
+      },
+      {
+        "title": "One thing: einen, eine, ein",
+        "explanation_en": "When you eat or drink one thing, use ein. The food is the object, so it takes the accusative: masculine ein becomes einen, and kein becomes keinen. Feminine eine and neuter ein stay the same.",
+        "examples": [
+          {"de": "Er isst einen Apfel.", "en": "He is eating an apple.", "highlight": ["einen"]},
+          {"de": "Ich nehme eine Banane.", "en": "I'll take a banana.", "highlight": ["eine"]},
+          {"de": "Sie trinkt keinen Wein.", "en": "She doesn't drink wine.", "highlight": ["keinen"]}
+        ],
+        "say_it": "Er isst einen Apfel.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "columns": ["masculine", "feminine", "neuter"],
+            "rows": ["indefinite", "negative"],
+            "highlight_changes_from": "nominative"
+          },
+          {"type": "noun_card", "noun": "Ei", "article": "das", "plural": "Eier", "en": "egg", "picture": "egg"}
+        ]
+      },
+      {
+        "title": "Lunch at home",
+        "explanation_en": "Lisa and Ben talk about lunch. Listen for the food, the drinks and gern.",
+        "examples": [
+          {"de": "Ich esse gern Pizza.", "en": "I like eating pizza.", "highlight": ["gern"]}
+        ],
+        "say_it": "Ich esse gern Pizza.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "What's for lunch?",
+            "lines": [
+              {"speaker": "Lisa", "avatar": "woman", "de": "Hast du Hunger, Ben?", "en": "Are you hungry, Ben?", "highlight": []},
+              {"speaker": "Ben", "avatar": "man", "de": "Ja, sehr! Was essen wir?", "en": "Yes, very! What are we eating?", "highlight": ["essen"]},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Ich mache eine Pizza.", "en": "I'm making a pizza.", "highlight": ["eine Pizza"]},
+              {"speaker": "Ben", "avatar": "man", "de": "Super! Ich esse gern Pizza.", "en": "Great! I like eating pizza.", "highlight": ["gern", "Pizza"]},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Möchtest du auch einen Salat?", "en": "Would you like a salad too?", "highlight": ["einen Salat"]},
+              {"speaker": "Ben", "avatar": "man", "de": "Ja, gern. Und was trinken wir?", "en": "Yes, please. And what are we drinking?", "highlight": ["trinken"]},
+              {"speaker": "Lisa", "avatar": "woman", "de": "Ich trinke Wasser. Und du? Wasser oder Saft?", "en": "I'm drinking water. And you? Water or juice?", "highlight": ["Wasser", "Saft"]},
+              {"speaker": "Ben", "avatar": "man", "de": "Einen Saft, bitte. Ich trinke gern Saft.", "en": "A juice, please. I like drinking juice.", "highlight": ["Einen Saft", "gern"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with food and drinks: a wrong article, an article where none belongs, and the stem change of essen.",
+        "examples": [
+          {"de": "Ich trinke gern Kaffee.", "en": "I like drinking coffee.", "highlight": ["Kaffee"]}
+        ],
+        "say_it": "Ich trinke gern Kaffee.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich trinke gern das Kaffee.", "en": null},
+            "right": {"de": "Ich trinke gern Kaffee.", "en": "I like drinking coffee."},
+            "note_en": "Kaffee is masculine (der Kaffee), and in general statements it takes no article."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Du esst Brot.", "en": null},
+            "right": {"de": "Du isst Brot.", "en": "You are eating bread."},
+            "note_en": "essen changes its stem: du isst, er isst."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Der Milch ist kalt.", "en": null},
+            "right": {"de": "Die Milch ist kalt.", "en": "The milk is cold."},
+            "note_en": "Milch is feminine: die Milch."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Learn food with its article; most drinks are der, but das Wasser, das Bier, die Milch",
+      "essen: du isst, er/sie/es isst; trinken is regular",
+      "In general statements use no article: Ich trinke gern Tee",
+      "gern after the verb = like doing: Ich esse gern Fisch",
+      "One item as an object: einen Apfel, eine Banane, ein Ei"
+    ],
+    "vocab": [
+      {"de": "der Kaffee", "en": "coffee", "audio": true, "picture": "hot_beverage"},
+      {"de": "der Tee", "en": "tea", "audio": true, "picture": "teacup_without_handle"},
+      {"de": "das Wasser", "en": "water", "audio": true, "picture": "droplet"},
+      {"de": "die Milch", "en": "milk", "audio": true, "picture": "glass_of_milk"},
+      {"de": "der Saft", "en": "juice", "audio": true, "picture": "beverage_box"},
+      {"de": "der Wein", "en": "wine", "audio": true, "picture": "wine_glass"},
+      {"de": "das Bier", "en": "beer", "audio": true, "picture": "beer_mug"},
+      {"de": "das Brot", "en": "bread", "audio": true, "picture": "bread"},
+      {"de": "der Käse", "en": "cheese", "audio": true, "picture": "cheese_wedge"},
+      {"de": "das Ei", "en": "egg", "audio": true, "picture": "egg"},
+      {"de": "der Apfel", "en": "apple", "audio": true, "picture": "red_apple"},
+      {"de": "die Banane", "en": "banana", "audio": true, "picture": "banana"},
+      {"de": "die Tomate", "en": "tomato", "audio": true, "picture": "tomato"},
+      {"de": "der Salat", "en": "salad", "audio": true, "picture": "green_salad"},
+      {"de": "der Fisch", "en": "fish", "audio": true, "picture": "fish"},
+      {"de": "das Fleisch", "en": "meat", "audio": true, "picture": "cut_of_meat"},
+      {"de": "die Kartoffel", "en": "potato", "audio": true, "picture": "potato"},
+      {"de": "der Reis", "en": "rice", "audio": true, "picture": "cooked_rice"},
+      {"de": "die Suppe", "en": "soup", "audio": true, "picture": "pot_of_food"},
+      {"de": "die Pizza", "en": "pizza", "audio": true, "picture": "pizza"},
+      {"de": "der Kuchen", "en": "cake", "audio": true, "picture": "shortcake"},
+      {"de": "das Essen", "en": "food, meal", "audio": true, "picture": "fork_and_knife_with_plate"},
+      {"de": "essen", "en": "to eat", "audio": true, "picture": "fork_and_knife"},
+      {"de": "trinken", "en": "to drink", "audio": true},
+      {"de": "gern", "en": "gladly (with a verb: to like doing)", "audio": true},
+      {"de": "lecker", "en": "delicious", "audio": true},
+      {"de": "frisch", "en": "fresh", "audio": true},
+      {"de": "kalt", "en": "cold", "audio": true},
+      {"de": "heiß", "en": "hot", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-essen-01-01",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Milch ist kalt.",
+      "expected": ["Die Milch ist kalt."],
+      "wrong_answers": ["Der Milch ist kalt.", "Das Milch ist kalt."],
+      "hint_en": "Milch is one of the exceptions among the drinks.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-02",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Wasser ist frisch.",
+      "expected": ["Das Wasser ist frisch."],
+      "wrong_answers": ["Der Wasser ist frisch."],
+      "hint_en": "Wasser is neuter.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-03",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of essen.",
+      "prompt_de": "Du ___ Brot.",
+      "expected": ["Du isst Brot."],
+      "wrong_answers": ["Du esst Brot."],
+      "hint_en": "e becomes i in the du form.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-04",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of essen.",
+      "prompt_de": "Er ___ einen Apfel.",
+      "expected": ["Er isst einen Apfel."],
+      "wrong_answers": ["Er esst einen Apfel."],
+      "hint_en": "er/sie/es form: the same as the du form.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-05",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Ich nehme ___ Banane.",
+      "expected": ["Ich nehme eine Banane."],
+      "wrong_answers": ["Ich nehme einen Banane.", "Ich nehme ein Banane."],
+      "hint_en": "Banane is feminine: die Banane.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-06",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich trinke gern das Kaffee.", "Ich trinke gern Kaffee.", "Ich trinke gern die Kaffee."],
+      "expected": ["Ich trinke gern Kaffee."],
+      "wrong_answers": ["Ich trinke gern das Kaffee."],
+      "hint_en": "In general statements there is no article.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-07",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "___ Bier ist kalt.",
+      "choices": ["Der", "Die", "Das"],
+      "expected": ["Das"],
+      "wrong_answers": ["Der"],
+      "hint_en": "Bier is one of the drinks that are not masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-08",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of essen.",
+      "prompt_de": "Wir ___ Fisch.",
+      "choices": ["essen", "esst", "isst"],
+      "expected": ["essen"],
+      "wrong_answers": ["isst"],
+      "hint_en": "Only du and er/sie/es change the stem.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-09",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: gern / Tee / trinke / ich",
+      "expected": ["Ich trinke gern Tee."],
+      "wrong_answers": ["Ich gern trinke Tee."],
+      "hint_en": "gern comes right after the verb.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-10",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: kein / isst / Fleisch / sie",
+      "expected": ["Sie isst kein Fleisch."],
+      "wrong_answers": ["Sie kein Fleisch isst."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-11",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He is eating an apple.",
+      "expected": ["Er isst einen Apfel."],
+      "wrong_answers": ["Er esst einen Apfel.", "Er isst ein Apfel."],
+      "hint_en": "essen changes its stem, and Apfel is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-12",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I don't drink milk.",
+      "expected": ["Ich trinke keine Milch."],
+      "wrong_answers": ["Ich trinke nicht Milch.", "Ich trinke kein Milch.", "Ich trinke keinen Milch."],
+      "hint_en": "Use kein; Milch is feminine.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-13",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Du isst gern Käse.",
+      "expected": ["Du isst gern Käse."],
+      "wrong_answers": ["Du esst gern Käse."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-14",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Anna drinking?",
+      "audio_de": "Anna trinkt einen Saft.",
+      "choices": ["einen Saft", "einen Tee", "ein Wasser"],
+      "expected": ["einen Saft"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-15",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What doesn't Tom eat?",
+      "audio_de": "Tom isst gern Fisch, aber kein Fleisch.",
+      "choices": ["Fleisch", "Fisch", "Reis"],
+      "expected": ["Fleisch"],
+      "wrong_answers": ["Fisch"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-16",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What do they eat for breakfast?",
+      "audio_de": "Wir essen Brot und Käse. Ich trinke Kaffee und Lisa trinkt Tee.",
+      "choices": ["Brot und Käse", "Brot und Fisch", "Pizza und Salat"],
+      "expected": ["Brot und Käse"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-17",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does the guest order to eat?",
+      "choices": ["eine Suppe und ein Brot", "einen Salat und ein Brot", "eine Pizza und einen Salat"],
+      "expected": ["eine Suppe und ein Brot"],
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In a restaurant",
+          "lines": [
+            {"speaker": "Kellnerin", "avatar": "woman", "de": "Guten Tag! Was möchten Sie essen?", "en": "Good afternoon! What would you like to eat?", "highlight": []},
+            {"speaker": "Gast", "avatar": "man", "de": "Ich nehme eine Suppe und ein Brot, bitte.", "en": "I'll have a soup and some bread, please.", "highlight": ["eine Suppe", "ein Brot"]},
+            {"speaker": "Kellnerin", "avatar": "woman", "de": "Und was trinken Sie? Einen Wein?", "en": "And what would you like to drink? A wine?", "highlight": ["Einen Wein"]},
+            {"speaker": "Gast", "avatar": "man", "de": "Nein, danke. Ich trinke keinen Wein. Ein Wasser, bitte.", "en": "No, thank you. I don't drink wine. A water, please.", "highlight": ["keinen Wein", "Ein Wasser"]},
+            {"speaker": "Kellnerin", "avatar": "woman", "de": "Gern. Eine Suppe, ein Brot und ein Wasser.", "en": "Sure. A soup, bread and a water.", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-18",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er isst einen Apfel.",
+      "expected": ["Er isst einen Apfel."],
+      "wrong_answers": ["Er esst einen Apfel.", "Er isst ein Apfel."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-19",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Die Milch ist kalt.",
+      "expected": ["Die Milch ist kalt."],
+      "wrong_answers": ["Der Milch ist kalt."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-20",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich trinke gern Kaffee.",
+      "expected": ["Ich trinke gern Kaffee."],
+      "wrong_answers": ["Ich trinke gern das Kaffee."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-21",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you like to drink.",
+      "prompt_de": "Was trinkst du gern?",
+      "expected": ["Ich trinke gern Kaffee.", "Ich trinke gern Tee.", "Ich trinke gern Wasser."],
+      "wrong_answers": ["Ich trinke gern das Kaffee.", "Ich trinke gern der Tee."],
+      "accept_rule": "Ich trinke gern + any drink, without an article.",
+      "hint_en": "In general: no article.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-22",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question about meat.",
+      "prompt_de": "Isst du Fleisch?",
+      "expected": ["Ja, ich esse Fleisch.", "Ja, ich esse gern Fleisch.", "Nein, ich esse kein Fleisch."],
+      "wrong_answers": ["Nein, ich esse nicht Fleisch.", "Ja, ich isst Fleisch."],
+      "accept_rule": "Ja, ich esse (gern) Fleisch or Nein, ich esse kein Fleisch; ich form esse, and kein (not nicht) for no.",
+      "hint_en": "ich esse; for no, use kein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-23",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German to a friend: Do you eat fish?",
+      "expected": ["Isst du Fisch?", "Isst du gern Fisch?"],
+      "wrong_answers": ["Esst du Fisch?"],
+      "hint_en": "du form of essen, verb first in a yes/no question.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-24",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "This is your breakfast. Say what you eat and drink. Start with \"Ich esse ...\".",
+      "expected": ["Ich esse Brot, Käse und ein Ei. Ich trinke Kaffee.", "Ich esse Brot, Käse und ein Ei und ich trinke Kaffee.", "Ich esse Brot, Käse und ein Ei. Ich trinke einen Kaffee."],
+      "wrong_answers": ["Ich esse das Brot, der Käse und ein Ei. Ich trinke das Kaffee.", "Ich esse Brot, Käse und ein Ei. Ich trinke ein Kaffee."],
+      "accept_rule": "Ich esse + the pictured food (Brot, Käse, an egg) and Ich trinke + Kaffee; food in general without an article, one egg with ein, coffee without an article or with einen.",
+      "hint_en": "Brot and Käse without an article; one egg: ein Ei.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "bread", "label_de": null},
+            {"picture": "cheese_wedge", "label_de": null},
+            {"picture": "egg", "label_de": null},
+            {"picture": "hot_beverage", "label_de": null}
+          ],
+          "caption_en": "Your breakfast"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-essen-01-25",
+      "lesson_id": "A1-essen-01",
+      "skill_id": "vocab.food_drinks",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend invites you to dinner and asks what you like to eat. Say you like eating fish, but you don't eat meat.",
+      "prompt_de": "Was isst du gern?",
+      "expected": ["Ich esse gern Fisch, aber ich esse kein Fleisch.", "Ich esse gern Fisch, aber kein Fleisch.", "Ich esse gern Fisch. Ich esse kein Fleisch."],
+      "wrong_answers": ["Ich esse gern Fisch, aber ich esse nicht Fleisch.", "Ich esse gern das Fisch, aber kein Fleisch."],
+      "accept_rule": "Says they like fish (gern) and don't eat meat (kein Fleisch), with no article before the food.",
+      "hint_en": "gern after the verb; kein for no meat.",
+      "difficulty": 3
+    }
+  ]
+}

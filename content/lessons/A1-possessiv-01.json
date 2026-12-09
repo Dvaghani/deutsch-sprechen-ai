@@ -1,0 +1,595 @@
+{
+  "lesson": {
+    "lesson_id": "A1-possessiv-01",
+    "skill_ids": ["grammar.possessive_articles"],
+    "level": "A1",
+    "goal": "Say who something belongs to with mein, dein, sein, ihr, unser, euer and Ihr",
+    "slides": [
+      {
+        "title": "Whose is it?",
+        "explanation_en": "Possessive articles say who something belongs to: mein (my), dein (your, to a friend). They take the same endings as ein: no ending for masculine and neuter nouns, -e for feminine and plural nouns.",
+        "examples": [
+          {"de": "Mein Bruder wohnt in Hamburg.", "en": "My brother lives in Hamburg.", "highlight": ["Mein"]},
+          {"de": "Das ist deine Tasche.", "en": "That is your bag.", "highlight": ["deine"]},
+          {"de": "Das ist dein Handy.", "en": "That is your phone.", "highlight": ["dein"]}
+        ],
+        "say_it": "Mein Bruder wohnt in Hamburg.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "nominative",
+            "rows": ["indefinite", "possessive_mein"]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "If you can say eine, say meine and deine. If you can say ein, say mein and dein."
+          }
+        ]
+      },
+      {
+        "title": "The noun decides the ending",
+        "explanation_en": "Look at the noun, not at the owner. A masculine or neuter noun takes mein or dein. A feminine noun and every plural noun take meine or deine.",
+        "examples": [
+          {"de": "Das ist mein Schlüssel.", "en": "That is my key.", "highlight": ["mein"]},
+          {"de": "Das ist meine Lampe.", "en": "That is my lamp.", "highlight": ["meine"]},
+          {"de": "Das ist mein Auto.", "en": "That is my car.", "highlight": ["mein"]},
+          {"de": "Wo sind meine Schlüssel?", "en": "Where are my keys?", "highlight": ["meine"]}
+        ],
+        "say_it": "Das ist meine Lampe.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Das ist mein Mutter.",
+            "after": "Das ist meine Mutter.",
+            "label_en": "Feminine noun: mein becomes meine"
+          },
+          {
+            "type": "transform",
+            "before": "Wo sind mein Schlüssel?",
+            "after": "Wo sind meine Schlüssel?",
+            "label_en": "Plural noun: mein becomes meine"
+          }
+        ]
+      },
+      {
+        "title": "His and her: sein and ihr",
+        "explanation_en": "sein means his (and its), ihr means her. The owner picks the word: a man's things are sein, a woman's things are ihr. The noun still picks the ending: seine Schwester, ihre Kinder.",
+        "examples": [
+          {"de": "Sein Auto ist neu.", "en": "His car is new.", "highlight": ["Sein"]},
+          {"de": "Ihre Kinder sind klein.", "en": "Her children are small.", "highlight": ["Ihre"]},
+          {"de": "Tom ist hier. Seine Schwester heißt Anna.", "en": "Tom is here. His sister is called Anna.", "highlight": ["Seine"]},
+          {"de": "Anna ist hier. Ihr Bruder heißt Tom.", "en": "Anna is here. Her brother is called Tom.", "highlight": ["Ihr"]}
+        ],
+        "say_it": "Ihr Bruder heißt Tom.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Das ist Toms Schwester.",
+            "after": "Das ist seine Schwester.",
+            "label_en": "Tom's becomes seine (his + feminine noun)"
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "English his and her follow the owner only. German does both: sein or ihr for the owner, and -e for a feminine or plural noun."
+          }
+        ]
+      },
+      {
+        "title": "Our, your, their: unser, euer, ihr, Ihr",
+        "explanation_en": "unser means our, euer means your when you talk to several friends, ihr also means their, and Ihr with a capital I is the formal your. They all take the same endings. euer drops its second e before an ending: eure Kinder.",
+        "examples": [
+          {"de": "Unsere Wohnung ist groß.", "en": "Our flat is big.", "highlight": ["Unsere"]},
+          {"de": "Unser Lehrer kommt aus Berlin.", "en": "Our teacher comes from Berlin.", "highlight": ["Unser"]},
+          {"de": "Eure Kinder sind nett.", "en": "Your children are nice.", "highlight": ["Eure"]},
+          {"de": "Wie ist Ihr Name?", "en": "What is your name?", "highlight": ["Ihr"]}
+        ],
+        "say_it": "Unsere Wohnung ist groß.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Who owns it?",
+            "items": [
+              {"de": "ich: mein, meine", "en": "I: my", "picture": null},
+              {"de": "du: dein, deine", "en": "you: your", "picture": null},
+              {"de": "er: sein, seine", "en": "he: his", "picture": null},
+              {"de": "sie: ihr, ihre", "en": "she: her", "picture": null},
+              {"de": "wir: unser, unsere", "en": "we: our", "picture": null},
+              {"de": "ihr: euer, eure", "en": "you all: your", "picture": null},
+              {"de": "sie: ihr, ihre", "en": "they: their", "picture": null},
+              {"de": "Sie: Ihr, Ihre", "en": "you (formal): your", "picture": null}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Formal Ihr is always written with a capital I, like Sie: Wie ist Ihre Adresse?"
+          }
+        ]
+      },
+      {
+        "title": "Things that belong to you",
+        "explanation_en": "Here are everyday things to practise with. Check the article first: der and das words take mein, die words take meine.",
+        "examples": [
+          {"de": "Mein Handy ist neu.", "en": "My phone is new.", "highlight": ["Mein"]},
+          {"de": "Deine Brille ist hier.", "en": "Your glasses are here.", "highlight": ["Deine"]}
+        ],
+        "say_it": "Mein Handy ist neu.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "My things",
+            "items": [
+              {"de": "der Schlüssel", "en": "key", "picture": "key"},
+              {"de": "der Stift", "en": "pen", "picture": "pen"},
+              {"de": "der Computer", "en": "computer", "picture": "laptop"},
+              {"de": "der Name", "en": "name", "picture": "name_badge"},
+              {"de": "die Tasche", "en": "bag", "picture": "handbag"},
+              {"de": "die Brille", "en": "glasses", "picture": "glasses"},
+              {"de": "die Wohnung", "en": "flat", "picture": null},
+              {"de": "die Adresse", "en": "address", "picture": "envelope"},
+              {"de": "die Telefonnummer", "en": "phone number", "picture": "telephone"},
+              {"de": "das Handy", "en": "mobile phone", "picture": "mobile_phone"},
+              {"de": "das Auto", "en": "car", "picture": "automobile"},
+              {"de": "das Fahrrad", "en": "bicycle", "picture": "bicycle"},
+              {"de": "das Buch", "en": "book", "picture": "open_book"},
+              {"de": "das Haus", "en": "house", "picture": "house"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Name, address, phone number",
+        "explanation_en": "Forms and receptions ask for your details with Wie ist ...? Use Ihr and Ihre with people you call Sie, dein and deine with friends. Answer with mein or meine.",
+        "examples": [
+          {"de": "Wie ist Ihr Name? Mein Name ist Ravi Kumar.", "en": "What is your name? My name is Ravi Kumar.", "highlight": ["Ihr", "Mein"]},
+          {"de": "Wie ist Ihre Adresse?", "en": "What is your address?", "highlight": ["Ihre"]},
+          {"de": "Wie ist deine Telefonnummer?", "en": "What is your phone number?", "highlight": ["deine"]}
+        ],
+        "say_it": "Wie ist Ihre Adresse?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Wie", "role": "question_word"},
+              {"text": "ist", "role": "verb"},
+              {"text": "Ihre Adresse", "role": "subject"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "Adresse is feminine, so formal Ihr becomes Ihre."
+          }
+        ]
+      },
+      {
+        "title": "After class",
+        "explanation_en": "Listen to the dialogue. The teacher finds things in the classroom. Notice deine Tasche but dein Handy, and sein Schlüssel for Tom's key.",
+        "examples": [
+          {"de": "Das ist meine Tasche.", "en": "That is my bag.", "highlight": ["meine"]}
+        ],
+        "say_it": "Ja, das ist mein Handy.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Whose things are these?",
+            "lines": [
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Ravi, das ist deine Tasche, oder?", "en": "Ravi, this is your bag, isn't it?", "highlight": ["deine"]},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Nein, meine Tasche ist hier. Das ist Annas Tasche.", "en": "No, my bag is here. That is Anna's bag.", "highlight": ["meine"]},
+              {"speaker": "Anna", "avatar": "woman_student", "de": "Ja, das ist meine Tasche. Danke!", "en": "Yes, that is my bag. Thank you!", "highlight": ["meine"]},
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Und das Handy? Das ist dein Handy, Ravi, oder?", "en": "And the phone? That is your phone, Ravi, isn't it?", "highlight": ["dein"]},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Ja, das ist mein Handy.", "en": "Yes, that is my phone.", "highlight": ["mein"]},
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Und der Schlüssel hier?", "en": "And the key here?", "highlight": []},
+              {"speaker": "Anna", "avatar": "woman_student", "de": "Das ist der Schlüssel von Tom. Ja, das ist sein Schlüssel.", "en": "That is Tom's key. Yes, that is his key.", "highlight": ["sein"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often. Each time the noun is feminine or plural, so the possessive needs -e.",
+        "examples": [
+          {"de": "Das ist meine Mutter.", "en": "This is my mother.", "highlight": ["meine"]}
+        ],
+        "say_it": "Deine Schwester ist nett.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Das ist mein Mutter.", "en": null},
+            "right": {"de": "Das ist meine Mutter.", "en": "This is my mother."},
+            "note_en": "Mutter is feminine, so mein becomes meine."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wo sind mein Schlüssel?", "en": null},
+            "right": {"de": "Wo sind meine Schlüssel?", "en": "Where are my keys?"},
+            "note_en": "Schlüssel is plural here, so mein becomes meine."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Dein Schwester ist nett.", "en": null},
+            "right": {"de": "Deine Schwester ist nett.", "en": "Your sister is nice."},
+            "note_en": "Schwester is feminine, so dein becomes deine."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "mein, dein, sein, ihr, unser, euer, ihr, Ihr take the same endings as ein",
+      "No ending for masculine and neuter nouns: mein Vater, mein Kind",
+      "-e for feminine and plural nouns: meine Mutter, meine Eltern",
+      "The owner picks the word (sein for him, ihr for her); the noun picks the ending",
+      "euer becomes eure before an ending; formal Ihr has a capital I"
+    ],
+    "vocab": [
+      {"de": "mein, meine", "en": "my", "audio": true},
+      {"de": "dein, deine", "en": "your (to a friend)", "audio": true},
+      {"de": "sein, seine", "en": "his, its", "audio": true},
+      {"de": "ihr, ihre", "en": "her; their", "audio": true},
+      {"de": "unser, unsere", "en": "our", "audio": true},
+      {"de": "euer, eure", "en": "your (to several friends)", "audio": true},
+      {"de": "Ihr, Ihre", "en": "your (formal)", "audio": true},
+      {"de": "der Schlüssel", "en": "key", "audio": true, "picture": "key"},
+      {"de": "der Stift", "en": "pen", "audio": true, "picture": "pen"},
+      {"de": "der Computer", "en": "computer", "audio": true, "picture": "laptop"},
+      {"de": "der Name", "en": "name", "audio": true, "picture": "name_badge"},
+      {"de": "der Lehrer", "en": "teacher (man)", "audio": true, "picture": "man_teacher"},
+      {"de": "die Tasche", "en": "bag", "audio": true, "picture": "handbag"},
+      {"de": "die Brille", "en": "glasses", "audio": true, "picture": "glasses"},
+      {"de": "die Wohnung", "en": "flat", "audio": true},
+      {"de": "die Adresse", "en": "address", "audio": true, "picture": "envelope"},
+      {"de": "die Telefonnummer", "en": "phone number", "audio": true, "picture": "telephone"},
+      {"de": "die Lehrerin", "en": "teacher (woman)", "audio": true, "picture": "woman_teacher"},
+      {"de": "das Handy", "en": "mobile phone", "audio": true, "picture": "mobile_phone"},
+      {"de": "das Auto", "en": "car", "audio": true, "picture": "automobile"},
+      {"de": "das Fahrrad", "en": "bicycle", "audio": true, "picture": "bicycle"},
+      {"de": "das Buch", "en": "book", "audio": true, "picture": "open_book"},
+      {"de": "das Haus", "en": "house", "audio": true, "picture": "house"},
+      {"de": "die Kinder", "en": "children", "audio": true, "picture": "child"},
+      {"de": "nett", "en": "nice, kind", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-possessiv-01-01",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of mein.",
+      "prompt_de": "Das ist ___ Mutter.",
+      "expected": ["Das ist meine Mutter."],
+      "wrong_answers": ["Das ist mein Mutter."],
+      "hint_en": "Mutter is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-02",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of dein.",
+      "prompt_de": "___ Schwester ist nett.",
+      "expected": ["Deine Schwester ist nett."],
+      "wrong_answers": ["Dein Schwester ist nett."],
+      "hint_en": "Schwester is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-03",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "The car belongs to Tom. Fill in the gap with the right form of sein (his).",
+      "prompt_de": "___ Auto ist neu.",
+      "expected": ["Sein Auto ist neu."],
+      "wrong_answers": ["Seine Auto ist neu.", "Ihr Auto ist neu."],
+      "hint_en": "Auto is neuter: das Auto.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-04",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "The children belong to Anna. Fill in the gap with the right form of ihr (her).",
+      "prompt_de": "___ Kinder sind klein.",
+      "expected": ["Ihre Kinder sind klein."],
+      "wrong_answers": ["Ihr Kinder sind klein.", "Seine Kinder sind klein."],
+      "hint_en": "Kinder is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-05",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of mein.",
+      "prompt_de": "Wo sind ___ Schlüssel?",
+      "expected": ["Wo sind meine Schlüssel?"],
+      "wrong_answers": ["Wo sind mein Schlüssel?"],
+      "hint_en": "sind shows that Schlüssel is plural here.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-06",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of unser.",
+      "prompt_de": "___ Wohnung ist groß.",
+      "expected": ["Unsere Wohnung ist groß."],
+      "wrong_answers": ["Unser Wohnung ist groß."],
+      "hint_en": "Wohnung is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-07",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Anna talks about her brother. Choose the right word.",
+      "prompt_de": "___ Bruder heißt Max.",
+      "choices": ["Ihr", "Sein", "Ihre"],
+      "expected": ["Ihr"],
+      "wrong_answers": ["Sein", "Ihre"],
+      "hint_en": "The owner is a woman; Bruder is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-08",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Tom talks about his sister. Choose the right word.",
+      "prompt_de": "Das ist ___ Schwester.",
+      "choices": ["seine", "ihre", "sein"],
+      "expected": ["seine"],
+      "wrong_answers": ["sein", "ihre"],
+      "hint_en": "The owner is a man; Schwester is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-09",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Das ist meine Vater.", "Das ist mein Vater.", "Das sind mein Vater."],
+      "expected": ["Das ist mein Vater."],
+      "wrong_answers": ["Das ist meine Vater."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-10",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: ist / Ihr / wie / Name",
+      "expected": ["Wie ist Ihr Name?"],
+      "wrong_answers": ["Wie Ihr Name ist?"],
+      "hint_en": "The verb comes right after the question word.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-11",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Our teacher comes from Berlin.",
+      "expected": ["Unser Lehrer kommt aus Berlin.", "Unsere Lehrerin kommt aus Berlin."],
+      "wrong_answers": ["Unsere Lehrer kommt aus Berlin."],
+      "hint_en": "Lehrer is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-12",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: His sister lives in Hamburg.",
+      "expected": ["Seine Schwester wohnt in Hamburg."],
+      "wrong_answers": ["Sein Schwester wohnt in Hamburg.", "Ihre Schwester wohnt in Hamburg."],
+      "hint_en": "his = sein; Schwester is feminine.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-13",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, talking to one friend (du): Your children are nice.",
+      "expected": ["Deine Kinder sind nett."],
+      "wrong_answers": ["Dein Kinder sind nett."],
+      "hint_en": "Kinder is plural.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-14",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Meine Tasche ist hier.",
+      "expected": ["Meine Tasche ist hier."],
+      "wrong_answers": ["Mein Tasche ist hier."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-15",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who is Max?",
+      "audio_de": "Das ist Anna. Ihr Bruder heißt Max.",
+      "choices": ["Annas Bruder", "Annas Vater", "Annas Sohn"],
+      "expected": ["Annas Bruder"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-16",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where do Tom's parents live?",
+      "audio_de": "Tom wohnt in Köln. Seine Eltern wohnen in Bonn.",
+      "choices": ["in Bonn", "in Köln", "in Berlin"],
+      "expected": ["in Bonn"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-17",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What is Mr Kaya's address?",
+      "choices": ["Gartenstraße zwölf", "Gartenstraße zwanzig", "Gartenstraße dreißig"],
+      "expected": ["Gartenstraße zwölf"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At the reception",
+          "lines": [
+            {"speaker": "Frau Weber", "avatar": "woman", "de": "Guten Tag! Wie ist Ihr Name?", "en": "Good afternoon! What is your name?", "highlight": ["Ihr"]},
+            {"speaker": "Herr Kaya", "avatar": "man", "de": "Mein Name ist Emre Kaya.", "en": "My name is Emre Kaya.", "highlight": ["Mein"]},
+            {"speaker": "Frau Weber", "avatar": "woman", "de": "Und wie ist Ihre Telefonnummer?", "en": "And what is your phone number?", "highlight": ["Ihre"]},
+            {"speaker": "Herr Kaya", "avatar": "man", "de": "Meine Nummer ist null eins sieben, zwanzig, dreißig.", "en": "My number is 017 20 30.", "highlight": ["Meine"]},
+            {"speaker": "Frau Weber", "avatar": "woman", "de": "Danke. Und Ihre Adresse?", "en": "Thank you. And your address?", "highlight": ["Ihre"]},
+            {"speaker": "Herr Kaya", "avatar": "man", "de": "Meine Adresse ist Gartenstraße zwölf.", "en": "My address is Gartenstraße 12.", "highlight": ["Meine"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-18",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Mein Bruder wohnt in Hamburg.",
+      "expected": ["Mein Bruder wohnt in Hamburg."],
+      "wrong_answers": ["Mein Bruder wohnen in Hamburg."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-19",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ihre Kinder sind klein.",
+      "expected": ["Ihre Kinder sind klein."],
+      "wrong_answers": ["Ihre Kinder ist klein."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-20",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das ist meine Tasche.",
+      "expected": ["Das ist meine Tasche."],
+      "wrong_answers": ["Das ist mein Tasche."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-21",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say your name.",
+      "prompt_de": "Wie ist Ihr Name?",
+      "expected": ["Mein Name ist Anna Schmidt."],
+      "wrong_answers": ["Ihr Name ist Anna Schmidt.", "Meine Name ist Anna Schmidt."],
+      "accept_rule": "Mein Name ist + your name; the answer uses mein, not Ihr.",
+      "hint_en": "Answer with mein: Name is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-22",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Talk about your brother or your sister: say what he or she is called.",
+      "prompt_de": "Wie heißt dein Bruder oder deine Schwester?",
+      "expected": ["Mein Bruder heißt Arjun.", "Meine Schwester heißt Priya."],
+      "wrong_answers": ["Meine Bruder heißt Arjun.", "Mein Schwester heißt Priya."],
+      "accept_rule": "Mein Bruder heißt + name or Meine Schwester heißt + name.",
+      "hint_en": "Bruder is masculine, Schwester is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-23",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: Her brother is called Max.",
+      "expected": ["Ihr Bruder heißt Max."],
+      "wrong_answers": ["Sein Bruder heißt Max.", "Ihre Bruder heißt Max."],
+      "hint_en": "her = ihr; Bruder is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-24",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "This is Anna and her things. Say what belongs to her: \"Das ist ihr ... / Das ist ihre ...\".",
+      "expected": ["Das ist ihr Auto, das ist ihr Hund und das ist ihre Katze."],
+      "wrong_answers": ["Das ist sein Auto, das ist sein Hund und das ist seine Katze.", "Das ist ihre Auto, das ist ihre Hund und das ist ihr Katze."],
+      "accept_rule": "Names the car, the dog and the cat with the right form of ihr (ihr Auto, ihr Hund, ihre Katze).",
+      "hint_en": "Anna is a woman: ihr. Katze is feminine: ihre.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "woman", "label_de": "Anna"},
+            {"picture": "automobile"},
+            {"picture": "dog"},
+            {"picture": "cat"}
+          ],
+          "caption_en": "What belongs to Anna?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-possessiv-01-25",
+      "lesson_id": "A1-possessiv-01",
+      "skill_id": "grammar.possessive_articles",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are at a hotel reception. The receptionist asks for your name and your address. Answer both.",
+      "prompt_de": "Wie ist Ihr Name und wie ist Ihre Adresse?",
+      "expected": ["Mein Name ist Ravi Kumar. Meine Adresse ist Gartenstraße zwölf."],
+      "wrong_answers": ["Ihr Name ist Ravi Kumar. Ihre Adresse ist Gartenstraße zwölf.", "Mein Name ist Ravi Kumar. Mein Adresse ist Gartenstraße zwölf."],
+      "accept_rule": "Mein Name ist + a name and Meine Adresse ist + an address.",
+      "hint_en": "Name is masculine, Adresse is feminine.",
+      "difficulty": 3
+    }
+  ]
+}

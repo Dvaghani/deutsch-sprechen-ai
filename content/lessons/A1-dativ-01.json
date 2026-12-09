@@ -1,0 +1,608 @@
+{
+  "lesson": {
+    "lesson_id": "A1-dativ-01",
+    "skill_ids": ["grammar.dative_prepositions"],
+    "level": "A1",
+    "goal": "Use the dative after mit, bei, zu, von and after in and an for where",
+    "slides": [
+      {
+        "title": "Prepositions that always take the dative",
+        "explanation_en": "Some prepositions are always followed by the dative case. At A1 the most important are mit (with, by), bei (at someone's place, at a company), zu (to), von (from) and in or an when they answer \"Wo?\" (where?). You already know some chunks: mit dem Bus, zum Bahnhof, im Kino. Now you learn the rule behind them.",
+        "examples": [
+          {"de": "Ich fahre mit dem Zug.", "en": "I go by train.", "highlight": ["mit", "dem"]},
+          {"de": "Sie wohnt bei ihrer Tante.", "en": "She lives with her aunt.", "highlight": ["bei", "ihrer"]},
+          {"de": "Das Geschenk ist von meinem Bruder.", "en": "The present is from my brother.", "highlight": ["von", "meinem"]}
+        ],
+        "say_it": "Ich fahre mit dem Zug.",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "mit, bei, zu, von: always dative. Say them together like a little song."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "in and an take the dative when they answer \"Wo?\": Wo bist du? Im Kino. Wo wartest du? Am Bahnhof."
+          }
+        ]
+      },
+      {
+        "title": "The dative articles: dem, der, den",
+        "explanation_en": "In the dative, der and das both become dem, and die becomes der. In the plural die becomes den, and the noun adds -n.",
+        "examples": [
+          {"de": "Ich fahre mit dem Bus.", "en": "I go by bus.", "highlight": ["dem"]},
+          {"de": "Er fährt mit dem Auto.", "en": "He goes by car.", "highlight": ["dem"]},
+          {"de": "Wir fahren mit der U-Bahn.", "en": "We go by underground.", "highlight": ["der"]}
+        ],
+        "say_it": "Ich fahre mit dem Bus.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "dative",
+            "rows": ["definite"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Ich fahre mit der Bus.",
+            "after": "Ich fahre mit dem Bus.",
+            "label_en": "After mit, masculine der becomes dem"
+          }
+        ]
+      },
+      {
+        "title": "ein, kein and mein in the dative",
+        "explanation_en": "The other articles follow the same pattern. Masculine and neuter take -em (einem, keinem, meinem), feminine takes -er (einer, keiner, meiner). The same works for dein, sein and ihr: mit deinem Bruder, bei ihrer Mutter.",
+        "examples": [
+          {"de": "Ich wohne bei meinem Onkel.", "en": "I live with my uncle.", "highlight": ["meinem"]},
+          {"de": "Er spricht mit einer Frau.", "en": "He is talking to a woman.", "highlight": ["einer"]},
+          {"de": "Sie fährt mit meinem Auto.", "en": "She is driving my car.", "highlight": ["meinem"]}
+        ],
+        "say_it": "Ich wohne bei meinem Onkel.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "dative",
+            "rows": ["indefinite", "possessive_mein"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Ich wohne bei mein Onkel.",
+            "after": "Ich wohne bei meinem Onkel.",
+            "label_en": "After bei, mein becomes meinem"
+          }
+        ]
+      },
+      {
+        "title": "Short forms: zum, zur, im, am, beim",
+        "explanation_en": "Some prepositions melt together with dem or der. zu dem becomes zum, zu der becomes zur, in dem becomes im, an dem becomes am and bei dem becomes beim. Germans almost always use the short form.",
+        "examples": [
+          {"de": "Er geht zum Arzt.", "en": "He is going to the doctor.", "highlight": ["zum"]},
+          {"de": "Ich gehe zur Post.", "en": "I am going to the post office.", "highlight": ["zur"]},
+          {"de": "Wir sind im Kino.", "en": "We are at the cinema.", "highlight": ["im"]},
+          {"de": "Sie ist beim Arzt.", "en": "She is at the doctor's.", "highlight": ["beim"]}
+        ],
+        "say_it": "Er geht zum Arzt.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich gehe zu der Schule.",
+            "after": "Ich gehe zur Schule.",
+            "label_en": "zu der becomes zur"
+          },
+          {
+            "type": "transform",
+            "before": "Wir sind in dem Park.",
+            "after": "Wir sind im Park.",
+            "label_en": "in dem becomes im"
+          }
+        ]
+      },
+      {
+        "title": "Where? in and an with the dative",
+        "explanation_en": "When you say where someone or something is, in and an take the dative: im Supermarkt, in der Küche, am Bahnhof, an der Haltestelle. Use in for inside a place and an for next to or at it.",
+        "examples": [
+          {"de": "Mama ist in der Küche.", "en": "Mum is in the kitchen.", "highlight": ["in der"]},
+          {"de": "Ich warte am Bahnhof.", "en": "I am waiting at the station.", "highlight": ["am"]},
+          {"de": "Wir sind heute im Park.", "en": "We are in the park today.", "highlight": ["im"]}
+        ],
+        "say_it": "Ich warte am Bahnhof.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [{"text": "Ich", "role": "subject"}, {"text": "warte", "role": "verb"}, {"text": "heute", "role": "time"}, {"text": "an der Haltestelle", "role": "place"}],
+            "highlight_position": 4,
+            "caption_en": "Wo wartest du? An der Haltestelle: die Haltestelle becomes der Haltestelle."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Ask \"Wo?\" for a place. The answer with in or an takes the dative."
+          }
+        ]
+      },
+      {
+        "title": "Plural: den and an extra -n",
+        "explanation_en": "In the dative plural the article becomes den (or meinen, keinen) and the noun adds -n: die Freunde becomes mit den Freunden, die Kinder becomes mit den Kindern. Nouns that already end in -n or end in -s get nothing extra: mit den Eltern, mit den Autos.",
+        "examples": [
+          {"de": "Ich spiele mit meinen Freunden.", "en": "I am playing with my friends.", "highlight": ["meinen", "Freunden"]},
+          {"de": "Er spricht mit den Kindern.", "en": "He is talking to the children.", "highlight": ["den", "Kindern"]},
+          {"de": "Sie wohnt bei ihren Eltern.", "en": "She lives with her parents.", "highlight": ["ihren", "Eltern"]}
+        ],
+        "say_it": "Ich spiele mit meinen Freunden.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich spiele mit meinen Freunde.",
+            "after": "Ich spiele mit meinen Freunden.",
+            "label_en": "Dative plural: the noun adds -n"
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "The extra -n is easy to miss when you listen, so check it when you write."
+          }
+        ]
+      },
+      {
+        "title": "Where are you?",
+        "explanation_en": "Listen to the phone call. Mia and Jonas say where they are and how they travel. Every highlighted phrase is a dative after mit, bei, zu, in or an.",
+        "examples": [{"de": "Ich bin bei meiner Oma.", "en": "I am at my grandma's.", "highlight": ["bei", "meiner"]}],
+        "say_it": "Ich bin bei meiner Oma.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "A phone call",
+            "lines": [
+              {"speaker": "Mia", "avatar": "woman", "de": "Hallo Jonas! Wo bist du gerade?", "en": "Hi Jonas! Where are you right now?", "highlight": []},
+              {"speaker": "Jonas", "avatar": "man", "de": "Ich bin im Supermarkt. Und du?", "en": "I'm at the supermarket. And you?", "highlight": ["im"]},
+              {
+                "speaker": "Mia",
+                "avatar": "woman",
+                "de": "Ich bin bei meiner Oma. Ich fahre gleich mit dem Bus nach Hause.",
+                "en": "I'm at my grandma's. I'm taking the bus home soon.",
+                "highlight": ["bei meiner", "mit dem"]
+              },
+              {
+                "speaker": "Jonas",
+                "avatar": "man",
+                "de": "Ich fahre heute Abend mit dem Fahrrad zum Kino. Kommst du mit?",
+                "en": "I'm cycling to the cinema this evening. Are you coming along?",
+                "highlight": ["mit dem", "zum"]
+              },
+              {"speaker": "Mia", "avatar": "woman", "de": "Gern! Wo ist das Kino?", "en": "Gladly! Where is the cinema?", "highlight": []},
+              {
+                "speaker": "Jonas",
+                "avatar": "man",
+                "de": "Am Bahnhof. Ich komme mit meinen Freunden.",
+                "en": "At the station. I'm coming with my friends.",
+                "highlight": ["Am", "mit meinen Freunden"]
+              },
+              {"speaker": "Mia", "avatar": "woman", "de": "Super! Bis später!", "en": "Great! See you later!", "highlight": []}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often after mit, bei, zu, von, in and an: they keep the nominative article, forget the ending on mein, or forget the plural -n.",
+        "examples": [{"de": "Ich fahre mit dem Bus zur Arbeit.", "en": "I go to work by bus.", "highlight": ["dem", "zur"]}],
+        "say_it": "Ich fahre mit dem Bus zur Arbeit.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich fahre mit der Bus zur Arbeit.", "en": null},
+            "right": {"de": "Ich fahre mit dem Bus zur Arbeit.", "en": "I go to work by bus."},
+            "note_en": "mit takes the dative; Bus is masculine, so der becomes dem."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich wohne bei mein Onkel.", "en": null},
+            "right": {"de": "Ich wohne bei meinem Onkel.", "en": "I live with my uncle."},
+            "note_en": "bei takes the dative: mein becomes meinem."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich spiele mit meinen Freunde Fußball.", "en": null},
+            "right": {"de": "Ich spiele mit meinen Freunden Fußball.", "en": "I play football with my friends."},
+            "note_en": "In the dative plural the noun adds -n: Freunden."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "mit, bei, zu and von always take the dative; in and an take it when they answer \"Wo?\"",
+      "Dative articles: der and das become dem, die becomes der, plural die becomes den",
+      "ein and mein become einem and meinem (masculine, neuter), einer and meiner (feminine)",
+      "Short forms: zum, zur, im, am, beim",
+      "Dative plural: the noun adds -n (mit meinen Freunden), unless it ends in -n or -s"
+    ],
+    "vocab": [
+      {"de": "mit", "en": "with, by", "audio": true},
+      {"de": "bei", "en": "at (someone's place), near", "audio": true},
+      {"de": "zu", "en": "to", "audio": true},
+      {"de": "von", "en": "from, of", "audio": true},
+      {"de": "in", "en": "in", "audio": true},
+      {"de": "an", "en": "at, on", "audio": true},
+      {"de": "der Arzt", "en": "doctor (man)", "audio": true, "picture": "man_health_worker"},
+      {"de": "die Ärztin", "en": "doctor (woman)", "audio": true, "picture": "woman_health_worker"},
+      {"de": "die Oma", "en": "grandma", "audio": true, "picture": "old_woman"},
+      {"de": "der Opa", "en": "grandpa", "audio": true, "picture": "old_man"},
+      {"de": "der Onkel", "en": "uncle", "audio": true, "picture": "man"},
+      {"de": "die Tante", "en": "aunt", "audio": true, "picture": "woman"},
+      {"de": "die Eltern", "en": "parents", "audio": true},
+      {"de": "der Freund", "en": "friend (man), boyfriend", "audio": true},
+      {"de": "die Freundin", "en": "friend (woman), girlfriend", "audio": true},
+      {"de": "das Kind", "en": "child", "audio": true, "picture": "child"},
+      {"de": "die Arbeit", "en": "work", "audio": true, "picture": "briefcase"},
+      {"de": "die Küche", "en": "kitchen", "audio": true},
+      {"de": "das Kino", "en": "cinema", "audio": true, "picture": "cinema"},
+      {"de": "der Park", "en": "park", "audio": true},
+      {"de": "der Bahnhof", "en": "station", "audio": true, "picture": "station"},
+      {"de": "die Haltestelle", "en": "stop (bus, tram)", "audio": true, "picture": "bus_stop"},
+      {"de": "der Supermarkt", "en": "supermarket", "audio": true, "picture": "shopping_cart"},
+      {"de": "das Geschenk", "en": "present, gift", "audio": true, "picture": "wrapped_gift"},
+      {"de": "wohnen", "en": "to live", "audio": true, "picture": "house"},
+      {"de": "warten", "en": "to wait", "audio": true},
+      {"de": "spielen", "en": "to play", "audio": true, "picture": "soccer_ball"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-dativ-01-01",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of der.",
+      "prompt_de": "Ich fahre mit ___ Bus.",
+      "expected": ["Ich fahre mit dem Bus."],
+      "wrong_answers": ["Ich fahre mit der Bus.", "Ich fahre mit den Bus."],
+      "hint_en": "mit takes the dative; Bus is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-02",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of die.",
+      "prompt_de": "Er spricht mit ___ Frau.",
+      "expected": ["Er spricht mit der Frau."],
+      "wrong_answers": ["Er spricht mit die Frau.", "Er spricht mit dem Frau."],
+      "hint_en": "Frau is feminine: die becomes der in the dative.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-03",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of mein.",
+      "prompt_de": "Ich wohne bei ___ Onkel.",
+      "expected": ["Ich wohne bei meinem Onkel."],
+      "wrong_answers": ["Ich wohne bei mein Onkel.", "Ich wohne bei meinen Onkel."],
+      "hint_en": "Onkel is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-04",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with zum or zur.",
+      "prompt_de": "Sie geht ___ Apotheke.",
+      "expected": ["Sie geht zur Apotheke."],
+      "wrong_answers": ["Sie geht zum Apotheke."],
+      "hint_en": "Apotheke is feminine: zu der becomes zur.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-05",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Er wohnt in ___ Wohnung.",
+      "expected": ["Er wohnt in einer Wohnung."],
+      "wrong_answers": ["Er wohnt in eine Wohnung.", "Er wohnt in einem Wohnung."],
+      "hint_en": "Wo? in takes the dative. Wohnung is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-06",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Wir sind heute ___ Kino.",
+      "choices": ["im", "in der", "in den"],
+      "expected": ["im"],
+      "wrong_answers": ["in der"],
+      "hint_en": "Kino is neuter: in dem becomes im.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-07",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Er geht ___ Arzt.",
+      "choices": ["zum", "zur", "zu"],
+      "expected": ["zum"],
+      "wrong_answers": ["zur"],
+      "hint_en": "Arzt is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-08",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich spiele mit meinen Freunde.", "Ich spiele mit meinen Freunden.", "Ich spiele mit meine Freunde."],
+      "expected": ["Ich spiele mit meinen Freunden."],
+      "wrong_answers": ["Ich spiele mit meinen Freunde."],
+      "hint_en": "Dative plural: the noun adds -n.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-09",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: fährt / mit / Zug / sie / dem",
+      "expected": ["Sie fährt mit dem Zug."],
+      "wrong_answers": ["Sie mit dem Zug fährt."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-10",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: bei / wohne / meiner / ich / Tante",
+      "expected": ["Ich wohne bei meiner Tante."],
+      "wrong_answers": ["Ich bei meiner Tante wohne."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-11",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We are going by underground.",
+      "expected": ["Wir fahren mit der U-Bahn."],
+      "wrong_answers": ["Wir fahren mit die U-Bahn.", "Wir fahren mit dem U-Bahn."],
+      "hint_en": "U-Bahn is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-12",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She lives with her parents.",
+      "expected": ["Sie wohnt bei ihren Eltern."],
+      "wrong_answers": ["Sie wohnt bei ihre Eltern.", "Sie wohnt mit ihre Eltern."],
+      "hint_en": "Use bei. Eltern is plural, so ihre becomes ihren.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-13",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich fahre mit dem Bus zur Arbeit.",
+      "expected": ["Ich fahre mit dem Bus zur Arbeit."],
+      "wrong_answers": ["Ich fahre mit der Bus zur Arbeit."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-14",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where is Paul today?",
+      "audio_de": "Paul ist heute bei seiner Oma.",
+      "choices": ["bei seiner Oma", "im Kino", "beim Arzt"],
+      "expected": ["bei seiner Oma"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-15",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How does Lisa travel to Berlin?",
+      "audio_de": "Lisa fährt mit dem Zug nach Berlin.",
+      "choices": ["mit dem Auto", "mit dem Zug", "mit dem Bus"],
+      "expected": ["mit dem Zug"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-16",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who does Tom play football with?",
+      "audio_de": "Tom spielt am Samstag mit seinen Freunden Fußball.",
+      "choices": ["mit seinem Bruder", "mit seinen Freunden", "mit seiner Schwester"],
+      "expected": ["mit seinen Freunden"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-17",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Where is Sara going?",
+      "choices": ["zur Post", "zum Arzt", "zum Bahnhof"],
+      "expected": ["zum Arzt"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In the street",
+          "lines": [
+            {"speaker": "Ben", "avatar": "man", "de": "Hallo Sara! Wohin gehst du?", "en": "Hi Sara! Where are you going?", "highlight": []},
+            {"speaker": "Sara", "avatar": "woman", "de": "Ich gehe zum Arzt. Ich bin krank.", "en": "I'm going to the doctor. I'm ill.", "highlight": ["zum"]},
+            {"speaker": "Ben", "avatar": "man", "de": "Oh nein! Fährst du mit dem Bus?", "en": "Oh no! Are you going by bus?", "highlight": ["mit dem"]},
+            {
+              "speaker": "Sara",
+              "avatar": "woman",
+              "de": "Nein, der Arzt ist nicht weit. Ich gehe zu Fuß.",
+              "en": "No, the doctor isn't far. I'm walking.",
+              "highlight": []
+            },
+            {"speaker": "Ben", "avatar": "man", "de": "Gute Besserung!", "en": "Get well soon!", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-18",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich fahre mit dem Zug.",
+      "expected": ["Ich fahre mit dem Zug."],
+      "wrong_answers": ["Ich fahre mit der Zug.", "Ich fahre mit den Zug."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-19",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich wohne bei meinem Onkel.",
+      "expected": ["Ich wohne bei meinem Onkel."],
+      "wrong_answers": ["Ich wohne bei mein Onkel."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-20",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir sind im Supermarkt.",
+      "expected": ["Wir sind im Supermarkt."],
+      "wrong_answers": ["Wir sind in der Supermarkt."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-21",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say how you get to work or school, and use zur Arbeit or zur Schule.",
+      "prompt_de": "Wie kommst du zur Arbeit?",
+      "expected": [
+        "Ich fahre mit dem Bus zur Arbeit.",
+        "Ich fahre mit dem Auto zur Arbeit.",
+        "Ich fahre mit dem Fahrrad zur Arbeit.",
+        "Ich fahre mit der U-Bahn zur Arbeit.",
+        "Ich fahre mit dem Bus zur Schule."
+      ],
+      "wrong_answers": ["Ich fahre mit der Bus zur Arbeit.", "Ich fahre mit die U-Bahn zur Arbeit.", "Ich fahre mit das Auto zur Arbeit."],
+      "accept_rule": "fahren + mit + a correct dative article (mit dem for der/das words, mit der for die words), optionally with zur Arbeit or zur Schule.",
+      "hint_en": "Bus, Auto and Fahrrad take mit dem, U-Bahn takes mit der.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-22",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say who you live with.",
+      "prompt_de": "Wohnst du allein?",
+      "expected": ["Ich wohne bei meinen Eltern.", "Ich wohne mit meinem Freund zusammen.", "Ich wohne mit meiner Freundin zusammen.", "Ich wohne allein."],
+      "wrong_answers": ["Ich wohne bei meine Eltern.", "Ich wohne mit mein Freund zusammen.", "Ich wohne mit meine Freundin zusammen."],
+      "accept_rule": "A sentence with bei or mit + a correct dative possessive (meinem, meiner, meinen + -n in the plural), or simply Ich wohne allein.",
+      "hint_en": "mein becomes meinem (masculine), meiner (feminine), meinen (plural).",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-23",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: He is going to the doctor.",
+      "expected": ["Er geht zum Arzt."],
+      "wrong_answers": ["Er geht zur Arzt.", "Er geht zu Arzt."],
+      "hint_en": "Arzt is masculine: zu dem becomes zum.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-24",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I am waiting at the station.",
+      "expected": ["Ich warte am Bahnhof."],
+      "wrong_answers": ["Ich warte an der Bahnhof.", "Ich warte an Bahnhof."],
+      "hint_en": "Bahnhof is masculine: an dem becomes am.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-25",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say how you travel. Use mit for all three pictures, starting with \"Ich fahre ...\".",
+      "expected": ["Ich fahre mit dem Bus, mit dem Zug und mit dem Fahrrad."],
+      "wrong_answers": ["Ich fahre mit der Bus, mit der Zug und mit das Fahrrad.", "Ich fahre mit Bus, mit Zug und mit Fahrrad."],
+      "accept_rule": "Ich fahre + mit dem for each of Bus, Zug and Fahrrad (any order; three short sentences are fine).",
+      "hint_en": "Bus and Zug are masculine, Fahrrad is neuter: all take dem.",
+      "difficulty": 3,
+      "blocks": [{"type": "picture_scene", "pictures": [{"picture": "bus"}, {"picture": "train"}, {"picture": "bicycle"}], "caption_en": "How do you travel?"}]
+    },
+    {
+      "exercise_id": "ex-a1-dativ-01-26",
+      "lesson_id": "A1-dativ-01",
+      "skill_id": "grammar.dative_prepositions",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "Your friend calls you. Say that you are at your grandma's and that you are coming by train.",
+      "prompt_de": "Hallo! Wo bist du?",
+      "expected": ["Ich bin bei meiner Oma. Ich komme mit dem Zug."],
+      "wrong_answers": ["Ich bin bei meine Oma. Ich komme mit der Zug.", "Ich bin bei mein Oma. Ich komme mit Zug."],
+      "accept_rule": "bei + meiner Oma (dative feminine) and mit dem Zug; any natural order or connecting words are fine.",
+      "hint_en": "Oma is feminine, Zug is masculine.",
+      "difficulty": 3
+    }
+  ]
+}

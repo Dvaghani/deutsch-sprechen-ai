@@ -1,0 +1,582 @@
+{
+  "lesson": {
+    "lesson_id": "A1-artikel-01",
+    "skill_ids": ["grammar.articles.nominative"],
+    "level": "A1",
+    "goal": "Use der, die, das and ein, eine with the right gender",
+    "slides": [
+      {
+        "title": "Every noun has a gender",
+        "explanation_en": "Every German noun is masculine, feminine or neuter. You can't guess the gender from the meaning, so always learn a noun together with its article: der Hund, die Katze, das Haus.",
+        "examples": [
+          {"de": "Der Hund ist klein.", "en": "The dog is small.", "highlight": ["Der"]},
+          {"de": "Die Katze schläft.", "en": "The cat is sleeping.", "highlight": ["Die"]},
+          {"de": "Das Haus ist groß.", "en": "The house is big.", "highlight": ["Das"]}
+        ],
+        "say_it": "Der Hund ist klein.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Hund", "article": "der", "plural": "Hunde", "en": "dog", "picture": "dog"},
+          {"type": "noun_card", "noun": "Katze", "article": "die", "plural": "Katzen", "en": "cat", "picture": "cat"},
+          {"type": "noun_card", "noun": "Haus", "article": "das", "plural": "Häuser", "en": "house", "picture": "house"}
+        ]
+      },
+      {
+        "title": "The: der, die, das",
+        "explanation_en": "The definite article (the) is der for masculine nouns, die for feminine nouns and das for neuter nouns. In the plural it is always die, whatever the gender.",
+        "examples": [
+          {"de": "Der Mann kommt aus Berlin.", "en": "The man comes from Berlin.", "highlight": ["Der"]},
+          {"de": "Die Frau wohnt in Wien.", "en": "The woman lives in Vienna.", "highlight": ["Die"]},
+          {"de": "Das Kind ist fünf Jahre alt.", "en": "The child is five years old.", "highlight": ["Das"]}
+        ],
+        "say_it": "Die Frau wohnt in Wien.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "nominative",
+            "rows": ["definite"]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Learn the colour with the word: der is blue, die is red, das is green. Say the article every time you say the noun."
+          }
+        ]
+      },
+      {
+        "title": "A, an: ein and eine",
+        "explanation_en": "The indefinite article (a, an) is ein for masculine and neuter nouns and eine for feminine nouns. There is no plural of ein: in the plural you simply leave the article out.",
+        "examples": [
+          {"de": "Das ist ein Hund.", "en": "That is a dog.", "highlight": ["ein"]},
+          {"de": "Das ist eine Katze.", "en": "That is a cat.", "highlight": ["eine"]},
+          {"de": "Das ist ein Buch.", "en": "That is a book.", "highlight": ["ein"]}
+        ],
+        "say_it": "Das ist eine Katze.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "nominative",
+            "rows": ["definite", "indefinite"]
+          },
+          {
+            "type": "transform",
+            "before": "Das ist ein Lampe.",
+            "after": "Das ist eine Lampe.",
+            "label_en": "Feminine noun: ein becomes eine"
+          }
+        ]
+      },
+      {
+        "title": "First ein, then der",
+        "explanation_en": "It works like English. Use ein or eine when you mention something for the first time. Once it is clear which one you mean, use der, die or das.",
+        "examples": [
+          {"de": "Das ist ein Tisch. Der Tisch ist neu.", "en": "That is a table. The table is new.", "highlight": ["ein", "Der"]},
+          {"de": "Das ist eine Frau. Die Frau heißt Anna.", "en": "That is a woman. The woman is called Anna.", "highlight": ["eine", "Die"]},
+          {"de": "Ein Mann kommt.", "en": "A man is coming.", "highlight": ["Ein"]}
+        ],
+        "say_it": "Das ist ein Tisch. Der Tisch ist neu.",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "ein and der go together, eine and die go together, ein and das go together: ein Tisch, der Tisch; eine Uhr, die Uhr; ein Buch, das Buch."
+          }
+        ]
+      },
+      {
+        "title": "Things around you",
+        "explanation_en": "Here are everyday things with their articles. Say each one aloud with der, die or das.",
+        "examples": [
+          {"de": "Die Lampe ist neu.", "en": "The lamp is new.", "highlight": ["Die"]},
+          {"de": "Das Handy ist klein.", "en": "The phone is small.", "highlight": ["Das"]}
+        ],
+        "say_it": "Das Handy ist klein.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Things",
+            "items": [
+              {"de": "der Tisch", "en": "table", "picture": null},
+              {"de": "der Stuhl", "en": "chair", "picture": "chair"},
+              {"de": "der Stift", "en": "pen", "picture": "pen"},
+              {"de": "der Computer", "en": "computer", "picture": "laptop"},
+              {"de": "der Schlüssel", "en": "key", "picture": "key"},
+              {"de": "die Lampe", "en": "lamp", "picture": "light_bulb"},
+              {"de": "die Tasche", "en": "bag", "picture": "handbag"},
+              {"de": "die Tür", "en": "door", "picture": "door"},
+              {"de": "die Uhr", "en": "clock", "picture": "mantelpiece_clock"},
+              {"de": "die Zeitung", "en": "newspaper", "picture": "newspaper"},
+              {"de": "das Buch", "en": "book", "picture": "open_book"},
+              {"de": "das Handy", "en": "mobile phone", "picture": "mobile_phone"},
+              {"de": "das Auto", "en": "car", "picture": "automobile"},
+              {"de": "das Fahrrad", "en": "bicycle", "picture": "bicycle"},
+              {"de": "das Fenster", "en": "window", "picture": "window"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "People: gender is grammar",
+        "explanation_en": "For people the article usually matches the person: der Mann, die Frau. But not always: das Kind and das Mädchen are neuter. The article belongs to the word, not to the person.",
+        "examples": [
+          {"de": "Der Lehrer kommt aus Deutschland.", "en": "The teacher comes from Germany.", "highlight": ["Der"]},
+          {"de": "Die Lehrerin heißt Frau Weber.", "en": "The teacher is called Ms Weber.", "highlight": ["Die"]},
+          {"de": "Das Mädchen ist fünf Jahre alt.", "en": "The girl is five years old.", "highlight": ["Das"]}
+        ],
+        "say_it": "Das Mädchen ist fünf Jahre alt.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "People and animals",
+            "items": [
+              {"de": "der Mann", "en": "man", "picture": "man"},
+              {"de": "die Frau", "en": "woman", "picture": "woman"},
+              {"de": "das Kind", "en": "child", "picture": "child"},
+              {"de": "der Junge", "en": "boy", "picture": "boy"},
+              {"de": "das Mädchen", "en": "girl", "picture": "girl"},
+              {"de": "der Lehrer", "en": "teacher (man)", "picture": "man_teacher"},
+              {"de": "die Lehrerin", "en": "teacher (woman)", "picture": "woman_teacher"},
+              {"de": "der Hund", "en": "dog", "picture": "dog"},
+              {"de": "die Katze", "en": "cat", "picture": "cat"}
+            ]
+          },
+          {
+            "type": "noun_card",
+            "noun": "Mädchen",
+            "article": "das",
+            "plural": "Mädchen",
+            "en": "girl",
+            "picture": "girl"
+          }
+        ]
+      },
+      {
+        "title": "In the classroom",
+        "explanation_en": "Listen to the dialogue. The teacher points at things. Ravi first says ein or eine, then der, die or das.",
+        "examples": [
+          {"de": "Das ist eine Lampe.", "en": "That is a lamp.", "highlight": ["eine"]}
+        ],
+        "say_it": "Das ist ein Stift.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "What is that?",
+            "lines": [
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Hallo Ravi! Was ist das?", "en": "Hello Ravi! What is that?", "highlight": []},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Das ist ein Stift.", "en": "That is a pen.", "highlight": ["ein"]},
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Richtig. Und was ist das?", "en": "Right. And what is that?", "highlight": []},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Das ist eine Lampe.", "en": "That is a lamp.", "highlight": ["eine"]},
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Sehr gut! Und das hier?", "en": "Very good! And this here?", "highlight": []},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Das ist ein Handy. Das Handy ist neu.", "en": "That is a phone. The phone is new.", "highlight": ["ein", "Das Handy"]},
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Prima! Und wo ist die Tasche?", "en": "Great! And where is the bag?", "highlight": ["die"]},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Die Tasche ist hier.", "en": "The bag is here.", "highlight": ["Die"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often. Each time the article does not match the gender of the noun.",
+        "examples": [
+          {"de": "Der Hund ist klein.", "en": "The dog is small.", "highlight": ["Der"]}
+        ],
+        "say_it": "Eine Frau kommt.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Das Hund ist klein.", "en": null},
+            "right": {"de": "Der Hund ist klein.", "en": "The dog is small."},
+            "note_en": "Hund is masculine, so the definite article is der, not das."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Der Katze schläft.", "en": null},
+            "right": {"de": "Die Katze schläft.", "en": "The cat is sleeping."},
+            "note_en": "Katze is feminine, so the definite article is die."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ein Frau kommt.", "en": null},
+            "right": {"de": "Eine Frau kommt.", "en": "A woman is coming."},
+            "note_en": "Frau is feminine, so the indefinite article is eine."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Every noun is masculine, feminine or neuter; learn it with its article",
+      "the: der (masculine), die (feminine), das (neuter), die (plural)",
+      "a, an: ein (masculine and neuter), eine (feminine); no plural form",
+      "Use ein or eine for something new, der, die or das once it is clear which one",
+      "das Kind and das Mädchen are neuter: the article belongs to the word"
+    ],
+    "vocab": [
+      {"de": "der Hund", "en": "dog", "audio": true, "picture": "dog"},
+      {"de": "die Katze", "en": "cat", "audio": true, "picture": "cat"},
+      {"de": "das Haus", "en": "house", "audio": true, "picture": "house"},
+      {"de": "der Mann", "en": "man", "audio": true, "picture": "man"},
+      {"de": "die Frau", "en": "woman", "audio": true, "picture": "woman"},
+      {"de": "das Kind", "en": "child", "audio": true, "picture": "child"},
+      {"de": "der Junge", "en": "boy", "audio": true, "picture": "boy"},
+      {"de": "das Mädchen", "en": "girl", "audio": true, "picture": "girl"},
+      {"de": "der Lehrer", "en": "teacher (man)", "audio": true, "picture": "man_teacher"},
+      {"de": "die Lehrerin", "en": "teacher (woman)", "audio": true, "picture": "woman_teacher"},
+      {"de": "der Tisch", "en": "table", "audio": true},
+      {"de": "der Stuhl", "en": "chair", "audio": true, "picture": "chair"},
+      {"de": "der Stift", "en": "pen", "audio": true, "picture": "pen"},
+      {"de": "der Computer", "en": "computer", "audio": true, "picture": "laptop"},
+      {"de": "der Schlüssel", "en": "key", "audio": true, "picture": "key"},
+      {"de": "die Lampe", "en": "lamp", "audio": true, "picture": "light_bulb"},
+      {"de": "die Tasche", "en": "bag", "audio": true, "picture": "handbag"},
+      {"de": "die Tür", "en": "door", "audio": true, "picture": "door"},
+      {"de": "die Uhr", "en": "clock", "audio": true, "picture": "mantelpiece_clock"},
+      {"de": "die Zeitung", "en": "newspaper", "audio": true, "picture": "newspaper"},
+      {"de": "das Buch", "en": "book", "audio": true, "picture": "open_book"},
+      {"de": "das Handy", "en": "mobile phone", "audio": true, "picture": "mobile_phone"},
+      {"de": "das Auto", "en": "car", "audio": true, "picture": "automobile"},
+      {"de": "das Fahrrad", "en": "bicycle", "audio": true, "picture": "bicycle"},
+      {"de": "das Fenster", "en": "window", "audio": true, "picture": "window"},
+      {"de": "klein", "en": "small", "audio": true},
+      {"de": "groß", "en": "big", "audio": true},
+      {"de": "neu", "en": "new", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-artikel-01-01",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Hund ist klein.",
+      "expected": ["Der Hund ist klein."],
+      "wrong_answers": ["Das Hund ist klein.", "Die Hund ist klein."],
+      "hint_en": "Hund is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-02",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Katze ist alt.",
+      "expected": ["Die Katze ist alt."],
+      "wrong_answers": ["Der Katze ist alt.", "Das Katze ist alt."],
+      "hint_en": "Katze is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-03",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Buch ist neu.",
+      "expected": ["Das Buch ist neu."],
+      "wrong_answers": ["Der Buch ist neu.", "Die Buch ist neu."],
+      "hint_en": "Buch is neuter.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-04",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with ein or eine.",
+      "prompt_de": "Das ist ___ Lampe.",
+      "expected": ["Das ist eine Lampe."],
+      "wrong_answers": ["Das ist ein Lampe."],
+      "hint_en": "Lampe is feminine: die Lampe.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-05",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with ein or eine.",
+      "prompt_de": "Das ist ___ Handy.",
+      "expected": ["Das ist ein Handy."],
+      "wrong_answers": ["Das ist eine Handy."],
+      "hint_en": "Handy is neuter: das Handy.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-06",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "___ Tür ist hier.",
+      "choices": ["Der", "Die", "Das"],
+      "expected": ["Die"],
+      "wrong_answers": ["Der", "Das"],
+      "hint_en": "Tür is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-07",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Die Mädchen ist fünf Jahre alt.", "Das Mädchen ist fünf Jahre alt.", "Der Mädchen ist fünf Jahre alt."],
+      "expected": ["Das Mädchen ist fünf Jahre alt."],
+      "wrong_answers": ["Die Mädchen ist fünf Jahre alt."],
+      "hint_en": "A girl is a person, but Mädchen is a neuter word.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-08",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ein Frau kommt.", "Eine Frau kommt.", "Das Frau kommt."],
+      "expected": ["Eine Frau kommt."],
+      "wrong_answers": ["Ein Frau kommt."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-09",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: ist / der / klein / Tisch",
+      "expected": ["Der Tisch ist klein."],
+      "wrong_answers": ["Der Tisch klein ist."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-10",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The man comes from India.",
+      "expected": ["Der Mann kommt aus Indien."],
+      "wrong_answers": ["Die Mann kommt aus Indien.", "Das Mann kommt aus Indien."],
+      "hint_en": "Mann is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-11",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: That is a car. The car is new.",
+      "expected": ["Das ist ein Auto. Das Auto ist neu."],
+      "wrong_answers": ["Das ist eine Auto. Das Auto ist neu.", "Das ist ein Auto. Der Auto ist neu."],
+      "hint_en": "Auto is neuter: das Auto.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-12",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: A woman and a child are coming.",
+      "expected": ["Eine Frau und ein Kind kommen."],
+      "wrong_answers": ["Ein Frau und ein Kind kommen.", "Eine Frau und eine Kind kommen."],
+      "hint_en": "Frau is feminine, Kind is neuter.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-13",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Die Lampe ist neu.",
+      "expected": ["Die Lampe ist neu."],
+      "wrong_answers": ["Der Lampe ist neu."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-14",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which article do you hear?",
+      "audio_de": "Der Computer ist neu.",
+      "choices": ["der", "die", "das"],
+      "expected": ["der"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-15",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is it?",
+      "audio_de": "Das ist eine Tasche.",
+      "choices": ["eine Tasche", "ein Buch", "ein Handy"],
+      "expected": ["eine Tasche"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-16",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who is coming?",
+      "audio_de": "Ein Mann und eine Frau kommen.",
+      "choices": ["ein Mann und eine Frau", "ein Kind und eine Frau", "ein Mann und ein Kind"],
+      "expected": ["ein Mann und eine Frau"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-17",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What is new?",
+      "choices": ["das Fahrrad", "das Auto", "die Uhr"],
+      "expected": ["das Fahrrad"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Something new",
+          "lines": [
+            {"speaker": "Tom", "avatar": "man", "de": "Hallo Anna! Was ist das?", "en": "Hi Anna! What is that?", "highlight": []},
+            {"speaker": "Anna", "avatar": "woman", "de": "Das ist ein Fahrrad.", "en": "That is a bicycle.", "highlight": ["ein"]},
+            {"speaker": "Tom", "avatar": "man", "de": "Das Fahrrad ist super!", "en": "The bicycle is great!", "highlight": ["Das"]},
+            {"speaker": "Anna", "avatar": "woman", "de": "Ja, das Fahrrad ist neu.", "en": "Yes, the bicycle is new.", "highlight": ["das"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-18",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Der Hund ist klein.",
+      "expected": ["Der Hund ist klein."],
+      "wrong_answers": ["Das Hund ist klein."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-19",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Die Katze ist alt.",
+      "expected": ["Die Katze ist alt."],
+      "wrong_answers": ["Der Katze ist alt."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-20",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das Mädchen ist fünf Jahre alt.",
+      "expected": ["Das Mädchen ist fünf Jahre alt."],
+      "wrong_answers": ["Die Mädchen ist fünf Jahre alt."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-21",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: The door is big.",
+      "expected": ["Die Tür ist groß."],
+      "wrong_answers": ["Der Tür ist groß.", "Das Tür ist groß."],
+      "hint_en": "Tür is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-22",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Your course has a new teacher. Say where he comes from. Start with \"Der Lehrer ...\".",
+      "prompt_de": "Woher kommt der Lehrer?",
+      "expected": ["Der Lehrer kommt aus Deutschland.", "Der Lehrer kommt aus Österreich."],
+      "wrong_answers": ["Das Lehrer kommt aus Deutschland.", "Die Lehrer kommt aus Deutschland."],
+      "accept_rule": "Der Lehrer kommt aus + any country; the article must be der.",
+      "hint_en": "Lehrer is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-23",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Your friend points at a bicycle. Say what it is, then say that it is new.",
+      "prompt_de": "Was ist das?",
+      "expected": ["Das ist ein Fahrrad. Das Fahrrad ist neu."],
+      "wrong_answers": ["Das ist ein Fahrrad. Der Fahrrad ist neu.", "Das ist ein Fahrrad. Die Fahrrad ist neu."],
+      "accept_rule": "Names the bicycle with ein, then a second sentence with das Fahrrad.",
+      "hint_en": "Fahrrad is neuter.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-24",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say who is here. Name each person with der, die or das, then add \"sind hier\".",
+      "expected": ["Der Mann, die Frau und das Kind sind hier."],
+      "wrong_answers": ["Die Mann, der Frau und das Kind sind hier.", "Der Mann, die Frau und der Kind sind hier."],
+      "accept_rule": "Names the man, the woman and the child, each with the right definite article (der Mann, die Frau, das Kind).",
+      "hint_en": "Mann is masculine, Frau is feminine, Kind is neuter.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "man", "label_de": "Mann"},
+            {"picture": "woman", "label_de": "Frau"},
+            {"picture": "child", "label_de": "Kind"}
+          ],
+          "caption_en": "Who is here?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-artikel-01-25",
+      "lesson_id": "A1-artikel-01",
+      "skill_id": "grammar.articles.nominative",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You show a friend your new room. Point at the clock: say what it is, then say that the clock is new.",
+      "prompt_de": "Oh, was ist das?",
+      "expected": ["Das ist eine Uhr. Die Uhr ist neu."],
+      "wrong_answers": ["Das ist eine Uhr. Der Uhr ist neu.", "Das ist eine Uhr. Das Uhr ist neu."],
+      "accept_rule": "Names the clock with eine, then a second sentence with die Uhr.",
+      "hint_en": "Uhr is feminine.",
+      "difficulty": 3
+    }
+  ]
+}

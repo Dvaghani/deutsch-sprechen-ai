@@ -1,0 +1,567 @@
+{
+  "lesson": {
+    "lesson_id": "A1-familie-01",
+    "skill_ids": ["vocab.family"],
+    "level": "A1",
+    "goal": "Name your family members and talk about them with mein and meine",
+    "slides": [
+      {
+        "title": "Parents and children",
+        "explanation_en": "Family words are nouns, so learn each one with its article. die Eltern (parents) exists only in the plural, so the verb takes the plural form: Meine Eltern wohnen ...",
+        "examples": [
+          {"de": "Das ist mein Vater.", "en": "This is my father.", "highlight": ["Vater"]},
+          {"de": "Meine Eltern wohnen in Delhi.", "en": "My parents live in Delhi.", "highlight": ["Eltern"]}
+        ],
+        "say_it": "Das ist mein Vater.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Parents and children",
+            "items": [
+              {"de": "der Vater", "en": "father", "picture": "man"},
+              {"de": "die Mutter", "en": "mother", "picture": "woman"},
+              {"de": "die Eltern", "en": "parents", "picture": null},
+              {"de": "der Sohn", "en": "son", "picture": "boy"},
+              {"de": "die Tochter", "en": "daughter", "picture": "girl"},
+              {"de": "das Kind", "en": "child", "picture": "child"},
+              {"de": "das Baby", "en": "baby", "picture": "baby"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "die Eltern is always plural, like die Kinder: Meine Eltern wohnen in Delhi, not wohnt."
+          }
+        ]
+      },
+      {
+        "title": "Brothers and sisters",
+        "explanation_en": "der Bruder is a brother and die Schwester a sister. Geschwister means brothers and sisters together, and it is plural. Watch the plural of Bruder: it gets an umlaut, Brüder.",
+        "examples": [
+          {"de": "Ich habe zwei Brüder.", "en": "I have two brothers.", "highlight": ["Brüder"]},
+          {"de": "Hast du Geschwister?", "en": "Do you have brothers or sisters?", "highlight": ["Geschwister"]},
+          {"de": "Meine Schwester heißt Priya.", "en": "My sister is called Priya.", "highlight": ["Schwester"]}
+        ],
+        "say_it": "Hast du Geschwister?",
+        "blocks": [
+          {"type": "noun_card", "noun": "Bruder", "article": "der", "plural": "Brüder", "en": "brother", "picture": "boy"},
+          {"type": "noun_card", "noun": "Schwester", "article": "die", "plural": "Schwestern", "en": "sister", "picture": "girl"},
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "One Bruder, two Brüder. The umlaut is the only thing that shows the plural."
+          }
+        ]
+      },
+      {
+        "title": "Grandparents, uncles and aunts",
+        "explanation_en": "Oma and Opa are the everyday words for grandmother and grandfather. Großmutter and Großvater are more formal. Together they are die Großeltern, again a plural word.",
+        "examples": [
+          {"de": "Meine Oma heißt Kamala.", "en": "My grandma is called Kamala.", "highlight": ["Oma"]},
+          {"de": "Mein Onkel wohnt in London.", "en": "My uncle lives in London.", "highlight": ["Onkel"]},
+          {"de": "Meine Tante ist Lehrerin.", "en": "My aunt is a teacher.", "highlight": ["Tante"]}
+        ],
+        "say_it": "Mein Onkel wohnt in London.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "The wider family",
+            "items": [
+              {"de": "der Opa", "en": "grandpa", "picture": "old_man"},
+              {"de": "die Oma", "en": "grandma", "picture": "old_woman"},
+              {"de": "der Großvater", "en": "grandfather", "picture": "old_man"},
+              {"de": "die Großmutter", "en": "grandmother", "picture": "old_woman"},
+              {"de": "die Großeltern", "en": "grandparents", "picture": null},
+              {"de": "der Onkel", "en": "uncle", "picture": null},
+              {"de": "die Tante", "en": "aunt", "picture": null},
+              {"de": "der Cousin", "en": "cousin (male)", "picture": null},
+              {"de": "die Cousine", "en": "cousin (female)", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My: mein or meine",
+        "explanation_en": "To say my, use mein with masculine and neuter nouns and meine with feminine and plural nouns. It works exactly like ein and eine.",
+        "examples": [
+          {"de": "Das ist mein Bruder.", "en": "This is my brother.", "highlight": ["mein"]},
+          {"de": "Das ist meine Tante.", "en": "This is my aunt.", "highlight": ["meine"]},
+          {"de": "Das ist mein Kind.", "en": "This is my child.", "highlight": ["mein"]},
+          {"de": "Das sind meine Eltern.", "en": "These are my parents.", "highlight": ["meine"]}
+        ],
+        "say_it": "Das ist meine Tante.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "nominative",
+            "rows": ["indefinite", "possessive_mein"]
+          },
+          {
+            "type": "transform",
+            "before": "Das ist meine Vater.",
+            "after": "Das ist mein Vater.",
+            "label_en": "Masculine noun: mein, no ending"
+          }
+        ]
+      },
+      {
+        "title": "Husband and wife",
+        "explanation_en": "der Mann means man and also husband; die Frau means woman and also wife. With mein or meine it is clear: mein Mann is my husband, meine Frau is my wife.",
+        "examples": [
+          {"de": "Das ist meine Frau. Sie heißt Lisa.", "en": "This is my wife. She is called Lisa.", "highlight": ["Frau"]},
+          {"de": "Mein Mann kommt aus Spanien.", "en": "My husband comes from Spain.", "highlight": ["Mann"]},
+          {"de": "Ich bin verheiratet.", "en": "I am married.", "highlight": ["verheiratet"]}
+        ],
+        "say_it": "Ich bin verheiratet.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Mann", "article": "der", "plural": "Männer", "en": "man; husband", "picture": "man"},
+          {"type": "noun_card", "noun": "Frau", "article": "die", "plural": "Frauen", "en": "woman; wife", "picture": "woman"}
+        ]
+      },
+      {
+        "title": "Talking about your family",
+        "explanation_en": "Use haben to say who is in your family and sein to say more about them. haben is irregular in the du and er/sie/es forms.",
+        "examples": [
+          {"de": "Ich habe eine Schwester.", "en": "I have a sister.", "highlight": ["habe"]},
+          {"de": "Mein Bruder heißt Arjun. Er ist zwanzig Jahre alt.", "en": "My brother is called Arjun. He is twenty years old.", "highlight": ["heißt", "ist"]},
+          {"de": "Meine Mutter ist Ärztin.", "en": "My mother is a doctor.", "highlight": ["ist"]}
+        ],
+        "say_it": "Ich habe eine Schwester.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "haben",
+            "en": "to have",
+            "tense": "present",
+            "forms": {"ich": "habe", "du": "hast", "er_sie_es": "hat", "wir": "haben", "ihr": "habt", "sie_Sie": "haben"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "du hast and er/sie/es hat drop the b."
+          }
+        ]
+      },
+      {
+        "title": "Family photos",
+        "explanation_en": "Listen to the dialogue. Lena asks about Ravi's family photo. Notice mein Vater but meine Mutter, and the plural Brüder.",
+        "examples": [
+          {"de": "Wer ist das?", "en": "Who is that?", "highlight": ["Wer"]}
+        ],
+        "say_it": "Das ist meine Mutter.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Looking at a family photo",
+            "lines": [
+              {"speaker": "Lena", "avatar": "woman", "de": "Wer ist das?", "en": "Who is that?", "highlight": []},
+              {"speaker": "Ravi", "avatar": "man", "de": "Das ist mein Vater. Er heißt Suresh.", "en": "That is my father. He is called Suresh.", "highlight": ["mein Vater"]},
+              {"speaker": "Lena", "avatar": "woman", "de": "Und wer ist die Frau?", "en": "And who is the woman?", "highlight": []},
+              {"speaker": "Ravi", "avatar": "man", "de": "Das ist meine Mutter. Meine Eltern wohnen in Delhi.", "en": "That is my mother. My parents live in Delhi.", "highlight": ["meine Mutter", "Eltern"]},
+              {"speaker": "Lena", "avatar": "woman", "de": "Hast du Geschwister?", "en": "Do you have brothers or sisters?", "highlight": ["Geschwister"]},
+              {"speaker": "Ravi", "avatar": "man", "de": "Ja, ich habe eine Schwester und zwei Brüder.", "en": "Yes, I have a sister and two brothers.", "highlight": ["Schwester", "Brüder"]},
+              {"speaker": "Lena", "avatar": "woman", "de": "Und wer ist das Baby?", "en": "And who is the baby?", "highlight": ["Baby"]},
+              {"speaker": "Ravi", "avatar": "man", "de": "Das ist Mia, die Tochter von Priya. Sie ist ein Jahr alt.", "en": "That is Mia, Priya's daughter. She is one year old.", "highlight": ["Tochter"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with family words: the ending of mein, the plural Brüder, and the verb after Eltern.",
+        "examples": [
+          {"de": "Ich habe zwei Brüder.", "en": "I have two brothers.", "highlight": ["Brüder"]}
+        ],
+        "say_it": "Meine Eltern wohnen in Delhi.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Das ist meine Vater.", "en": null},
+            "right": {"de": "Das ist mein Vater.", "en": "This is my father."},
+            "note_en": "Vater is masculine, so mein has no ending."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich habe zwei Bruder.", "en": null},
+            "right": {"de": "Ich habe zwei Brüder.", "en": "I have two brothers."},
+            "note_en": "The plural of Bruder is Brüder, with an umlaut."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Meine Eltern wohnt in Delhi.", "en": null},
+            "right": {"de": "Meine Eltern wohnen in Delhi.", "en": "My parents live in Delhi."},
+            "note_en": "Eltern is plural, so the verb ends in -en."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Learn family words with their article: der Vater, die Mutter, das Kind",
+      "die Eltern, die Geschwister and die Großeltern are plural: the verb ends in -en",
+      "mein for masculine and neuter nouns, meine for feminine and plural nouns",
+      "One Bruder, two Brüder: the plural has an umlaut",
+      "Oma and Opa are everyday words; der Mann and die Frau also mean husband and wife"
+    ],
+    "vocab": [
+      {"de": "die Familie", "en": "family", "audio": true},
+      {"de": "der Vater", "en": "father", "audio": true, "picture": "man"},
+      {"de": "die Mutter", "en": "mother", "audio": true, "picture": "woman"},
+      {"de": "die Eltern", "en": "parents", "audio": true},
+      {"de": "der Sohn", "en": "son", "audio": true, "picture": "boy"},
+      {"de": "die Tochter", "en": "daughter", "audio": true, "picture": "girl"},
+      {"de": "das Kind", "en": "child", "audio": true, "picture": "child"},
+      {"de": "das Baby", "en": "baby", "audio": true, "picture": "baby"},
+      {"de": "der Bruder", "en": "brother", "audio": true, "picture": "boy"},
+      {"de": "die Schwester", "en": "sister", "audio": true, "picture": "girl"},
+      {"de": "die Geschwister", "en": "brothers and sisters", "audio": true},
+      {"de": "der Opa", "en": "grandpa", "audio": true, "picture": "old_man"},
+      {"de": "die Oma", "en": "grandma", "audio": true, "picture": "old_woman"},
+      {"de": "der Großvater", "en": "grandfather", "audio": true, "picture": "old_man"},
+      {"de": "die Großmutter", "en": "grandmother", "audio": true, "picture": "old_woman"},
+      {"de": "die Großeltern", "en": "grandparents", "audio": true},
+      {"de": "der Onkel", "en": "uncle", "audio": true},
+      {"de": "die Tante", "en": "aunt", "audio": true},
+      {"de": "der Cousin", "en": "cousin (male)", "audio": true},
+      {"de": "die Cousine", "en": "cousin (female)", "audio": true},
+      {"de": "der Mann", "en": "husband; man", "audio": true, "picture": "man"},
+      {"de": "die Frau", "en": "wife; woman", "audio": true, "picture": "woman"},
+      {"de": "verheiratet", "en": "married", "audio": true, "picture": "ring"},
+      {"de": "mein, meine", "en": "my", "audio": true},
+      {"de": "haben", "en": "to have", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-familie-01-01",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with mein or meine.",
+      "prompt_de": "Das ist ___ Vater.",
+      "expected": ["Das ist mein Vater."],
+      "wrong_answers": ["Das ist meine Vater."],
+      "hint_en": "Vater is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-02",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with mein or meine.",
+      "prompt_de": "Das ist ___ Schwester.",
+      "expected": ["Das ist meine Schwester."],
+      "wrong_answers": ["Das ist mein Schwester."],
+      "hint_en": "Schwester is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-03",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with mein or meine.",
+      "prompt_de": "___ Eltern wohnen in Delhi.",
+      "expected": ["Meine Eltern wohnen in Delhi."],
+      "wrong_answers": ["Mein Eltern wohnen in Delhi."],
+      "hint_en": "Eltern is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-04",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the plural of Bruder.",
+      "prompt_de": "Ich habe zwei ___.",
+      "expected": ["Ich habe zwei Brüder."],
+      "wrong_answers": ["Ich habe zwei Bruder.", "Ich habe zwei Brudern."],
+      "hint_en": "The plural has an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-05",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of wohnen.",
+      "prompt_de": "Meine Großeltern ___ in Berlin.",
+      "expected": ["Meine Großeltern wohnen in Berlin."],
+      "wrong_answers": ["Meine Großeltern wohnt in Berlin."],
+      "hint_en": "Großeltern is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-06",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "The father of your father is your ...",
+      "choices": ["der Opa", "der Onkel", "der Bruder"],
+      "expected": ["der Opa"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-07",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "The sister of your mother is your ...",
+      "choices": ["die Tante", "die Oma", "die Tochter"],
+      "expected": ["die Tante"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-08",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Your brothers and sisters together are your ...",
+      "choices": ["die Geschwister", "die Eltern", "die Großeltern"],
+      "expected": ["die Geschwister"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-09",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Das ist meine Bruder.", "Das ist mein Bruder.", "Das ist mein Brüder."],
+      "expected": ["Das ist mein Bruder."],
+      "wrong_answers": ["Das ist meine Bruder."],
+      "hint_en": "Bruder is masculine, and here there is only one.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-10",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: heißt / Schwester / meine / Priya",
+      "expected": ["Meine Schwester heißt Priya."],
+      "wrong_answers": ["Meine Schwester Priya heißt."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-11",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: My mother is called Anita.",
+      "expected": ["Meine Mutter heißt Anita."],
+      "wrong_answers": ["Mein Mutter heißt Anita."],
+      "hint_en": "Mutter is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-12",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I have a sister and two brothers.",
+      "expected": ["Ich habe eine Schwester und zwei Brüder."],
+      "wrong_answers": ["Ich habe eine Schwester und zwei Bruder.", "Ich habe ein Schwester und zwei Brüder."],
+      "hint_en": "Schwester is feminine; the plural of Bruder has an umlaut.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-13",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Mein Opa ist achtzig Jahre alt.",
+      "expected": ["Mein Opa ist achtzig Jahre alt."],
+      "wrong_answers": ["Meine Opa ist achtzig Jahre alt."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-14",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How many brothers does the person have?",
+      "audio_de": "Ich habe drei Brüder und eine Schwester.",
+      "choices": ["ein Bruder", "zwei Brüder", "drei Brüder"],
+      "expected": ["drei Brüder"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-15",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who lives in Hamburg?",
+      "audio_de": "Das ist meine Tante. Sie wohnt in Hamburg.",
+      "choices": ["die Tante", "die Oma", "die Mutter"],
+      "expected": ["die Tante"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-16",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What are the parents called?",
+      "audio_de": "Meine Eltern heißen Maria und Peter.",
+      "choices": ["Maria und Peter", "Maria und Paul", "Marta und Peter"],
+      "expected": ["Maria und Peter"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-17",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Who is Tom for Sara?",
+      "choices": ["der Bruder", "der Onkel", "der Vater"],
+      "expected": ["der Bruder"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Who is who?",
+          "lines": [
+            {"speaker": "Anna", "avatar": "woman", "de": "Wer ist das, Sara?", "en": "Who is that, Sara?", "highlight": []},
+            {"speaker": "Sara", "avatar": "girl", "de": "Das ist Tom. Er ist mein Bruder.", "en": "That is Tom. He is my brother.", "highlight": ["Bruder"]},
+            {"speaker": "Anna", "avatar": "woman", "de": "Und wer ist die Frau?", "en": "And who is the woman?", "highlight": []},
+            {"speaker": "Sara", "avatar": "girl", "de": "Das ist Lisa, meine Tante.", "en": "That is Lisa, my aunt.", "highlight": ["Tante"]},
+            {"speaker": "Anna", "avatar": "woman", "de": "Wie alt ist Tom?", "en": "How old is Tom?", "highlight": []},
+            {"speaker": "Sara", "avatar": "girl", "de": "Tom ist sechzehn.", "en": "Tom is sixteen.", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-18",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Meine Eltern wohnen in Delhi.",
+      "expected": ["Meine Eltern wohnen in Delhi."],
+      "wrong_answers": ["Meine Eltern wohnt in Delhi."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-19",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Mein Bruder heißt Arjun.",
+      "expected": ["Mein Bruder heißt Arjun."],
+      "wrong_answers": ["Mein Bruder heißen Arjun."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-20",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Meine Oma und mein Opa wohnen in Wien.",
+      "expected": ["Meine Oma und mein Opa wohnen in Wien."],
+      "wrong_answers": ["Meine Oma und mein Opa wohnt in Wien."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-21",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what your mother is called. Start with \"Meine Mutter ...\".",
+      "prompt_de": "Wie heißt deine Mutter?",
+      "expected": ["Meine Mutter heißt Anita."],
+      "wrong_answers": ["Meine Mutter heißen Anita.", "Mein Mutter heißt Anita."],
+      "accept_rule": "Meine Mutter heißt + any name.",
+      "hint_en": "Mutter is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-22",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question about your brothers and sisters.",
+      "prompt_de": "Hast du Geschwister?",
+      "expected": ["Ja, ich habe eine Schwester.", "Ja, ich habe zwei Brüder.", "Ja, ich habe zwei Schwestern.", "Nein, ich habe keine Geschwister."],
+      "wrong_answers": ["Ja, ich habe zwei Bruder.", "Ja, ich hat eine Schwester."],
+      "accept_rule": "Ja or nein plus a full sentence with ich habe and the right family words (Schwester, Schwestern, Brüder, Geschwister).",
+      "hint_en": "Bruder becomes Brüder in the plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-23",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: This is my aunt and this is my uncle.",
+      "expected": ["Das ist meine Tante und das ist mein Onkel."],
+      "wrong_answers": ["Das ist mein Tante und das ist meine Onkel."],
+      "hint_en": "Tante is feminine, Onkel is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-24",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "This is your family photo. Say who is who: \"Das ist mein ... / Das ist meine ...\".",
+      "expected": ["Das ist mein Opa, das ist meine Oma, das ist mein Vater und das ist meine Mutter."],
+      "wrong_answers": ["Das ist meine Opa, das ist mein Oma, das ist meine Vater und das ist mein Mutter."],
+      "accept_rule": "Names the grandpa, grandma, father and mother (Opa/Großvater, Oma/Großmutter, Vater, Mutter), each with the right form of mein.",
+      "hint_en": "mein for der words, meine for die words.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "old_man"},
+            {"picture": "old_woman"},
+            {"picture": "man"},
+            {"picture": "woman"}
+          ],
+          "caption_en": "Your family photo: who is who?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-familie-01-25",
+      "lesson_id": "A1-familie-01",
+      "skill_id": "vocab.family",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A new colleague asks about your family. Say that you have a sister and that your parents live in India.",
+      "prompt_de": "Und deine Familie?",
+      "expected": ["Ich habe eine Schwester. Meine Eltern wohnen in Indien."],
+      "wrong_answers": ["Ich habe eine Schwester. Meine Eltern wohnt in Indien.", "Ich habe eine Schwester. Mein Eltern wohnen in Indien."],
+      "accept_rule": "Says ich habe eine Schwester and meine Eltern wohnen in + a place; Eltern takes the plural verb.",
+      "hint_en": "Eltern is plural.",
+      "difficulty": 3
+    }
+  ]
+}

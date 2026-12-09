@@ -1,0 +1,621 @@
+{
+  "lesson": {
+    "lesson_id": "A1-uhrzeit-01",
+    "skill_ids": ["vocab.time_days"],
+    "level": "A1",
+    "goal": "Name the days of the week and tell the time, officially and in everyday speech",
+    "slides": [
+      {
+        "title": "The days of the week",
+        "explanation_en": "The seven days are all masculine: der Montag, der Dienstag and so on. To say which day it is today, use no article: Heute ist Montag. Samstag and Sonntag make das Wochenende, the weekend.",
+        "examples": [
+          {"de": "Heute ist Montag.", "en": "Today is Monday.", "highlight": ["Montag"]},
+          {"de": "Morgen ist Samstag.", "en": "Tomorrow is Saturday.", "highlight": ["Samstag"]},
+          {"de": "Welcher Tag ist heute?", "en": "What day is it today?", "highlight": ["Tag"]}
+        ],
+        "say_it": "Heute ist Montag.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Die Woche",
+            "items": [
+              {"de": "der Montag", "en": "Monday", "picture": null},
+              {"de": "der Dienstag", "en": "Tuesday", "picture": null},
+              {"de": "der Mittwoch", "en": "Wednesday", "picture": null},
+              {"de": "der Donnerstag", "en": "Thursday", "picture": null},
+              {"de": "der Freitag", "en": "Friday", "picture": null},
+              {"de": "der Samstag", "en": "Saturday", "picture": null},
+              {"de": "der Sonntag", "en": "Sunday", "picture": null}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Mittwoch is literally mid-week. Montag is the day of the moon (der Mond), Sonntag the day of the sun (die Sonne)."
+          }
+        ]
+      },
+      {
+        "title": "Today, tomorrow, the week",
+        "explanation_en": "heute means today and morgen means tomorrow. A week has seven days, a month about four weeks and a year twelve months.",
+        "examples": [
+          {
+            "de": "Heute ist Mittwoch und morgen ist Donnerstag.",
+            "en": "Today is Wednesday and tomorrow is Thursday.",
+            "highlight": ["heute", "morgen"]
+          },
+          {"de": "Die Woche hat sieben Tage.", "en": "The week has seven days.", "highlight": ["Woche", "Tage"]},
+          {"de": "Das Jahr hat zwölf Monate.", "en": "The year has twelve months.", "highlight": ["Jahr", "Monate"]}
+        ],
+        "say_it": "Heute ist Mittwoch und morgen ist Donnerstag.",
+        "blocks": [
+          {
+            "type": "noun_card",
+            "noun": "Woche",
+            "article": "die",
+            "plural": "Wochen",
+            "en": "week",
+            "picture": "calendar"
+          },
+          {
+            "type": "noun_card",
+            "noun": "Monat",
+            "article": "der",
+            "plural": "Monate",
+            "en": "month",
+            "picture": "tear_off_calendar"
+          },
+          {"type": "noun_card", "noun": "Jahr", "article": "das", "plural": "Jahre", "en": "year", "picture": null}
+        ]
+      },
+      {
+        "title": "Wie spät ist es? Full hours",
+        "explanation_en": "Ask the time with \"Wie spät ist es?\" or \"Wie viel Uhr ist es?\". For a full hour say the number and Uhr: Es ist acht Uhr. Uhr never takes a plural ending here. For 1:00 say ein Uhr, or just eins.",
+        "examples": [
+          {"de": "Wie spät ist es?", "en": "What time is it?", "highlight": ["spät"]},
+          {"de": "Es ist acht Uhr.", "en": "It is eight o'clock.", "highlight": ["Uhr"]},
+          {"de": "Es ist ein Uhr.", "en": "It is one o'clock.", "highlight": ["ein", "Uhr"]}
+        ],
+        "say_it": "Es ist acht Uhr.",
+        "blocks": [
+          {"type": "clock", "time": "08:00", "formal_de": "acht Uhr", "informal_de": "acht"},
+          {"type": "clock", "time": "13:00", "formal_de": "dreizehn Uhr", "informal_de": "ein Uhr"},
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "acht Uhr, zehn Uhr, zwölf Uhr: never Uhren. And ein Uhr, never eins Uhr."
+          }
+        ]
+      },
+      {
+        "title": "Official time: 24 hours",
+        "explanation_en": "Timetables, the radio and the TV use the 24-hour clock. Say the hour, then Uhr, then the minutes: 14:30 is vierzehn Uhr dreißig. You will hear this at stations and see it on every timetable.",
+        "examples": [
+          {"de": "Es ist vierzehn Uhr dreißig.", "en": "It is 14:30.", "highlight": ["Uhr", "dreißig"]},
+          {"de": "Es ist neun Uhr fünfzehn.", "en": "It is 9:15.", "highlight": ["Uhr", "fünfzehn"]},
+          {"de": "Es ist zwanzig Uhr fünf.", "en": "It is 20:05.", "highlight": ["zwanzig", "Uhr"]}
+        ],
+        "say_it": "Es ist vierzehn Uhr dreißig.",
+        "blocks": [
+          {"type": "clock", "time": "14:30", "formal_de": "vierzehn Uhr dreißig", "informal_de": "halb drei"},
+          {"type": "clock", "time": "20:05", "formal_de": "zwanzig Uhr fünf", "informal_de": "fünf nach acht"}
+        ]
+      },
+      {
+        "title": "Everyday time: Viertel and halb",
+        "explanation_en": "In everyday speech people use the 12-hour clock. Viertel nach drei is 3:15, Viertel vor vier is 3:45. halb counts toward the next hour: halb vier means half way to four, so 3:30.",
+        "examples": [
+          {"de": "Es ist Viertel nach drei.", "en": "It is quarter past three.", "highlight": ["Viertel", "nach"]},
+          {"de": "Es ist halb vier.", "en": "It is half past three.", "highlight": ["halb"]},
+          {"de": "Es ist Viertel vor vier.", "en": "It is quarter to four.", "highlight": ["Viertel", "vor"]}
+        ],
+        "say_it": "Es ist halb vier.",
+        "blocks": [
+          {"type": "clock", "time": "15:15", "formal_de": "fünfzehn Uhr fünfzehn", "informal_de": "Viertel nach drei"},
+          {"type": "clock", "time": "15:30", "formal_de": "fünfzehn Uhr dreißig", "informal_de": "halb vier"},
+          {
+            "type": "clock",
+            "time": "15:45",
+            "formal_de": "fünfzehn Uhr fünfundvierzig",
+            "informal_de": "Viertel vor vier"
+          }
+        ]
+      },
+      {
+        "title": "Minutes: nach and vor",
+        "explanation_en": "For other minutes use nach (past) and vor (to): fünf nach zehn is 10:05, zehn vor elf is 10:50. In everyday speech you don't say Uhr with nach, vor and halb.",
+        "examples": [
+          {"de": "Es ist zehn nach zehn.", "en": "It is ten past ten.", "highlight": ["nach"]},
+          {"de": "Es ist zehn vor elf.", "en": "It is ten to eleven.", "highlight": ["vor"]},
+          {"de": "Es ist fünf vor zwölf.", "en": "It is five to twelve.", "highlight": ["vor"]}
+        ],
+        "say_it": "Es ist zehn nach zehn.",
+        "blocks": [
+          {"type": "clock", "time": "10:10", "formal_de": "zehn Uhr zehn", "informal_de": "zehn nach zehn"},
+          {"type": "clock", "time": "10:50", "formal_de": "zehn Uhr fünfzig", "informal_de": "zehn vor elf"},
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "nach = past the hour, vor = before the next hour. Viertel nach and Viertel vor work the same way."
+          }
+        ]
+      },
+      {
+        "title": "What time is it?",
+        "explanation_en": "Listen to the dialogue. Lena asks a stranger for the time and the day. Notice the polite \"Entschuldigung\" (excuse me) before the question.",
+        "examples": [{"de": "Entschuldigung, wie spät ist es?", "en": "Excuse me, what time is it?", "highlight": ["spät"]}],
+        "say_it": "Entschuldigung, wie spät ist es?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "At the bus stop",
+            "lines": [
+              {
+                "speaker": "Lena",
+                "avatar": "woman",
+                "de": "Entschuldigung, wie spät ist es?",
+                "en": "Excuse me, what time is it?",
+                "highlight": ["spät"]
+              },
+              {
+                "speaker": "Tom",
+                "avatar": "man",
+                "de": "Es ist halb neun.",
+                "en": "It is half past eight.",
+                "highlight": ["halb", "neun"]
+              },
+              {
+                "speaker": "Lena",
+                "avatar": "woman",
+                "de": "Danke! Und welcher Tag ist heute?",
+                "en": "Thanks! And what day is it today?",
+                "highlight": ["Tag", "heute"]
+              },
+              {
+                "speaker": "Tom",
+                "avatar": "man",
+                "de": "Heute ist Freitag.",
+                "en": "Today is Friday.",
+                "highlight": ["Freitag"]
+              },
+              {
+                "speaker": "Lena",
+                "avatar": "woman",
+                "de": "Super! Morgen ist Samstag. Das Wochenende!",
+                "en": "Great! Tomorrow is Saturday. The weekend!",
+                "highlight": ["Samstag", "Wochenende"]
+              },
+              {
+                "speaker": "Tom",
+                "avatar": "man",
+                "de": "Schönes Wochenende!",
+                "en": "Have a nice weekend!",
+                "highlight": ["Wochenende"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with times. halb always points to the next hour, and Uhr never takes a plural ending.",
+        "examples": [{"de": "Es ist halb vier.", "en": "It is half past three.", "highlight": ["halb", "vier"]}],
+        "say_it": "Es ist halb vier.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Es ist halb drei.", "en": null},
+            "right": {"de": "Es ist halb vier.", "en": "It is half past three. (3:30)"},
+            "note_en": "For 3:30 say halb vier: halb counts toward the next hour."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Es ist acht Uhren.", "en": null},
+            "right": {"de": "Es ist acht Uhr.", "en": "It is eight o'clock."},
+            "note_en": "Uhr has no plural ending in times."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Es ist Viertel nach vier.", "en": null},
+            "right": {"de": "Es ist Viertel vor vier.", "en": "It is quarter to four. (3:45)"},
+            "note_en": "3:45 is a quarter before four: Viertel vor vier."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag: all der",
+      "Ask \"Wie spät ist es?\" or \"Wie viel Uhr ist es?\"; answer \"Es ist ...\"",
+      "Official: hour + Uhr + minutes (vierzehn Uhr dreißig); Uhr never takes a plural ending",
+      "Everyday: Viertel nach, Viertel vor, and halb + the next hour (halb vier = 3:30)"
+    ],
+    "vocab": [
+      {"de": "der Montag", "en": "Monday", "audio": true},
+      {"de": "der Dienstag", "en": "Tuesday", "audio": true},
+      {"de": "der Mittwoch", "en": "Wednesday", "audio": true},
+      {"de": "der Donnerstag", "en": "Thursday", "audio": true},
+      {"de": "der Freitag", "en": "Friday", "audio": true},
+      {"de": "der Samstag", "en": "Saturday", "audio": true},
+      {"de": "der Sonntag", "en": "Sunday", "audio": true},
+      {"de": "der Tag", "en": "day", "audio": true},
+      {"de": "das Wochenende", "en": "weekend", "audio": true},
+      {"de": "die Woche", "en": "week", "audio": true, "picture": "calendar"},
+      {"de": "der Monat", "en": "month", "audio": true, "picture": "tear_off_calendar"},
+      {"de": "das Jahr", "en": "year", "audio": true},
+      {"de": "heute", "en": "today", "audio": true},
+      {"de": "morgen", "en": "tomorrow", "audio": true},
+      {"de": "jetzt", "en": "now", "audio": true},
+      {"de": "die Uhr", "en": "clock; o'clock", "audio": true, "picture": "alarm_clock"},
+      {"de": "die Stunde", "en": "hour", "audio": true, "picture": "hourglass_not_done"},
+      {"de": "die Minute", "en": "minute", "audio": true, "picture": "stopwatch"},
+      {"de": "das Viertel", "en": "quarter", "audio": true},
+      {"de": "halb", "en": "half", "audio": true},
+      {"de": "halb vier", "en": "half past three", "audio": true, "picture": "three_thirty"},
+      {"de": "nach", "en": "past (with times)", "audio": true},
+      {"de": "vor", "en": "to (with times)", "audio": true},
+      {"de": "Wie spät ist es?", "en": "What time is it?", "audio": true, "picture": "mantelpiece_clock"},
+      {"de": "Wie viel Uhr ist es?", "en": "What time is it?", "audio": true},
+      {"de": "Entschuldigung!", "en": "Excuse me!", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-01",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the day after Montag.",
+      "prompt_de": "Heute ist Montag. Morgen ist ___.",
+      "expected": ["Heute ist Montag. Morgen ist Dienstag."],
+      "wrong_answers": ["Heute ist Montag. Morgen ist Mittwoch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-02",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the day before Freitag.",
+      "prompt_de": "Heute ist ___. Morgen ist Freitag.",
+      "expected": ["Heute ist Donnerstag. Morgen ist Freitag."],
+      "wrong_answers": ["Heute ist Mittwoch. Morgen ist Freitag."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-03",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of Uhr.",
+      "prompt_de": "Es ist acht ___.",
+      "expected": ["Es ist acht Uhr."],
+      "wrong_answers": ["Es ist acht Uhren."],
+      "hint_en": "Uhr has no plural ending in times.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-04",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "It is 3:30. Fill in the hour, in everyday German.",
+      "prompt_de": "Es ist halb ___.",
+      "expected": ["Es ist halb vier."],
+      "wrong_answers": ["Es ist halb drei."],
+      "hint_en": "halb counts toward the next hour.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-05",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "It is 6:45. Fill in nach or vor.",
+      "prompt_de": "Es ist Viertel ___ sieben.",
+      "expected": ["Es ist Viertel vor sieben."],
+      "wrong_answers": ["Es ist Viertel nach sieben."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-06",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "It is 2:30. Which sentence is correct?",
+      "choices": ["Es ist halb zwei.", "Es ist halb drei.", "Es ist zwei halb."],
+      "expected": ["Es ist halb drei."],
+      "wrong_answers": ["Es ist halb zwei."],
+      "hint_en": "halb counts toward the next hour.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-07",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which day comes after Mittwoch?",
+      "choices": ["Dienstag", "Donnerstag", "Freitag"],
+      "expected": ["Donnerstag"],
+      "wrong_answers": ["Dienstag"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-08",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "It is 9:15. Which sentence is correct?",
+      "choices": ["Es ist Viertel nach neun.", "Es ist Viertel vor neun.", "Es ist Viertel nach zehn."],
+      "expected": ["Es ist Viertel nach neun."],
+      "wrong_answers": ["Es ist Viertel vor neun."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-09",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: spät / es / wie / ist",
+      "expected": ["Wie spät ist es?"],
+      "wrong_answers": ["Wie ist es spät?"],
+      "hint_en": "wie spät stays together at the start.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-10",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: It is half past seven.",
+      "expected": ["Es ist halb acht."],
+      "wrong_answers": ["Es ist halb sieben."],
+      "hint_en": "halb + the next hour.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-11",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Today is Sunday and tomorrow is Monday.",
+      "expected": ["Heute ist Sonntag und morgen ist Montag."],
+      "wrong_answers": ["Heute ist Samstag und morgen ist Montag."],
+      "hint_en": "Sunday is the day of the sun.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-12",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, writing the official time in words: It is 18:20.",
+      "expected": ["Es ist achtzehn Uhr zwanzig."],
+      "wrong_answers": ["Es ist achtzehn Uhren zwanzig.", "Es ist zwanzig Uhr achtzehn."],
+      "hint_en": "hour + Uhr + minutes.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-13",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Es ist Viertel nach drei.",
+      "expected": ["Es ist Viertel nach drei."],
+      "wrong_answers": ["Es ist Viertel vor drei."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-14",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What time is it?",
+      "audio_de": "Es ist halb sechs.",
+      "choices": ["5:30", "6:30", "5:15"],
+      "expected": ["5:30"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-15",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What time is it?",
+      "audio_de": "Es ist zwanzig Uhr fünfzehn.",
+      "choices": ["20:15", "15:20", "20:50"],
+      "expected": ["20:15"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-16",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which day is it today?",
+      "audio_de": "Heute ist Donnerstag. Morgen ist Freitag.",
+      "choices": ["Dienstag", "Donnerstag", "Freitag"],
+      "expected": ["Donnerstag"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-17",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What time is it?",
+      "choices": ["7:50", "8:10", "7:10"],
+      "expected": ["7:50"],
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At the station",
+          "lines": [
+            {
+              "speaker": "Anna",
+              "avatar": "woman",
+              "de": "Entschuldigung, wie viel Uhr ist es?",
+              "en": "Excuse me, what time is it?",
+              "highlight": ["Uhr"]
+            },
+            {
+              "speaker": "Mann",
+              "avatar": "old_man",
+              "de": "Es ist zehn vor acht.",
+              "en": "It is ten to eight.",
+              "highlight": ["vor", "acht"]
+            },
+            {
+              "speaker": "Anna",
+              "avatar": "woman",
+              "de": "Danke! Und welcher Tag ist heute?",
+              "en": "Thanks! And what day is it today?",
+              "highlight": []
+            },
+            {
+              "speaker": "Mann",
+              "avatar": "old_man",
+              "de": "Heute ist Mittwoch.",
+              "en": "Today is Wednesday.",
+              "highlight": ["Mittwoch"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-18",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Es ist acht Uhr.",
+      "expected": ["Es ist acht Uhr."],
+      "wrong_answers": ["Es ist acht Uhren."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-19",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Es ist halb vier.",
+      "expected": ["Es ist halb vier."],
+      "wrong_answers": ["Es ist halb drei."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-20",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "It is 10:15. Answer the question.",
+      "prompt_de": "Wie spät ist es?",
+      "expected": ["Es ist Viertel nach zehn.", "Es ist zehn Uhr fünfzehn."],
+      "wrong_answers": ["Es ist Viertel vor zehn.", "Es ist Viertel nach elf."],
+      "accept_rule": "Es ist + 10:15, either everyday (Viertel nach zehn) or official (zehn Uhr fünfzehn).",
+      "hint_en": "15 minutes past: Viertel nach.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-21",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what day it is today.",
+      "prompt_de": "Welcher Tag ist heute?",
+      "expected": [
+        "Heute ist Montag.",
+        "Heute ist Dienstag.",
+        "Heute ist Mittwoch.",
+        "Heute ist Donnerstag.",
+        "Heute ist Freitag.",
+        "Heute ist Samstag.",
+        "Heute ist Sonntag."
+      ],
+      "accept_rule": "Heute ist + any day of the week, without an article.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-22",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: It is quarter to five.",
+      "expected": ["Es ist Viertel vor fünf."],
+      "wrong_answers": ["Es ist Viertel nach fünf.", "Es ist Viertel vor vier."],
+      "hint_en": "quarter to = Viertel vor.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-23",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: It is half past eleven.",
+      "expected": ["Es ist halb zwölf."],
+      "wrong_answers": ["Es ist halb elf."],
+      "hint_en": "halb + the next hour.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-24",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what time the clock shows. Start with \"Es ist ...\".",
+      "expected": ["Es ist halb acht.", "Es ist sieben Uhr dreißig."],
+      "wrong_answers": ["Es ist halb sieben."],
+      "accept_rule": "Es ist + 7:30, either everyday (halb acht) or official (sieben Uhr dreißig).",
+      "hint_en": "halb + the next hour.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [{"picture": "seven_thirty", "label_de": null}],
+          "caption_en": "Wie spät ist es?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-uhrzeit-01-25",
+      "lesson_id": "A1-uhrzeit-01",
+      "skill_id": "vocab.time_days",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "Someone at the bus stop asks you the time. It is 8:50. Answer.",
+      "prompt_de": "Entschuldigung, wie spät ist es?",
+      "expected": ["Es ist zehn vor neun.", "Es ist acht Uhr fünfzig."],
+      "wrong_answers": ["Es ist zehn nach neun.", "Es ist zehn vor acht."],
+      "accept_rule": "Es ist + 8:50, either everyday (zehn vor neun) or official (acht Uhr fünfzig).",
+      "hint_en": "Ten minutes before nine.",
+      "difficulty": 3
+    }
+  ]
+}

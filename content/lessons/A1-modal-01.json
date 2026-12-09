@@ -1,0 +1,582 @@
+{
+  "lesson": {
+    "lesson_id": "A1-modal-01",
+    "skill_ids": ["grammar.modal_verbs_1"],
+    "level": "A1",
+    "goal": "Say what you can, want to and would like to do with können, wollen and möchten",
+    "slides": [
+      {
+        "title": "Two verbs, one sentence",
+        "explanation_en": "Modal verbs like können (can), wollen (want to) and möchten (would like to) usually come with a second verb. The modal verb is conjugated and stands in position 2. The second verb stays in the infinitive (the -en form) and goes to the very end of the sentence.",
+        "examples": [
+          {"de": "Ich kann gut kochen.", "en": "I can cook well.", "highlight": ["kann", "kochen"]},
+          {"de": "Wir möchten ins Kino gehen.", "en": "We would like to go to the cinema.", "highlight": ["möchten", "gehen"]}
+        ],
+        "say_it": "Ich kann gut kochen.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "kann", "role": "verb"},
+              {"text": "gut", "role": "manner"},
+              {"text": "kochen", "role": "verb_part"}
+            ],
+            "highlight_position": 4,
+            "caption_en": "kann in position 2, the infinitive kochen at the very end."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "It works like a separable verb: the conjugated part in position 2, the rest at the end. Ich stehe um sieben Uhr auf. Ich kann um sieben Uhr kommen."
+          }
+        ]
+      },
+      {
+        "title": "können: can, to be able to",
+        "explanation_en": "können is irregular. In the singular the ö becomes a: ich kann, du kannst, er kann. With ich and er/sie/es there is no ending at all, so ich kann and er kann are the same.",
+        "examples": [
+          {"de": "Ich kann schwimmen.", "en": "I can swim.", "highlight": ["kann", "schwimmen"]},
+          {"de": "Er kann gut Deutsch sprechen.", "en": "He can speak German well.", "highlight": ["kann", "sprechen"]},
+          {"de": "Kannst du Gitarre spielen?", "en": "Can you play the guitar?", "highlight": ["Kannst", "spielen"]}
+        ],
+        "say_it": "Er kann gut Deutsch sprechen.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "können",
+            "en": "can, to be able to",
+            "tense": "present",
+            "forms": {"ich": "kann", "du": "kannst", "er_sie_es": "kann", "wir": "können", "ihr": "könnt", "sie_Sie": "können"},
+            "highlight": ["ich", "du", "er_sie_es"],
+            "irregular_note_en": "ö becomes a in the singular; ich kann and er/sie/es kann have no ending."
+          },
+          {
+            "type": "transform",
+            "before": "Ich spreche Deutsch.",
+            "after": "Ich kann Deutsch sprechen.",
+            "label_en": "Add können: the main verb goes to the end in the infinitive"
+          }
+        ]
+      },
+      {
+        "title": "wollen: to want to",
+        "explanation_en": "wollen follows the same pattern: o becomes i in the singular, and ich will and er will have no ending. wollen is direct and strong. Be careful: ich will does not mean \"I will\", it means \"I want to\".",
+        "examples": [
+          {"de": "Ich will Deutsch lernen.", "en": "I want to learn German.", "highlight": ["will", "lernen"]},
+          {"de": "Willst du Fußball spielen?", "en": "Do you want to play football?", "highlight": ["Willst", "spielen"]},
+          {"de": "Sie will ein Auto kaufen.", "en": "She wants to buy a car.", "highlight": ["will", "kaufen"]}
+        ],
+        "say_it": "Ich will Deutsch lernen.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "wollen",
+            "en": "to want to",
+            "tense": "present",
+            "forms": {"ich": "will", "du": "willst", "er_sie_es": "will", "wir": "wollen", "ihr": "wollt", "sie_Sie": "wollen"},
+            "highlight": ["ich", "du", "er_sie_es"],
+            "irregular_note_en": "o becomes i in the singular; ich will and er/sie/es will have no ending."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "False friend: Ich will kochen means \"I want to cook\", not \"I will cook\"."
+          }
+        ]
+      },
+      {
+        "title": "möchten: would like to",
+        "explanation_en": "möchten is the polite way to say what you want. Use it in shops, cafés and with people you don't know well. ich möchte and er möchte have the same form, ending in -e.",
+        "examples": [
+          {"de": "Ich möchte einen Kaffee trinken.", "en": "I would like to drink a coffee.", "highlight": ["möchte", "trinken"]},
+          {"de": "Möchtest du einen Tee trinken?", "en": "Would you like to drink a tea?", "highlight": ["Möchtest", "trinken"]},
+          {"de": "Wir möchten ins Kino gehen.", "en": "We would like to go to the cinema.", "highlight": ["möchten", "gehen"]}
+        ],
+        "say_it": "Ich möchte einen Kaffee trinken.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "möchten",
+            "en": "would like to",
+            "tense": "present",
+            "forms": {"ich": "möchte", "du": "möchtest", "er_sie_es": "möchte", "wir": "möchten", "ihr": "möchtet", "sie_Sie": "möchten"},
+            "highlight": ["ich", "er_sie_es"],
+            "irregular_note_en": "ich möchte and er/sie/es möchte are the same."
+          },
+          {
+            "type": "transform",
+            "before": "Ich will einen Tee.",
+            "after": "Ich möchte einen Tee.",
+            "label_en": "möchte is more polite than will"
+          }
+        ]
+      },
+      {
+        "title": "Questions and separable verbs",
+        "explanation_en": "In a yes/no question the modal verb comes first; the infinitive still goes to the end. A separable verb after a modal verb stays in one piece at the end: Ich will früh aufstehen.",
+        "examples": [
+          {"de": "Kannst du gut schwimmen?", "en": "Can you swim well?", "highlight": ["Kannst", "schwimmen"]},
+          {"de": "Was möchtest du essen?", "en": "What would you like to eat?", "highlight": ["möchtest", "essen"]},
+          {"de": "Ich will morgen früh aufstehen.", "en": "I want to get up early tomorrow.", "highlight": ["will", "aufstehen"]}
+        ],
+        "say_it": "Kannst du gut schwimmen?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Kannst", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "gut", "role": "manner"},
+              {"text": "schwimmen", "role": "verb_part"}
+            ],
+            "highlight_position": 1,
+            "caption_en": "Yes/no question: modal verb first, infinitive last."
+          },
+          {
+            "type": "transform",
+            "before": "Ich stehe früh auf.",
+            "after": "Ich will früh aufstehen.",
+            "label_en": "After a modal verb the separable verb stays together at the end"
+          }
+        ]
+      },
+      {
+        "title": "Things you can do",
+        "explanation_en": "Use these activities with können to talk about your skills, and with wollen or möchten to talk about plans. gut (well) goes before the infinitive: Ich kann gut tanzen.",
+        "examples": [
+          {"de": "Ich kann gut tanzen.", "en": "I can dance well.", "highlight": ["kann", "tanzen"]},
+          {"de": "Kannst du Auto fahren?", "en": "Can you drive a car?", "highlight": ["Kannst", "fahren"]}
+        ],
+        "say_it": "Ich kann gut tanzen.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Activities",
+            "items": [
+              {"de": "schwimmen", "en": "to swim", "picture": "person_swimming"},
+              {"de": "kochen", "en": "to cook", "picture": "cook"},
+              {"de": "tanzen", "en": "to dance", "picture": "man_dancing"},
+              {"de": "singen", "en": "to sing", "picture": "singer"},
+              {"de": "malen", "en": "to paint", "picture": "artist_palette"},
+              {"de": "Gitarre spielen", "en": "to play the guitar", "picture": "guitar"},
+              {"de": "Fußball spielen", "en": "to play football", "picture": "soccer_ball"},
+              {"de": "Auto fahren", "en": "to drive a car", "picture": "automobile"},
+              {"de": "Rad fahren", "en": "to ride a bike", "picture": "bicycle"},
+              {"de": "ins Kino gehen", "en": "to go to the cinema", "picture": "cinema"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Plans for the weekend",
+        "explanation_en": "Listen to the dialogue. Lea and Ben make plans. Look at the modal verb in position 2 (or 1 in a question) and the infinitive at the end.",
+        "examples": [
+          {"de": "Ich möchte ins Kino gehen.", "en": "I would like to go to the cinema.", "highlight": ["möchte", "gehen"]}
+        ],
+        "say_it": "Ich möchte ins Kino gehen.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "What shall we do?",
+            "lines": [
+              {"speaker": "Lea", "avatar": "woman", "de": "Was willst du am Samstag machen, Ben?", "en": "What do you want to do on Saturday, Ben?", "highlight": ["willst", "machen"]},
+              {"speaker": "Ben", "avatar": "man", "de": "Ich möchte ins Kino gehen. Kommst du mit?", "en": "I would like to go to the cinema. Are you coming along?", "highlight": ["möchte", "gehen"]},
+              {"speaker": "Lea", "avatar": "woman", "de": "Am Samstag kann ich nicht. Ich will meine Oma besuchen.", "en": "I can't on Saturday. I want to visit my grandma.", "highlight": ["kann", "will", "besuchen"]},
+              {"speaker": "Ben", "avatar": "man", "de": "Schade! Kannst du am Sonntag?", "en": "Too bad! Can you on Sunday?", "highlight": ["Kannst"]},
+              {"speaker": "Lea", "avatar": "woman", "de": "Ja, am Sonntag kann ich. Wir können um acht Uhr gehen.", "en": "Yes, on Sunday I can. We can go at eight o'clock.", "highlight": ["kann", "können", "gehen"]},
+              {"speaker": "Ben", "avatar": "man", "de": "Super! Möchtest du vorher eine Pizza essen?", "en": "Great! Would you like to eat a pizza before?", "highlight": ["Möchtest", "essen"]},
+              {"speaker": "Lea", "avatar": "woman", "de": "Ja, gern!", "en": "Yes, I'd love to!", "highlight": []}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with modal verbs: an ending on er kann, and the infinitive not at the very end.",
+        "examples": [
+          {"de": "Er kann Deutsch sprechen.", "en": "He can speak German.", "highlight": ["kann"]}
+        ],
+        "say_it": "Ich will ins Kino gehen.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er kannt Deutsch sprechen.", "en": null},
+            "right": {"de": "Er kann Deutsch sprechen.", "en": "He can speak German."},
+            "note_en": "er kann has no ending."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich will gehen ins Kino.", "en": null},
+            "right": {"de": "Ich will ins Kino gehen.", "en": "I want to go to the cinema."},
+            "note_en": "The infinitive goes to the end."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich kann kochen gut.", "en": null},
+            "right": {"de": "Ich kann gut kochen.", "en": "I can cook well."},
+            "note_en": "The infinitive goes to the very end, after gut."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "The modal verb is in position 2 (position 1 in a yes/no question); the second verb goes to the end in the infinitive",
+      "können: kann, kannst, kann, können, könnt, können",
+      "wollen: will, willst, will, wollen, wollt, wollen",
+      "ich and er/sie/es have the same form with no -t: ich kann, er kann; ich will, er will; ich möchte, er möchte",
+      "möchte is more polite than will; ich will means I want to, not I will"
+    ],
+    "vocab": [
+      {"de": "können", "en": "can, to be able to", "audio": true},
+      {"de": "wollen", "en": "to want to", "audio": true},
+      {"de": "möchten", "en": "would like to", "audio": true},
+      {"de": "schwimmen", "en": "to swim", "audio": true, "picture": "person_swimming"},
+      {"de": "kochen", "en": "to cook", "audio": true, "picture": "cook"},
+      {"de": "tanzen", "en": "to dance", "audio": true, "picture": "man_dancing"},
+      {"de": "singen", "en": "to sing", "audio": true, "picture": "singer"},
+      {"de": "malen", "en": "to paint", "audio": true, "picture": "artist_palette"},
+      {"de": "spielen", "en": "to play", "audio": true},
+      {"de": "sprechen", "en": "to speak", "audio": true, "picture": "speech_balloon"},
+      {"de": "lernen", "en": "to learn", "audio": true, "picture": "books"},
+      {"de": "besuchen", "en": "to visit", "audio": true},
+      {"de": "Auto fahren", "en": "to drive a car", "audio": true, "picture": "automobile"},
+      {"de": "Rad fahren", "en": "to ride a bike", "audio": true, "picture": "bicycle"},
+      {"de": "die Gitarre", "en": "guitar", "audio": true, "picture": "guitar"},
+      {"de": "der Fußball", "en": "football", "audio": true, "picture": "soccer_ball"},
+      {"de": "das Kino", "en": "cinema", "audio": true, "picture": "cinema"},
+      {"de": "der Film", "en": "film", "audio": true, "picture": "film_projector"},
+      {"de": "die Pizza", "en": "pizza", "audio": true, "picture": "pizza"},
+      {"de": "das Fahrrad", "en": "bicycle", "audio": true, "picture": "bicycle"},
+      {"de": "das Wochenende", "en": "weekend", "audio": true, "picture": "calendar"},
+      {"de": "die Oma", "en": "grandma", "audio": true, "picture": "old_woman"},
+      {"de": "gut", "en": "well, good", "audio": true, "picture": "thumbs_up"},
+      {"de": "gern", "en": "gladly, with pleasure", "audio": true},
+      {"de": "vorher", "en": "before, beforehand", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-modal-01-01",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of können.",
+      "prompt_de": "Er ___ Deutsch sprechen.",
+      "expected": ["Er kann Deutsch sprechen."],
+      "wrong_answers": ["Er kannt Deutsch sprechen.", "Er könnt Deutsch sprechen."],
+      "hint_en": "er kann has no ending.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-02",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of wollen.",
+      "prompt_de": "___ du Fußball spielen?",
+      "expected": ["Willst du Fußball spielen?"],
+      "wrong_answers": ["Wollst du Fußball spielen?"],
+      "hint_en": "o becomes i in the singular.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-03",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of möchten.",
+      "prompt_de": "Wir ___ ins Kino gehen.",
+      "expected": ["Wir möchten ins Kino gehen."],
+      "wrong_answers": ["Wir möchte ins Kino gehen."],
+      "hint_en": "wir needs the -en form.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-04",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of wollen. Here sie means she.",
+      "prompt_de": "Sie ___ ein Auto kaufen.",
+      "expected": ["Sie will ein Auto kaufen."],
+      "wrong_answers": ["Sie willt ein Auto kaufen.", "Sie wollt ein Auto kaufen."],
+      "hint_en": "er/sie/es will has no ending.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-05",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of können.",
+      "prompt_de": "Er ___ gut kochen.",
+      "choices": ["kann", "kannt", "könnt"],
+      "expected": ["kann"],
+      "wrong_answers": ["kannt"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-06",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich will gehen ins Kino.", "Ich will ins Kino gehen.", "Ich gehen will ins Kino."],
+      "expected": ["Ich will ins Kino gehen."],
+      "wrong_answers": ["Ich will gehen ins Kino."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-07",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: kochen / ich / gut / kann",
+      "expected": ["Ich kann gut kochen."],
+      "wrong_answers": ["Ich kann kochen gut."],
+      "hint_en": "The infinitive goes to the very end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-08",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Make a question: du / Gitarre / kannst / spielen",
+      "expected": ["Kannst du Gitarre spielen?"],
+      "wrong_answers": ["Kannst du spielen Gitarre?"],
+      "hint_en": "Modal verb first, infinitive last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-09",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: möchte / einen Tee / ich / trinken",
+      "expected": ["Ich möchte einen Tee trinken."],
+      "wrong_answers": ["Ich möchte trinken einen Tee."],
+      "hint_en": "The object comes before the infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-10",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We want to learn German.",
+      "expected": ["Wir wollen Deutsch lernen."],
+      "wrong_answers": ["Wir wollen lernen Deutsch.", "Wir will Deutsch lernen."],
+      "hint_en": "wollen, infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-11",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She can dance very well.",
+      "expected": ["Sie kann sehr gut tanzen."],
+      "wrong_answers": ["Sie kann tanzen sehr gut.", "Sie kannt sehr gut tanzen."],
+      "hint_en": "sehr gut goes before the infinitive.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-12",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich möchte ins Kino gehen.",
+      "expected": ["Ich möchte ins Kino gehen."],
+      "wrong_answers": ["Ich möchte gehen ins Kino."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-13",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What can Tom do well?",
+      "audio_de": "Tom kann gut Gitarre spielen.",
+      "choices": ["Gitarre spielen", "schwimmen", "kochen"],
+      "expected": ["Gitarre spielen"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-14",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Anna want to do on Saturday?",
+      "audio_de": "Anna will am Samstag ein Fahrrad kaufen.",
+      "choices": ["ein Fahrrad kaufen", "ein Auto kaufen", "Rad fahren"],
+      "expected": ["ein Fahrrad kaufen"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-15",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which sentence do you hear?",
+      "audio_de": "Er will nicht kommen.",
+      "choices": ["Er will nicht kommen.", "Er kann nicht kommen.", "Er möchte nicht kommen."],
+      "expected": ["Er will nicht kommen."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-16",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What would Max like?",
+      "choices": ["einen Kaffee und einen Kuchen", "einen Tee und einen Kuchen", "einen Kaffee und eine Pizza"],
+      "expected": ["einen Kaffee und einen Kuchen"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In the café",
+          "lines": [
+            {"speaker": "Kellnerin", "avatar": "woman", "de": "Guten Tag! Was möchten Sie trinken?", "en": "Good afternoon! What would you like to drink?", "highlight": ["möchten", "trinken"]},
+            {"speaker": "Max", "avatar": "man", "de": "Ich möchte einen Kaffee trinken, bitte.", "en": "I would like to drink a coffee, please.", "highlight": ["möchte", "trinken"]},
+            {"speaker": "Kellnerin", "avatar": "woman", "de": "Möchten Sie auch etwas essen?", "en": "Would you also like to eat something?", "highlight": ["Möchten", "essen"]},
+            {"speaker": "Max", "avatar": "man", "de": "Ja, ich möchte einen Kuchen essen.", "en": "Yes, I would like to eat a cake.", "highlight": ["möchte", "essen"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-17",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich kann gut kochen.",
+      "expected": ["Ich kann gut kochen."],
+      "wrong_answers": ["Ich kann kochen gut."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-18",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er kann Deutsch sprechen.",
+      "expected": ["Er kann Deutsch sprechen."],
+      "wrong_answers": ["Er kannt Deutsch sprechen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-19",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir möchten ins Kino gehen.",
+      "expected": ["Wir möchten ins Kino gehen."],
+      "wrong_answers": ["Wir möchten gehen ins Kino."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-20",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say something you can do well.",
+      "prompt_de": "Was kannst du gut?",
+      "expected": ["Ich kann gut kochen.", "Ich kann gut schwimmen.", "Ich kann gut tanzen."],
+      "wrong_answers": ["Ich kann kochen gut.", "Ich kann schwimmen gut.", "Ich kann tanzen gut."],
+      "accept_rule": "Ich kann + gut + any activity as an infinitive at the end.",
+      "hint_en": "Ich kann gut + infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-21",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you would like to do at the weekend.",
+      "prompt_de": "Was möchtest du am Wochenende machen?",
+      "expected": ["Ich möchte ins Kino gehen.", "Ich möchte Fußball spielen.", "Ich möchte meine Oma besuchen."],
+      "wrong_answers": ["Ich möchte gehen ins Kino.", "Ich möchte spielen Fußball.", "Ich möchte besuchen meine Oma."],
+      "accept_rule": "Ich möchte + any activity, with the infinitive at the very end.",
+      "hint_en": "Ich möchte ... + infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-22",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: Can you drive a car? (du)",
+      "expected": ["Kannst du Auto fahren?"],
+      "wrong_answers": ["Kannst du fahren Auto?", "Kann du Auto fahren?"],
+      "hint_en": "Modal verb first, fahren at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-23",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Lisa can do. Start with \"Lisa kann ...\".",
+      "expected": ["Lisa kann Gitarre spielen, schwimmen und kochen."],
+      "wrong_answers": ["Lisa kannt Gitarre spielen, schwimmen und kochen.", "Lisa kann spielen Gitarre, schwimmen und kochen."],
+      "accept_rule": "Lisa kann + the three activities as infinitives (Gitarre spielen, schwimmen, kochen), in any order.",
+      "hint_en": "Gitarre spielen, schwimmen, kochen.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "guitar", "label_de": null},
+            {"picture": "person_swimming", "label_de": null},
+            {"picture": "cook", "label_de": null}
+          ],
+          "caption_en": "What can Lisa do?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-modal-01-24",
+      "lesson_id": "A1-modal-01",
+      "skill_id": "grammar.modal_verbs_1",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "Your friend is free on Saturday. Ask her if she would like to go to the cinema on Saturday.",
+      "prompt_de": "Am Samstag habe ich Zeit.",
+      "expected": ["Möchtest du am Samstag ins Kino gehen?", "Willst du am Samstag ins Kino gehen?"],
+      "wrong_answers": ["Möchtest du am Samstag gehen ins Kino?", "Willst du gehen ins Kino am Samstag?"],
+      "accept_rule": "A yes/no question starting with möchtest or willst, with gehen at the very end.",
+      "hint_en": "Modal verb first, gehen last.",
+      "difficulty": 3
+    }
+  ]
+}

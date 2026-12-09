@@ -1,0 +1,588 @@
+{
+  "lesson": {
+    "lesson_id": "A1-beruf-01",
+    "skill_ids": ["vocab.work_jobs"],
+    "level": "A1",
+    "goal": "Say what you do for a living and where you work",
+    "slides": [
+      {
+        "title": "What do you do?",
+        "explanation_en": "To ask about someone's job, say \"Was sind Sie von Beruf?\" (formal) or \"Was machst du beruflich?\" (informal). Answer with sein and the job. After sein a job usually has no article: Ich bin Lehrer, not Ich bin ein Lehrer.",
+        "examples": [
+          {"de": "Was sind Sie von Beruf?", "en": "What do you do for a living?", "highlight": ["Beruf"]},
+          {"de": "Ich bin Ingenieurin.", "en": "I am an engineer.", "highlight": ["Ingenieurin"]},
+          {"de": "Mein Vater ist Arzt.", "en": "My father is a doctor.", "highlight": ["Arzt"]}
+        ],
+        "say_it": "Ich bin Ingenieurin.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich bin ein Ingenieur.",
+            "after": "Ich bin Ingenieur.",
+            "label_en": "No article before a job after sein"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "English says \"I am a teacher\", German says Ich bin Lehrer, without ein."
+          }
+        ]
+      },
+      {
+        "title": "Men and women: -in",
+        "explanation_en": "Most jobs have a masculine and a feminine form. The feminine form usually adds -in and takes die: der Lehrer, die Lehrerin. Some also add an umlaut: der Arzt, die Ärztin; der Koch, die Köchin. The plural of the -in form is -innen.",
+        "examples": [
+          {"de": "Sie ist Lehrerin.", "en": "She is a teacher.", "highlight": ["Lehrerin"]},
+          {"de": "Er ist Koch und sie ist Köchin.", "en": "He is a cook and she is a cook.", "highlight": ["Koch", "Köchin"]}
+        ],
+        "say_it": "Sie ist Lehrerin.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Lehrer", "article": "der", "plural": "Lehrer", "en": "teacher (man)", "picture": "man_teacher"},
+          {"type": "noun_card", "noun": "Lehrerin", "article": "die", "plural": "Lehrerinnen", "en": "teacher (woman)", "picture": "woman_teacher"},
+          {"type": "noun_card", "noun": "Ärztin", "article": "die", "plural": "Ärztinnen", "en": "doctor (woman)", "picture": "woman_health_worker"}
+        ]
+      },
+      {
+        "title": "Jobs",
+        "explanation_en": "Here are some common jobs in both forms. Tap a card to hear the word, and learn each one with its article.",
+        "examples": [
+          {"de": "Meine Schwester ist Polizistin.", "en": "My sister is a police officer.", "highlight": ["Polizistin"]},
+          {"de": "Er ist Verkäufer.", "en": "He is a sales assistant.", "highlight": ["Verkäufer"]}
+        ],
+        "say_it": "Meine Schwester ist Polizistin.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Jobs",
+            "items": [
+              {"de": "der Lehrer", "en": "teacher (man)", "picture": "man_teacher"},
+              {"de": "die Lehrerin", "en": "teacher (woman)", "picture": "woman_teacher"},
+              {"de": "der Arzt", "en": "doctor (man)", "picture": "man_health_worker"},
+              {"de": "die Ärztin", "en": "doctor (woman)", "picture": "woman_health_worker"},
+              {"de": "der Koch", "en": "cook (man)", "picture": "man_cook"},
+              {"de": "die Köchin", "en": "cook (woman)", "picture": "woman_cook"},
+              {"de": "der Student", "en": "student (man)", "picture": "man_student"},
+              {"de": "die Studentin", "en": "student (woman)", "picture": "woman_student"},
+              {"de": "der Polizist", "en": "police officer (man)", "picture": "man_police_officer"},
+              {"de": "die Polizistin", "en": "police officer (woman)", "picture": "woman_police_officer"},
+              {"de": "der Ingenieur", "en": "engineer (man)", "picture": null},
+              {"de": "die Ingenieurin", "en": "engineer (woman)", "picture": null},
+              {"de": "der Verkäufer", "en": "sales assistant (man)", "picture": null},
+              {"de": "die Verkäuferin", "en": "sales assistant (woman)", "picture": null},
+              {"de": "der Kellner", "en": "waiter", "picture": null},
+              {"de": "die Kellnerin", "en": "waitress", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "als, bei and in",
+        "explanation_en": "With arbeiten, say what you work as with als: Ich arbeite als Koch. Say which company you work for with bei: bei Siemens, bei einer Bank. Say the place with in and the dative: in einem Krankenhaus, in einer Schule, im Büro.",
+        "examples": [
+          {"de": "Er arbeitet als Koch.", "en": "He works as a cook.", "highlight": ["als"]},
+          {"de": "Sie arbeitet bei einer Bank.", "en": "She works at a bank.", "highlight": ["bei"]},
+          {"de": "Ich arbeite in einem Krankenhaus.", "en": "I work in a hospital.", "highlight": ["in", "einem"]}
+        ],
+        "say_it": "Er arbeitet als Koch.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Er", "role": "subject"},
+              {"text": "arbeitet", "role": "verb"},
+              {"text": "als Koch", "role": "manner"},
+              {"text": "in einem Restaurant", "role": "place"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "als + the job, then where: in einem Restaurant."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "\"As a cook\" is als Koch, never wie Koch. wie means \"like\"."
+          }
+        ]
+      },
+      {
+        "title": "Places of work",
+        "explanation_en": "These are places where people work. After in they take the dative: in dem becomes im for der and das words, and die becomes der.",
+        "examples": [
+          {"de": "Mein Bruder arbeitet im Büro.", "en": "My brother works in the office.", "highlight": ["im", "Büro"]},
+          {"de": "Die Lehrerin arbeitet in einer Schule.", "en": "The teacher works in a school.", "highlight": ["in", "einer", "Schule"]}
+        ],
+        "say_it": "Ich arbeite im Büro.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Where people work",
+            "items": [
+              {"de": "das Büro", "en": "office", "picture": "office_building"},
+              {"de": "das Krankenhaus", "en": "hospital", "picture": "hospital"},
+              {"de": "die Schule", "en": "school", "picture": "school"},
+              {"de": "das Restaurant", "en": "restaurant", "picture": "fork_and_knife_with_plate"},
+              {"de": "die Bank", "en": "bank", "picture": "bank"},
+              {"de": "das Geschäft", "en": "shop", "picture": "convenience_store"},
+              {"de": "die Firma", "en": "company", "picture": null},
+              {"de": "die Universität", "en": "university", "picture": "graduation_cap"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Talking about work",
+        "explanation_en": "Some useful words: die Arbeit (work, job), der Kollege and die Kollegin (colleague), der Chef and die Chefin (boss). To talk about a job you had before, use war or the Perfekt: Früher war ich Student.",
+        "examples": [
+          {"de": "Meine Kollegen sind nett.", "en": "My colleagues are nice.", "highlight": ["Kollegen"]},
+          {"de": "Früher war ich Student.", "en": "I used to be a student.", "highlight": ["war"]},
+          {"de": "Ich habe als Kellner gearbeitet.", "en": "I worked as a waiter.", "highlight": ["als", "gearbeitet"]}
+        ],
+        "say_it": "Früher war ich Student.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich bin Student.",
+            "after": "Früher war ich Student.",
+            "label_en": "Your old job: war"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "At work",
+            "items": [
+              {"de": "die Arbeit", "en": "work, job", "picture": "briefcase"},
+              {"de": "der Kollege", "en": "colleague (man)", "picture": "man_office_worker"},
+              {"de": "die Kollegin", "en": "colleague (woman)", "picture": "woman_office_worker"},
+              {"de": "der Chef", "en": "boss (man)", "picture": null},
+              {"de": "die Chefin", "en": "boss (woman)", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At a party",
+        "explanation_en": "Listen to Julia and Ahmed getting to know each other. Notice: no article after bin, als for the job, bei for the company.",
+        "examples": [
+          {"de": "Was machst du beruflich?", "en": "What do you do for a living?", "highlight": ["beruflich"]}
+        ],
+        "say_it": "Was machst du beruflich?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Small talk about jobs",
+            "lines": [
+              {"speaker": "Julia", "avatar": "woman", "de": "Hallo, ich bin Julia. Was machst du beruflich?", "en": "Hi, I'm Julia. What do you do for a living?", "highlight": ["beruflich"]},
+              {"speaker": "Ahmed", "avatar": "man", "de": "Ich bin Ingenieur. Ich arbeite bei Siemens in München.", "en": "I'm an engineer. I work at Siemens in Munich.", "highlight": ["Ingenieur", "bei"]},
+              {"speaker": "Julia", "avatar": "woman", "de": "Interessant! Arbeitest du gern dort?", "en": "Interesting! Do you like working there?", "highlight": []},
+              {"speaker": "Ahmed", "avatar": "man", "de": "Ja, meine Kollegen sind sehr nett. Und was bist du von Beruf?", "en": "Yes, my colleagues are very nice. And what do you do?", "highlight": ["Kollegen", "Beruf"]},
+              {"speaker": "Julia", "avatar": "woman_health_worker", "de": "Ich bin Ärztin. Ich arbeite in einem Krankenhaus.", "en": "I'm a doctor. I work in a hospital.", "highlight": ["Ärztin", "Krankenhaus"]},
+              {"speaker": "Ahmed", "avatar": "man", "de": "Ist die Arbeit anstrengend?", "en": "Is the work tiring?", "highlight": ["Arbeit"]},
+              {"speaker": "Julia", "avatar": "woman_health_worker", "de": "Ja, manchmal. Ich arbeite oft in der Nacht.", "en": "Yes, sometimes. I often work at night.", "highlight": []},
+              {"speaker": "Ahmed", "avatar": "man", "de": "Früher war ich Student und habe als Kellner gearbeitet. Das war auch anstrengend!", "en": "I used to be a student and worked as a waiter. That was tiring too!", "highlight": ["als", "Kellner"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often when talking about jobs.",
+        "examples": [
+          {"de": "Ich arbeite als Koch.", "en": "I work as a cook.", "highlight": ["als"]}
+        ],
+        "say_it": "Ich arbeite als Koch.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich arbeite wie Koch.", "en": null},
+            "right": {"de": "Ich arbeite als Koch.", "en": "I work as a cook."},
+            "note_en": "Use als for the job you work as."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Sie ist Lehrer.", "en": null},
+            "right": {"de": "Sie ist Lehrerin.", "en": "She is a teacher."},
+            "note_en": "For a woman use the -in form."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich bin ein Ingenieur.", "en": null},
+            "right": {"de": "Ich bin Ingenieur.", "en": "I am an engineer."},
+            "note_en": "After sein a job usually has no article."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Ask \"Was sind Sie von Beruf?\" or \"Was machst du beruflich?\"",
+      "After sein, no article: Ich bin Lehrer",
+      "Women's jobs usually add -in, sometimes with an umlaut: Lehrerin, Ärztin, Köchin",
+      "arbeiten als + job, bei + company, in + place (dative): Ich arbeite als Koch in einem Restaurant"
+    ],
+    "vocab": [
+      {"de": "der Beruf", "en": "job, profession", "audio": true},
+      {"de": "die Arbeit", "en": "work, job", "audio": true, "picture": "briefcase"},
+      {"de": "arbeiten", "en": "to work", "audio": true},
+      {"de": "der Lehrer", "en": "teacher (man)", "audio": true, "picture": "man_teacher"},
+      {"de": "die Lehrerin", "en": "teacher (woman)", "audio": true, "picture": "woman_teacher"},
+      {"de": "der Arzt", "en": "doctor (man)", "audio": true, "picture": "man_health_worker"},
+      {"de": "die Ärztin", "en": "doctor (woman)", "audio": true, "picture": "woman_health_worker"},
+      {"de": "der Koch", "en": "cook (man)", "audio": true, "picture": "man_cook"},
+      {"de": "die Köchin", "en": "cook (woman)", "audio": true, "picture": "woman_cook"},
+      {"de": "der Student", "en": "student (man)", "audio": true, "picture": "man_student"},
+      {"de": "die Studentin", "en": "student (woman)", "audio": true, "picture": "woman_student"},
+      {"de": "der Ingenieur", "en": "engineer (man)", "audio": true},
+      {"de": "die Ingenieurin", "en": "engineer (woman)", "audio": true},
+      {"de": "der Polizist", "en": "police officer (man)", "audio": true, "picture": "man_police_officer"},
+      {"de": "die Polizistin", "en": "police officer (woman)", "audio": true, "picture": "woman_police_officer"},
+      {"de": "der Verkäufer", "en": "sales assistant (man)", "audio": true},
+      {"de": "die Verkäuferin", "en": "sales assistant (woman)", "audio": true},
+      {"de": "der Kellner", "en": "waiter", "audio": true},
+      {"de": "die Kellnerin", "en": "waitress", "audio": true},
+      {"de": "der Kollege", "en": "colleague (man)", "audio": true, "picture": "man_office_worker"},
+      {"de": "die Kollegin", "en": "colleague (woman)", "audio": true, "picture": "woman_office_worker"},
+      {"de": "der Chef", "en": "boss", "audio": true},
+      {"de": "das Büro", "en": "office", "audio": true, "picture": "office_building"},
+      {"de": "das Krankenhaus", "en": "hospital", "audio": true, "picture": "hospital"},
+      {"de": "die Schule", "en": "school", "audio": true, "picture": "school"},
+      {"de": "die Firma", "en": "company", "audio": true},
+      {"de": "das Restaurant", "en": "restaurant", "audio": true, "picture": "fork_and_knife_with_plate"},
+      {"de": "anstrengend", "en": "tiring, hard", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-beruf-01-01",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with als or wie.",
+      "prompt_de": "Er arbeitet ___ Koch.",
+      "expected": ["Er arbeitet als Koch."],
+      "wrong_answers": ["Er arbeitet wie Koch."],
+      "hint_en": "Which word means \"as\"?",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-02",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of Lehrer.",
+      "prompt_de": "Meine Mutter ist ___.",
+      "expected": ["Meine Mutter ist Lehrerin."],
+      "wrong_answers": ["Meine Mutter ist Lehrer.", "Meine Mutter ist eine Lehrerin."],
+      "hint_en": "A woman, and no article after sein.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-03",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of Arzt.",
+      "prompt_de": "Sie ist ___.",
+      "expected": ["Sie ist Ärztin."],
+      "wrong_answers": ["Sie ist Arzt.", "Sie ist Arztin."],
+      "hint_en": "The feminine form adds -in and an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-04",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of Koch.",
+      "prompt_de": "Anna arbeitet als ___.",
+      "expected": ["Anna arbeitet als Köchin."],
+      "wrong_answers": ["Anna arbeitet als Koch.", "Anna arbeitet als Kochin."],
+      "hint_en": "The feminine form adds -in and an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-05",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with bei or in.",
+      "prompt_de": "Ich arbeite ___ Siemens.",
+      "expected": ["Ich arbeite bei Siemens."],
+      "wrong_answers": ["Ich arbeite in Siemens."],
+      "hint_en": "Siemens is a company.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-06",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap to ask about someone's job.",
+      "prompt_de": "Was sind Sie von ___?",
+      "expected": ["Was sind Sie von Beruf?"],
+      "wrong_answers": ["Was sind Sie von Arbeit?"],
+      "hint_en": "der Beruf = profession.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-07",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich bin ein Ingenieur.", "Ich bin Ingenieur.", "Ich bin einen Ingenieur."],
+      "expected": ["Ich bin Ingenieur."],
+      "wrong_answers": ["Ich bin ein Ingenieur."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-08",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the job that fits.",
+      "prompt_de": "Mein Bruder ist ___. Er arbeitet in einem Restaurant.",
+      "choices": ["Koch", "Lehrer", "Polizist"],
+      "expected": ["Koch"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-09",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: arbeitet / bei einer Bank / sie",
+      "expected": ["Sie arbeitet bei einer Bank."],
+      "wrong_answers": ["Sie bei einer Bank arbeitet."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-10",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order to make a question: machst / beruflich / was / du",
+      "expected": ["Was machst du beruflich?"],
+      "wrong_answers": ["Was du machst beruflich?"],
+      "hint_en": "Question word first, then the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-11",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: My sister is a doctor.",
+      "expected": ["Meine Schwester ist Ärztin."],
+      "wrong_answers": ["Meine Schwester ist Arzt.", "Meine Schwester ist ein Arzt."],
+      "hint_en": "A woman, and no article after sein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-12",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He works as a waiter in a restaurant.",
+      "expected": ["Er arbeitet als Kellner in einem Restaurant."],
+      "wrong_answers": ["Er arbeitet wie Kellner in einem Restaurant.", "Er arbeitet als Kellner in ein Restaurant."],
+      "hint_en": "als + job; in + dative: in einem Restaurant.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-13",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich arbeite als Verkäuferin.",
+      "expected": ["Ich arbeite als Verkäuferin."],
+      "wrong_answers": ["Ich arbeite als Verkäufer.", "Ich arbeite als Verkauferin."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-14",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Mr Braun's job?",
+      "audio_de": "Herr Braun ist Polizist. Er arbeitet in Berlin.",
+      "choices": ["Polizist", "Arzt", "Lehrer"],
+      "expected": ["Polizist"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-15",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where does Maria work?",
+      "audio_de": "Maria ist Ärztin. Sie arbeitet in einem Krankenhaus.",
+      "choices": ["in einem Krankenhaus", "in einer Schule", "in einem Büro"],
+      "expected": ["in einem Krankenhaus"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-16",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What was Mr Yilmaz before?",
+      "choices": ["Student", "Koch", "Lehrer"],
+      "expected": ["Student"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At a language school",
+          "lines": [
+            {"speaker": "Frau Roth", "avatar": "woman_teacher", "de": "Was sind Sie von Beruf, Herr Yilmaz?", "en": "What do you do for a living, Mr Yilmaz?", "highlight": ["Beruf"]},
+            {"speaker": "Herr Yilmaz", "avatar": "man_cook", "de": "Ich bin Koch. Ich arbeite in einem Hotel.", "en": "I'm a cook. I work in a hotel.", "highlight": ["Koch"]},
+            {"speaker": "Frau Roth", "avatar": "woman_teacher", "de": "Und früher?", "en": "And before that?", "highlight": []},
+            {"speaker": "Herr Yilmaz", "avatar": "man_cook", "de": "Früher war ich Student. Ich habe Informatik studiert.", "en": "I used to be a student. I studied computer science.", "highlight": ["Student"]},
+            {"speaker": "Frau Roth", "avatar": "woman_teacher", "de": "Und jetzt kochen Sie. Arbeiten Sie gern als Koch?", "en": "And now you cook. Do you like working as a cook?", "highlight": ["als", "Koch"]},
+            {"speaker": "Herr Yilmaz", "avatar": "man_cook", "de": "Ja, sehr gern!", "en": "Yes, very much!", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-17",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does the speaker's mother do?",
+      "audio_de": "Meine Mutter ist Lehrerin und mein Vater ist Ingenieur.",
+      "choices": ["Lehrerin", "Ingenieurin", "Ärztin"],
+      "expected": ["Lehrerin"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-18",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich arbeite als Koch.",
+      "expected": ["Ich arbeite als Koch."],
+      "wrong_answers": ["Ich arbeite wie Koch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-19",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Sie ist Lehrerin.",
+      "expected": ["Sie ist Lehrerin."],
+      "wrong_answers": ["Sie ist Lehrer."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-20",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich bin Ingenieur.",
+      "expected": ["Ich bin Ingenieur."],
+      "wrong_answers": ["Ich bin ein Ingenieur."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-21",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I work at a bank.",
+      "expected": ["Ich arbeite bei einer Bank.", "Ich arbeite in einer Bank."],
+      "wrong_answers": ["Ich arbeite bei eine Bank.", "Ich arbeite in eine Bank."],
+      "hint_en": "bei and in take the dative: einer Bank.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-22",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what your job is.",
+      "prompt_de": "Was sind Sie von Beruf?",
+      "expected": ["Ich bin Lehrer.", "Ich bin Lehrerin.", "Ich bin Ingenieur.", "Ich bin Ingenieurin.", "Ich bin Student.", "Ich bin Studentin."],
+      "wrong_answers": ["Ich bin ein Lehrer.", "Ich bin ein Ingenieur.", "Ich bin ein Student."],
+      "accept_rule": "Ich bin + a job without an article, in the right form for the speaker's gender; Ich arbeite als + job is also fine.",
+      "hint_en": "No article after bin.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-23",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say where you work.",
+      "prompt_de": "Wo arbeitest du?",
+      "expected": ["Ich arbeite in einem Büro.", "Ich arbeite im Büro.", "Ich arbeite bei einer Bank.", "Ich arbeite in einer Schule.", "Ich arbeite in einem Krankenhaus."],
+      "wrong_answers": ["Ich arbeite in ein Büro.", "Ich arbeite in eine Schule.", "Ich arbeite in ein Krankenhaus."],
+      "accept_rule": "Ich arbeite + bei + a company or in + a place in the dative (in einem Büro, in einer Schule, im Krankenhaus).",
+      "hint_en": "in einem for der and das words, in einer for die words.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-24",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what the two people do. Start with \"Sie ist ...\".",
+      "expected": ["Sie ist Ärztin und er ist Koch."],
+      "wrong_answers": ["Sie ist Arzt und er ist Koch.", "Sie ist eine Ärztin und er ist ein Koch."],
+      "accept_rule": "Sie ist Ärztin + er ist Koch, no articles, feminine form for the woman.",
+      "hint_en": "The woman needs the -in form.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "woman_health_worker", "label_de": null},
+            {"picture": "man_cook", "label_de": null}
+          ],
+          "caption_en": "What are their jobs?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-beruf-01-25",
+      "lesson_id": "A1-beruf-01",
+      "skill_id": "vocab.work_jobs",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "On the first day of a language course, introduce yourself: say your name, that you are an engineer and that you work at Siemens.",
+      "prompt_de": "Bitte stellen Sie sich vor.",
+      "expected": ["Ich heiße Anna. Ich bin Ingenieurin und arbeite bei Siemens.", "Ich heiße Tom. Ich bin Ingenieur und arbeite bei Siemens."],
+      "wrong_answers": ["Ich heiße Tom. Ich bin ein Ingenieur und arbeite in Siemens.", "Ich heiße Tom. Ich bin Ingenieur und arbeite in Siemens."],
+      "accept_rule": "Any name with Ich heiße or Ich bin, then Ich bin Ingenieur or Ingenieurin (no article, right form for the speaker) and arbeite bei Siemens.",
+      "hint_en": "bei + company.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "lesson": {
+    "lesson_id": "A1-trennbar-01",
+    "skill_ids": ["grammar.separable_verbs"],
+    "level": "A1",
+    "goal": "Use separable verbs: the verb in position 2, the prefix at the end",
+    "slides": [
+      {
+        "title": "Verbs in two parts",
+        "explanation_en": "Many German verbs have a small prefix in front: aufstehen (to get up), einkaufen (to go shopping), fernsehen (to watch TV). In a sentence the verb splits in two. The conjugated part stays in position 2, and the prefix jumps to the very end of the sentence.",
+        "examples": [
+          {"de": "Ich stehe um sieben Uhr auf.", "en": "I get up at seven o'clock.", "highlight": ["stehe", "auf"]},
+          {"de": "Wir kaufen im Supermarkt ein.", "en": "We shop at the supermarket.", "highlight": ["kaufen", "ein"]}
+        ],
+        "say_it": "Ich stehe um sieben Uhr auf.",
+        "blocks": [
+          {
+            "type": "separable_verb",
+            "infinitive": "aufstehen",
+            "prefix": "auf",
+            "sentence": "Ich stehe um sieben Uhr auf."
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "stehe", "role": "verb"},
+              {"text": "um sieben Uhr", "role": "time"},
+              {"text": "auf", "role": "verb_part"}
+            ],
+            "highlight_position": 4,
+            "caption_en": "stehe stays in position 2; the prefix auf goes to the very end."
+          }
+        ]
+      },
+      {
+        "title": "The prefix always comes last",
+        "explanation_en": "It doesn't matter how long the sentence is: the prefix is always the last word. Times, places and objects all go between the verb and the prefix.",
+        "examples": [
+          {"de": "Er ruft seine Mutter an.", "en": "He calls his mother.", "highlight": ["ruft", "an"]},
+          {"de": "Wir kaufen heute im Supermarkt ein.", "en": "We are shopping at the supermarket today.", "highlight": ["kaufen", "ein"]}
+        ],
+        "say_it": "Er ruft seine Mutter an.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Er", "role": "subject"},
+              {"text": "ruft", "role": "verb"},
+              {"text": "seine Mutter", "role": "object"},
+              {"text": "an", "role": "verb_part"}
+            ],
+            "highlight_position": 4,
+            "caption_en": "The object seine Mutter comes before the prefix an."
+          },
+          {
+            "type": "transform",
+            "before": "Ich stehe auf.",
+            "after": "Ich stehe heute um sechs Uhr auf.",
+            "label_en": "More words in the middle, auf still comes last"
+          }
+        ]
+      },
+      {
+        "title": "Common separable verbs",
+        "explanation_en": "These prefixes are separable: auf-, an-, ein-, aus-, mit-, fern-, zurück-, ab- and vorbei-. The prefix carries the stress: AUFstehen, ANrufen, EINkaufen. In the dictionary, and in the infinitive, the verb is written as one word.",
+        "examples": [
+          {"de": "Kommst du mit?", "en": "Are you coming along?", "highlight": ["Kommst", "mit"]},
+          {"de": "Ich räume mein Zimmer auf.", "en": "I tidy up my room.", "highlight": ["räume", "auf"]}
+        ],
+        "say_it": "Kommst du mit?",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Separable verbs",
+            "items": [
+              {"de": "aufstehen", "en": "to get up", "picture": "alarm_clock"},
+              {"de": "anrufen", "en": "to call (on the phone)", "picture": "telephone_receiver"},
+              {"de": "einkaufen", "en": "to go shopping", "picture": "shopping_cart"},
+              {"de": "fernsehen", "en": "to watch TV", "picture": "television"},
+              {"de": "aufräumen", "en": "to tidy up", "picture": "broom"},
+              {"de": "mitkommen", "en": "to come along", "picture": null},
+              {"de": "zurückkommen", "en": "to come back", "picture": null},
+              {"de": "anfangen", "en": "to start", "picture": null},
+              {"de": "aufhören", "en": "to stop, to end", "picture": null},
+              {"de": "ankommen", "en": "to arrive", "picture": "airplane_arrival"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Say the prefix with stress: AUFstehen, ANrufen. It helps you remember that the prefix is a separate word."
+          }
+        ]
+      },
+      {
+        "title": "Conjugate only the verb part",
+        "explanation_en": "Only the verb part gets the ending; the prefix never changes. If the verb has a stem change, it keeps it: sehen becomes sieht, so fernsehen becomes er sieht fern. The same with anfangen: der Film fängt an.",
+        "examples": [
+          {"de": "Am Abend sieht er fern.", "en": "In the evening he watches TV.", "highlight": ["sieht", "fern"]},
+          {"de": "Der Film fängt um acht Uhr an.", "en": "The film starts at eight o'clock.", "highlight": ["fängt", "an"]}
+        ],
+        "say_it": "Am Abend sieht er fern.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "fernsehen",
+            "en": "to watch TV",
+            "tense": "present",
+            "forms": {"ich": "sehe fern", "du": "siehst fern", "er_sie_es": "sieht fern", "wir": "sehen fern", "ihr": "seht fern", "sie_Sie": "sehen fern"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "sehen changes e to ie in the du and er/sie/es forms; fern always goes to the end."
+          },
+          {
+            "type": "separable_verb",
+            "infinitive": "fernsehen",
+            "prefix": "fern",
+            "sentence": "Am Abend sieht er fern."
+          }
+        ]
+      },
+      {
+        "title": "Time first: the verb stays in position 2",
+        "explanation_en": "You can start the sentence with a time. The conjugated verb still comes second, then the subject, and the prefix still goes to the end.",
+        "examples": [
+          {"de": "Am Samstag kaufen wir ein.", "en": "On Saturday we go shopping.", "highlight": ["kaufen", "ein"]},
+          {"de": "Heute rufe ich meine Oma an.", "en": "Today I am calling my grandma.", "highlight": ["rufe", "an"]}
+        ],
+        "say_it": "Am Samstag kaufen wir ein.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Am Samstag", "role": "time"},
+              {"text": "kaufen", "role": "verb"},
+              {"text": "wir", "role": "subject"},
+              {"text": "ein", "role": "verb_part"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Time in position 1, verb in position 2, subject after it, prefix at the end."
+          },
+          {
+            "type": "transform",
+            "before": "Wir kaufen am Samstag ein.",
+            "after": "Am Samstag kaufen wir ein.",
+            "label_en": "Time moves to the front; verb and prefix stay where they are"
+          }
+        ]
+      },
+      {
+        "title": "Questions with separable verbs",
+        "explanation_en": "In a W-question the verb is in position 2; in a yes/no question it is in position 1. In both, the prefix is the last word of the question.",
+        "examples": [
+          {"de": "Wann stehst du auf?", "en": "When do you get up?", "highlight": ["stehst", "auf"]},
+          {"de": "Rufst du Anna an?", "en": "Are you calling Anna?", "highlight": ["Rufst", "an"]},
+          {"de": "Wann kommt der Zug an?", "en": "When does the train arrive?", "highlight": ["kommt", "an"]}
+        ],
+        "say_it": "Wann stehst du auf?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Wann", "role": "question_word"},
+              {"text": "stehst", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "auf", "role": "verb_part"}
+            ],
+            "highlight_position": 4,
+            "caption_en": "W-question: verb in position 2, prefix at the end."
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Kommst", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "mit", "role": "verb_part"}
+            ],
+            "highlight_position": 1,
+            "caption_en": "Yes/no question: verb in position 1, prefix at the end."
+          }
+        ]
+      },
+      {
+        "title": "Plans for Saturday",
+        "explanation_en": "Listen to the dialogue. Lena and Max talk about their Saturday. Every separable verb splits: the verb in position 2 (or 1 in a yes/no question) and the prefix at the end.",
+        "examples": [
+          {"de": "Kommst du mit?", "en": "Are you coming along?", "highlight": ["Kommst", "mit"]}
+        ],
+        "say_it": "Wann fängt der Film an?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "What are you doing on Saturday?",
+            "lines": [
+              {"speaker": "Lena", "avatar": "woman", "de": "Hallo Max! Was machst du am Samstag?", "en": "Hi Max! What are you doing on Saturday?", "highlight": []},
+              {"speaker": "Max", "avatar": "man", "de": "Am Morgen kaufe ich ein. Am Nachmittag räume ich auf.", "en": "In the morning I go shopping. In the afternoon I tidy up.", "highlight": ["kaufe", "ein", "räume", "auf"]},
+              {"speaker": "Lena", "avatar": "woman", "de": "Und am Abend? Ich gehe ins Kino. Kommst du mit?", "en": "And in the evening? I'm going to the cinema. Are you coming along?", "highlight": ["Kommst", "mit"]},
+              {"speaker": "Max", "avatar": "man", "de": "Ja, gern! Wann fängt der Film an?", "en": "Yes, I'd love to! When does the film start?", "highlight": ["fängt", "an"]},
+              {"speaker": "Lena", "avatar": "woman", "de": "Er fängt um acht Uhr an und hört um zehn Uhr auf.", "en": "It starts at eight o'clock and ends at ten o'clock.", "highlight": ["fängt", "an", "hört", "auf"]},
+              {"speaker": "Max", "avatar": "man", "de": "Super, ich komme mit!", "en": "Great, I'm coming along!", "highlight": ["komme", "mit"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with separable verbs. In each case the prefix must leave the verb and go to the end of the sentence.",
+        "examples": [
+          {"de": "Ich stehe um sieben Uhr auf.", "en": "I get up at seven o'clock.", "highlight": ["stehe", "auf"]}
+        ],
+        "say_it": "Wir kaufen heute ein.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich aufstehe um sieben Uhr.", "en": null},
+            "right": {"de": "Ich stehe um sieben Uhr auf.", "en": "I get up at seven o'clock."},
+            "note_en": "The prefix auf goes to the end of the sentence."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wir einkaufen heute.", "en": null},
+            "right": {"de": "Wir kaufen heute ein.", "en": "We are going shopping today."},
+            "note_en": "The prefix ein goes to the end of the sentence."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er ruft an seine Mutter.", "en": null},
+            "right": {"de": "Er ruft seine Mutter an.", "en": "He calls his mother."},
+            "note_en": "The prefix an comes last, after the object."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Separable verbs split: the conjugated verb in position 2, the prefix at the very end",
+      "Times, places and objects go between the verb and the prefix",
+      "In a yes/no question the verb is in position 1 and the prefix still comes last",
+      "Only the verb part changes; stem changes stay: er sieht fern, der Film fängt an",
+      "Common prefixes: auf-, an-, ein-, aus-, mit-, fern-, zurück-, ab-, vorbei-"
+    ],
+    "vocab": [
+      {"de": "aufstehen", "en": "to get up", "audio": true, "picture": "alarm_clock"},
+      {"de": "anrufen", "en": "to call (on the phone)", "audio": true, "picture": "telephone_receiver"},
+      {"de": "einkaufen", "en": "to go shopping", "audio": true, "picture": "shopping_cart"},
+      {"de": "fernsehen", "en": "to watch TV", "audio": true, "picture": "television"},
+      {"de": "aufräumen", "en": "to tidy up", "audio": true, "picture": "broom"},
+      {"de": "mitkommen", "en": "to come along", "audio": true},
+      {"de": "zurückkommen", "en": "to come back", "audio": true},
+      {"de": "anfangen", "en": "to start, to begin", "audio": true},
+      {"de": "aufhören", "en": "to stop, to end", "audio": true},
+      {"de": "ankommen", "en": "to arrive", "audio": true, "picture": "airplane_arrival"},
+      {"de": "ausgehen", "en": "to go out", "audio": true},
+      {"de": "abholen", "en": "to pick up", "audio": true},
+      {"de": "vorbeikommen", "en": "to drop by", "audio": true},
+      {"de": "der Wecker", "en": "alarm clock", "audio": true, "picture": "alarm_clock"},
+      {"de": "das Telefon", "en": "telephone", "audio": true, "picture": "telephone"},
+      {"de": "der Supermarkt", "en": "supermarket", "audio": true, "picture": "shopping_cart"},
+      {"de": "der Fernseher", "en": "TV set", "audio": true, "picture": "television"},
+      {"de": "der Film", "en": "film", "audio": true, "picture": "film_projector"},
+      {"de": "das Kino", "en": "cinema", "audio": true, "picture": "cinema"},
+      {"de": "der Zug", "en": "train", "audio": true, "picture": "train"},
+      {"de": "der Morgen", "en": "morning", "audio": true, "picture": "sunrise"},
+      {"de": "der Nachmittag", "en": "afternoon", "audio": true},
+      {"de": "der Abend", "en": "evening", "audio": true, "picture": "sunset"},
+      {"de": "der Samstag", "en": "Saturday", "audio": true, "picture": "calendar"},
+      {"de": "die Mutter", "en": "mother", "audio": true, "picture": "woman"},
+      {"de": "heute", "en": "today", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-trennbar-01-01",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Complete the sentence with the right form of aufstehen.",
+      "prompt_de": "Ich ___ um sieben Uhr ___.",
+      "expected": ["Ich stehe um sieben Uhr auf."],
+      "wrong_answers": ["Ich aufstehe um sieben Uhr."],
+      "hint_en": "stehe in position 2, auf at the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-02",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Complete the sentence with the right form of einkaufen.",
+      "prompt_de": "Wir ___ heute im Supermarkt ___.",
+      "expected": ["Wir kaufen heute im Supermarkt ein."],
+      "wrong_answers": ["Wir einkaufen heute im Supermarkt."],
+      "hint_en": "The prefix ein goes to the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-03",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Complete the sentence with the right form of fernsehen.",
+      "prompt_de": "Am Abend ___ er ___.",
+      "expected": ["Am Abend sieht er fern."],
+      "wrong_answers": ["Am Abend seht er fern.", "Am Abend fernsieht er."],
+      "hint_en": "sehen has a stem change: er sieht.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-04",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Complete the question with the right form of anrufen.",
+      "prompt_de": "___ du deine Mutter ___?",
+      "expected": ["Rufst du deine Mutter an?"],
+      "wrong_answers": ["Anrufst du deine Mutter?"],
+      "hint_en": "Yes/no question: the verb comes first, the prefix last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-05",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich aufstehe um sechs Uhr.", "Ich stehe um sechs Uhr auf.", "Ich stehe auf um sechs Uhr."],
+      "expected": ["Ich stehe um sechs Uhr auf."],
+      "wrong_answers": ["Ich aufstehe um sechs Uhr.", "Ich stehe auf um sechs Uhr."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-06",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Er ruft an seine Mutter.", "Er anruft seine Mutter.", "Er ruft seine Mutter an."],
+      "expected": ["Er ruft seine Mutter an."],
+      "wrong_answers": ["Er ruft an seine Mutter.", "Er anruft seine Mutter."],
+      "hint_en": "The prefix comes after the object.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-07",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: auf / stehe / ich / um sechs Uhr",
+      "expected": ["Ich stehe um sechs Uhr auf.", "Um sechs Uhr stehe ich auf."],
+      "wrong_answers": ["Ich stehe auf um sechs Uhr."],
+      "hint_en": "The prefix is the last word.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-08",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order, starting with the time: ein / am Samstag / wir / kaufen",
+      "expected": ["Am Samstag kaufen wir ein."],
+      "wrong_answers": ["Am Samstag wir kaufen ein.", "Am Samstag wir einkaufen."],
+      "hint_en": "After the time comes the verb, then the subject.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-09",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Make a question: an / du / wann / kommst",
+      "expected": ["Wann kommst du an?"],
+      "wrong_answers": ["Wann ankommst du?", "Wann du kommst an?"],
+      "hint_en": "Question word, verb, subject, prefix.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-10",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He watches TV in the evening.",
+      "expected": ["Er sieht am Abend fern.", "Am Abend sieht er fern."],
+      "wrong_answers": ["Er fernsieht am Abend.", "Er sieht fern am Abend."],
+      "hint_en": "fernsehen: er sieht ... fern.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-11",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The film starts at eight o'clock.",
+      "expected": ["Der Film fängt um acht Uhr an.", "Um acht Uhr fängt der Film an."],
+      "wrong_answers": ["Der Film anfängt um acht Uhr.", "Der Film fängt an um acht Uhr.", "Der Film fangt um acht Uhr an."],
+      "hint_en": "anfangen has a stem change: er fängt ... an.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-12",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich räume heute mein Zimmer auf.",
+      "expected": ["Ich räume heute mein Zimmer auf."],
+      "wrong_answers": ["Ich aufräume heute mein Zimmer."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-13",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When does Anna get up?",
+      "audio_de": "Anna steht um halb sieben auf.",
+      "choices": ["um sechs Uhr", "um halb sieben", "um sieben Uhr"],
+      "expected": ["um halb sieben"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-14",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Tom do in the evening?",
+      "audio_de": "Am Abend sieht Tom fern.",
+      "choices": ["Er sieht fern.", "Er kauft ein.", "Er räumt auf."],
+      "expected": ["Er sieht fern."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-15",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which sentence do you hear?",
+      "audio_de": "Kommst du mit?",
+      "choices": ["Kommst du mit?", "Kommst du an?", "Kommst du zurück?"],
+      "expected": ["Kommst du mit?"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-16",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. When does Mia's train arrive?",
+      "choices": ["um vier Uhr", "um fünf Uhr", "um sechs Uhr"],
+      "expected": ["um fünf Uhr"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Coming home",
+          "lines": [
+            {"speaker": "Mia", "avatar": "girl", "de": "Hallo Papa! Ich komme heute nach Hause.", "en": "Hi Dad! I'm coming home today.", "highlight": []},
+            {"speaker": "Papa", "avatar": "man", "de": "Super! Wann kommst du an?", "en": "Great! When do you arrive?", "highlight": ["kommst", "an"]},
+            {"speaker": "Mia", "avatar": "girl", "de": "Der Zug kommt um fünf Uhr an.", "en": "The train arrives at five o'clock.", "highlight": ["kommt", "an"]},
+            {"speaker": "Papa", "avatar": "man", "de": "Gut. Dann kaufe ich ein und wir kochen zusammen.", "en": "Good. Then I'll go shopping and we'll cook together.", "highlight": ["kaufe", "ein"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-17",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich stehe um sieben Uhr auf.",
+      "expected": ["Ich stehe um sieben Uhr auf."],
+      "wrong_answers": ["Ich aufstehe um sieben Uhr."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-18",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir kaufen heute ein.",
+      "expected": ["Wir kaufen heute ein."],
+      "wrong_answers": ["Wir einkaufen heute."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-19",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er ruft seine Mutter an.",
+      "expected": ["Er ruft seine Mutter an."],
+      "wrong_answers": ["Er ruft an seine Mutter."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-20",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say when you get up.",
+      "prompt_de": "Wann stehst du auf?",
+      "expected": ["Ich stehe um sieben Uhr auf.", "Ich stehe um sechs Uhr auf."],
+      "wrong_answers": ["Ich aufstehe um sieben Uhr.", "Ich aufstehe um sechs Uhr."],
+      "accept_rule": "Any time with aufstehen split correctly: stehe in position 2, auf at the end.",
+      "hint_en": "Ich stehe um ... Uhr auf.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-21",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you do in the evening. Start with \"Am Abend ...\".",
+      "prompt_de": "Was machst du am Abend?",
+      "expected": ["Am Abend sehe ich fern.", "Am Abend räume ich auf.", "Am Abend rufe ich meine Mutter an."],
+      "wrong_answers": ["Am Abend ich sehe fern.", "Am Abend fernsehe ich."],
+      "accept_rule": "Any sentence starting with Am Abend, a separable verb in position 2, then the subject, and the prefix at the end.",
+      "hint_en": "After Am Abend the verb comes next.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-22",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: Are you coming along? (du)",
+      "expected": ["Kommst du mit?"],
+      "wrong_answers": ["Mitkommst du?"],
+      "hint_en": "mitkommen: the verb first, mit at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-23",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Lena does today: she gets up, goes shopping and watches TV. Start with \"Lena ...\".",
+      "expected": ["Lena steht auf, kauft ein und sieht fern."],
+      "wrong_answers": ["Lena aufsteht, einkauft und fernsieht."],
+      "accept_rule": "Lena + the three activities, each verb conjugated for sie (steht, kauft, sieht) with its prefix after it.",
+      "hint_en": "aufstehen, einkaufen, fernsehen.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "alarm_clock", "label_de": null},
+            {"picture": "shopping_cart", "label_de": null},
+            {"picture": "television", "label_de": null}
+          ],
+          "caption_en": "Lena's day"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-trennbar-01-24",
+      "lesson_id": "A1-trennbar-01",
+      "skill_id": "grammar.separable_verbs",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend asks about your Saturday. Say that you go shopping in the morning and watch TV in the evening.",
+      "prompt_de": "Was machst du am Samstag?",
+      "expected": ["Am Morgen kaufe ich ein und am Abend sehe ich fern.", "Ich kaufe am Morgen ein und am Abend sehe ich fern."],
+      "wrong_answers": ["Am Morgen ich kaufe ein und am Abend ich sehe fern.", "Am Morgen einkaufe ich und am Abend fernsehe ich."],
+      "accept_rule": "Both activities, each with the verb in position 2 and the prefix at the end of its clause.",
+      "hint_en": "einkaufen and fernsehen both split.",
+      "difficulty": 3
+    }
+  ]
+}

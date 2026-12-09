@@ -1,0 +1,563 @@
+{
+  "lesson": {
+    "lesson_id": "A1-perfekt-02",
+    "skill_ids": ["grammar.perfekt_sein"],
+    "level": "A1",
+    "goal": "Use sein in the Perfekt for movement, change of state, sein and bleiben",
+    "slides": [
+      {
+        "title": "Some verbs take sein",
+        "explanation_en": "Most verbs build the Perfekt with haben. But verbs of moving from one place to another use sein instead: gehen, fahren, kommen, fliegen, laufen. The sentence frame is the same: sein in position 2, the participle at the end.",
+        "examples": [
+          {"de": "Ich bin nach Berlin gefahren.", "en": "I went to Berlin.", "highlight": ["bin", "gefahren"]},
+          {"de": "Wir sind ins Kino gegangen.", "en": "We went to the cinema.", "highlight": ["sind", "gegangen"]}
+        ],
+        "say_it": "Ich bin nach Berlin gefahren.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "bin", "role": "verb"},
+              {"text": "nach Berlin", "role": "place"},
+              {"text": "gefahren", "role": "verb_part"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "bin is in position 2, the participle gefahren goes to the end."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Ask yourself: does the person move from A to B? Then use sein."
+          }
+        ]
+      },
+      {
+        "title": "sein does the work",
+        "explanation_en": "Now sein changes with the person: ich bin, du bist, er ist, wir sind, ihr seid, sie sind. The participle stays the same for everyone.",
+        "examples": [
+          {"de": "Wann bist du gekommen?", "en": "When did you come?", "highlight": ["bist", "gekommen"]},
+          {"de": "Seid ihr mit dem Zug gefahren?", "en": "Did you go by train?", "highlight": ["Seid", "gefahren"]}
+        ],
+        "say_it": "Wann bist du gekommen?",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "gehen",
+            "en": "to go, to walk",
+            "tense": "perfect",
+            "forms": {"ich": "bin gegangen", "du": "bist gegangen", "er_sie_es": "ist gegangen", "wir": "sind gegangen", "ihr": "seid gegangen", "sie_Sie": "sind gegangen"},
+            "highlight": ["ihr"],
+            "irregular_note_en": "The helper verb is sein: bin, bist, ist, sind, seid, sind. Watch ihr seid. gegangen never changes."
+          }
+        ]
+      },
+      {
+        "title": "Verbs of movement",
+        "explanation_en": "These verbs all describe moving from one place to another, so they take sein. Most of their participles end in -en. Regular verbs like wandern and reisen end in -t but still take sein.",
+        "examples": [
+          {"de": "Sie ist nach Spanien geflogen.", "en": "She flew to Spain.", "highlight": ["ist", "geflogen"]},
+          {"de": "Er ist nach Hause gelaufen.", "en": "He walked home.", "highlight": ["ist", "gelaufen"]},
+          {"de": "Wir sind am Sonntag gewandert.", "en": "We went hiking on Sunday.", "highlight": ["sind", "gewandert"]}
+        ],
+        "say_it": "Sie ist nach Spanien geflogen.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Movement verbs with sein",
+            "items": [
+              {"de": "gehen – ist gegangen", "en": "to go, to walk", "picture": "person_walking"},
+              {"de": "fahren – ist gefahren", "en": "to go (by vehicle), to drive", "picture": "automobile"},
+              {"de": "kommen – ist gekommen", "en": "to come", "picture": null},
+              {"de": "fliegen – ist geflogen", "en": "to fly", "picture": "airplane_departure"},
+              {"de": "laufen – ist gelaufen", "en": "to run, to walk", "picture": "person_running"},
+              {"de": "wandern – ist gewandert", "en": "to hike", "picture": "hiking_boot"},
+              {"de": "reisen – ist gereist", "en": "to travel", "picture": "luggage"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Change of state, sein and bleiben",
+        "explanation_en": "Verbs that describe a change of state also take sein: aufstehen (from lying to standing) and einschlafen (from awake to asleep). Two more verbs take sein even though nothing moves: sein itself and bleiben.",
+        "examples": [
+          {"de": "Er ist um sechs Uhr aufgestanden.", "en": "He got up at six o'clock.", "highlight": ["ist", "aufgestanden"]},
+          {"de": "Ich bin um elf Uhr eingeschlafen.", "en": "I fell asleep at eleven o'clock.", "highlight": ["bin", "eingeschlafen"]},
+          {"de": "Sie ist zu Hause geblieben.", "en": "She stayed at home.", "highlight": ["ist", "geblieben"]},
+          {"de": "Ich bin noch nie in Berlin gewesen.", "en": "I have never been to Berlin.", "highlight": ["bin", "gewesen"]}
+        ],
+        "say_it": "Sie ist zu Hause geblieben.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich stehe um sechs Uhr auf.",
+            "after": "Ich bin um sechs Uhr aufgestanden.",
+            "label_en": "aufstehen takes sein: auf + ge + standen"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "For the past of sein you will soon learn a shorter form, war. For now: ist gewesen."
+          }
+        ]
+      },
+      {
+        "title": "haben or sein?",
+        "explanation_en": "Movement from A to B or a change of state: sein. Everything else: haben. You can even mix both in one sentence.",
+        "examples": [
+          {"de": "Ich habe ein Buch gelesen.", "en": "I read a book.", "highlight": ["habe", "gelesen"]},
+          {"de": "Ich bin nach Hause gefahren.", "en": "I went home.", "highlight": ["bin", "gefahren"]},
+          {"de": "Wir sind ins Restaurant gegangen und haben Pizza gegessen.", "en": "We went to the restaurant and ate pizza.", "highlight": ["sind", "gegangen", "haben", "gegessen"]}
+        ],
+        "say_it": "Wir sind ins Restaurant gegangen und haben Pizza gegessen.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Wann", "role": "question_word"},
+              {"text": "seid", "role": "verb"},
+              {"text": "ihr", "role": "subject"},
+              {"text": "nach Hause", "role": "place"},
+              {"text": "gekommen", "role": "verb_part"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "In a question the helper sein is still in position 2, the participle still last."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "From A to B, or from one state to another: sein. Everything else: haben."
+          }
+        ]
+      },
+      {
+        "title": "Back from a trip",
+        "explanation_en": "Listen to Mia telling Jonas about her trip. Notice which verbs take sein and which take haben.",
+        "examples": [
+          {"de": "Ich bin nach Hamburg gefahren.", "en": "I went to Hamburg.", "highlight": ["bin", "gefahren"]}
+        ],
+        "say_it": "Ich bin nach Hamburg gefahren.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "A weekend in Hamburg",
+            "lines": [
+              {"speaker": "Jonas", "avatar": "man", "de": "Hallo Mia! Wo bist du am Wochenende gewesen?", "en": "Hi Mia! Where were you at the weekend?", "highlight": ["bist", "gewesen"]},
+              {"speaker": "Mia", "avatar": "woman", "de": "Ich bin nach Hamburg gefahren.", "en": "I went to Hamburg.", "highlight": ["bin", "gefahren"]},
+              {"speaker": "Jonas", "avatar": "man", "de": "Bist du mit dem Zug gefahren?", "en": "Did you go by train?", "highlight": ["Bist", "gefahren"]},
+              {"speaker": "Mia", "avatar": "woman", "de": "Nein, mit dem Auto. Meine Schwester ist auch mitgekommen.", "en": "No, by car. My sister came along too.", "highlight": ["ist", "mitgekommen"]},
+              {"speaker": "Jonas", "avatar": "man", "de": "Was habt ihr in Hamburg gemacht?", "en": "What did you do in Hamburg?", "highlight": ["habt", "gemacht"]},
+              {"speaker": "Mia", "avatar": "woman", "de": "Wir sind viel gelaufen und haben Fisch gegessen.", "en": "We walked a lot and ate fish.", "highlight": ["sind", "gelaufen", "haben", "gegessen"]},
+              {"speaker": "Jonas", "avatar": "man", "de": "Und wann seid ihr zurückgekommen?", "en": "And when did you come back?", "highlight": ["seid", "zurückgekommen"]},
+              {"speaker": "Mia", "avatar": "woman", "de": "Gestern Abend. Heute bin ich sehr müde!", "en": "Yesterday evening. Today I'm very tired!", "highlight": []}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: haben with a movement verb, and a regular ending on the irregular verb aufstehen.",
+        "examples": [
+          {"de": "Ich bin nach Hause gegangen.", "en": "I went home.", "highlight": ["bin"]}
+        ],
+        "say_it": "Ich bin nach Berlin gefahren.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich habe nach Berlin gefahren.", "en": null},
+            "right": {"de": "Ich bin nach Berlin gefahren.", "en": "I went to Berlin."},
+            "note_en": "fahren (going somewhere) takes sein."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wir haben ins Kino gegangen.", "en": null},
+            "right": {"de": "Wir sind ins Kino gegangen.", "en": "We went to the cinema."},
+            "note_en": "gehen takes sein."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er ist um sechs Uhr aufgesteht.", "en": null},
+            "right": {"de": "Er ist um sechs Uhr aufgestanden.", "en": "He got up at six o'clock."},
+            "note_en": "aufstehen is irregular: aufgestanden."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Movement from A to B (gehen, fahren, kommen, fliegen, laufen) takes sein in the Perfekt",
+      "Change of state (aufstehen, einschlafen), sein and bleiben also take sein",
+      "sein in position 2 (bin, bist, ist, sind, seid, sind), the participle at the end",
+      "Everything else takes haben: Ich bin ins Restaurant gegangen und habe Pizza gegessen"
+    ],
+    "vocab": [
+      {"de": "gehen, ist gegangen", "en": "to go, to walk", "audio": true, "picture": "person_walking"},
+      {"de": "fahren, ist gefahren", "en": "to go (by vehicle), to drive", "audio": true, "picture": "automobile"},
+      {"de": "kommen, ist gekommen", "en": "to come", "audio": true},
+      {"de": "fliegen, ist geflogen", "en": "to fly", "audio": true, "picture": "airplane_departure"},
+      {"de": "laufen, ist gelaufen", "en": "to run, to walk", "audio": true, "picture": "person_running"},
+      {"de": "wandern, ist gewandert", "en": "to hike", "audio": true, "picture": "hiking_boot"},
+      {"de": "reisen, ist gereist", "en": "to travel", "audio": true, "picture": "luggage"},
+      {"de": "aufstehen, ist aufgestanden", "en": "to get up", "audio": true, "picture": "alarm_clock"},
+      {"de": "einschlafen, ist eingeschlafen", "en": "to fall asleep", "audio": true, "picture": "person_in_bed"},
+      {"de": "aufwachen, ist aufgewacht", "en": "to wake up", "audio": true, "picture": "sunrise"},
+      {"de": "bleiben, ist geblieben", "en": "to stay", "audio": true},
+      {"de": "sein, ist gewesen", "en": "to be", "audio": true},
+      {"de": "mitkommen, ist mitgekommen", "en": "to come along", "audio": true},
+      {"de": "zurückkommen, ist zurückgekommen", "en": "to come back", "audio": true},
+      {"de": "ankommen, ist angekommen", "en": "to arrive", "audio": true, "picture": "airplane_arrival"},
+      {"de": "nach Hause", "en": "home (going home)", "audio": true, "picture": "house"},
+      {"de": "zu Hause", "en": "at home", "audio": true, "picture": "house_with_garden"},
+      {"de": "der Urlaub", "en": "holiday", "audio": true, "picture": "beach_with_umbrella"},
+      {"de": "die Reise", "en": "trip, journey", "audio": true, "picture": "world_map"},
+      {"de": "der Zug", "en": "train", "audio": true, "picture": "high_speed_train"},
+      {"de": "das Flugzeug", "en": "plane", "audio": true, "picture": "airplane"},
+      {"de": "das Auto", "en": "car", "audio": true, "picture": "automobile"},
+      {"de": "das Kino", "en": "cinema", "audio": true, "picture": "cinema"},
+      {"de": "der Bahnhof", "en": "station", "audio": true, "picture": "station"},
+      {"de": "gestern Abend", "en": "yesterday evening", "audio": true},
+      {"de": "müde", "en": "tired", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-perfekt-02-01",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Ich ___ nach Berlin gefahren.",
+      "expected": ["Ich bin nach Berlin gefahren."],
+      "wrong_answers": ["Ich habe nach Berlin gefahren.", "Ich ist nach Berlin gefahren."],
+      "hint_en": "ich goes with bin.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-02",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben or sein.",
+      "prompt_de": "Wir ___ ins Kino gegangen.",
+      "expected": ["Wir sind ins Kino gegangen."],
+      "wrong_answers": ["Wir haben ins Kino gegangen."],
+      "hint_en": "gehen is movement from A to B.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-03",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben or sein.",
+      "prompt_de": "Er ___ eine Pizza gegessen.",
+      "expected": ["Er hat eine Pizza gegessen."],
+      "wrong_answers": ["Er ist eine Pizza gegessen."],
+      "hint_en": "Does eating move you from A to B?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-04",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of aufstehen.",
+      "prompt_de": "Er ist um sechs Uhr ___.",
+      "expected": ["Er ist um sechs Uhr aufgestanden."],
+      "wrong_answers": ["Er ist um sechs Uhr aufgesteht.", "Er ist um sechs Uhr geaufstanden."],
+      "hint_en": "aufstehen is separable and irregular.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-05",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of bleiben.",
+      "prompt_de": "Sie ist zu Hause ___.",
+      "expected": ["Sie ist zu Hause geblieben."],
+      "wrong_answers": ["Sie ist zu Hause gebleibt."],
+      "hint_en": "bleiben is irregular: the participle ends in -en.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-06",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben or sein.",
+      "prompt_de": "Wann ___ du gekommen?",
+      "expected": ["Wann bist du gekommen?"],
+      "wrong_answers": ["Wann hast du gekommen?"],
+      "hint_en": "kommen takes sein; du goes with bist.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-07",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right helper verb.",
+      "prompt_de": "Ihr ___ nach Spanien geflogen.",
+      "choices": ["seid", "sind", "habt"],
+      "expected": ["seid"],
+      "wrong_answers": ["habt"],
+      "hint_en": "fliegen takes sein; ihr goes with seid.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-08",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich habe nach Hause gegangen.", "Ich bin nach Hause gegangen.", "Ich bin nach Hause gegeht."],
+      "expected": ["Ich bin nach Hause gegangen."],
+      "wrong_answers": ["Ich habe nach Hause gegangen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-09",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: bin / ich / nach Hamburg / gefahren / gestern",
+      "expected": ["Ich bin gestern nach Hamburg gefahren.", "Gestern bin ich nach Hamburg gefahren."],
+      "wrong_answers": ["Ich bin gestern gefahren nach Hamburg.", "Gestern ich bin nach Hamburg gefahren."],
+      "hint_en": "bin in position 2, the participle at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-10",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order to make a question: seid / wann / ihr / aufgestanden",
+      "expected": ["Wann seid ihr aufgestanden?"],
+      "wrong_answers": ["Wann ihr seid aufgestanden?"],
+      "hint_en": "Question word first, then the helper verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-11",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She stayed at home.",
+      "expected": ["Sie ist zu Hause geblieben."],
+      "wrong_answers": ["Sie hat zu Hause geblieben.", "Sie ist zu Hause gebleibt."],
+      "hint_en": "bleiben takes sein.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-12",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We flew to Spain and ate a lot of fish.",
+      "expected": ["Wir sind nach Spanien geflogen und haben viel Fisch gegessen.", "Wir sind nach Spanien geflogen und wir haben viel Fisch gegessen."],
+      "wrong_answers": ["Wir haben nach Spanien geflogen und haben viel Fisch gegessen.", "Wir sind nach Spanien geflogen und sind viel Fisch gegessen."],
+      "hint_en": "fliegen takes sein, essen takes haben.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-13",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wir sind ins Kino gegangen.",
+      "expected": ["Wir sind ins Kino gegangen."],
+      "wrong_answers": ["Wir haben ins Kino gegangen."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-14",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How did Paul travel to Munich?",
+      "audio_de": "Paul ist mit dem Zug nach München gefahren.",
+      "choices": ["mit dem Zug", "mit dem Auto", "mit dem Flugzeug"],
+      "expected": ["mit dem Zug"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-15",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What time did she get up today?",
+      "audio_de": "Heute ist sie um halb sieben aufgestanden.",
+      "choices": ["um 6:30", "um 7:30", "um 6:00"],
+      "expected": ["um 6:30"],
+      "hint_en": "halb sieben is half an hour before seven.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-16",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What did Lukas do at the weekend?",
+      "choices": ["Er ist nach Österreich gefahren und gewandert.", "Er ist zu Hause geblieben.", "Er ist nach Berlin geflogen."],
+      "expected": ["Er ist nach Österreich gefahren und gewandert."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "A weekend away",
+          "lines": [
+            {"speaker": "Sara", "avatar": "woman", "de": "Lukas, was hast du am Wochenende gemacht?", "en": "Lukas, what did you do at the weekend?", "highlight": ["hast", "gemacht"]},
+            {"speaker": "Lukas", "avatar": "man", "de": "Ich bin nach Österreich gefahren.", "en": "I went to Austria.", "highlight": ["bin", "gefahren"]},
+            {"speaker": "Sara", "avatar": "woman", "de": "Bist du allein gefahren?", "en": "Did you go on your own?", "highlight": ["Bist", "gefahren"]},
+            {"speaker": "Lukas", "avatar": "man", "de": "Nein, mein Bruder ist mitgekommen. Wir sind viel gewandert.", "en": "No, my brother came along. We hiked a lot.", "highlight": ["ist", "mitgekommen", "sind", "gewandert"]},
+            {"speaker": "Sara", "avatar": "woman", "de": "Und wann seid ihr zurückgekommen?", "en": "And when did you come back?", "highlight": ["seid", "zurückgekommen"]},
+            {"speaker": "Lukas", "avatar": "man", "de": "Am Sonntag. Wir sind sehr spät angekommen.", "en": "On Sunday. We arrived very late.", "highlight": ["sind", "angekommen"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-17",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did Max do on Saturday?",
+      "audio_de": "Max ist am Samstag zu Hause geblieben und hat gelesen.",
+      "choices": ["Er ist zu Hause geblieben.", "Er ist ins Kino gegangen.", "Er ist zu seiner Oma gefahren."],
+      "expected": ["Er ist zu Hause geblieben."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-18",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich bin nach Hause gegangen.",
+      "expected": ["Ich bin nach Hause gegangen."],
+      "wrong_answers": ["Ich habe nach Hause gegangen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-19",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir sind mit dem Zug gefahren.",
+      "expected": ["Wir sind mit dem Zug gefahren."],
+      "wrong_answers": ["Wir haben mit dem Zug gefahren."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-20",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er ist um sieben Uhr aufgestanden.",
+      "expected": ["Er ist um sieben Uhr aufgestanden."],
+      "wrong_answers": ["Er ist um sieben Uhr aufgesteht.", "Er hat um sieben Uhr aufgestanden."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-21",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I flew to Berlin.",
+      "expected": ["Ich bin nach Berlin geflogen."],
+      "wrong_answers": ["Ich habe nach Berlin geflogen.", "Ich bin nach Berlin gefliegt."],
+      "hint_en": "fliegen takes sein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-22",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say when you got up today.",
+      "prompt_de": "Wann bist du heute aufgestanden?",
+      "expected": ["Ich bin um sechs Uhr aufgestanden.", "Ich bin um sieben Uhr aufgestanden.", "Ich bin um acht Uhr aufgestanden."],
+      "wrong_answers": ["Ich habe um sieben Uhr aufgestanden.", "Ich bin um sieben Uhr aufgesteht."],
+      "accept_rule": "Ich bin + um + any time + aufgestanden (or Heute bin ich um ... aufgestanden).",
+      "hint_en": "aufstehen takes sein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-23",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you did at the weekend: where you went, or that you stayed at home.",
+      "prompt_de": "Was hast du am Wochenende gemacht?",
+      "expected": ["Ich bin ins Kino gegangen.", "Ich bin nach Hause gefahren.", "Ich bin zu Hause geblieben.", "Ich bin gewandert."],
+      "wrong_answers": ["Ich habe ins Kino gegangen.", "Ich habe zu Hause geblieben.", "Ich habe gewandert."],
+      "accept_rule": "Any Perfekt sentence; movement verbs and bleiben take sein (bin), other verbs take haben, participle at the end.",
+      "hint_en": "gehen, fahren, wandern and bleiben take sein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-24",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Lisa did this morning. Start with \"Lisa ist ...\".",
+      "expected": ["Lisa ist aufgestanden, gelaufen und mit dem Bus gefahren."],
+      "wrong_answers": ["Lisa hat aufgestanden, gelaufen und mit dem Bus gefahren.", "Lisa ist aufgesteht, gelaufen und mit dem Bus gefahren."],
+      "accept_rule": "Lisa ist + aufgestanden, gelaufen and (mit dem Bus) gefahren, all with sein.",
+      "hint_en": "All three verbs take sein.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "alarm_clock", "label_de": null},
+            {"picture": "woman_running", "label_de": null},
+            {"picture": "bus", "label_de": null}
+          ],
+          "caption_en": "What did Lisa do this morning?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-02-25",
+      "lesson_id": "A1-perfekt-02",
+      "skill_id": "grammar.perfekt_sein",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend asks about your holiday. Say that you flew to Italy and stayed for one week.",
+      "prompt_de": "Was hast du im Urlaub gemacht?",
+      "expected": ["Ich bin nach Italien geflogen und bin eine Woche geblieben.", "Ich bin nach Italien geflogen und eine Woche geblieben."],
+      "wrong_answers": ["Ich habe nach Italien geflogen und habe eine Woche geblieben.", "Ich bin nach Italien geflogen und habe eine Woche geblieben."],
+      "accept_rule": "Both parts in the Perfekt with sein: geflogen and geblieben at the end.",
+      "hint_en": "fliegen and bleiben both take sein.",
+      "difficulty": 3
+    }
+  ]
+}

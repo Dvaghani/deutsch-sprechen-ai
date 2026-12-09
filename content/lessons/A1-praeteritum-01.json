@@ -1,0 +1,580 @@
+{
+  "lesson": {
+    "lesson_id": "A1-praeteritum-01",
+    "skill_ids": ["grammar.praeteritum_sein_haben"],
+    "level": "A1",
+    "goal": "Say where you were and what you had with war and hatte",
+    "slides": [
+      {
+        "title": "war and hatte instead of the Perfekt",
+        "explanation_en": "For most verbs Germans use the Perfekt to talk about the past. sein and haben are different: speakers usually use the short past form (Präteritum), war and hatte, even in conversation. It is one word, so there is nothing at the end of the sentence.",
+        "examples": [
+          {"de": "Ich war gestern krank.", "en": "I was ill yesterday.", "highlight": ["war"]},
+          {"de": "Wir hatten keine Zeit.", "en": "We had no time.", "highlight": ["hatten"]}
+        ],
+        "say_it": "Ich war gestern krank.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich bin gestern krank gewesen.",
+            "after": "Ich war gestern krank.",
+            "label_en": "bin ... gewesen becomes war: shorter and more common"
+          },
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "Ich habe keine Zeit gehabt is not wrong, but most Germans simply say Ich hatte keine Zeit."
+          }
+        ]
+      },
+      {
+        "title": "sein in the past: war",
+        "explanation_en": "ich war and er/sie/es war are the same form, with no ending. The other forms add the usual endings: du warst, wir waren, ihr wart, sie/Sie waren.",
+        "examples": [
+          {"de": "Wo warst du am Wochenende?", "en": "Where were you at the weekend?", "highlight": ["warst"]},
+          {"de": "Das Wetter war schön.", "en": "The weather was nice.", "highlight": ["war"]},
+          {"de": "Ihr wart im Kino.", "en": "You were at the cinema.", "highlight": ["wart"]}
+        ],
+        "say_it": "Wo warst du am Wochenende?",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "sein",
+            "en": "to be",
+            "tense": "praeteritum",
+            "forms": {"ich": "war", "du": "warst", "er_sie_es": "war", "wir": "waren", "ihr": "wart", "sie_Sie": "waren"},
+            "highlight": ["ich", "er_sie_es"],
+            "irregular_note_en": "ich war and er/sie/es war: same form, no ending."
+          }
+        ]
+      },
+      {
+        "title": "haben in the past: hatte",
+        "explanation_en": "haben works the same way: ich hatte and er/sie/es hatte are the same. The other forms add -st, -n or -t: du hattest, wir hatten, ihr hattet, sie/Sie hatten.",
+        "examples": [
+          {"de": "Hattest du Hunger?", "en": "Were you hungry?", "highlight": ["Hattest"]},
+          {"de": "Er hatte Kopfschmerzen.", "en": "He had a headache.", "highlight": ["hatte"]},
+          {"de": "Wir hatten Glück.", "en": "We were lucky.", "highlight": ["hatten"]}
+        ],
+        "say_it": "Wir hatten Glück.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "haben",
+            "en": "to have",
+            "tense": "praeteritum",
+            "forms": {"ich": "hatte", "du": "hattest", "er_sie_es": "hatte", "wir": "hatten", "ihr": "hattet", "sie_Sie": "hatten"},
+            "highlight": ["ich", "er_sie_es"],
+            "irregular_note_en": "ich hatte and er/sie/es hatte: same form. Don't mix up wir hatten and ihr hattet."
+          }
+        ]
+      },
+      {
+        "title": "Where were you? How was it?",
+        "explanation_en": "Use war with a place to say where you were, and with an adjective to say how something was. Ask with Wo warst du? and Wie war ...?",
+        "examples": [
+          {"de": "Ich war im Büro.", "en": "I was at the office.", "highlight": ["war"]},
+          {"de": "Wie war der Urlaub?", "en": "How was the holiday?", "highlight": ["war"]},
+          {"de": "Der Film war langweilig.", "en": "The film was boring.", "highlight": ["war"]}
+        ],
+        "say_it": "Wie war der Urlaub?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Wo", "role": "question_word"},
+              {"text": "warst", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "am Wochenende", "role": "time"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "warst is a normal verb in position 2. Nothing goes to the end."
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "How was it?",
+            "items": [
+              {"de": "schön", "en": "nice, beautiful", "picture": "sun"},
+              {"de": "toll", "en": "great", "picture": "thumbs_up"},
+              {"de": "langweilig", "en": "boring", "picture": null},
+              {"de": "kalt", "en": "cold", "picture": "snowflake"},
+              {"de": "krank", "en": "ill", "picture": "face_with_thermometer"},
+              {"de": "müde", "en": "tired", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What you had: hatte",
+        "explanation_en": "hatte works like haben: it often comes with a noun. Many everyday phrases use it: Hunger haben, Durst haben, keine Zeit haben, Fieber haben, Glück haben, einen Termin haben.",
+        "examples": [
+          {"de": "Ich hatte Fieber.", "en": "I had a temperature.", "highlight": ["hatte"]},
+          {"de": "Sie hatte am Montag einen Termin.", "en": "She had an appointment on Monday.", "highlight": ["hatte"]}
+        ],
+        "say_it": "Ich hatte keine Zeit.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Things you can have",
+            "items": [
+              {"de": "die Zeit", "en": "time", "picture": "hourglass_not_done"},
+              {"de": "der Hunger", "en": "hunger", "picture": "fork_and_knife_with_plate"},
+              {"de": "der Durst", "en": "thirst", "picture": "cup_with_straw"},
+              {"de": "das Fieber", "en": "fever, temperature", "picture": "thermometer"},
+              {"de": "die Kopfschmerzen (Pl.)", "en": "headache", "picture": null},
+              {"de": "der Termin", "en": "appointment", "picture": "spiral_calendar"},
+              {"de": "das Glück", "en": "luck", "picture": "four_leaf_clover"}
+            ]
+          },
+          {
+            "type": "transform",
+            "before": "Ich habe keine Zeit.",
+            "after": "Ich hatte keine Zeit.",
+            "label_en": "habe becomes hatte"
+          }
+        ]
+      },
+      {
+        "title": "war and hatte with the Perfekt",
+        "explanation_en": "In a story about the past, mix both: war and hatte for sein and haben, the Perfekt for all other verbs.",
+        "examples": [
+          {"de": "Am Samstag war ich in Köln. Ich habe den Dom gesehen.", "en": "On Saturday I was in Cologne. I saw the cathedral.", "highlight": ["war", "habe", "gesehen"]},
+          {"de": "Ich hatte Hunger und habe eine Pizza gegessen.", "en": "I was hungry and ate a pizza.", "highlight": ["hatte", "habe", "gegessen"]}
+        ],
+        "say_it": "Ich hatte Hunger und habe eine Pizza gegessen.",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "sein and haben: war and hatte. Every other verb: Perfekt."
+          }
+        ]
+      },
+      {
+        "title": "Monday at the office",
+        "explanation_en": "Listen to two colleagues on Monday morning. They use the formal Sie. Notice war, waren, hatte and hatten.",
+        "examples": [
+          {"de": "Wie war Ihr Wochenende?", "en": "How was your weekend?", "highlight": ["war"]}
+        ],
+        "say_it": "Wie war Ihr Wochenende?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "How was your weekend?",
+            "lines": [
+              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Guten Morgen, Herr Klein! Wie war Ihr Wochenende?", "en": "Good morning, Mr Klein! How was your weekend?", "highlight": ["war"]},
+              {"speaker": "Herr Klein", "avatar": "man_office_worker", "de": "Leider nicht so gut. Ich war krank.", "en": "Not so good, unfortunately. I was ill.", "highlight": ["war"]},
+              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Oh nein! Was hatten Sie denn?", "en": "Oh no! What was wrong?", "highlight": ["hatten"]},
+              {"speaker": "Herr Klein", "avatar": "man_office_worker", "de": "Ich hatte Fieber und Kopfschmerzen. Und Ihr Wochenende?", "en": "I had a temperature and a headache. And your weekend?", "highlight": ["hatte"]},
+              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Es war schön. Wir waren in Köln.", "en": "It was nice. We were in Cologne.", "highlight": ["war", "waren"]},
+              {"speaker": "Herr Klein", "avatar": "man_office_worker", "de": "Wie war das Wetter?", "en": "How was the weather?", "highlight": ["war"]},
+              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Toll! Wir hatten Glück.", "en": "Great! We were lucky.", "highlight": ["hatten"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: the wrong ending for the person. Remember: ich and er/sie/es have no ending; du takes -st; wir and sie/Sie take -en.",
+        "examples": [
+          {"de": "Ich war krank.", "en": "I was ill.", "highlight": ["war"]}
+        ],
+        "say_it": "Wir hatten keine Zeit.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich warst krank.", "en": null},
+            "right": {"de": "Ich war krank.", "en": "I was ill."},
+            "note_en": "ich takes war."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wir hattet keine Zeit.", "en": null},
+            "right": {"de": "Wir hatten keine Zeit.", "en": "We had no time."},
+            "note_en": "wir takes hatten."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wo war du?", "en": null},
+            "right": {"de": "Wo warst du?", "en": "Where were you?"},
+            "note_en": "du takes warst, with -st."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "For sein and haben, use the short past even when speaking: war and hatte",
+      "sein: war, warst, war, waren, wart, waren",
+      "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+      "ich and er/sie/es have the same form with no ending; all other verbs use the Perfekt"
+    ],
+    "vocab": [
+      {"de": "ich war", "en": "I was", "audio": true},
+      {"de": "ich hatte", "en": "I had", "audio": true},
+      {"de": "gestern", "en": "yesterday", "audio": true},
+      {"de": "vorgestern", "en": "the day before yesterday", "audio": true},
+      {"de": "das Wochenende", "en": "weekend", "audio": true},
+      {"de": "krank", "en": "ill", "audio": true, "picture": "face_with_thermometer"},
+      {"de": "müde", "en": "tired", "audio": true},
+      {"de": "schön", "en": "nice, beautiful", "audio": true, "picture": "sun"},
+      {"de": "toll", "en": "great", "audio": true, "picture": "thumbs_up"},
+      {"de": "langweilig", "en": "boring", "audio": true},
+      {"de": "kalt", "en": "cold", "audio": true, "picture": "snowflake"},
+      {"de": "warm", "en": "warm", "audio": true},
+      {"de": "das Wetter", "en": "weather", "audio": true, "picture": "sun_behind_cloud"},
+      {"de": "der Urlaub", "en": "holiday", "audio": true, "picture": "beach_with_umbrella"},
+      {"de": "der Strand", "en": "beach", "audio": true, "picture": "umbrella_on_ground"},
+      {"de": "das Eis", "en": "ice cream", "audio": true, "picture": "ice_cream"},
+      {"de": "die Party", "en": "party", "audio": true, "picture": "party_popper"},
+      {"de": "der Geburtstag", "en": "birthday", "audio": true, "picture": "birthday_cake"},
+      {"de": "die Zeit", "en": "time", "audio": true, "picture": "hourglass_not_done"},
+      {"de": "der Hunger", "en": "hunger", "audio": true},
+      {"de": "der Durst", "en": "thirst", "audio": true, "picture": "cup_with_straw"},
+      {"de": "das Fieber", "en": "fever, temperature", "audio": true, "picture": "thermometer"},
+      {"de": "die Kopfschmerzen (Pl.)", "en": "headache", "audio": true},
+      {"de": "der Termin", "en": "appointment", "audio": true, "picture": "spiral_calendar"},
+      {"de": "das Glück", "en": "luck", "audio": true, "picture": "four_leaf_clover"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-praeteritum-01-01",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past form of sein.",
+      "prompt_de": "Ich ___ gestern krank.",
+      "expected": ["Ich war gestern krank."],
+      "wrong_answers": ["Ich warst gestern krank.", "Ich waren gestern krank."],
+      "hint_en": "ich has no ending.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-02",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past form of sein.",
+      "prompt_de": "Wo ___ du am Wochenende?",
+      "expected": ["Wo warst du am Wochenende?"],
+      "wrong_answers": ["Wo war du am Wochenende?"],
+      "hint_en": "du takes -st.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-03",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past form of haben.",
+      "prompt_de": "Wir ___ keine Zeit.",
+      "expected": ["Wir hatten keine Zeit."],
+      "wrong_answers": ["Wir hattet keine Zeit.", "Wir hatte keine Zeit."],
+      "hint_en": "wir takes -en.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-04",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past form of haben.",
+      "prompt_de": "___ du Hunger?",
+      "expected": ["Hattest du Hunger?"],
+      "wrong_answers": ["Hatte du Hunger?", "Hattet du Hunger?"],
+      "hint_en": "du takes -st.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-05",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past form of sein.",
+      "prompt_de": "Ihr ___ im Kino.",
+      "expected": ["Ihr wart im Kino."],
+      "wrong_answers": ["Ihr waren im Kino.", "Ihr warst im Kino."],
+      "hint_en": "ihr takes -t.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-06",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past form of haben.",
+      "prompt_de": "Gestern ___ er Kopfschmerzen.",
+      "expected": ["Gestern hatte er Kopfschmerzen."],
+      "wrong_answers": ["Gestern hattet er Kopfschmerzen.", "Gestern hattest er Kopfschmerzen."],
+      "hint_en": "er has the same form as ich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-07",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form.",
+      "prompt_de": "Das Wetter ___ schön.",
+      "choices": ["war", "waren", "warst"],
+      "expected": ["war"],
+      "wrong_answers": ["waren"],
+      "hint_en": "das Wetter is one thing, like er/sie/es.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-08",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Wir hattet Glück.", "Wir hatten Glück.", "Wir hatte Glück."],
+      "expected": ["Wir hatten Glück."],
+      "wrong_answers": ["Wir hattet Glück."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-09",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: war / gestern / ich / beim Arzt",
+      "expected": ["Ich war gestern beim Arzt.", "Gestern war ich beim Arzt."],
+      "wrong_answers": ["Gestern ich war beim Arzt."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-10",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The party was great.",
+      "expected": ["Die Party war toll.", "Die Party war super."],
+      "wrong_answers": ["Die Party waren toll."],
+      "hint_en": "die Party is one thing.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-11",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We were in Berlin at the weekend.",
+      "expected": ["Wir waren am Wochenende in Berlin.", "Am Wochenende waren wir in Berlin."],
+      "wrong_answers": ["Wir wart am Wochenende in Berlin.", "Am Wochenende wir waren in Berlin."],
+      "hint_en": "wir takes waren.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-12",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (use du): Did you have a temperature?",
+      "expected": ["Hattest du Fieber?"],
+      "wrong_answers": ["Hatte du Fieber?", "Hattet du Fieber?"],
+      "hint_en": "The verb comes first in a yes/no question.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-13",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wir waren gestern im Kino.",
+      "expected": ["Wir waren gestern im Kino."],
+      "wrong_answers": ["Wir war gestern im Kino."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-14",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How was the weather on holiday?",
+      "audio_de": "Im Urlaub war das Wetter leider kalt.",
+      "choices": ["kalt", "warm", "schön"],
+      "expected": ["kalt"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-15",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why wasn't Tom there?",
+      "audio_de": "Tom war nicht da. Er war krank und hatte Fieber.",
+      "choices": ["Er war krank.", "Er hatte keine Zeit.", "Er war im Urlaub."],
+      "expected": ["Er war krank."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-16",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Why was Nina in Munich?",
+      "choices": ["Ihre Freundin hatte Geburtstag.", "Sie hatte einen Termin.", "Sie war im Urlaub."],
+      "expected": ["Ihre Freundin hatte Geburtstag."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "A weekend in Munich",
+          "lines": [
+            {"speaker": "Ben", "avatar": "man", "de": "Hallo Nina! Wo warst du am Wochenende?", "en": "Hi Nina! Where were you at the weekend?", "highlight": ["warst"]},
+            {"speaker": "Nina", "avatar": "woman", "de": "Ich war in München. Meine Freundin hatte Geburtstag.", "en": "I was in Munich. It was my friend's birthday.", "highlight": ["war", "hatte"]},
+            {"speaker": "Ben", "avatar": "man", "de": "Toll! Wie war die Party?", "en": "Great! How was the party?", "highlight": ["war"]},
+            {"speaker": "Nina", "avatar": "woman", "de": "Die Party war super, aber danach war ich sehr müde.", "en": "The party was great, but afterwards I was very tired.", "highlight": ["war"]},
+            {"speaker": "Ben", "avatar": "man", "de": "Und wie war das Wetter?", "en": "And how was the weather?", "highlight": ["war"]},
+            {"speaker": "Nina", "avatar": "woman", "de": "Leider schlecht. Es war kalt und es hat geregnet.", "en": "Bad, unfortunately. It was cold and it rained.", "highlight": ["war"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-17",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who was ill?",
+      "audio_de": "Mein Bruder war krank, aber meine Schwester und ich waren im Park.",
+      "choices": ["der Bruder", "die Schwester", "die Mutter"],
+      "expected": ["der Bruder"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-18",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich war gestern krank.",
+      "expected": ["Ich war gestern krank."],
+      "wrong_answers": ["Ich warst gestern krank."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-19",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir hatten keine Zeit.",
+      "expected": ["Wir hatten keine Zeit."],
+      "wrong_answers": ["Wir hattet keine Zeit."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-20",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud.",
+      "prompt_de": "Wo warst du am Wochenende?",
+      "expected": ["Wo warst du am Wochenende?"],
+      "wrong_answers": ["Wo war du am Wochenende?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-21",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I was hungry.",
+      "expected": ["Ich hatte Hunger."],
+      "wrong_answers": ["Ich hattest Hunger.", "Ich hatten Hunger."],
+      "hint_en": "German says: I had hunger.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-22",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say where you were yesterday.",
+      "prompt_de": "Wo warst du gestern?",
+      "expected": ["Ich war zu Hause.", "Ich war im Büro.", "Ich war bei der Arbeit.", "Ich war im Kino."],
+      "wrong_answers": ["Ich warst zu Hause.", "Ich warst im Büro."],
+      "accept_rule": "Ich war + a place (zu Hause, im Büro, bei der Arbeit, im Kino ...); ich takes war, not warst.",
+      "hint_en": "ich war.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-23",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say how your weekend was.",
+      "prompt_de": "Wie war dein Wochenende?",
+      "expected": ["Mein Wochenende war schön.", "Es war schön.", "Es war toll.", "Es war langweilig."],
+      "wrong_answers": ["Es waren schön.", "Mein Wochenende waren schön."],
+      "accept_rule": "Es war or Mein Wochenende war + an adjective; one thing takes war.",
+      "hint_en": "das Wochenende is one thing: war.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-24",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Paul's holiday was like. Start with \"Paul war ...\".",
+      "expected": ["Paul war am Strand. Das Wetter war schön und er hat ein Eis gegessen."],
+      "wrong_answers": ["Paul waren am Strand. Das Wetter waren schön und er hat ein Eis gegessen.", "Paul warst am Strand. Das Wetter war schön und er hat ein Eis gegessen."],
+      "accept_rule": "Paul war am Strand + das Wetter war + an adjective; the ice cream may be in the Perfekt (hat ein Eis gegessen). sein must be war.",
+      "hint_en": "Use war for sein; essen goes in the Perfekt.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "beach_with_umbrella", "label_de": null},
+            {"picture": "sun", "label_de": null},
+            {"picture": "ice_cream", "label_de": null}
+          ],
+          "caption_en": "Paul's holiday"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-praeteritum-01-25",
+      "lesson_id": "A1-praeteritum-01",
+      "skill_id": "grammar.praeteritum_sein_haben",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "Your teacher asks why you weren't in class yesterday. Say that you were ill and had a headache.",
+      "prompt_de": "Warum waren Sie gestern nicht im Kurs?",
+      "expected": ["Ich war krank und hatte Kopfschmerzen.", "Ich war krank. Ich hatte Kopfschmerzen."],
+      "wrong_answers": ["Ich warst krank und hattest Kopfschmerzen.", "Ich bin krank und habe Kopfschmerzen."],
+      "accept_rule": "Ich war krank + ich hatte Kopfschmerzen, in the past with war and hatte.",
+      "hint_en": "ich war, ich hatte.",
+      "difficulty": 3
+    }
+  ]
+}

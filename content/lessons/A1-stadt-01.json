@@ -1,0 +1,610 @@
+{
+  "lesson": {
+    "lesson_id": "A1-stadt-01",
+    "skill_ids": ["vocab.city_transport"],
+    "level": "A1",
+    "goal": "Name places and transport in the city, ask the way and say how you travel",
+    "slides": [
+      {
+        "title": "Places in the city",
+        "explanation_en": "Learn every place with its article: der, die or das. You need the article to ask where something is and, soon, to say how you get there.",
+        "examples": [
+          {"de": "Wo ist der Bahnhof?", "en": "Where is the station?", "highlight": ["der", "Bahnhof"]},
+          {"de": "Die Apotheke ist hier.", "en": "The pharmacy is here.", "highlight": ["Die", "Apotheke"]},
+          {"de": "Das Krankenhaus ist groß.", "en": "The hospital is big.", "highlight": ["Das", "Krankenhaus"]}
+        ],
+        "say_it": "Wo ist der Bahnhof?",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Places in the city",
+            "items": [
+              {"de": "der Bahnhof", "en": "station", "picture": "station"},
+              {"de": "der Supermarkt", "en": "supermarket", "picture": "shopping_cart"},
+              {"de": "der Park", "en": "park", "picture": null},
+              {"de": "die Bank", "en": "bank", "picture": "bank"},
+              {"de": "die Post", "en": "post office", "picture": "post_office"},
+              {"de": "die Apotheke", "en": "pharmacy", "picture": "pill"},
+              {"de": "die Schule", "en": "school", "picture": "school"},
+              {"de": "die Kirche", "en": "church", "picture": "church"},
+              {"de": "das Krankenhaus", "en": "hospital", "picture": "hospital"},
+              {"de": "das Hotel", "en": "hotel", "picture": "hotel"},
+              {"de": "das Kino", "en": "cinema", "picture": "cinema"},
+              {"de": "das Museum", "en": "museum", "picture": "classical_building"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Getting around",
+        "explanation_en": "These are the ways to travel in a German city. Three are feminine (die U-Bahn, die Straßenbahn and die Haltestelle, the stop), so watch the article.",
+        "examples": [
+          {"de": "Der Bus kommt.", "en": "The bus is coming.", "highlight": ["Bus"]},
+          {"de": "Die U-Bahn ist schnell.", "en": "The underground is fast.", "highlight": ["U-Bahn"]},
+          {"de": "Das Taxi wartet.", "en": "The taxi is waiting.", "highlight": ["Taxi"]}
+        ],
+        "say_it": "Der Bus kommt.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Transport",
+            "items": [
+              {"de": "der Bus", "en": "bus", "picture": "bus"},
+              {"de": "der Zug", "en": "train", "picture": "train"},
+              {"de": "die U-Bahn", "en": "underground, subway", "picture": "metro"},
+              {"de": "die Straßenbahn", "en": "tram", "picture": "tram"},
+              {"de": "die Haltestelle", "en": "stop (bus, tram)", "picture": "bus_stop"},
+              {"de": "das Auto", "en": "car", "picture": "automobile"},
+              {"de": "das Fahrrad", "en": "bicycle", "picture": "bicycle"},
+              {"de": "das Taxi", "en": "taxi", "picture": "taxi"},
+              {"de": "das Flugzeug", "en": "aeroplane", "picture": "airplane"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Bahn words are feminine: die Bahn, die U-Bahn, die Straßenbahn."
+          }
+        ]
+      },
+      {
+        "title": "Asking where something is",
+        "explanation_en": "Start politely with Entschuldigung (excuse me) and ask \"Wo ist ...?\". The answer often uses hier (here), dort (there), links (left), rechts (right) or geradeaus (straight on). To ask if a place exists nearby, use \"Gibt es hier ...?\" with the accusative: einen Supermarkt, eine Bank, ein Hotel.",
+        "examples": [
+          {"de": "Entschuldigung, wo ist die Post?", "en": "Excuse me, where is the post office?", "highlight": ["Wo", "Post"]},
+          {"de": "Die Post ist dort links.", "en": "The post office is over there on the left.", "highlight": ["links"]},
+          {"de": "Gibt es hier einen Supermarkt?", "en": "Is there a supermarket here?", "highlight": ["Gibt es", "einen"]}
+        ],
+        "say_it": "Entschuldigung, wo ist die Post?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [{"text": "Wo", "role": "question_word"}, {"text": "ist", "role": "verb"}, {"text": "die Apotheke", "role": "subject"}],
+            "highlight_position": 2,
+            "caption_en": "Question word first, then the verb, then the place."
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Directions",
+            "items": [
+              {"de": "links", "en": "left", "picture": "left_arrow"},
+              {"de": "rechts", "en": "right", "picture": "right_arrow"},
+              {"de": "geradeaus", "en": "straight on", "picture": "up_arrow"},
+              {"de": "hier", "en": "here", "picture": null},
+              {"de": "dort", "en": "there", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "How do you travel? mit dem Bus",
+        "explanation_en": "To say how you travel, use fahren with mit. For now learn the phrases as fixed chunks: der and das words take mit dem (mit dem Bus, mit dem Auto), die words take mit der (mit der U-Bahn). The next lesson explains the rule. On foot is zu Fuß, and then the verb is gehen.",
+        "examples": [
+          {"de": "Ich fahre mit dem Bus.", "en": "I go by bus.", "highlight": ["mit dem Bus"]},
+          {"de": "Er fährt mit dem Fahrrad.", "en": "He goes by bike.", "highlight": ["fährt"]},
+          {"de": "Wir fahren mit der U-Bahn.", "en": "We go by underground.", "highlight": ["mit der U-Bahn"]},
+          {"de": "Sie geht zu Fuß.", "en": "She walks.", "highlight": ["zu Fuß"]}
+        ],
+        "say_it": "Ich fahre mit dem Bus.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "fahren",
+            "en": "to go (by vehicle), to drive",
+            "tense": "present",
+            "forms": {"ich": "fahre", "du": "fährst", "er_sie_es": "fährt", "wir": "fahren", "ihr": "fahrt", "sie_Sie": "fahren"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "a becomes ä in the du and er/sie/es forms."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Don't drop the article: Ich fahre mit dem Bus, not Ich fahre mit Bus."
+          }
+        ]
+      },
+      {
+        "title": "Taking the bus: nehmen",
+        "explanation_en": "You can also say which transport you take with nehmen. The transport is then the accusative object, so a masculine word changes: den Bus, den Zug. Feminine and neuter stay the same: die U-Bahn, das Taxi.",
+        "examples": [
+          {"de": "Ich nehme den Bus.", "en": "I take the bus.", "highlight": ["den"]},
+          {"de": "Nimmst du die U-Bahn?", "en": "Are you taking the underground?", "highlight": ["Nimmst", "die"]},
+          {"de": "Wir nehmen ein Taxi.", "en": "We are taking a taxi.", "highlight": ["ein"]}
+        ],
+        "say_it": "Ich nehme den Bus.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich nehme der Zug.",
+            "after": "Ich nehme den Zug.",
+            "label_en": "Masculine object: der becomes den"
+          },
+          {
+            "type": "transform",
+            "before": "Ich fahre mit Zug.",
+            "after": "Ich fahre mit dem Zug.",
+            "label_en": "After mit, der Zug becomes dem Zug"
+          }
+        ]
+      },
+      {
+        "title": "How do I get to ...? zum and zur",
+        "explanation_en": "To ask the way, say \"Wie komme ich ...?\". Use zum before der and das words (zum Bahnhof, zum Krankenhaus) and zur before die words (zur Post, zur Apotheke). Learn them as chunks for now.",
+        "examples": [
+          {"de": "Wie komme ich zum Bahnhof?", "en": "How do I get to the station?", "highlight": ["zum"]},
+          {"de": "Wie komme ich zur Post?", "en": "How do I get to the post office?", "highlight": ["zur"]},
+          {"de": "Der Bus fährt zum Krankenhaus.", "en": "The bus goes to the hospital.", "highlight": ["zum"]}
+        ],
+        "say_it": "Wie komme ich zum Bahnhof?",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "zum ends in m like dem: der and das words. zur ends in r like der: die words."
+          },
+          {
+            "type": "transform",
+            "before": "Wie komme ich zum Post?",
+            "after": "Wie komme ich zur Post?",
+            "label_en": "die Post is feminine, so zur"
+          }
+        ]
+      },
+      {
+        "title": "Asking the way",
+        "explanation_en": "Listen to the dialogue. A tourist asks for the station and the pharmacy. Notice Entschuldigung at the start, the directions and the chunks mit dem Bus and zum Bahnhof.",
+        "examples": [{"de": "Entschuldigung, wo ist der Bahnhof?", "en": "Excuse me, where is the station?", "highlight": ["Bahnhof"]}],
+        "say_it": "Entschuldigung, wo ist der Bahnhof?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "In the street",
+            "lines": [
+              {"speaker": "Tourist", "avatar": "man", "de": "Entschuldigung, wo ist der Bahnhof?", "en": "Excuse me, where is the station?", "highlight": ["Bahnhof"]},
+              {
+                "speaker": "Frau Berg",
+                "avatar": "woman",
+                "de": "Der Bahnhof ist nicht weit. Sie gehen hier geradeaus und dann links.",
+                "en": "The station isn't far. You go straight on here and then left.",
+                "highlight": ["geradeaus", "links"]
+              },
+              {"speaker": "Tourist", "avatar": "man", "de": "Kann ich auch mit dem Bus fahren?", "en": "Can I also go by bus?", "highlight": ["mit dem Bus"]},
+              {
+                "speaker": "Frau Berg",
+                "avatar": "woman",
+                "de": "Ja, der Bus Nummer zwölf fährt zum Bahnhof.",
+                "en": "Yes, the number twelve bus goes to the station.",
+                "highlight": ["zum Bahnhof"]
+              },
+              {"speaker": "Tourist", "avatar": "man", "de": "Und gibt es hier eine Apotheke?", "en": "And is there a pharmacy here?", "highlight": ["Apotheke"]},
+              {
+                "speaker": "Frau Berg",
+                "avatar": "woman",
+                "de": "Ja, dort rechts ist eine Apotheke.",
+                "en": "Yes, there is a pharmacy over there on the right.",
+                "highlight": ["rechts", "Apotheke"]
+              },
+              {"speaker": "Tourist", "avatar": "man", "de": "Vielen Dank!", "en": "Thank you very much!", "highlight": []},
+              {"speaker": "Frau Berg", "avatar": "woman", "de": "Bitte schön!", "en": "You're welcome!", "highlight": []}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with this topic: the wrong article for a place, a missing article after mit, and a missing umlaut in fahren.",
+        "examples": [{"de": "Ich fahre mit dem Bus.", "en": "I go by bus.", "highlight": ["dem"]}],
+        "say_it": "Ich fahre mit dem Bus.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wo ist die Bahnhof?", "en": null},
+            "right": {"de": "Wo ist der Bahnhof?", "en": "Where is the station?"},
+            "note_en": "Bahnhof is masculine: der Bahnhof."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich fahre mit Bus.", "en": null},
+            "right": {"de": "Ich fahre mit dem Bus.", "en": "I go by bus."},
+            "note_en": "mit needs an article here: mit dem Bus."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er fahrt mit dem Zug.", "en": null},
+            "right": {"de": "Er fährt mit dem Zug.", "en": "He goes by train."},
+            "note_en": "fahren changes a to ä: du fährst, er fährt."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Learn places and transport with der, die or das: der Bahnhof, die Post, das Krankenhaus",
+      "Ask the way with \"Wo ist ...?\" or \"Wie komme ich zum/zur ...?\"",
+      "Say how you travel with mit: mit dem Bus, mit dem Auto, mit der U-Bahn; on foot is zu Fuß",
+      "fahren changes a to ä: du fährst, er fährt"
+    ],
+    "vocab": [
+      {"de": "der Bahnhof", "en": "station", "audio": true, "picture": "station"},
+      {"de": "der Supermarkt", "en": "supermarket", "audio": true, "picture": "shopping_cart"},
+      {"de": "der Park", "en": "park", "audio": true},
+      {"de": "die Bank", "en": "bank", "audio": true, "picture": "bank"},
+      {"de": "die Post", "en": "post office", "audio": true, "picture": "post_office"},
+      {"de": "die Apotheke", "en": "pharmacy", "audio": true, "picture": "pill"},
+      {"de": "die Schule", "en": "school", "audio": true, "picture": "school"},
+      {"de": "die Kirche", "en": "church", "audio": true, "picture": "church"},
+      {"de": "das Krankenhaus", "en": "hospital", "audio": true, "picture": "hospital"},
+      {"de": "das Hotel", "en": "hotel", "audio": true, "picture": "hotel"},
+      {"de": "das Kino", "en": "cinema", "audio": true, "picture": "cinema"},
+      {"de": "das Museum", "en": "museum", "audio": true, "picture": "classical_building"},
+      {"de": "die Haltestelle", "en": "stop (bus, tram)", "audio": true, "picture": "bus_stop"},
+      {"de": "der Bus", "en": "bus", "audio": true, "picture": "bus"},
+      {"de": "der Zug", "en": "train", "audio": true, "picture": "train"},
+      {"de": "die U-Bahn", "en": "underground, subway", "audio": true, "picture": "metro"},
+      {"de": "die Straßenbahn", "en": "tram", "audio": true, "picture": "tram"},
+      {"de": "das Auto", "en": "car", "audio": true, "picture": "automobile"},
+      {"de": "das Fahrrad", "en": "bicycle", "audio": true, "picture": "bicycle"},
+      {"de": "das Taxi", "en": "taxi", "audio": true, "picture": "taxi"},
+      {"de": "das Flugzeug", "en": "aeroplane", "audio": true, "picture": "airplane"},
+      {"de": "fahren", "en": "to go (by vehicle), to drive", "audio": true},
+      {"de": "nehmen", "en": "to take", "audio": true},
+      {"de": "zu Fuß gehen", "en": "to walk, to go on foot", "audio": true, "picture": "person_walking"},
+      {"de": "links", "en": "left", "audio": true, "picture": "left_arrow"},
+      {"de": "rechts", "en": "right", "audio": true, "picture": "right_arrow"},
+      {"de": "geradeaus", "en": "straight on", "audio": true, "picture": "up_arrow"},
+      {"de": "dort", "en": "there", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-stadt-01-01",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "Wo ist ___ Bahnhof?",
+      "expected": ["Wo ist der Bahnhof?"],
+      "wrong_answers": ["Wo ist die Bahnhof?", "Wo ist das Bahnhof?"],
+      "hint_en": "Bahnhof is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-02",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Apotheke ist hier links.",
+      "expected": ["Die Apotheke ist hier links."],
+      "wrong_answers": ["Der Apotheke ist hier links.", "Das Apotheke ist hier links."],
+      "hint_en": "Apotheke is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-03",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "___ Krankenhaus ist groß.",
+      "choices": ["Der", "Die", "Das"],
+      "expected": ["Das"],
+      "wrong_answers": ["Der"],
+      "hint_en": "Krankenhaus ends in Haus: das Haus.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-04",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich fahre mit Bus.", "Ich fahre mit dem Bus.", "Ich fahre mit der Bus."],
+      "expected": ["Ich fahre mit dem Bus."],
+      "wrong_answers": ["Ich fahre mit Bus."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-05",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of fahren.",
+      "prompt_de": "Er ___ mit dem Fahrrad.",
+      "expected": ["Er fährt mit dem Fahrrad."],
+      "wrong_answers": ["Er fahrt mit dem Fahrrad.", "Er fahren mit dem Fahrrad."],
+      "hint_en": "a becomes ä in the er/sie/es form.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-06",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with zum or zur.",
+      "prompt_de": "Wie komme ich ___ Post?",
+      "expected": ["Wie komme ich zur Post?"],
+      "wrong_answers": ["Wie komme ich zum Post?"],
+      "hint_en": "Post is feminine: die Post.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-07",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of der.",
+      "prompt_de": "Ich nehme ___ Zug.",
+      "expected": ["Ich nehme den Zug."],
+      "wrong_answers": ["Ich nehme der Zug."],
+      "hint_en": "Zug is masculine and the object of nehmen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-08",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: der / ist / wo / Bahnhof",
+      "expected": ["Wo ist der Bahnhof?"],
+      "wrong_answers": ["Wo der Bahnhof ist?"],
+      "hint_en": "Question word first, then the verb.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-09",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: fahre / dem / ich / Zug / mit",
+      "expected": ["Ich fahre mit dem Zug."],
+      "wrong_answers": ["Ich mit dem Zug fahre."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-10",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Where is the pharmacy?",
+      "expected": ["Wo ist die Apotheke?"],
+      "wrong_answers": ["Wo ist der Apotheke?"],
+      "hint_en": "Apotheke is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-11",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We are taking a taxi.",
+      "expected": ["Wir nehmen ein Taxi."],
+      "wrong_answers": ["Wir nehmen einen Taxi."],
+      "hint_en": "Taxi is neuter: das Taxi.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-12",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Is there a supermarket here?",
+      "expected": ["Gibt es hier einen Supermarkt?"],
+      "wrong_answers": ["Gibt es hier ein Supermarkt?"],
+      "hint_en": "Use Gibt es; Supermarkt is masculine and the object.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-13",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Der Bahnhof ist hier rechts.",
+      "expected": ["Der Bahnhof ist hier rechts."],
+      "wrong_answers": ["Die Bahnhof ist hier rechts."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-14",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How does Anna get to work?",
+      "audio_de": "Anna fährt mit der U-Bahn zur Arbeit.",
+      "choices": ["mit dem Bus", "mit der U-Bahn", "mit dem Fahrrad"],
+      "expected": ["mit der U-Bahn"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-15",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where is the post office?",
+      "audio_de": "Die Post ist dort links.",
+      "choices": ["links", "rechts", "geradeaus"],
+      "expected": ["links"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-16",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where does the woman want to go?",
+      "audio_de": "Entschuldigung, wie komme ich zum Krankenhaus?",
+      "choices": ["zum Bahnhof", "zum Krankenhaus", "zur Schule"],
+      "expected": ["zum Krankenhaus"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-17",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. How does Max get to the station?",
+      "choices": ["mit dem Auto", "mit dem Bus", "mit dem Fahrrad"],
+      "expected": ["mit dem Fahrrad"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In the morning",
+          "lines": [
+            {"speaker": "Lena", "avatar": "woman", "de": "Fährst du heute mit dem Auto?", "en": "Are you going by car today?", "highlight": ["mit dem Auto"]},
+            {"speaker": "Max", "avatar": "man", "de": "Nein, das Auto ist kaputt.", "en": "No, the car is broken.", "highlight": []},
+            {"speaker": "Lena", "avatar": "woman", "de": "Nimmst du dann den Bus?", "en": "Are you taking the bus then?", "highlight": ["den Bus"]},
+            {
+              "speaker": "Max",
+              "avatar": "man",
+              "de": "Nein, ich fahre mit dem Fahrrad zum Bahnhof.",
+              "en": "No, I'm cycling to the station.",
+              "highlight": ["mit dem Fahrrad"]
+            },
+            {"speaker": "Lena", "avatar": "woman", "de": "Gute Idee!", "en": "Good idea!", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-18",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wo ist der Bahnhof?",
+      "expected": ["Wo ist der Bahnhof?"],
+      "wrong_answers": ["Wo ist die Bahnhof?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-19",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich fahre mit dem Bus.",
+      "expected": ["Ich fahre mit dem Bus."],
+      "wrong_answers": ["Ich fahre mit Bus."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-20",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wie komme ich zum Krankenhaus?",
+      "expected": ["Wie komme ich zum Krankenhaus?"],
+      "wrong_answers": ["Wie komme ich zur Krankenhaus?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-21",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say how you get to work or school.",
+      "prompt_de": "Wie fährst du zur Arbeit?",
+      "expected": ["Ich fahre mit dem Bus.", "Ich fahre mit dem Auto.", "Ich fahre mit dem Fahrrad.", "Ich fahre mit der U-Bahn.", "Ich gehe zu Fuß."],
+      "wrong_answers": ["Ich fahre mit Bus.", "Ich fahre mit Auto.", "Ich fahre mit Fahrrad."],
+      "accept_rule": "Any means of transport with fahren + mit + the right article (mit dem for der/das words, mit der for die words), or Ich gehe zu Fuß.",
+      "hint_en": "Bus, Auto and Fahrrad take mit dem.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-22",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: Excuse me, where is the bank?",
+      "expected": ["Entschuldigung, wo ist die Bank?"],
+      "wrong_answers": ["Entschuldigung, wo ist der Bank?"],
+      "hint_en": "Bank is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-23",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: She is taking the train.",
+      "expected": ["Sie nimmt den Zug."],
+      "wrong_answers": ["Sie nimmt der Zug.", "Sie nehmt den Zug."],
+      "hint_en": "nehmen: sie nimmt. Zug is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-24",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what you see. Start with \"Ich sehe ...\".",
+      "expected": ["Ich sehe einen Bus, ein Fahrrad und ein Taxi."],
+      "wrong_answers": ["Ich sehe ein Bus, ein Fahrrad und ein Taxi.", "Ich sehe einen Bus, einen Fahrrad und einen Taxi."],
+      "accept_rule": "Ich sehe + the three vehicles with correct accusative articles: einen Bus, ein Fahrrad, ein Taxi (any order).",
+      "hint_en": "Bus is masculine, Fahrrad and Taxi are neuter.",
+      "difficulty": 3,
+      "blocks": [{"type": "picture_scene", "pictures": [{"picture": "bus"}, {"picture": "bicycle"}, {"picture": "taxi"}], "caption_en": "What do you see?"}]
+    },
+    {
+      "exercise_id": "ex-a1-stadt-01-25",
+      "lesson_id": "A1-stadt-01",
+      "skill_id": "vocab.city_transport",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are a tourist. Ask a passer-by how to get to the station and whether you can go by bus.",
+      "prompt_de": "Ja, bitte?",
+      "expected": ["Wie komme ich zum Bahnhof? Kann ich mit dem Bus fahren?", "Entschuldigung, wie komme ich zum Bahnhof? Kann ich mit dem Bus fahren?"],
+      "wrong_answers": ["Wie komme ich zur Bahnhof? Kann ich mit Bus fahren?"],
+      "accept_rule": "A polite question with zum Bahnhof (or Wo ist der Bahnhof?) and a question with mit dem Bus; the modal kann with fahren at the end.",
+      "hint_en": "Bahnhof is masculine: zum Bahnhof.",
+      "difficulty": 3
+    }
+  ]
+}

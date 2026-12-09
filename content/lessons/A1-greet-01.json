@@ -1,0 +1,721 @@
+{
+  "lesson": {
+    "lesson_id": "A1-greet-01",
+    "skill_ids": ["chunk.greetings"],
+    "level": "A1",
+    "goal": "Greet people, say your name, ask how they are and say goodbye",
+    "slides": [
+      {
+        "title": "Saying hello",
+        "explanation_en": "Hallo is informal: use it with friends, family, classmates and children. With adults you don't know, greet by the time of day: Guten Morgen in the morning, Guten Tag during the day and Guten Abend in the evening. Add Herr or Frau and the family name to be polite.",
+        "examples": [
+          {"de": "Hallo, Anna!", "en": "Hello, Anna!", "highlight": ["Hallo"]},
+          {
+            "de": "Guten Morgen, Herr Braun!",
+            "en": "Good morning, Mr Braun!",
+            "highlight": ["Guten", "Morgen"]
+          },
+          {
+            "de": "Guten Abend, Frau Weber!",
+            "en": "Good evening, Mrs Weber!",
+            "highlight": ["Guten", "Abend"]
+          }
+        ],
+        "say_it": "Guten Tag!",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Hello",
+            "items": [
+              {"de": "Hallo", "en": "hello (informal)", "picture": "waving_hand"},
+              {"de": "Guten Morgen", "en": "good morning", "picture": "sunrise"},
+              {"de": "Guten Tag", "en": "good afternoon, hello", "picture": "sun"},
+              {"de": "Guten Abend", "en": "good evening", "picture": "sunset"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "In southern Germany and Austria you will also hear Grüß Gott, and in Switzerland Grüezi. Both mean hello."
+          }
+        ]
+      },
+      {
+        "title": "Saying your name",
+        "explanation_en": "Say your name with Ich heiße ... or Ich bin ... Both are normal and mean the same. heiße comes from heißen (to be called). Use one of the two verbs, never both.",
+        "examples": [
+          {"de": "Ich heiße Anna.", "en": "My name is Anna.", "highlight": ["heiße"]},
+          {"de": "Ich bin Tom.", "en": "I'm Tom.", "highlight": ["bin"]},
+          {
+            "de": "Hallo, ich heiße Ravi. Und du?",
+            "en": "Hi, my name is Ravi. And you?",
+            "highlight": ["heiße"]
+          }
+        ],
+        "say_it": "Ich heiße Anna.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "heiße", "role": "verb"},
+              {"text": "Anna", "role": "other"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "The verb heiße comes second, after ich."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Ich heiße Anna or Ich bin Anna, but never Ich bin heiße Anna."
+          }
+        ]
+      },
+      {
+        "title": "du or Sie?",
+        "explanation_en": "German has two words for you. du is informal: for friends, family, children and other students. Sie is formal: for adults you don't know, at work, in shops and offices. Formal Sie is always written with a capital S. The verb changes too: du heißt, but Sie heißen.",
+        "examples": [
+          {"de": "Wie heißt du?", "en": "What's your name? (informal)", "highlight": ["heißt", "du"]},
+          {"de": "Wie heißen Sie?", "en": "What is your name? (formal)", "highlight": ["heißen", "Sie"]}
+        ],
+        "say_it": "Wie heißen Sie?",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Wie heißt du?",
+            "after": "Wie heißen Sie?",
+            "label_en": "Informal to formal: du heißt becomes Sie heißen"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Not sure? Use Sie. If people want du, they will tell you."
+          }
+        ]
+      },
+      {
+        "title": "How are you?",
+        "explanation_en": "Ask Wie geht es dir? with du and Wie geht es Ihnen? with Sie. Answer with Gut, danke and ask back: Und dir? or Und Ihnen? Among friends you will often hear the short form Wie geht's?",
+        "examples": [
+          {"de": "Wie geht es dir?", "en": "How are you? (informal)", "highlight": ["dir"]},
+          {"de": "Wie geht es Ihnen?", "en": "How are you? (formal)", "highlight": ["Ihnen"]},
+          {"de": "Gut, danke. Und Ihnen?", "en": "Fine, thank you. And you?", "highlight": ["Ihnen"]}
+        ],
+        "say_it": "Gut, danke. Und dir?",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Wie geht es dir?",
+            "after": "Wie geht es Ihnen?",
+            "label_en": "du goes with dir, Sie with Ihnen"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Answers",
+            "items": [
+              {"de": "sehr gut", "en": "very good", "picture": "beaming_face_with_smiling_eyes"},
+              {"de": "gut", "en": "good, fine", "picture": "slightly_smiling_face"},
+              {"de": "es geht", "en": "so-so", "picture": "neutral_face"},
+              {"de": "nicht so gut", "en": "not so good", "picture": "slightly_frowning_face"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Saying goodbye",
+        "explanation_en": "Tschüss is informal, Auf Wiedersehen is formal. Add when you will see each other again: Bis morgen (see you tomorrow) or Bis später (see you later). Gute Nacht is only for late in the evening, when someone goes to bed.",
+        "examples": [
+          {"de": "Tschüss, bis morgen!", "en": "Bye, see you tomorrow!", "highlight": ["Tschüss"]},
+          {
+            "de": "Auf Wiedersehen, Frau Weber!",
+            "en": "Goodbye, Mrs Weber!",
+            "highlight": ["Auf", "Wiedersehen"]
+          },
+          {"de": "Gute Nacht, Lena!", "en": "Good night, Lena!", "highlight": ["Gute", "Nacht"]}
+        ],
+        "say_it": "Tschüss, bis morgen!",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Goodbye",
+            "items": [
+              {"de": "Tschüss", "en": "bye (informal)", "picture": "waving_hand"},
+              {"de": "Auf Wiedersehen", "en": "goodbye (formal)", "picture": "handshake"},
+              {"de": "Bis morgen", "en": "see you tomorrow", "picture": "tear_off_calendar"},
+              {"de": "Bis später", "en": "see you later", "picture": null},
+              {"de": "Gute Nacht", "en": "good night", "picture": "crescent_moon"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Guten Abend is a greeting when you arrive in the evening. Gute Nacht is a goodbye before bed."
+          }
+        ]
+      },
+      {
+        "title": "Small polite words",
+        "explanation_en": "These little words make every conversation friendlier. Say Freut mich (nice to meet you) when someone tells you their name. Use Entschuldigung to get someone's attention or to say sorry.",
+        "examples": [
+          {"de": "Freut mich!", "en": "Nice to meet you!", "highlight": ["Freut", "mich"]},
+          {"de": "Danke! – Bitte!", "en": "Thank you! – You're welcome!", "highlight": ["Danke", "Bitte"]},
+          {
+            "de": "Entschuldigung, wie heißen Sie?",
+            "en": "Excuse me, what is your name?",
+            "highlight": ["Entschuldigung"]
+          }
+        ],
+        "say_it": "Freut mich!",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Polite words",
+            "items": [
+              {"de": "danke", "en": "thank you", "picture": null},
+              {"de": "bitte", "en": "please, you're welcome", "picture": null},
+              {"de": "ja", "en": "yes", "picture": "thumbs_up"},
+              {"de": "nein", "en": "no", "picture": "thumbs_down"},
+              {"de": "Freut mich!", "en": "Nice to meet you!", "picture": "handshake"},
+              {"de": "Entschuldigung", "en": "excuse me, sorry", "picture": null},
+              {"de": "der Herr", "en": "Mr, gentleman", "picture": "man"},
+              {"de": "die Frau", "en": "Mrs, Ms, woman", "picture": "woman"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Two first meetings",
+        "explanation_en": "Listen to both dialogues. Lena and Ravi are classmates, so they say du. Herr Becker and Frau Novak meet at work, so they say Sie and greet with Guten Tag and Auf Wiedersehen.",
+        "examples": [
+          {
+            "de": "Freut mich, Frau Novak. Wie geht es Ihnen?",
+            "en": "Nice to meet you, Ms Novak. How are you?",
+            "highlight": ["Ihnen"]
+          }
+        ],
+        "say_it": "Wie geht es Ihnen?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "At the language course",
+            "lines": [
+              {
+                "speaker": "Lena",
+                "avatar": "woman_student",
+                "de": "Hallo! Ich bin Lena. Wie heißt du?",
+                "en": "Hi! I'm Lena. What's your name?",
+                "highlight": ["heißt du"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Hallo, Lena! Ich heiße Ravi.",
+                "en": "Hi, Lena! My name is Ravi.",
+                "highlight": ["heiße"]
+              },
+              {
+                "speaker": "Lena",
+                "avatar": "woman_student",
+                "de": "Freut mich, Ravi! Wie geht es dir?",
+                "en": "Nice to meet you, Ravi! How are you?",
+                "highlight": ["dir"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Gut, danke. Und dir?",
+                "en": "Fine, thanks. And you?",
+                "highlight": ["dir"]
+              },
+              {
+                "speaker": "Lena",
+                "avatar": "woman_student",
+                "de": "Sehr gut, danke!",
+                "en": "Very well, thanks!",
+                "highlight": []
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Tschüss, Lena! Bis morgen!",
+                "en": "Bye, Lena! See you tomorrow!",
+                "highlight": ["Tschüss"]
+              }
+            ]
+          },
+          {
+            "type": "dialogue",
+            "title_en": "At the office",
+            "lines": [
+              {
+                "speaker": "Herr Becker",
+                "avatar": "man_office_worker",
+                "de": "Guten Tag! Ich heiße Jan Becker. Wie heißen Sie?",
+                "en": "Good afternoon! My name is Jan Becker. What is your name?",
+                "highlight": ["heißen Sie"]
+              },
+              {
+                "speaker": "Frau Novak",
+                "avatar": "woman_office_worker",
+                "de": "Guten Tag! Ich bin Maria Novak.",
+                "en": "Good afternoon! I'm Maria Novak.",
+                "highlight": ["bin"]
+              },
+              {
+                "speaker": "Herr Becker",
+                "avatar": "man_office_worker",
+                "de": "Freut mich, Frau Novak. Wie geht es Ihnen?",
+                "en": "Nice to meet you, Ms Novak. How are you?",
+                "highlight": ["Ihnen"]
+              },
+              {
+                "speaker": "Frau Novak",
+                "avatar": "woman_office_worker",
+                "de": "Gut, danke. Und Ihnen?",
+                "en": "Fine, thank you. And you?",
+                "highlight": ["Ihnen"]
+              },
+              {
+                "speaker": "Herr Becker",
+                "avatar": "man_office_worker",
+                "de": "Auch gut, danke.",
+                "en": "Fine too, thank you.",
+                "highlight": []
+              },
+              {
+                "speaker": "Frau Novak",
+                "avatar": "woman_office_worker",
+                "de": "Auf Wiedersehen, Herr Becker!",
+                "en": "Goodbye, Mr Becker!",
+                "highlight": ["Auf Wiedersehen"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with greetings. Check the verb ending with du, the right word after Wie geht es, and use only one verb for your name.",
+        "examples": [{"de": "Wie heißt du?", "en": "What's your name?", "highlight": ["heißt"]}],
+        "say_it": "Wie heißt du?",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wie heißen du?", "en": null},
+            "right": {"de": "Wie heißt du?", "en": "What's your name?"},
+            "note_en": "With du the verb ends in -t here: du heißt."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wie geht es Sie?", "en": null},
+            "right": {"de": "Wie geht es Ihnen?", "en": "How are you? (formal)"},
+            "note_en": "After Wie geht es use dir (for du) or Ihnen (for Sie)."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich bin heiße Anna.", "en": null},
+            "right": {"de": "Ich heiße Anna.", "en": "My name is Anna."},
+            "note_en": "Use either Ich heiße Anna or Ich bin Anna, not both verbs."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Hallo and Tschüss are informal; Guten Morgen, Guten Tag, Guten Abend and Auf Wiedersehen are formal",
+      "Say your name with Ich heiße ... or Ich bin ..., never with both verbs",
+      "du for friends, family and children, Sie (always with a capital S) for adults you don't know",
+      "Wie heißt du? / Wie heißen Sie? and Wie geht es dir? / Wie geht es Ihnen?"
+    ],
+    "vocab": [
+      {"de": "Hallo", "en": "hello (informal)", "audio": true, "picture": "waving_hand"},
+      {"de": "Guten Morgen", "en": "good morning", "audio": true, "picture": "sunrise"},
+      {"de": "Guten Tag", "en": "good afternoon, hello (formal)", "audio": true, "picture": "sun"},
+      {"de": "Guten Abend", "en": "good evening", "audio": true, "picture": "sunset"},
+      {"de": "Gute Nacht", "en": "good night", "audio": true, "picture": "crescent_moon"},
+      {"de": "Tschüss", "en": "bye (informal)", "audio": true, "picture": "waving_hand"},
+      {"de": "Auf Wiedersehen", "en": "goodbye (formal)", "audio": true, "picture": "handshake"},
+      {"de": "Bis morgen", "en": "see you tomorrow", "audio": true, "picture": "tear_off_calendar"},
+      {"de": "Bis später", "en": "see you later", "audio": true},
+      {"de": "Wie heißt du?", "en": "What's your name? (informal)", "audio": true},
+      {"de": "Wie heißen Sie?", "en": "What is your name? (formal)", "audio": true},
+      {"de": "Ich heiße ...", "en": "My name is ...", "audio": true},
+      {"de": "Ich bin ...", "en": "I am ...", "audio": true},
+      {"de": "Wie geht es dir?", "en": "How are you? (informal)", "audio": true},
+      {"de": "Wie geht es Ihnen?", "en": "How are you? (formal)", "audio": true},
+      {"de": "gut", "en": "good, fine", "audio": true, "picture": "slightly_smiling_face"},
+      {"de": "sehr gut", "en": "very good", "audio": true, "picture": "beaming_face_with_smiling_eyes"},
+      {"de": "es geht", "en": "so-so", "audio": true, "picture": "neutral_face"},
+      {"de": "nicht so gut", "en": "not so good", "audio": true, "picture": "slightly_frowning_face"},
+      {"de": "danke", "en": "thank you", "audio": true},
+      {"de": "bitte", "en": "please, you're welcome", "audio": true},
+      {"de": "ja", "en": "yes", "audio": true, "picture": "thumbs_up"},
+      {"de": "nein", "en": "no", "audio": true, "picture": "thumbs_down"},
+      {"de": "Freut mich!", "en": "Nice to meet you!", "audio": true, "picture": "handshake"},
+      {"de": "Entschuldigung", "en": "excuse me, sorry", "audio": true},
+      {"de": "der Herr", "en": "Mr, gentleman", "audio": true, "picture": "man"},
+      {"de": "die Frau", "en": "Mrs, Ms, woman", "audio": true, "picture": "woman"},
+      {"de": "du", "en": "you (informal)", "audio": true},
+      {"de": "Sie", "en": "you (formal)", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-greet-01-01",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of heißen.",
+      "prompt_de": "Wie ___ du?",
+      "expected": ["Wie heißt du?"],
+      "wrong_answers": ["Wie heißen du?", "Wie heiße du?"],
+      "hint_en": "With du the verb ends in -t.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-02",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of heißen.",
+      "prompt_de": "Wie ___ Sie?",
+      "expected": ["Wie heißen Sie?"],
+      "wrong_answers": ["Wie heißt Sie?"],
+      "hint_en": "With formal Sie the verb ends in -en.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-03",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with dir or Ihnen.",
+      "prompt_de": "Hallo, Tom! Wie geht es ___?",
+      "expected": ["Hallo, Tom! Wie geht es dir?"],
+      "wrong_answers": ["Hallo, Tom! Wie geht es du?"],
+      "hint_en": "Tom is a friend you say du to.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-04",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with dir or Ihnen.",
+      "prompt_de": "Guten Tag, Frau Weber! Wie geht es ___?",
+      "expected": ["Guten Tag, Frau Weber! Wie geht es Ihnen?"],
+      "wrong_answers": ["Guten Tag, Frau Weber! Wie geht es Sie?", "Guten Tag, Frau Weber! Wie geht es dir?"],
+      "hint_en": "You say Sie to Frau Weber.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-05",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "It is 8 o'clock in the morning. How do you greet your neighbour Herr Braun?",
+      "choices": ["Guten Morgen, Herr Braun!", "Guten Abend, Herr Braun!", "Gute Nacht, Herr Braun!"],
+      "expected": ["Guten Morgen, Herr Braun!"],
+      "wrong_answers": ["Guten Abend, Herr Braun!"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-06",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich bin heiße Anna.", "Ich heiße Anna.", "Ich heißen Anna."],
+      "expected": ["Ich heiße Anna."],
+      "wrong_answers": ["Ich bin heiße Anna."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-07",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "You meet your friend's little sister. Which question fits?",
+      "choices": ["Wie heißt du?", "Wie heißen Sie?", "Wie heißen du?"],
+      "expected": ["Wie heißt du?"],
+      "wrong_answers": ["Wie heißen du?"],
+      "hint_en": "Use du with children.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-08",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: geht / Ihnen / wie / es",
+      "expected": ["Wie geht es Ihnen?"],
+      "wrong_answers": ["Wie es geht Ihnen?"],
+      "hint_en": "Start with the question word.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-09",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Lena / heiße / ich",
+      "expected": ["Ich heiße Lena."],
+      "wrong_answers": ["Ich Lena heiße."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-10",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (to a friend): Fine, thanks. And you?",
+      "expected": ["Gut, danke. Und dir?", "Gut, danke. Und du?"],
+      "wrong_answers": ["Gut, danke. Und Ihnen?"],
+      "hint_en": "Your friend is someone you say du to.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-11",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (formal): Good evening, what is your name?",
+      "expected": ["Guten Abend, wie heißen Sie?"],
+      "wrong_answers": ["Guten Abend, wie heißt Sie?"],
+      "hint_en": "Formal Sie has a capital S and takes heißen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-12",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (formal): Goodbye, Mr Müller!",
+      "expected": ["Auf Wiedersehen, Herr Müller!"],
+      "wrong_answers": ["Tschüss, Herr Müller!"],
+      "hint_en": "Tschüss is informal.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-13",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Guten Tag, wie heißen Sie?",
+      "expected": ["Guten Tag, wie heißen Sie?"],
+      "wrong_answers": ["Guten Tag, wie heißt Sie?"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-14",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the woman's name?",
+      "audio_de": "Hallo, ich heiße Maria.",
+      "choices": ["Maria", "Marta", "Anna"],
+      "expected": ["Maria"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-15",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What time of day is it?",
+      "audio_de": "Guten Abend, Herr Schulz!",
+      "choices": ["morning", "afternoon", "evening"],
+      "expected": ["evening"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-16",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Tom answers the question Wie geht es dir? How is he?",
+      "audio_de": "Danke, nicht so gut.",
+      "choices": ["very good", "good", "not so good"],
+      "expected": ["not so good"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-17",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. How is Frau Roth?",
+      "choices": ["sehr gut", "gut", "nicht so gut"],
+      "expected": ["sehr gut"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "A new colleague",
+          "lines": [
+            {
+              "speaker": "Frau Roth",
+              "avatar": "woman_office_worker",
+              "de": "Guten Morgen! Ich bin Sabine Roth.",
+              "en": "Good morning! I'm Sabine Roth.",
+              "highlight": ["Guten Morgen"]
+            },
+            {
+              "speaker": "Herr Klein",
+              "avatar": "man_office_worker",
+              "de": "Guten Morgen! Ich heiße Peter Klein.",
+              "en": "Good morning! My name is Peter Klein.",
+              "highlight": ["heiße"]
+            },
+            {
+              "speaker": "Frau Roth",
+              "avatar": "woman_office_worker",
+              "de": "Freut mich, Herr Klein. Wie geht es Ihnen?",
+              "en": "Nice to meet you, Mr Klein. How are you?",
+              "highlight": ["Ihnen"]
+            },
+            {
+              "speaker": "Herr Klein",
+              "avatar": "man_office_worker",
+              "de": "Gut, danke. Und Ihnen?",
+              "en": "Fine, thank you. And you?",
+              "highlight": ["Ihnen"]
+            },
+            {
+              "speaker": "Frau Roth",
+              "avatar": "woman_office_worker",
+              "de": "Sehr gut, danke!",
+              "en": "Very well, thank you!",
+              "highlight": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-18",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud.",
+      "prompt_de": "Wie heißt du?",
+      "expected": ["Wie heißt du?"],
+      "wrong_answers": ["Wie heißen du?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-19",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud.",
+      "prompt_de": "Wie geht es Ihnen?",
+      "expected": ["Wie geht es Ihnen?"],
+      "wrong_answers": ["Wie geht es Sie?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-20",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich heiße Tom.",
+      "expected": ["Ich heiße Tom."],
+      "wrong_answers": ["Ich bin heiße Tom."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-21",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question with your name.",
+      "prompt_de": "Wie heißen Sie?",
+      "expected": ["Ich heiße Anna.", "Ich bin Anna."],
+      "wrong_answers": ["Ich bin heiße Anna."],
+      "accept_rule": "Ich heiße or Ich bin followed by any name, but not both verbs.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-22",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say how you are and ask back politely.",
+      "prompt_de": "Guten Tag! Wie geht es Ihnen?",
+      "expected": ["Gut, danke. Und Ihnen?", "Sehr gut, danke. Und Ihnen?"],
+      "wrong_answers": ["Gut, danke. Und dir?", "Gut, danke. Und du?"],
+      "accept_rule": "Any answer about how you are (sehr gut, gut, es geht, nicht so gut) plus the formal question back, Und Ihnen?",
+      "hint_en": "The question uses Ihnen, so you say Sie to this person.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-23",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Ask a friend in German: How are you?",
+      "expected": ["Wie geht es dir?", "Wie geht's?"],
+      "wrong_answers": ["Wie geht es du?"],
+      "hint_en": "du becomes dir after Wie geht es.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-24",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Look at the picture and greet your neighbour Herr Braun at this time of day.",
+      "expected": ["Guten Morgen, Herr Braun!", "Guten Morgen!"],
+      "wrong_answers": ["Guten Abend, Herr Braun!", "Gute Nacht, Herr Braun!"],
+      "accept_rule": "A morning greeting: Guten Morgen, with or without Herr Braun.",
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [{"picture": "sunrise", "label_de": null}, {"picture": "man", "label_de": "Herr Braun"}],
+          "caption_en": "What time of day is it?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-greet-01-25",
+      "lesson_id": "A1-greet-01",
+      "skill_id": "chunk.greetings",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A new classmate says hello. Greet her, say your name and ask her name.",
+      "prompt_de": "Hallo!",
+      "expected": ["Hallo, ich heiße Tom. Wie heißt du?", "Hallo, ich bin Tom. Wie heißt du?"],
+      "wrong_answers": ["Hallo, ich heiße Tom. Wie heißen du?", "Hallo, ich bin heiße Tom. Wie heißt du?"],
+      "accept_rule": "A greeting, your own name with Ich heiße or Ich bin, and the informal question Wie heißt du? (Und du? is also fine).",
+      "difficulty": 3
+    }
+  ]
+}

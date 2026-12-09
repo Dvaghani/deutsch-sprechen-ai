@@ -31,6 +31,7 @@ examples:
   - Sprichst
 prerequisites:
 - grammar.pronouns_sein
+- grammar.present_regular
 common_errors:
 - wrong: Ich komme von Indien.
   right: Ich komme aus Indien.

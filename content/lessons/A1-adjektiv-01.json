@@ -1,0 +1,598 @@
+{
+  "lesson": {
+    "lesson_id": "A1-adjektiv-01",
+    "skill_ids": ["grammar.adjectives_predicative"],
+    "level": "A1",
+    "goal": "Describe flats, people and things with sein or finden and an adjective without an ending",
+    "slides": [
+      {
+        "title": "sein + adjective: no ending",
+        "explanation_en": "To say what something is like, use sein and an adjective. After sein the adjective never changes: it has no ending, whether the noun is der, die, das or plural. You find it in the dictionary in exactly this form.",
+        "examples": [
+          {"de": "Das Zimmer ist groß.", "en": "The room is big.", "highlight": ["groß"]},
+          {"de": "Die Küche ist klein.", "en": "The kitchen is small.", "highlight": ["klein"]},
+          {"de": "Die Zimmer sind hell.", "en": "The rooms are bright.", "highlight": ["hell"]}
+        ],
+        "say_it": "Das Zimmer ist groß.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Das Zimmer", "role": "subject"},
+              {"text": "ist", "role": "verb"},
+              {"text": "groß", "role": "other"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "The adjective comes after sein and stays in its basic form."
+          },
+          {
+            "type": "transform",
+            "before": "Das Zimmer ist großes.",
+            "after": "Das Zimmer ist groß.",
+            "label_en": "After sein: no ending"
+          }
+        ]
+      },
+      {
+        "title": "Opposites come in pairs",
+        "explanation_en": "Learn adjectives in pairs of opposites: you remember them better and you can always say the contrary. Note that alt has two opposites: neu for things and jung for people.",
+        "examples": [
+          {"de": "Das Haus ist alt, aber das Auto ist neu.", "en": "The house is old, but the car is new.", "highlight": ["alt", "neu"]},
+          {"de": "Mein Opa ist alt, aber fit.", "en": "My grandpa is old but fit.", "highlight": ["alt", "fit"]},
+          {"de": "Meine Schwester ist jung.", "en": "My sister is young.", "highlight": ["jung"]}
+        ],
+        "say_it": "Das Haus ist alt, aber das Auto ist neu.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Pairs of opposites",
+            "items": [
+              {"de": "groß", "en": "big", "picture": "elephant"},
+              {"de": "klein", "en": "small", "picture": "mouse"},
+              {"de": "alt", "en": "old", "picture": "old_man"},
+              {"de": "jung", "en": "young", "picture": "baby"},
+              {"de": "neu", "en": "new", "picture": "new_button"},
+              {"de": "teuer", "en": "expensive", "picture": "money_bag"},
+              {"de": "billig", "en": "cheap", "picture": "coin"},
+              {"de": "hell", "en": "bright, light", "picture": "light_bulb"},
+              {"de": "dunkel", "en": "dark", "picture": "new_moon"},
+              {"de": "warm", "en": "warm", "picture": "sun"},
+              {"de": "kalt", "en": "cold", "picture": "snowflake"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "alt has two opposites: Das Auto ist neu (things), Das Kind ist jung (people)."
+          }
+        ]
+      },
+      {
+        "title": "sehr, ziemlich, zu",
+        "explanation_en": "Put sehr (very), ziemlich (quite) or zu (too) right before the adjective. Careful: zu is not \"very\". zu means too much, so it usually names a problem.",
+        "examples": [
+          {"de": "Das Zimmer ist sehr groß.", "en": "The room is very big.", "highlight": ["sehr"]},
+          {"de": "Die Küche ist ziemlich klein.", "en": "The kitchen is quite small.", "highlight": ["ziemlich"]},
+          {"de": "Die Wohnung ist zu teuer.", "en": "The flat is too expensive.", "highlight": ["zu", "teuer"]}
+        ],
+        "say_it": "Die Wohnung ist zu teuer.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Die Wohnung", "role": "subject"},
+              {"text": "ist", "role": "verb"},
+              {"text": "zu", "role": "manner"},
+              {"text": "teuer", "role": "other"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "sehr, ziemlich and zu go directly before the adjective."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Die Wohnung ist sehr teuer: it costs a lot, maybe you still take it. Die Wohnung ist zu teuer: it costs too much, you don't take it."
+          }
+        ]
+      },
+      {
+        "title": "Describing a flat",
+        "explanation_en": "Now you can describe a flat. Ask \"Wie ist ...?\" (What is ... like?) and answer with sein and an adjective. Use sind for plural, and nicht to say the opposite.",
+        "examples": [
+          {"de": "Wie ist die Wohnung? Sie ist hell und ruhig.", "en": "What is the flat like? It is bright and quiet.", "highlight": ["hell", "ruhig"]},
+          {"de": "Der Balkon ist klein, aber schön.", "en": "The balcony is small but nice.", "highlight": ["klein", "schön"]},
+          {"de": "Die Zimmer sind nicht modern.", "en": "The rooms are not modern.", "highlight": ["nicht", "modern"]}
+        ],
+        "say_it": "Die Wohnung ist hell und ruhig.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Adjectives for a home",
+            "items": [
+              {"de": "schön", "en": "nice, beautiful", "picture": "smiling_face_with_heart_eyes"},
+              {"de": "hässlich", "en": "ugly", "picture": null},
+              {"de": "ruhig", "en": "quiet", "picture": null},
+              {"de": "laut", "en": "loud, noisy", "picture": "loudspeaker"},
+              {"de": "gemütlich", "en": "cosy", "picture": "couch_and_lamp"},
+              {"de": "modern", "en": "modern", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Describing people and things",
+        "explanation_en": "The same rule works for people, food, films and the weather: sein plus an adjective with no ending.",
+        "examples": [
+          {"de": "Der Film ist langweilig.", "en": "The film is boring.", "highlight": ["langweilig"]},
+          {"de": "Die Pizza ist sehr lecker.", "en": "The pizza is very tasty.", "highlight": ["lecker"]},
+          {"de": "Mein Bruder ist nett und lustig.", "en": "My brother is nice and funny.", "highlight": ["nett", "lustig"]}
+        ],
+        "say_it": "Der Film ist langweilig.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Adjectives for people and things",
+            "items": [
+              {"de": "nett", "en": "nice, kind", "picture": "slightly_smiling_face"},
+              {"de": "lustig", "en": "funny", "picture": "face_with_tears_of_joy"},
+              {"de": "interessant", "en": "interesting", "picture": "face_with_monocle"},
+              {"de": "langweilig", "en": "boring", "picture": "yawning_face"},
+              {"de": "lecker", "en": "tasty", "picture": "face_savoring_food"},
+              {"de": "toll", "en": "great", "picture": "star_struck"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Your opinion: finden",
+        "explanation_en": "To give your opinion, use finden + the thing + an adjective: Ich finde die Küche schön (I think the kitchen is nice). Don't add ist. The thing is an accusative object, so a masculine noun takes den. Ask with \"Wie findest du ...?\"",
+        "examples": [
+          {"de": "Ich finde die Küche schön.", "en": "I think the kitchen is nice.", "highlight": ["finde", "schön"]},
+          {"de": "Wie findest du den Film?", "en": "What do you think of the film?", "highlight": ["findest", "den"]},
+          {"de": "Ich finde den Balkon toll.", "en": "I think the balcony is great.", "highlight": ["den", "toll"]}
+        ],
+        "say_it": "Ich finde die Küche schön.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "finden",
+            "en": "to find, to think (opinion)",
+            "tense": "present",
+            "forms": {"ich": "finde", "du": "findest", "er_sie_es": "findet", "wir": "finden", "ihr": "findet", "sie_Sie": "finden"},
+            "highlight": ["du", "er_sie_es", "ihr"],
+            "irregular_note_en": "The stem ends in -d, so du findest, er findet and ihr findet add an extra e."
+          },
+          {
+            "type": "transform",
+            "before": "Ich finde die Küche ist schön.",
+            "after": "Ich finde die Küche schön.",
+            "label_en": "With finden: no ist"
+          }
+        ]
+      },
+      {
+        "title": "How is the new flat?",
+        "explanation_en": "Listen to the dialogue. Ben describes his flat with sein + adjective and gives his opinion with finden. None of the adjectives has an ending.",
+        "examples": [
+          {"de": "Das Schlafzimmer ist ziemlich klein, aber ruhig.", "en": "The bedroom is quite small but quiet.", "highlight": ["klein", "ruhig"]}
+        ],
+        "say_it": "Das Wohnzimmer ist sehr groß und hell.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Talking about a flat",
+            "lines": [
+              {"speaker": "Jana", "avatar": "woman", "de": "Hallo Ben! Wie ist die Wohnung?", "en": "Hi Ben! What is the flat like?", "highlight": []},
+              {"speaker": "Ben", "avatar": "man", "de": "Sie ist toll! Das Wohnzimmer ist sehr groß und hell.", "en": "It's great! The living room is very big and bright.", "highlight": ["toll", "groß", "hell"]},
+              {"speaker": "Jana", "avatar": "woman", "de": "Und das Schlafzimmer?", "en": "And the bedroom?", "highlight": []},
+              {"speaker": "Ben", "avatar": "man", "de": "Das Schlafzimmer ist ziemlich klein, aber ruhig.", "en": "The bedroom is quite small but quiet.", "highlight": ["klein", "ruhig"]},
+              {"speaker": "Jana", "avatar": "woman", "de": "Ist die Wohnung teuer?", "en": "Is the flat expensive?", "highlight": ["teuer"]},
+              {"speaker": "Ben", "avatar": "man", "de": "Nein, sie ist nicht teuer. Aber die Küche ist sehr alt.", "en": "No, it isn't expensive. But the kitchen is very old.", "highlight": ["teuer", "alt"]},
+              {"speaker": "Jana", "avatar": "woman", "de": "Und wie findest du den Balkon?", "en": "And what do you think of the balcony?", "highlight": ["findest"]},
+              {"speaker": "Ben", "avatar": "man", "de": "Ich finde den Balkon super!", "en": "I think the balcony is great!", "highlight": ["finde", "super"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often. After sein and finden the adjective stays in its basic form, and finden needs no ist.",
+        "examples": [
+          {"de": "Das Zimmer ist groß.", "en": "The room is big.", "highlight": ["groß"]}
+        ],
+        "say_it": "Ich finde die Küche schön.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Das Zimmer ist großes.", "en": null},
+            "right": {"de": "Das Zimmer ist groß.", "en": "The room is big."},
+            "note_en": "After sein the adjective has no ending."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich finde die Küche ist schön.", "en": null},
+            "right": {"de": "Ich finde die Küche schön.", "en": "I think the kitchen is nice."},
+            "note_en": "With finden, leave out ist."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich finde der Film langweilig.", "en": null},
+            "right": {"de": "Ich finde den Film langweilig.", "en": "I think the film is boring."},
+            "note_en": "Film is the object of finden and masculine, so der becomes den."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "After sein the adjective has no ending: Das Zimmer ist groß",
+      "sehr = very, ziemlich = quite, zu = too (a problem); they go before the adjective",
+      "Opinion: Ich finde + accusative object + adjective, without ist",
+      "Learn adjectives in opposite pairs: groß – klein, alt – neu, alt – jung, teuer – billig, hell – dunkel"
+    ],
+    "vocab": [
+      {"de": "groß", "en": "big", "audio": true, "picture": "elephant"},
+      {"de": "klein", "en": "small", "audio": true, "picture": "mouse"},
+      {"de": "alt", "en": "old", "audio": true, "picture": "old_man"},
+      {"de": "jung", "en": "young", "audio": true, "picture": "baby"},
+      {"de": "neu", "en": "new", "audio": true, "picture": "new_button"},
+      {"de": "teuer", "en": "expensive", "audio": true, "picture": "money_bag"},
+      {"de": "billig", "en": "cheap", "audio": true, "picture": "coin"},
+      {"de": "hell", "en": "bright, light", "audio": true, "picture": "light_bulb"},
+      {"de": "dunkel", "en": "dark", "audio": true, "picture": "new_moon"},
+      {"de": "warm", "en": "warm", "audio": true, "picture": "sun"},
+      {"de": "kalt", "en": "cold", "audio": true, "picture": "snowflake"},
+      {"de": "schön", "en": "nice, beautiful", "audio": true, "picture": "smiling_face_with_heart_eyes"},
+      {"de": "hässlich", "en": "ugly", "audio": true},
+      {"de": "ruhig", "en": "quiet", "audio": true},
+      {"de": "laut", "en": "loud, noisy", "audio": true, "picture": "loudspeaker"},
+      {"de": "gemütlich", "en": "cosy", "audio": true, "picture": "couch_and_lamp"},
+      {"de": "modern", "en": "modern", "audio": true},
+      {"de": "nett", "en": "nice, kind", "audio": true, "picture": "slightly_smiling_face"},
+      {"de": "lustig", "en": "funny", "audio": true, "picture": "face_with_tears_of_joy"},
+      {"de": "interessant", "en": "interesting", "audio": true, "picture": "face_with_monocle"},
+      {"de": "langweilig", "en": "boring", "audio": true, "picture": "yawning_face"},
+      {"de": "lecker", "en": "tasty", "audio": true, "picture": "face_savoring_food"},
+      {"de": "toll", "en": "great", "audio": true, "picture": "star_struck"},
+      {"de": "sehr", "en": "very", "audio": true},
+      {"de": "ziemlich", "en": "quite", "audio": true},
+      {"de": "zu", "en": "too", "audio": true},
+      {"de": "finden", "en": "to find, to think (opinion)", "audio": true, "picture": "thinking_face"},
+      {"de": "Wie ist ...?", "en": "What is ... like?", "audio": true},
+      {"de": "der Film", "en": "film", "audio": true, "picture": "film_frames"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-adjektiv-01-01",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of groß.",
+      "prompt_de": "Das Zimmer ist ___.",
+      "expected": ["Das Zimmer ist groß."],
+      "wrong_answers": ["Das Zimmer ist großes."],
+      "hint_en": "After sein the adjective has no ending.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-02",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of klein.",
+      "prompt_de": "Die Küche ist ___.",
+      "expected": ["Die Küche ist klein."],
+      "wrong_answers": ["Die Küche ist kleine."],
+      "hint_en": "Küche is feminine, but that doesn't matter after sein.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-03",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the opposite of alt.",
+      "prompt_de": "Mein Auto ist nicht alt, es ist ___.",
+      "expected": ["Mein Auto ist nicht alt, es ist neu."],
+      "wrong_answers": ["Mein Auto ist nicht alt, es ist jung.", "Mein Auto ist nicht alt, es ist neues."],
+      "hint_en": "A car is a thing, not a person.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-04",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "The flat costs too much for you. Fill in the gap with sehr, ziemlich or zu.",
+      "prompt_de": "Die Wohnung ist ___ teuer.",
+      "expected": ["Die Wohnung ist zu teuer."],
+      "wrong_answers": ["Die Wohnung ist sehr teuer."],
+      "hint_en": "Which word names a problem?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-05",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Das Haus ist neues.", "Das Haus ist neu.", "Das Haus ist neue."],
+      "expected": ["Das Haus ist neu."],
+      "wrong_answers": ["Das Haus ist neues."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-06",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the opposite of hell.",
+      "prompt_de": "Das Zimmer ist nicht hell, es ist ___.",
+      "choices": ["dunkel", "billig", "jung"],
+      "expected": ["dunkel"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-07",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich finde die Küche ist schön.", "Ich finde die Küche schön.", "Ich finde schön die Küche."],
+      "expected": ["Ich finde die Küche schön."],
+      "wrong_answers": ["Ich finde die Küche ist schön."],
+      "hint_en": "finden needs no ist.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-08",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: ist / sehr / das / groß / Zimmer",
+      "expected": ["Das Zimmer ist sehr groß."],
+      "wrong_answers": ["Das Zimmer sehr groß ist.", "Das Zimmer ist groß sehr."],
+      "hint_en": "The verb comes second, sehr goes before the adjective.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-09",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: finde / den / langweilig / ich / Film",
+      "expected": ["Ich finde den Film langweilig.", "Den Film finde ich langweilig."],
+      "wrong_answers": ["Ich finde langweilig den Film.", "Ich den Film finde langweilig."],
+      "hint_en": "finden + the thing + the adjective at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-10",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The kitchen is quite small.",
+      "expected": ["Die Küche ist ziemlich klein."],
+      "wrong_answers": ["Die Küche ist ziemlich kleine.", "Die Küche ist zu klein."],
+      "hint_en": "quite = ziemlich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-11",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I think the flat is too expensive.",
+      "expected": ["Ich finde die Wohnung zu teuer."],
+      "wrong_answers": ["Ich finde die Wohnung ist zu teuer.", "Ich finde die Wohnung sehr teuer."],
+      "hint_en": "Use finden, without ist.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-12",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Die Wohnung ist hell und ruhig.",
+      "expected": ["Die Wohnung ist hell und ruhig."],
+      "wrong_answers": ["Die Wohnung ist helle und ruhige."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-13",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the room like?",
+      "audio_de": "Das Zimmer ist klein, aber sehr hell.",
+      "choices": ["klein und hell", "groß und dunkel", "klein und dunkel"],
+      "expected": ["klein und hell"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-14",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the problem with the hotel?",
+      "audio_de": "Das Hotel ist sehr schön, aber ziemlich laut.",
+      "choices": ["Es ist laut.", "Es ist teuer.", "Es ist alt."],
+      "expected": ["Es ist laut."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-15",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Max think of the film?",
+      "audio_de": "Ich finde den Film sehr langweilig.",
+      "choices": ["interessant", "langweilig", "lustig"],
+      "expected": ["langweilig"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-16",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does Mia not like?",
+      "choices": ["Die Küche ist zu dunkel.", "Das Zimmer ist zu klein.", "Das Zimmer ist zu teuer."],
+      "expected": ["Die Küche ist zu dunkel."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "A room in a shared flat",
+          "lines": [
+            {"speaker": "Tom", "avatar": "man_student", "de": "Wie ist dein Zimmer, Mia?", "en": "What is your room like, Mia?", "highlight": []},
+            {"speaker": "Mia", "avatar": "woman_student", "de": "Es ist ziemlich klein, aber sehr hell.", "en": "It is quite small, but very bright.", "highlight": ["klein", "hell"]},
+            {"speaker": "Tom", "avatar": "man_student", "de": "Ist es teuer?", "en": "Is it expensive?", "highlight": ["teuer"]},
+            {"speaker": "Mia", "avatar": "woman_student", "de": "Nein, es ist billig.", "en": "No, it is cheap.", "highlight": ["billig"]},
+            {"speaker": "Tom", "avatar": "man_student", "de": "Und wie findest du die Küche?", "en": "And what do you think of the kitchen?", "highlight": ["findest"]},
+            {"speaker": "Mia", "avatar": "woman_student", "de": "Ich finde die Küche zu dunkel.", "en": "I think the kitchen is too dark.", "highlight": ["zu", "dunkel"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-17",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das Zimmer ist sehr groß.",
+      "expected": ["Das Zimmer ist sehr groß."],
+      "wrong_answers": ["Das Zimmer ist sehr großes."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-18",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich finde die Küche schön.",
+      "expected": ["Ich finde die Küche schön."],
+      "wrong_answers": ["Ich finde die Küche ist schön."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-19",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich finde den Film langweilig.",
+      "expected": ["Ich finde den Film langweilig."],
+      "wrong_answers": ["Ich finde der Film langweilig."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-20",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Describe your flat with two adjectives.",
+      "prompt_de": "Wie ist deine Wohnung?",
+      "expected": ["Meine Wohnung ist groß und hell.", "Meine Wohnung ist klein, aber gemütlich.", "Sie ist groß und hell."],
+      "wrong_answers": ["Meine Wohnung ist große und helle.", "Meine Wohnung ist großes und helles."],
+      "accept_rule": "Any description of the flat with ist (or sind) and adjectives without an ending; sehr, ziemlich, zu or nicht are fine.",
+      "hint_en": "Meine Wohnung ist ... und ...",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-21",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Give your opinion of the film with finden.",
+      "prompt_de": "Wie findest du den Film?",
+      "expected": ["Ich finde den Film interessant.", "Ich finde den Film langweilig.", "Ich finde den Film toll.", "Ich finde den Film lustig."],
+      "wrong_answers": ["Ich finde den Film ist interessant.", "Ich finde der Film langweilig."],
+      "accept_rule": "Ich finde den Film + any adjective without an ending, with no ist.",
+      "hint_en": "Film is masculine: den Film.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-22",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: The room is quite dark.",
+      "expected": ["Das Zimmer ist ziemlich dunkel."],
+      "wrong_answers": ["Das Zimmer ist ziemlich dunkles.", "Das Zimmer ist zu dunkel."],
+      "hint_en": "quite = ziemlich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-23",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Describe the pictures with opposites: big and small, old and young.",
+      "expected": [
+        "Der Elefant ist groß und die Maus ist klein. Der Mann ist alt und das Baby ist jung.",
+        "Der Elefant ist groß, die Maus ist klein. Der Mann ist alt, das Baby ist jung."
+      ],
+      "wrong_answers": ["Der Elefant ist großer und die Maus ist kleine. Der Mann ist alter und das Baby ist junges."],
+      "accept_rule": "A sentence with ist + adjective for each picture (groß, klein, alt, jung), every adjective without an ending.",
+      "hint_en": "Der Elefant ist ..., die Maus ist ...",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "elephant", "label_de": "der Elefant"},
+            {"picture": "mouse", "label_de": "die Maus"},
+            {"picture": "old_man", "label_de": "der Mann"},
+            {"picture": "baby", "label_de": "das Baby"}
+          ],
+          "caption_en": "Who or what is big, small, old or young?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-adjektiv-01-24",
+      "lesson_id": "A1-adjektiv-01",
+      "skill_id": "grammar.adjectives_predicative",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend asks about your room. Say it is small but bright, and that you think it is nice.",
+      "prompt_de": "Und? Wie ist dein Zimmer?",
+      "expected": [
+        "Mein Zimmer ist klein, aber hell. Ich finde es schön.",
+        "Es ist klein, aber hell. Ich finde es schön.",
+        "Mein Zimmer ist klein, aber hell. Ich finde das Zimmer schön."
+      ],
+      "wrong_answers": ["Mein Zimmer ist kleines, aber helles. Ich finde es ist schön.", "Mein Zimmer ist klein, aber hell. Ich finde es ist schön."],
+      "accept_rule": "Says the room is klein and hell with sein, and gives the opinion with finden + schön (or a similar adjective), adjectives without an ending and no ist after finden.",
+      "hint_en": "Zimmer is neuter: es.",
+      "difficulty": 3
+    }
+  ]
+}

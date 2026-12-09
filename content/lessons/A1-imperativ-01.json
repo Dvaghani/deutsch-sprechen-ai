@@ -1,0 +1,583 @@
+{
+  "lesson": {
+    "lesson_id": "A1-imperativ-01",
+    "skill_ids": ["grammar.imperative"],
+    "level": "A1",
+    "goal": "Make requests and give instructions with the imperative for du, ihr and Sie",
+    "slides": [
+      {
+        "title": "Telling people what to do",
+        "explanation_en": "The imperative is the form for requests, instructions and advice. German has three forms, one for each way of saying you: du (one friend), ihr (several friends) and Sie (formal). In all three the verb comes first. Add bitte to make it polite.",
+        "examples": [
+          {"de": "Komm bitte!", "en": "Come, please! (to a friend)", "highlight": ["Komm"]},
+          {"de": "Kommt bitte!", "en": "Come, please! (to friends)", "highlight": ["Kommt"]},
+          {"de": "Kommen Sie bitte!", "en": "Come, please! (formal)", "highlight": ["Kommen", "Sie"]}
+        ],
+        "say_it": "Kommen Sie bitte!",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [{"text": "Kommen", "role": "verb"}, {"text": "Sie", "role": "subject"}, {"text": "bitte", "role": "other"}, {"text": "herein", "role": "verb_part"}],
+            "highlight_position": 1,
+            "caption_en": "In the imperative the verb comes first."
+          },
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "A bare imperative can sound rude. Germans add bitte, and often a friendly tone, to a request."
+          }
+        ]
+      },
+      {
+        "title": "The Sie form: verb first, then Sie",
+        "explanation_en": "For people you say Sie to, take the infinitive, put it first and add Sie. It looks like a yes/no question, but with an exclamation mark or a full stop.",
+        "examples": [
+          {"de": "Warten Sie bitte hier!", "en": "Please wait here!", "highlight": ["Warten", "Sie"]},
+          {"de": "Nehmen Sie den Bus!", "en": "Take the bus!", "highlight": ["Nehmen", "Sie"]},
+          {"de": "Sprechen Sie bitte langsam!", "en": "Please speak slowly!", "highlight": ["Sprechen", "Sie"]}
+        ],
+        "say_it": "Warten Sie bitte hier!",
+        "blocks": [{"type": "transform", "before": "Sie warten hier.", "after": "Warten Sie hier!", "label_en": "Sie form: the verb moves to the front"}]
+      },
+      {
+        "title": "The du form: drop -st and du",
+        "explanation_en": "For a friend, start from the du form and drop both du and the ending -st: du kommst becomes Komm!, du machst becomes Mach!, du trinkst becomes Trink! If the stem ends in -t or -d, keep an -e: du wartest becomes Warte!",
+        "examples": [
+          {"de": "Komm bitte!", "en": "Come, please!", "highlight": ["Komm"]},
+          {"de": "Trink einen Tee!", "en": "Have a tea!", "highlight": ["Trink"]},
+          {"de": "Warte bitte!", "en": "Wait, please!", "highlight": ["Warte"]}
+        ],
+        "say_it": "Komm bitte!",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Du kommst.",
+            "after": "Komm!",
+            "label_en": "du form: drop du and -st"
+          },
+          {
+            "type": "transform",
+            "before": "Du trinkst einen Tee.",
+            "after": "Trink einen Tee!",
+            "label_en": "The object stays as it is"
+          }
+        ]
+      },
+      {
+        "title": "Stem changes: e to i stays, ä loses its dots",
+        "explanation_en": "Verbs that change e to i or ie keep that change in the du imperative: du nimmst becomes Nimm!, du sprichst becomes Sprich!, du liest becomes Lies!, du isst becomes Iss! Verbs that change a to ä lose the umlaut: du fährst becomes Fahr!, du schläfst becomes Schlaf!",
+        "examples": [
+          {"de": "Nimm das Buch!", "en": "Take the book!", "highlight": ["Nimm"]},
+          {"de": "Sprich bitte langsam!", "en": "Please speak slowly!", "highlight": ["Sprich"]},
+          {"de": "Fahr nicht so schnell!", "en": "Don't drive so fast!", "highlight": ["Fahr"]}
+        ],
+        "say_it": "Nimm das Buch!",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "nehmen",
+            "en": "to take",
+            "tense": "present",
+            "forms": {"ich": "nehme", "du": "nimmst", "er_sie_es": "nimmt", "wir": "nehmen", "ihr": "nehmt", "sie_Sie": "nehmen"},
+            "highlight": ["du"],
+            "irregular_note_en": "du nimmst keeps its i in the imperative: Nimm! (not Nehm!)"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "e to i stays (Nimm! Sprich! Iss!), a to ä goes (Fahr! Schlaf!)."
+          }
+        ]
+      },
+      {
+        "title": "The ihr form: just drop ihr",
+        "explanation_en": "For several friends or children, take the ihr form and drop ihr: ihr kommt becomes Kommt!, ihr nehmt becomes Nehmt!, ihr fahrt becomes Fahrt! There are no stem changes in the ihr form.",
+        "examples": [
+          {"de": "Kommt bitte herein!", "en": "Come in, please! (to friends)", "highlight": ["Kommt"]},
+          {"de": "Macht bitte die Bücher auf!", "en": "Please open your books!", "highlight": ["Macht", "auf"]},
+          {"de": "Esst bitte langsam!", "en": "Please eat slowly!", "highlight": ["Esst"]}
+        ],
+        "say_it": "Kommt bitte herein!",
+        "blocks": [{"type": "transform", "before": "Ihr kommt mit.", "after": "Kommt mit!", "label_en": "ihr form: drop ihr, the verb moves to the front"}]
+      },
+      {
+        "title": "sein and separable verbs",
+        "explanation_en": "sein is irregular: Sei leise! (du), Seid leise! (ihr), Seien Sie leise! (Sie). With separable verbs the prefix goes to the very end, just like in a statement: aufstehen becomes Steh auf!, zumachen becomes Mach das Fenster zu!",
+        "examples": [
+          {"de": "Sei bitte leise!", "en": "Please be quiet!", "highlight": ["Sei"]},
+          {"de": "Seid bitte pünktlich!", "en": "Please be on time, everyone!", "highlight": ["Seid"]},
+          {"de": "Steh auf!", "en": "Get up!", "highlight": ["Steh", "auf"]},
+          {"de": "Mach bitte das Fenster zu!", "en": "Please close the window!", "highlight": ["Mach", "zu"]}
+        ],
+        "say_it": "Steh bitte auf!",
+        "blocks": [
+          {
+            "type": "separable_verb",
+            "infinitive": "aufstehen",
+            "prefix": "auf",
+            "sentence": "Steh bitte auf!"
+          },
+          {
+            "type": "separable_verb",
+            "infinitive": "anrufen",
+            "prefix": "an",
+            "sentence": "Ruf mich morgen an!"
+          }
+        ]
+      },
+      {
+        "title": "A busy morning",
+        "explanation_en": "Listen to the dialogue. Mum and Dad use the du form for Lukas and the ihr form for Lukas and his sister. Notice the separable verbs with their prefix at the end.",
+        "examples": [{"de": "Lukas, steh bitte auf!", "en": "Lukas, get up, please!", "highlight": ["steh", "auf"]}],
+        "say_it": "Steh bitte auf!",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "At home before school",
+            "lines": [
+              {
+                "speaker": "Mama",
+                "avatar": "woman",
+                "de": "Lukas, steh bitte auf! Es ist schon sieben Uhr.",
+                "en": "Lukas, get up, please! It's already seven o'clock.",
+                "highlight": ["steh", "auf"]
+              },
+              {"speaker": "Lukas", "avatar": "boy", "de": "Ich bin so müde ...", "en": "I'm so tired ...", "highlight": []},
+              {
+                "speaker": "Mama",
+                "avatar": "woman",
+                "de": "Komm, trink einen Kakao und iss ein Brot.",
+                "en": "Come on, drink a hot chocolate and eat a sandwich.",
+                "highlight": ["Komm", "trink", "iss"]
+              },
+              {"speaker": "Lukas", "avatar": "boy", "de": "Wo ist mein Buch?", "en": "Where is my book?", "highlight": []},
+              {
+                "speaker": "Mama",
+                "avatar": "woman",
+                "de": "Hier. Und nimm auch deinen Schlüssel mit!",
+                "en": "Here. And take your key with you too!",
+                "highlight": ["nimm", "mit"]
+              },
+              {
+                "speaker": "Papa",
+                "avatar": "man",
+                "de": "Lukas, Lena, seid bitte leise! Das Baby schläft.",
+                "en": "Lukas, Lena, please be quiet! The baby is sleeping.",
+                "highlight": ["seid"]
+              },
+              {"speaker": "Lukas", "avatar": "boy", "de": "Okay. Tschüss!", "en": "Okay. Bye!", "highlight": []},
+              {"speaker": "Mama", "avatar": "woman", "de": "Tschüss! Fahr vorsichtig mit dem Fahrrad!", "en": "Bye! Ride your bike carefully!", "highlight": ["Fahr"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with the imperative: keeping the du ending, losing the i of nehmen, and putting Sie before the verb.",
+        "examples": [{"de": "Kommen Sie bitte!", "en": "Please come!", "highlight": ["Kommen", "Sie"]}],
+        "say_it": "Nimm das Buch!",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Kommst bitte!", "en": null},
+            "right": {"de": "Komm bitte!", "en": "Come, please!"},
+            "note_en": "In the du imperative drop -st and du."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Nehm das Buch!", "en": null},
+            "right": {"de": "Nimm das Buch!", "en": "Take the book!"},
+            "note_en": "nehmen keeps its i in the du imperative: nimm."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Sie kommen bitte!", "en": null},
+            "right": {"de": "Kommen Sie bitte!", "en": "Please come!"},
+            "note_en": "In the Sie imperative the verb comes first."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "The verb comes first in every imperative; add bitte to be polite",
+      "Sie form: infinitive + Sie (Kommen Sie bitte!)",
+      "du form: du form without du and -st (Komm! Nimm! Lies!); a to ä is dropped (Fahr!)",
+      "ihr form: ihr form without ihr (Kommt! Nehmt!)",
+      "sein: Sei! Seid! Seien Sie! Separable prefixes go to the end: Steh auf!"
+    ],
+    "vocab": [
+      {"de": "kommen", "en": "to come", "audio": true},
+      {"de": "hereinkommen", "en": "to come in", "audio": true, "picture": "door"},
+      {"de": "mitkommen", "en": "to come along", "audio": true},
+      {"de": "warten", "en": "to wait", "audio": true},
+      {"de": "nehmen", "en": "to take", "audio": true},
+      {"de": "sprechen", "en": "to speak", "audio": true, "picture": "speaking_head"},
+      {"de": "lesen", "en": "to read", "audio": true, "picture": "open_book"},
+      {"de": "schreiben", "en": "to write", "audio": true, "picture": "writing_hand"},
+      {"de": "essen", "en": "to eat", "audio": true, "picture": "fork_and_knife"},
+      {"de": "trinken", "en": "to drink", "audio": true, "picture": "cup_with_straw"},
+      {"de": "helfen", "en": "to help", "audio": true},
+      {"de": "fahren", "en": "to go (by vehicle), to drive", "audio": true, "picture": "automobile"},
+      {"de": "schlafen", "en": "to sleep", "audio": true, "picture": "sleeping_face"},
+      {"de": "sein", "en": "to be", "audio": true},
+      {"de": "aufstehen", "en": "to get up", "audio": true, "picture": "alarm_clock"},
+      {"de": "aufmachen", "en": "to open", "audio": true},
+      {"de": "zumachen", "en": "to close", "audio": true},
+      {"de": "anrufen", "en": "to call (on the phone)", "audio": true, "picture": "telephone_receiver"},
+      {"de": "bitte", "en": "please", "audio": true},
+      {"de": "leise", "en": "quiet", "audio": true, "picture": "shushing_face"},
+      {"de": "laut", "en": "loud", "audio": true},
+      {"de": "langsam", "en": "slow, slowly", "audio": true},
+      {"de": "pünktlich", "en": "on time", "audio": true},
+      {"de": "das Fenster", "en": "window", "audio": true, "picture": "window"},
+      {"de": "die Tür", "en": "door", "audio": true, "picture": "door"},
+      {"de": "das Buch", "en": "book", "audio": true, "picture": "open_book"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-imperativ-01-01",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the du imperative of kommen.",
+      "prompt_de": "___ bitte, Tom!",
+      "expected": ["Komm bitte, Tom!"],
+      "wrong_answers": ["Kommst bitte, Tom!"],
+      "hint_en": "du kommst: drop du and -st.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-02",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the Sie imperative of warten.",
+      "prompt_de": "___ Sie bitte hier!",
+      "expected": ["Warten Sie bitte hier!"],
+      "wrong_answers": ["Wartet Sie bitte hier!", "Warte Sie bitte hier!"],
+      "hint_en": "Sie form: the infinitive comes first.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-03",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the du imperative of nehmen.",
+      "prompt_de": "___ das Buch!",
+      "expected": ["Nimm das Buch!"],
+      "wrong_answers": ["Nehm das Buch!", "Nimmst das Buch!"],
+      "hint_en": "du nimmst keeps its i.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-04",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the du imperative of fahren.",
+      "prompt_de": "___ nicht so schnell!",
+      "expected": ["Fahr nicht so schnell!"],
+      "wrong_answers": ["Fähr nicht so schnell!", "Fährst nicht so schnell!"],
+      "hint_en": "a to ä is dropped in the imperative.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-05",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the ihr imperative of sein.",
+      "prompt_de": "___ bitte leise!",
+      "expected": ["Seid bitte leise!"],
+      "wrong_answers": ["Seit bitte leise!", "Sind bitte leise!", "Sei bitte leise!"],
+      "hint_en": "ihr seid: drop ihr. Careful with the spelling.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-06",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form for a friend (du).",
+      "prompt_de": "___ bitte langsam!",
+      "choices": ["Sprich", "Sprech", "Sprichst"],
+      "expected": ["Sprich"],
+      "wrong_answers": ["Sprech"],
+      "hint_en": "du sprichst keeps its i.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-07",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is a correct request to your teacher (Sie)?",
+      "choices": ["Sie kommen bitte!", "Kommen Sie bitte!", "Komm Sie bitte!"],
+      "expected": ["Kommen Sie bitte!"],
+      "wrong_answers": ["Sie kommen bitte!"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-08",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form for two friends (ihr).",
+      "prompt_de": "___ bitte die Bücher auf!",
+      "choices": ["Macht", "Mach", "Machen"],
+      "expected": ["Macht"],
+      "wrong_answers": ["Mach"],
+      "hint_en": "ihr macht: drop ihr.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-09",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: auf / bitte / steh",
+      "expected": ["Steh bitte auf!", "Bitte steh auf!"],
+      "wrong_answers": ["Aufsteh bitte!"],
+      "hint_en": "The verb comes first, the prefix goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-10",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Sie / den / nehmen / Bus",
+      "expected": ["Nehmen Sie den Bus!"],
+      "wrong_answers": ["Sie nehmen den Bus!"],
+      "hint_en": "Sie form: the verb comes first.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-11",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (to a friend): Please close the window!",
+      "expected": ["Mach bitte das Fenster zu!", "Mach das Fenster bitte zu!", "Bitte mach das Fenster zu!"],
+      "wrong_answers": ["Machst bitte das Fenster zu!", "Mach bitte zu das Fenster!"],
+      "hint_en": "zumachen is separable: zu goes to the end.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-12",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (to a stranger, Sie): Please speak slowly!",
+      "expected": ["Sprechen Sie bitte langsam!", "Bitte sprechen Sie langsam!"],
+      "wrong_answers": ["Sie sprechen bitte langsam!", "Sprich Sie bitte langsam!"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-13",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Kommen Sie bitte herein!",
+      "expected": ["Kommen Sie bitte herein!"],
+      "wrong_answers": ["Sie kommen bitte herein!"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-14",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who is the speaker talking to?",
+      "audio_de": "Kinder, kommt bitte zum Essen!",
+      "choices": ["one friend (du)", "several people (ihr)", "a stranger (Sie)"],
+      "expected": ["several people (ihr)"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-15",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What should Tom do?",
+      "audio_de": "Tom, ruf bitte deine Oma an!",
+      "choices": ["seine Oma anrufen", "seine Oma besuchen", "seiner Oma schreiben"],
+      "expected": ["seine Oma anrufen"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-16",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the teacher. What should the class do?",
+      "audio_de": "Lest bitte den Text auf Seite zehn!",
+      "choices": ["den Text lesen", "den Text schreiben", "den Text hören"],
+      "expected": ["den Text lesen"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-17",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does Max have to do?",
+      "choices": ["mit Lena lesen", "nach Hause gehen", "ein Buch kaufen"],
+      "expected": ["mit Lena lesen"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In the classroom",
+          "lines": [
+            {
+              "speaker": "Frau Klein",
+              "avatar": "woman_teacher",
+              "de": "Guten Morgen! Macht bitte die Bücher auf!",
+              "en": "Good morning! Please open your books!",
+              "highlight": ["Macht", "auf"]
+            },
+            {"speaker": "Max", "avatar": "boy", "de": "Frau Klein, ich habe kein Buch.", "en": "Mrs Klein, I don't have a book.", "highlight": []},
+            {
+              "speaker": "Frau Klein",
+              "avatar": "woman_teacher",
+              "de": "Kein Problem. Lies mit Lena zusammen!",
+              "en": "No problem. Read together with Lena!",
+              "highlight": ["Lies"]
+            },
+            {"speaker": "Lena", "avatar": "girl", "de": "Hier, Max. Seite zwanzig.", "en": "Here, Max. Page twenty.", "highlight": []},
+            {
+              "speaker": "Frau Klein",
+              "avatar": "woman_teacher",
+              "de": "Gut. Lest bitte den Text und schreibt drei Fragen!",
+              "en": "Good. Please read the text and write three questions!",
+              "highlight": ["Lest", "schreibt"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-18",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Kommen Sie bitte herein!",
+      "expected": ["Kommen Sie bitte herein!"],
+      "wrong_answers": ["Sie kommen bitte herein!"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-19",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Nimm das Buch!",
+      "expected": ["Nimm das Buch!"],
+      "wrong_answers": ["Nehm das Buch!", "Nimmst das Buch!"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-20",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Steh bitte auf!",
+      "expected": ["Steh bitte auf!"],
+      "wrong_answers": ["Stehst bitte auf!"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-21",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say to a friend: Come along!",
+      "expected": ["Komm mit!", "Komm bitte mit!"],
+      "wrong_answers": ["Kommst mit!", "Mitkomm!"],
+      "hint_en": "mitkommen is separable.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-22",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say to a stranger (Sie): Please wait here!",
+      "expected": ["Warten Sie bitte hier!", "Bitte warten Sie hier!"],
+      "wrong_answers": ["Sie warten bitte hier!"],
+      "hint_en": "Sie form: the verb comes first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-23",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Your friend is tired. Give one piece of advice with the du imperative.",
+      "prompt_de": "Ich bin so müde!",
+      "expected": ["Trink einen Kaffee!", "Schlaf ein bisschen!", "Mach eine Pause!", "Geh ins Bett!"],
+      "wrong_answers": ["Trinkst einen Kaffee!", "Schläfst ein bisschen!", "Machst eine Pause!", "Gehst ins Bett!"],
+      "accept_rule": "Any sensible piece of advice in the du imperative: verb first, without du and without -st (Schlaf!, not Schläf!).",
+      "hint_en": "du trinkst becomes Trink!",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-24",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "It is cold. Tell your friend (du) to close the window and the door.",
+      "expected": ["Mach bitte das Fenster und die Tür zu!", "Mach das Fenster und die Tür zu!", "Bitte mach das Fenster und die Tür zu!"],
+      "wrong_answers": ["Machst das Fenster und die Tür zu!", "Mach zu das Fenster und die Tür!"],
+      "accept_rule": "A du imperative of zumachen naming both das Fenster and die Tür, with zu at the end; two separate requests are fine.",
+      "hint_en": "zumachen: Mach ... zu!",
+      "difficulty": 3,
+      "blocks": [{"type": "picture_scene", "pictures": [{"picture": "window"}, {"picture": "door"}], "caption_en": "Close both!"}]
+    },
+    {
+      "exercise_id": "ex-a1-imperativ-01-25",
+      "lesson_id": "A1-imperativ-01",
+      "skill_id": "grammar.imperative",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are the teacher. Tell your class (ihr) to open the books and to be quiet.",
+      "prompt_de": "Guten Morgen!",
+      "expected": ["Macht bitte die Bücher auf und seid leise!", "Macht die Bücher auf und seid bitte leise!"],
+      "wrong_answers": ["Mach bitte die Bücher auf und sei leise!", "Machen bitte die Bücher auf und sind leise!"],
+      "accept_rule": "Two ihr imperatives: Macht ... auf (prefix at the end) and Seid leise; bitte anywhere natural.",
+      "hint_en": "ihr macht, ihr seid: drop ihr.",
+      "difficulty": 3
+    }
+  ]
+}

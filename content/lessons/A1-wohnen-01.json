@@ -1,0 +1,551 @@
+{
+  "lesson": {
+    "lesson_id": "A1-wohnen-01",
+    "skill_ids": ["vocab.housing"],
+    "level": "A1",
+    "goal": "Name the rooms and furniture of a flat and say what there is with es gibt",
+    "slides": [
+      {
+        "title": "Flat, house, room",
+        "explanation_en": "die Wohnung is a flat or apartment, das Haus is a house, and das Zimmer is a room. To say how many rooms a flat has, use haben: Die Wohnung hat drei Zimmer. Zimmer stays the same in the plural.",
+        "examples": [
+          {"de": "Wir suchen eine Wohnung.", "en": "We are looking for a flat.", "highlight": ["Wohnung"]},
+          {"de": "Die Wohnung hat drei Zimmer.", "en": "The flat has three rooms.", "highlight": ["Zimmer"]},
+          {"de": "Ich wohne in Berlin.", "en": "I live in Berlin.", "highlight": ["wohne"]}
+        ],
+        "say_it": "Die Wohnung hat drei Zimmer.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Wohnung", "article": "die", "plural": "Wohnungen", "en": "flat, apartment", "picture": "house_with_garden"},
+          {"type": "noun_card", "noun": "Haus", "article": "das", "plural": "Häuser", "en": "house", "picture": "house"},
+          {"type": "noun_card", "noun": "Zimmer", "article": "das", "plural": "Zimmer", "en": "room", "picture": "door"}
+        ]
+      },
+      {
+        "title": "The rooms",
+        "explanation_en": "A German flat usually has a living room, a bedroom, a kitchen and a bathroom. Learn every room with its article. Many room names end in -zimmer.",
+        "examples": [
+          {"de": "Das Wohnzimmer ist groß.", "en": "The living room is big.", "highlight": ["Wohnzimmer"]},
+          {"de": "Die Küche ist klein.", "en": "The kitchen is small.", "highlight": ["Küche"]},
+          {"de": "Das Bad ist neu.", "en": "The bathroom is new.", "highlight": ["Bad"]}
+        ],
+        "say_it": "Die Küche ist klein.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Rooms",
+            "items": [
+              {"de": "das Wohnzimmer", "en": "living room", "picture": "couch_and_lamp"},
+              {"de": "das Schlafzimmer", "en": "bedroom", "picture": "bed"},
+              {"de": "das Kinderzimmer", "en": "children's room", "picture": "teddy_bear"},
+              {"de": "die Küche", "en": "kitchen", "picture": null},
+              {"de": "das Bad", "en": "bathroom", "picture": "bathtub"},
+              {"de": "die Toilette", "en": "toilet", "picture": "toilet"},
+              {"de": "der Flur", "en": "hallway", "picture": null},
+              {"de": "der Balkon", "en": "balcony", "picture": null},
+              {"de": "der Garten", "en": "garden", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Compound nouns: the last part decides",
+        "explanation_en": "Wohnzimmer, Schlafzimmer and Kinderzimmer are compound nouns: two words joined into one. A compound always takes the article of its last part. Zimmer is das Zimmer, so every -zimmer word is das.",
+        "examples": [
+          {"de": "Das Schlafzimmer ist hell.", "en": "The bedroom is bright.", "highlight": ["Das", "Schlafzimmer"]},
+          {"de": "Das Kinderzimmer ist klein.", "en": "The children's room is small.", "highlight": ["Das", "Kinderzimmer"]}
+        ],
+        "say_it": "Das Schlafzimmer ist hell.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Schlafzimmer", "article": "das", "plural": "Schlafzimmer", "en": "bedroom", "picture": "bed"},
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "The last part is the boss: schlafen + das Zimmer = das Schlafzimmer; wohnen + das Zimmer = das Wohnzimmer."
+          }
+        ]
+      },
+      {
+        "title": "es gibt: there is, there are",
+        "explanation_en": "To say what a flat has, use es gibt (there is, there are). The thing after es gibt is in the accusative, so a masculine noun takes einen or keinen: Es gibt einen Balkon. Feminine, neuter and plural don't change.",
+        "examples": [
+          {"de": "Es gibt einen Balkon.", "en": "There is a balcony.", "highlight": ["gibt", "einen"]},
+          {"de": "Es gibt eine Küche und ein Bad.", "en": "There is a kitchen and a bathroom.", "highlight": ["gibt", "eine", "ein"]},
+          {"de": "Es gibt keinen Garten.", "en": "There is no garden.", "highlight": ["gibt", "keinen"]}
+        ],
+        "say_it": "Es gibt einen Balkon.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "rows": ["indefinite", "negative"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Das ist ein Balkon.",
+            "after": "Es gibt einen Balkon.",
+            "label_en": "es gibt takes the accusative: ein becomes einen"
+          }
+        ]
+      },
+      {
+        "title": "Furniture",
+        "explanation_en": "These are the things you find in a flat. Learn them with their article: you need it for es gibt and haben (einen Tisch, eine Lampe, ein Bett).",
+        "examples": [
+          {"de": "Es gibt ein Bett und einen Schrank.", "en": "There is a bed and a wardrobe.", "highlight": ["ein", "einen"]},
+          {"de": "Die Küche hat einen Kühlschrank.", "en": "The kitchen has a fridge.", "highlight": ["einen"]}
+        ],
+        "say_it": "Es gibt ein Bett und einen Schrank.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Furniture and things",
+            "items": [
+              {"de": "das Bett", "en": "bed", "picture": "bed"},
+              {"de": "der Schrank", "en": "wardrobe, cupboard", "picture": null},
+              {"de": "der Tisch", "en": "table", "picture": null},
+              {"de": "der Stuhl", "en": "chair", "picture": "chair"},
+              {"de": "das Sofa", "en": "sofa", "picture": "couch_and_lamp"},
+              {"de": "die Lampe", "en": "lamp", "picture": "light_bulb"},
+              {"de": "der Spiegel", "en": "mirror", "picture": "mirror"},
+              {"de": "die Dusche", "en": "shower", "picture": "shower"},
+              {"de": "der Kühlschrank", "en": "fridge", "picture": null},
+              {"de": "der Herd", "en": "cooker, stove", "picture": null},
+              {"de": "das Fenster", "en": "window", "picture": "window"},
+              {"de": "die Tür", "en": "door", "picture": "door"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "More than one: plurals",
+        "explanation_en": "Many furniture and room words have a plural you have to learn: der Stuhl becomes die Stühle, das Bad becomes die Bäder. Words ending in -er, like Zimmer and Fenster, don't change in the plural.",
+        "examples": [
+          {"de": "Die Wohnung hat zwei Schlafzimmer.", "en": "The flat has two bedrooms.", "highlight": ["Schlafzimmer"]},
+          {"de": "Wir brauchen vier Stühle.", "en": "We need four chairs.", "highlight": ["Stühle"]},
+          {"de": "Das Wohnzimmer hat drei Fenster.", "en": "The living room has three windows.", "highlight": ["Fenster"]}
+        ],
+        "say_it": "Wir brauchen vier Stühle.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Stuhl", "article": "der", "plural": "Stühle", "en": "chair", "picture": "chair"},
+          {"type": "noun_card", "noun": "Bad", "article": "das", "plural": "Bäder", "en": "bathroom", "picture": "bathtub"},
+          {"type": "noun_card", "noun": "Fenster", "article": "das", "plural": "Fenster", "en": "window", "picture": "window"}
+        ]
+      },
+      {
+        "title": "Viewing a flat",
+        "explanation_en": "Listen to the dialogue. Mr Yilmaz is looking at a flat. He asks about the rooms with Gibt es ...? and the landlady answers with es gibt + accusative.",
+        "examples": [
+          {"de": "Gibt es einen Balkon?", "en": "Is there a balcony?", "highlight": ["Gibt", "einen"]}
+        ],
+        "say_it": "Gibt es einen Balkon?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "The flat viewing",
+            "lines": [
+              {"speaker": "Frau Becker", "avatar": "woman", "de": "Guten Tag, Herr Yilmaz! Das ist die Wohnung.", "en": "Hello, Mr Yilmaz! This is the flat.", "highlight": ["Wohnung"]},
+              {"speaker": "Herr Yilmaz", "avatar": "man", "de": "Guten Tag! Wie viele Zimmer hat die Wohnung?", "en": "Hello! How many rooms does the flat have?", "highlight": ["Zimmer"]},
+              {"speaker": "Frau Becker", "avatar": "woman", "de": "Drei Zimmer, eine Küche und ein Bad.", "en": "Three rooms, a kitchen and a bathroom.", "highlight": ["Zimmer", "Küche", "Bad"]},
+              {"speaker": "Herr Yilmaz", "avatar": "man", "de": "Gibt es einen Balkon?", "en": "Is there a balcony?", "highlight": ["Gibt", "einen", "Balkon"]},
+              {"speaker": "Frau Becker", "avatar": "woman", "de": "Ja, es gibt einen Balkon. Aber es gibt keinen Garten.", "en": "Yes, there is a balcony. But there is no garden.", "highlight": ["einen", "keinen"]},
+              {"speaker": "Herr Yilmaz", "avatar": "man", "de": "Und die Küche? Gibt es einen Kühlschrank?", "en": "And the kitchen? Is there a fridge?", "highlight": ["Küche", "einen"]},
+              {"speaker": "Frau Becker", "avatar": "woman", "de": "Ja, die Küche ist neu. Es gibt einen Herd und einen Kühlschrank.", "en": "Yes, the kitchen is new. There is a cooker and a fridge.", "highlight": ["einen"]},
+              {"speaker": "Herr Yilmaz", "avatar": "man", "de": "Super! Was kostet die Wohnung?", "en": "Great! How much is the flat?", "highlight": []},
+              {"speaker": "Frau Becker", "avatar": "woman", "de": "Die Miete ist 850 Euro.", "en": "The rent is 850 euros.", "highlight": ["Miete"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often in this topic: the wrong article for a compound noun, and ein instead of einen after es gibt.",
+        "examples": [
+          {"de": "Das Schlafzimmer ist hell.", "en": "The bedroom is bright.", "highlight": ["Das"]}
+        ],
+        "say_it": "Es gibt einen Balkon.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Der Schlafzimmer ist hell.", "en": null},
+            "right": {"de": "Das Schlafzimmer ist hell.", "en": "The bedroom is bright."},
+            "note_en": "A compound takes the article of its last part: das Zimmer."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Es gibt ein Balkon.", "en": null},
+            "right": {"de": "Es gibt einen Balkon.", "en": "There is a balcony."},
+            "note_en": "es gibt takes the accusative; Balkon is masculine."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Es gibt kein Garten.", "en": null},
+            "right": {"de": "Es gibt keinen Garten.", "en": "There is no garden."},
+            "note_en": "Garten is masculine, so kein becomes keinen after es gibt."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "die Wohnung, das Haus, das Zimmer; rooms: das Wohnzimmer, das Schlafzimmer, die Küche, das Bad, der Balkon",
+      "A compound noun takes the article of its last part: das Zimmer -> das Schlafzimmer",
+      "es gibt (there is, there are) takes the accusative: Es gibt einen Balkon, Es gibt keinen Garten",
+      "Learn plurals with the noun: der Stuhl, die Stühle; das Zimmer, die Zimmer"
+    ],
+    "vocab": [
+      {"de": "die Wohnung", "en": "flat, apartment", "audio": true, "picture": "house_with_garden"},
+      {"de": "das Haus", "en": "house", "audio": true, "picture": "house"},
+      {"de": "das Zimmer", "en": "room", "audio": true, "picture": "door"},
+      {"de": "das Wohnzimmer", "en": "living room", "audio": true, "picture": "couch_and_lamp"},
+      {"de": "das Schlafzimmer", "en": "bedroom", "audio": true, "picture": "bed"},
+      {"de": "das Kinderzimmer", "en": "children's room", "audio": true, "picture": "teddy_bear"},
+      {"de": "die Küche", "en": "kitchen", "audio": true},
+      {"de": "das Bad", "en": "bathroom", "audio": true, "picture": "bathtub"},
+      {"de": "die Toilette", "en": "toilet", "audio": true, "picture": "toilet"},
+      {"de": "der Flur", "en": "hallway", "audio": true},
+      {"de": "der Balkon", "en": "balcony", "audio": true},
+      {"de": "der Garten", "en": "garden", "audio": true},
+      {"de": "das Bett", "en": "bed", "audio": true, "picture": "bed"},
+      {"de": "der Schrank", "en": "wardrobe, cupboard", "audio": true},
+      {"de": "der Tisch", "en": "table", "audio": true},
+      {"de": "der Stuhl", "en": "chair", "audio": true, "picture": "chair"},
+      {"de": "das Sofa", "en": "sofa", "audio": true, "picture": "couch_and_lamp"},
+      {"de": "die Lampe", "en": "lamp", "audio": true, "picture": "light_bulb"},
+      {"de": "der Spiegel", "en": "mirror", "audio": true, "picture": "mirror"},
+      {"de": "die Dusche", "en": "shower", "audio": true, "picture": "shower"},
+      {"de": "der Kühlschrank", "en": "fridge", "audio": true},
+      {"de": "der Herd", "en": "cooker, stove", "audio": true},
+      {"de": "das Fenster", "en": "window", "audio": true, "picture": "window"},
+      {"de": "die Tür", "en": "door", "audio": true, "picture": "door"},
+      {"de": "der Schlüssel", "en": "key", "audio": true, "picture": "key"},
+      {"de": "die Miete", "en": "rent", "audio": true, "picture": "euro_banknote"},
+      {"de": "wohnen", "en": "to live (in a place)", "audio": true, "picture": "house"},
+      {"de": "es gibt", "en": "there is, there are", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-wohnen-01-01",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Schlafzimmer ist hell.",
+      "expected": ["Das Schlafzimmer ist hell."],
+      "wrong_answers": ["Der Schlafzimmer ist hell."],
+      "hint_en": "Look at the last part: das Zimmer.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-02",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Küche ist klein.",
+      "expected": ["Die Küche ist klein."],
+      "wrong_answers": ["Der Küche ist klein.", "Das Küche ist klein."],
+      "hint_en": "Küche is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-03",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Es gibt ___ Balkon.",
+      "expected": ["Es gibt einen Balkon."],
+      "wrong_answers": ["Es gibt ein Balkon."],
+      "hint_en": "es gibt takes the accusative; Balkon is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-04",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of kein.",
+      "prompt_de": "Es gibt ___ Garten.",
+      "expected": ["Es gibt keinen Garten."],
+      "wrong_answers": ["Es gibt kein Garten."],
+      "hint_en": "Garten is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-05",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the plural of der Stuhl.",
+      "prompt_de": "Wir brauchen vier ___.",
+      "expected": ["Wir brauchen vier Stühle."],
+      "wrong_answers": ["Wir brauchen vier Stuhle.", "Wir brauchen vier Stuhls."],
+      "hint_en": "The plural has an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-06",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "___ Wohnzimmer ist groß.",
+      "choices": ["Der", "Die", "Das"],
+      "expected": ["Das"],
+      "wrong_answers": ["Der", "Die"],
+      "hint_en": "das Zimmer decides.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-07",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Es gibt ein Balkon.", "Es gibt einen Balkon.", "Es gibt eine Balkon."],
+      "expected": ["Es gibt einen Balkon."],
+      "wrong_answers": ["Es gibt ein Balkon."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-08",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which room has a bed?",
+      "choices": ["das Schlafzimmer", "die Küche", "das Bad"],
+      "expected": ["das Schlafzimmer"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-09",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Make a question: es / einen Balkon / gibt",
+      "expected": ["Gibt es einen Balkon?"],
+      "wrong_answers": ["Es gibt einen Balkon?"],
+      "hint_en": "Yes/no question: the verb comes first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-10",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The flat has two bedrooms.",
+      "expected": ["Die Wohnung hat zwei Schlafzimmer."],
+      "wrong_answers": ["Die Wohnung hat zwei Schlafzimmern.", "Der Wohnung hat zwei Schlafzimmer."],
+      "hint_en": "Schlafzimmer doesn't change in the plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-11",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: There is a kitchen, a bathroom and a balcony.",
+      "expected": ["Es gibt eine Küche, ein Bad und einen Balkon."],
+      "wrong_answers": ["Es gibt eine Küche, ein Bad und ein Balkon.", "Es gibt einen Küche, einen Bad und einen Balkon."],
+      "hint_en": "die Küche, das Bad, der Balkon.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-12",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Das Wohnzimmer ist groß.",
+      "expected": ["Das Wohnzimmer ist groß."],
+      "wrong_answers": ["Der Wohnzimmer ist groß."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-13",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How many rooms does the flat have?",
+      "audio_de": "Die Wohnung hat vier Zimmer.",
+      "choices": ["zwei Zimmer", "drei Zimmer", "vier Zimmer"],
+      "expected": ["vier Zimmer"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-14",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does the flat NOT have?",
+      "audio_de": "Es gibt eine Küche und ein Bad, aber keinen Balkon.",
+      "choices": ["eine Küche", "ein Bad", "einen Balkon"],
+      "expected": ["einen Balkon"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-15",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which room is small?",
+      "audio_de": "Das Bad ist klein, aber die Küche ist groß.",
+      "choices": ["das Bad", "die Küche", "das Wohnzimmer"],
+      "expected": ["das Bad"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-16",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does Sara's new flat have?",
+      "choices": ["einen Garten, aber keinen Balkon", "einen Balkon, aber keinen Garten", "einen Balkon und einen Garten"],
+      "expected": ["einen Garten, aber keinen Balkon"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "The new flat",
+          "lines": [
+            {"speaker": "Max", "avatar": "man", "de": "Wie ist deine neue Wohnung, Sara?", "en": "What is your new flat like, Sara?", "highlight": ["Wohnung"]},
+            {"speaker": "Sara", "avatar": "woman", "de": "Sie ist toll! Es gibt zwei Zimmer, eine Küche und ein Bad.", "en": "It's great! There are two rooms, a kitchen and a bathroom.", "highlight": ["gibt"]},
+            {"speaker": "Max", "avatar": "man", "de": "Gibt es auch einen Balkon?", "en": "Is there a balcony too?", "highlight": ["Gibt", "einen"]},
+            {"speaker": "Sara", "avatar": "woman", "de": "Nein, leider nicht. Aber es gibt einen Garten.", "en": "No, unfortunately not. But there is a garden.", "highlight": ["einen"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-17",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Es gibt einen Balkon.",
+      "expected": ["Es gibt einen Balkon."],
+      "wrong_answers": ["Es gibt ein Balkon."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-18",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das Schlafzimmer ist hell.",
+      "expected": ["Das Schlafzimmer ist hell."],
+      "wrong_answers": ["Der Schlafzimmer ist hell."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-19",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Es gibt keinen Garten.",
+      "expected": ["Es gibt keinen Garten."],
+      "wrong_answers": ["Es gibt kein Garten."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-20",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say if your flat has a balcony.",
+      "prompt_de": "Gibt es einen Balkon?",
+      "expected": ["Ja, es gibt einen Balkon.", "Nein, es gibt keinen Balkon."],
+      "wrong_answers": ["Ja, es gibt ein Balkon.", "Nein, es gibt kein Balkon."],
+      "accept_rule": "A yes or no answer with es gibt and einen or keinen Balkon.",
+      "hint_en": "Balkon is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-21",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Describe your flat: say how many rooms it has, and one more thing it has.",
+      "prompt_de": "Wie ist deine Wohnung?",
+      "expected": ["Meine Wohnung hat zwei Zimmer und einen Balkon.", "Meine Wohnung hat drei Zimmer und einen Garten."],
+      "wrong_answers": ["Meine Wohnung hat zwei Zimmer und ein Balkon.", "Meine Wohnung hat drei Zimmer und ein Garten."],
+      "accept_rule": "Meine Wohnung hat + a number + Zimmer, plus one more room or thing with the correct accusative article (masculine einen).",
+      "hint_en": "haben takes the accusative: einen Balkon.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-22",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: The living room is big.",
+      "expected": ["Das Wohnzimmer ist groß."],
+      "wrong_answers": ["Der Wohnzimmer ist groß."],
+      "hint_en": "das Zimmer decides the article.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-23",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what there is in the room. Start with \"Es gibt ...\".",
+      "expected": ["Es gibt ein Bett, ein Sofa und einen Stuhl."],
+      "wrong_answers": ["Es gibt ein Bett, ein Sofa und ein Stuhl."],
+      "accept_rule": "Es gibt + the three things in any order, each with the right accusative article: ein Bett, ein Sofa, einen Stuhl.",
+      "hint_en": "das Bett, das Sofa, der Stuhl.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "bed", "label_de": null},
+            {"picture": "couch_and_lamp", "label_de": null},
+            {"picture": "chair", "label_de": null}
+          ],
+          "caption_en": "What is there in the room?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-wohnen-01-24",
+      "lesson_id": "A1-wohnen-01",
+      "skill_id": "vocab.housing",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are calling about a flat. Ask how many rooms it has and if there is a balcony.",
+      "prompt_de": "Guten Tag, hier ist Frau Becker.",
+      "expected": ["Wie viele Zimmer hat die Wohnung? Gibt es einen Balkon?", "Wie viele Zimmer hat die Wohnung? Gibt es auch einen Balkon?"],
+      "wrong_answers": ["Wie viele Zimmer hat die Wohnung? Gibt es ein Balkon?", "Wie viele Zimmer hat die Wohnung? Es gibt einen Balkon?"],
+      "accept_rule": "Two questions: one with Wie viele Zimmer and one yes/no question Gibt es einen Balkon? with einen.",
+      "hint_en": "Gibt es ...? + accusative.",
+      "difficulty": 3
+    }
+  ]
+}

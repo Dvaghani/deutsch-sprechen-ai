@@ -1,0 +1,672 @@
+{
+  "lesson": {
+    "lesson_id": "A1-sein-01",
+    "skill_ids": ["grammar.pronouns_sein"],
+    "level": "A1",
+    "goal": "Use the personal pronouns and the verb sein to say who people are and what they do",
+    "slides": [
+      {
+        "title": "Who is who: the personal pronouns",
+        "explanation_en": "Personal pronouns stand for people and things: ich (I), du (you, one person you know well), er (he), sie (she), es (it), wir (we), ihr (you, two or more people you know well), sie (they) and Sie (you, formal). Three of them look alike: sie (she), sie (they) and Sie (formal you). The verb shows which one is meant.",
+        "examples": [
+          {"de": "Ich bin Ravi.", "en": "I am Ravi.", "highlight": ["Ich"]},
+          {"de": "Er ist Tom.", "en": "He is Tom.", "highlight": ["Er"]},
+          {"de": "Sie ist Anna.", "en": "She is Anna.", "highlight": ["Sie"]}
+        ],
+        "say_it": "Ich bin Ravi.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Personal pronouns",
+            "items": [
+              {"de": "ich", "en": "I", "picture": "person_raising_hand"},
+              {"de": "du", "en": "you (informal, one person)", "picture": "index_pointing_at_the_viewer"},
+              {"de": "er", "en": "he", "picture": "man"},
+              {"de": "sie", "en": "she", "picture": "woman"},
+              {"de": "es", "en": "it (das Kind: es)", "picture": "child"},
+              {"de": "wir", "en": "we", "picture": "people_hugging"},
+              {"de": "ihr", "en": "you (informal, two or more)", "picture": null},
+              {"de": "sie", "en": "they", "picture": "busts_in_silhouette"},
+              {"de": "Sie", "en": "you (formal)", "picture": null}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "sie with a small s is she or they; Sie with a capital S is formal you. The verb helps: sie ist = she is, sie sind = they are."
+          }
+        ]
+      },
+      {
+        "title": "The verb sein",
+        "explanation_en": "sein (to be) is the most important verb in German, and it is irregular. Learn all six forms by heart: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+        "examples": [
+          {"de": "Ich bin müde.", "en": "I am tired.", "highlight": ["bin"]},
+          {"de": "Du bist sehr nett.", "en": "You are very nice.", "highlight": ["bist"]},
+          {"de": "Wir sind hier.", "en": "We are here.", "highlight": ["sind"]}
+        ],
+        "say_it": "Du bist sehr nett.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "sein",
+            "en": "to be",
+            "tense": "present",
+            "forms": {"ich": "bin", "du": "bist", "er_sie_es": "ist", "wir": "sind", "ihr": "seid", "sie_Sie": "sind"},
+            "highlight": ["ich", "du", "er_sie_es", "ihr"],
+            "irregular_note_en": "sein is irregular. Only wir sind and sie/Sie sind look alike; learn the other forms by heart."
+          }
+        ]
+      },
+      {
+        "title": "er, sie, es: ist",
+        "explanation_en": "er, sie and es always take ist. A name works like er or sie: Tom ist ..., Anna ist ... Like every verb in a statement, ist comes in position 2.",
+        "examples": [
+          {"de": "Er ist Lehrer.", "en": "He is a teacher.", "highlight": ["ist"]},
+          {"de": "Anna ist sehr nett.", "en": "Anna is very nice.", "highlight": ["ist"]},
+          {"de": "Das Kind ist müde.", "en": "The child is tired.", "highlight": ["ist"]}
+        ],
+        "say_it": "Er ist Lehrer.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Er bist Lehrer.",
+            "after": "Er ist Lehrer.",
+            "label_en": "er, sie and es take ist"
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Anna", "role": "subject"},
+              {"text": "ist", "role": "verb"},
+              {"text": "Ärztin", "role": "other"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "The verb sein comes second in a statement."
+          }
+        ]
+      },
+      {
+        "title": "wir, ihr, sie and Sie",
+        "explanation_en": "In the plural: wir sind, ihr seid, sie sind. ihr is the plural of du: use it for two or more friends. Formal Sie also takes sind, for one person or for several. In a yes/no question the verb comes first: Seid ihr müde?",
+        "examples": [
+          {"de": "Wir sind aus Indien.", "en": "We are from India.", "highlight": ["sind"]},
+          {"de": "Seid ihr müde?", "en": "Are you (all) tired?", "highlight": ["Seid"]},
+          {
+            "de": "Sie sind sehr nett, Frau Weber.",
+            "en": "You are very nice, Mrs Weber.",
+            "highlight": ["sind"]
+          }
+        ],
+        "say_it": "Wir sind aus Indien.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Wir ist aus Indien.",
+            "after": "Wir sind aus Indien.",
+            "label_en": "wir takes sind"
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "ihr seid is written with d. seit with t is a different word (since)."
+          }
+        ]
+      },
+      {
+        "title": "Jobs: no article after sein",
+        "explanation_en": "To say what someone's job is, use sein and the job without an article: Ich bin Lehrer. Most jobs have a male form and a female form with -in: Lehrer, Lehrerin. Some female forms also get an umlaut: Arzt, Ärztin; Koch, Köchin.",
+        "examples": [
+          {"de": "Ich bin Lehrerin.", "en": "I am a teacher.", "highlight": ["bin", "Lehrerin"]},
+          {"de": "Er ist Arzt.", "en": "He is a doctor.", "highlight": ["ist", "Arzt"]},
+          {"de": "Sie ist Studentin.", "en": "She is a student.", "highlight": ["ist", "Studentin"]}
+        ],
+        "say_it": "Ich bin Lehrerin.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Jobs",
+            "items": [
+              {"de": "der Lehrer", "en": "teacher (man)", "picture": "man_teacher"},
+              {"de": "die Lehrerin", "en": "teacher (woman)", "picture": "woman_teacher"},
+              {"de": "der Arzt", "en": "doctor (man)", "picture": "man_health_worker"},
+              {"de": "die Ärztin", "en": "doctor (woman)", "picture": "woman_health_worker"},
+              {"de": "der Student", "en": "student (man)", "picture": "man_student"},
+              {"de": "die Studentin", "en": "student (woman)", "picture": "woman_student"},
+              {"de": "der Koch", "en": "cook (man)", "picture": "man_cook"},
+              {"de": "die Köchin", "en": "cook (woman)", "picture": "woman_cook"}
+            ]
+          },
+          {
+            "type": "transform",
+            "before": "Ich bin ein Lehrer.",
+            "after": "Ich bin Lehrer.",
+            "label_en": "No article before the job"
+          }
+        ]
+      },
+      {
+        "title": "Describing people",
+        "explanation_en": "Use sein with a describing word: Du bist nett. The describing word never changes, whoever you talk about: Er ist müde, sie ist müde, wir sind müde. Use sein for origin too: Ich bin aus Indien.",
+        "examples": [
+          {"de": "Er ist sehr groß.", "en": "He is very tall.", "highlight": ["ist"]},
+          {"de": "Wir sind müde.", "en": "We are tired.", "highlight": ["sind"]},
+          {"de": "Ihr seid sehr nett.", "en": "You (all) are very nice.", "highlight": ["seid"]}
+        ],
+        "say_it": "Ihr seid sehr nett.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Describing words",
+            "items": [
+              {"de": "nett", "en": "nice", "picture": "smiling_face"},
+              {"de": "müde", "en": "tired", "picture": "sleepy_face"},
+              {"de": "krank", "en": "ill", "picture": "face_with_thermometer"},
+              {"de": "groß", "en": "tall, big", "picture": null},
+              {"de": "klein", "en": "short, small", "picture": null},
+              {"de": "jung", "en": "young", "picture": null},
+              {"de": "alt", "en": "old", "picture": "older_person"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "First day at the language course",
+        "explanation_en": "Listen to the dialogue. Notice how the form of sein changes with every person: ich bin, sie ist, wir sind, ihr seid, Sie sind.",
+        "examples": [{"de": "Ravi und ich sind Freunde.", "en": "Ravi and I are friends.", "highlight": ["sind"]}],
+        "say_it": "Ich bin aus Indien.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "In the classroom",
+            "lines": [
+              {
+                "speaker": "Frau Weber",
+                "avatar": "woman_teacher",
+                "de": "Guten Morgen! Ich bin Frau Weber. Ich bin Lehrerin.",
+                "en": "Good morning! I'm Mrs Weber. I'm the teacher.",
+                "highlight": ["bin"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Guten Morgen! Ich bin Ravi. Ich bin aus Indien.",
+                "en": "Good morning! I'm Ravi. I'm from India.",
+                "highlight": ["bin"]
+              },
+              {
+                "speaker": "Frau Weber",
+                "avatar": "woman_teacher",
+                "de": "Und wer ist das?",
+                "en": "And who is that?",
+                "highlight": ["ist"]
+              },
+              {
+                "speaker": "Ravi",
+                "avatar": "man_student",
+                "de": "Das ist Ana. Sie ist aus Spanien. Sie ist Ärztin.",
+                "en": "That's Ana. She's from Spain. She's a doctor.",
+                "highlight": ["ist"]
+              },
+              {
+                "speaker": "Ana",
+                "avatar": "woman",
+                "de": "Hallo! Ravi und ich sind Freunde.",
+                "en": "Hello! Ravi and I are friends.",
+                "highlight": ["sind"]
+              },
+              {
+                "speaker": "Frau Weber",
+                "avatar": "woman_teacher",
+                "de": "Schön! Ihr seid sehr nett.",
+                "en": "Lovely! You are very nice.",
+                "highlight": ["seid"]
+              },
+              {
+                "speaker": "Ana",
+                "avatar": "woman",
+                "de": "Danke! Sie sind auch sehr nett, Frau Weber.",
+                "en": "Thank you! You are very nice too, Mrs Weber.",
+                "highlight": ["sind"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with sein. Match the form to the person, and leave out the article before a job.",
+        "examples": [{"de": "Er ist Lehrer.", "en": "He is a teacher.", "highlight": ["ist"]}],
+        "say_it": "Er ist Lehrer.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er bist Lehrer.", "en": null},
+            "right": {"de": "Er ist Lehrer.", "en": "He is a teacher."},
+            "note_en": "er, sie and es take ist."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wir ist aus Indien.", "en": null},
+            "right": {"de": "Wir sind aus Indien.", "en": "We are from India."},
+            "note_en": "wir takes sind."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich bin ein Lehrer.", "en": null},
+            "right": {"de": "Ich bin Lehrer.", "en": "I am a teacher."},
+            "note_en": "After sein a job usually has no article."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Personal pronouns: ich, du, er, sie, es, wir, ihr, sie (they) and Sie (formal you)",
+      "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind",
+      "Use sein for names, origin, jobs and descriptions",
+      "No article before a job after sein: Ich bin Lehrer; female jobs usually add -in"
+    ],
+    "vocab": [
+      {"de": "ich", "en": "I", "audio": true, "picture": "person_raising_hand"},
+      {
+        "de": "du",
+        "en": "you (informal, one person)",
+        "audio": true,
+        "picture": "index_pointing_at_the_viewer"
+      },
+      {"de": "er", "en": "he", "audio": true, "picture": "man"},
+      {"de": "sie", "en": "she; they", "audio": true, "picture": "woman"},
+      {"de": "es", "en": "it", "audio": true, "picture": "child"},
+      {"de": "wir", "en": "we", "audio": true, "picture": "people_hugging"},
+      {"de": "ihr", "en": "you (informal, two or more)", "audio": true},
+      {"de": "Sie", "en": "you (formal)", "audio": true},
+      {"de": "sein", "en": "to be", "audio": true},
+      {"de": "der Lehrer", "en": "teacher (man)", "audio": true, "picture": "man_teacher"},
+      {"de": "die Lehrerin", "en": "teacher (woman)", "audio": true, "picture": "woman_teacher"},
+      {"de": "der Arzt", "en": "doctor (man)", "audio": true, "picture": "man_health_worker"},
+      {"de": "die Ärztin", "en": "doctor (woman)", "audio": true, "picture": "woman_health_worker"},
+      {"de": "der Student", "en": "student (man)", "audio": true, "picture": "man_student"},
+      {"de": "die Studentin", "en": "student (woman)", "audio": true, "picture": "woman_student"},
+      {"de": "der Koch", "en": "cook (man)", "audio": true, "picture": "man_cook"},
+      {"de": "die Köchin", "en": "cook (woman)", "audio": true, "picture": "woman_cook"},
+      {"de": "der Freund", "en": "friend (man)", "audio": true, "picture": "man"},
+      {"de": "die Freundin", "en": "friend (woman)", "audio": true, "picture": "woman"},
+      {"de": "nett", "en": "nice", "audio": true, "picture": "smiling_face"},
+      {"de": "müde", "en": "tired", "audio": true, "picture": "sleepy_face"},
+      {"de": "krank", "en": "ill", "audio": true, "picture": "face_with_thermometer"},
+      {"de": "groß", "en": "tall, big", "audio": true},
+      {"de": "klein", "en": "short, small", "audio": true},
+      {"de": "jung", "en": "young", "audio": true},
+      {"de": "alt", "en": "old", "audio": true, "picture": "older_person"},
+      {"de": "sehr", "en": "very", "audio": true},
+      {"de": "auch", "en": "also, too", "audio": true},
+      {"de": "hier", "en": "here", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-sein-01-01",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Ich ___ Ravi.",
+      "expected": ["Ich bin Ravi."],
+      "wrong_answers": ["Ich ist Ravi."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-02",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Du ___ sehr nett.",
+      "expected": ["Du bist sehr nett."],
+      "wrong_answers": ["Du ist sehr nett."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-03",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Er ___ Lehrer.",
+      "expected": ["Er ist Lehrer."],
+      "wrong_answers": ["Er bist Lehrer."],
+      "hint_en": "er, sie and es take the same form.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-04",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Wir ___ aus Indien.",
+      "expected": ["Wir sind aus Indien."],
+      "wrong_answers": ["Wir ist aus Indien."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-05",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Ihr ___ müde.",
+      "expected": ["Ihr seid müde."],
+      "wrong_answers": ["Ihr sind müde.", "Ihr seit müde."],
+      "hint_en": "ihr has its own form, written with d.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-06",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of sein.",
+      "prompt_de": "Anna und Tom ___ Freunde.",
+      "choices": ["ist", "sind", "seid"],
+      "expected": ["sind"],
+      "wrong_answers": ["ist"],
+      "hint_en": "Anna und Tom = sie (they).",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-07",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich bin ein Lehrer.", "Ich bin Lehrer.", "Ich ist Lehrer."],
+      "expected": ["Ich bin Lehrer."],
+      "wrong_answers": ["Ich bin ein Lehrer."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-08",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right pronoun for Frau Weber.",
+      "prompt_de": "Frau Weber ist Lehrerin. ___ ist sehr nett.",
+      "choices": ["Er", "Sie", "Es"],
+      "expected": ["Sie"],
+      "wrong_answers": ["Er"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-09",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: ist / Ärztin / sie",
+      "expected": ["Sie ist Ärztin."],
+      "wrong_answers": ["Sie Ärztin ist."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-10",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order to make a statement: aus Spanien / sind / wir",
+      "expected": ["Wir sind aus Spanien."],
+      "wrong_answers": ["Wir aus Spanien sind."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-11",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She is a doctor.",
+      "expected": ["Sie ist Ärztin."],
+      "wrong_answers": ["Sie ist eine Ärztin.", "Sie bist Ärztin."],
+      "hint_en": "No article before the job.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-12",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He is a student and she is a teacher.",
+      "expected": ["Er ist Student und sie ist Lehrerin."],
+      "wrong_answers": ["Er ist ein Student und sie ist eine Lehrerin.", "Er ist Student und sie bist Lehrerin."],
+      "hint_en": "Use the female form for her job, and no articles.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-13",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ihr seid sehr nett.",
+      "expected": ["Ihr seid sehr nett."],
+      "wrong_answers": ["Ihr seit sehr nett."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-14",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Tom's job?",
+      "audio_de": "Tom ist Koch.",
+      "choices": ["Koch", "Lehrer", "Arzt"],
+      "expected": ["Koch"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-15",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who is tired?",
+      "audio_de": "Ihr seid müde.",
+      "choices": ["we", "you (all)", "he"],
+      "expected": ["you (all)"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-16",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where is Ana from?",
+      "audio_de": "Ana ist aus Spanien. Sie ist Studentin.",
+      "choices": ["Spanien", "Indien", "Italien"],
+      "expected": ["Spanien"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-17",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What is Paul's job?",
+      "choices": ["Koch", "Student", "Lehrer"],
+      "expected": ["Koch"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At a party",
+          "lines": [
+            {
+              "speaker": "Mia",
+              "avatar": "woman",
+              "de": "Hallo! Ich bin Mia. Und du?",
+              "en": "Hi! I'm Mia. And you?",
+              "highlight": ["bin"]
+            },
+            {
+              "speaker": "Leon",
+              "avatar": "man_student",
+              "de": "Ich bin Leon. Ich bin Student.",
+              "en": "I'm Leon. I'm a student.",
+              "highlight": ["bin"]
+            },
+            {
+              "speaker": "Mia",
+              "avatar": "woman",
+              "de": "Ich bin auch Studentin. Und wer ist das?",
+              "en": "I'm a student too. And who is that?",
+              "highlight": ["bin", "ist"]
+            },
+            {
+              "speaker": "Leon",
+              "avatar": "man_student",
+              "de": "Das ist Paul. Er ist Koch.",
+              "en": "That's Paul. He's a cook.",
+              "highlight": ["ist"]
+            },
+            {
+              "speaker": "Paul",
+              "avatar": "man_cook",
+              "de": "Hallo! Ihr seid Studenten, oder?",
+              "en": "Hi! You are students, right?",
+              "highlight": ["seid"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-18",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er ist Lehrer.",
+      "expected": ["Er ist Lehrer."],
+      "wrong_answers": ["Er bist Lehrer."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-19",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir sind aus Indien.",
+      "expected": ["Wir sind aus Indien."],
+      "wrong_answers": ["Wir ist aus Indien."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-20",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich bin Ärztin.",
+      "expected": ["Ich bin Ärztin."],
+      "wrong_answers": ["Ich bin eine Ärztin."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-21",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what your job is. Start with Ich bin ...",
+      "prompt_de": "Was sind Sie von Beruf?",
+      "expected": ["Ich bin Lehrer.", "Ich bin Studentin."],
+      "wrong_answers": ["Ich bin ein Lehrer.", "Ich bin eine Studentin."],
+      "accept_rule": "Ich bin + any job, without an article.",
+      "hint_en": "No article before the job.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-22",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: You (all) are very nice.",
+      "expected": ["Ihr seid sehr nett."],
+      "wrong_answers": ["Ihr sind sehr nett.", "Ihr ist sehr nett."],
+      "hint_en": "ihr has its own form of sein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-23",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: They are from Spain.",
+      "expected": ["Sie sind aus Spanien."],
+      "wrong_answers": ["Sie ist aus Spanien."],
+      "hint_en": "sie (they) takes the same form as wir.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-24",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say who the people are and what they do. Use ist.",
+      "expected": ["Paul ist Koch. Lena ist Lehrerin.", "Er ist Koch. Sie ist Lehrerin."],
+      "wrong_answers": ["Paul ist ein Koch. Lena ist eine Lehrerin.", "Er bist Koch. Sie bist Lehrerin."],
+      "accept_rule": "Two sentences with ist and each job without an article: Koch and Lehrerin.",
+      "hint_en": "Lena is a woman, so use the -in form.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [{"picture": "man_cook", "label_de": "Paul"}, {"picture": "woman_teacher", "label_de": "Lena"}],
+          "caption_en": "What are their jobs?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-sein-01-25",
+      "lesson_id": "A1-sein-01",
+      "skill_id": "grammar.pronouns_sein",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A classmate asks about your friend Ana. Say who she is: she is from Spain and she is a student.",
+      "prompt_de": "Wer ist das?",
+      "expected": [
+        "Das ist Ana. Sie ist aus Spanien. Sie ist Studentin.",
+        "Das ist Ana. Sie ist aus Spanien und sie ist Studentin."
+      ],
+      "wrong_answers": [
+        "Das ist Ana. Sie bist aus Spanien. Sie bist Studentin.",
+        "Das ist Ana. Sie ist aus Spanien. Sie ist eine Studentin."
+      ],
+      "accept_rule": "Das ist Ana, then sentences with ist saying she is from Spain and a student, with no article before Studentin.",
+      "difficulty": 3
+    }
+  ]
+}

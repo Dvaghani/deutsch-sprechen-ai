@@ -1,0 +1,594 @@
+{
+  "lesson": {
+    "lesson_id": "A1-perfekt-01",
+    "skill_ids": ["grammar.perfekt_haben"],
+    "level": "A1",
+    "goal": "Talk about the past with haben and a past participle",
+    "slides": [
+      {
+        "title": "Talking about the past",
+        "explanation_en": "When Germans talk about the past, they usually use the Perfekt. It has two parts: a form of haben in position 2 and the past participle at the very end of the sentence. Everything else goes in between.",
+        "examples": [
+          {"de": "Ich habe Deutsch gelernt.", "en": "I learned German.", "highlight": ["habe", "gelernt"]},
+          {"de": "Wir haben einen Film gesehen.", "en": "We watched a film.", "highlight": ["haben", "gesehen"]}
+        ],
+        "say_it": "Ich habe Deutsch gelernt.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "habe", "role": "verb"},
+              {"text": "gestern", "role": "time"},
+              {"text": "Pizza", "role": "object"},
+              {"text": "gegessen", "role": "verb_part"}
+            ],
+            "highlight_position": 5,
+            "caption_en": "habe is in position 2, the participle gegessen goes to the end."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "In everyday conversation the Perfekt is the normal way to talk about the past. You can use it for almost every verb."
+          }
+        ]
+      },
+      {
+        "title": "haben does the work",
+        "explanation_en": "Only haben changes with the person: ich habe, du hast, er hat and so on. The participle stays exactly the same for everyone.",
+        "examples": [
+          {"de": "Hast du schon gegessen?", "en": "Have you eaten yet?", "highlight": ["Hast", "gegessen"]},
+          {"de": "Sie hat viel gearbeitet.", "en": "She worked a lot.", "highlight": ["hat", "gearbeitet"]}
+        ],
+        "say_it": "Was hast du gemacht?",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "machen",
+            "en": "to do, to make",
+            "tense": "perfect",
+            "forms": {"ich": "habe gemacht", "du": "hast gemacht", "er_sie_es": "hat gemacht", "wir": "haben gemacht", "ihr": "habt gemacht", "sie_Sie": "haben gemacht"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "du hast and er/sie/es hat drop the b. The participle gemacht never changes."
+          }
+        ]
+      },
+      {
+        "title": "Regular verbs: ge- + stem + -t",
+        "explanation_en": "Regular verbs build the participle from the stem: put ge- in front and -t at the end. If the stem ends in -t or -d, add -et so you can say it: arbeiten becomes gearbeitet.",
+        "examples": [
+          {"de": "Ich habe Brot gekauft.", "en": "I bought bread.", "highlight": ["gekauft"]},
+          {"de": "Wir haben Fußball gespielt.", "en": "We played football.", "highlight": ["gespielt"]},
+          {"de": "Er hat gestern gearbeitet.", "en": "He worked yesterday.", "highlight": ["gearbeitet"]}
+        ],
+        "say_it": "Ich habe Brot gekauft.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich kaufe Brot.",
+            "after": "Ich habe Brot gekauft.",
+            "label_en": "kauf-en becomes ge-kauf-t at the end"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Regular participles",
+            "items": [
+              {"de": "machen – gemacht", "en": "to do – done", "picture": null},
+              {"de": "kaufen – gekauft", "en": "to buy – bought", "picture": "shopping_cart"},
+              {"de": "lernen – gelernt", "en": "to learn – learned", "picture": "books"},
+              {"de": "spielen – gespielt", "en": "to play – played", "picture": "soccer_ball"},
+              {"de": "kochen – gekocht", "en": "to cook – cooked", "picture": "cooking"},
+              {"de": "hören – gehört", "en": "to hear – heard", "picture": "headphone"},
+              {"de": "arbeiten – gearbeitet", "en": "to work – worked", "picture": "briefcase"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Irregular verbs: the participle ends in -en",
+        "explanation_en": "Many very common verbs are irregular. Their participle ends in -en, and the vowel sometimes changes: trinken becomes getrunken. There is no rule to guess these, so learn each verb together with its participle.",
+        "examples": [
+          {"de": "Ich habe einen Kaffee getrunken.", "en": "I drank a coffee.", "highlight": ["getrunken"]},
+          {"de": "Sie hat eine E-Mail geschrieben.", "en": "She wrote an email.", "highlight": ["geschrieben"]},
+          {"de": "Hast du das Buch gelesen?", "en": "Have you read the book?", "highlight": ["gelesen"]}
+        ],
+        "say_it": "Ich habe einen Kaffee getrunken.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Irregular participles",
+            "items": [
+              {"de": "essen – gegessen", "en": "to eat – eaten", "picture": "fork_and_knife"},
+              {"de": "trinken – getrunken", "en": "to drink – drunk", "picture": "hot_beverage"},
+              {"de": "sehen – gesehen", "en": "to see – seen", "picture": "eyes"},
+              {"de": "schreiben – geschrieben", "en": "to write – written", "picture": "writing_hand"},
+              {"de": "lesen – gelesen", "en": "to read – read", "picture": "open_book"},
+              {"de": "schlafen – geschlafen", "en": "to sleep – slept", "picture": "person_in_bed"},
+              {"de": "nehmen – genommen", "en": "to take – taken", "picture": null}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Learn three forms at once: essen, er isst, er hat gegessen."
+          }
+        ]
+      },
+      {
+        "title": "Separable verbs and -ieren verbs",
+        "explanation_en": "Separable verbs put ge between the prefix and the stem: einkaufen becomes eingekauft, fernsehen becomes ferngesehen. Verbs ending in -ieren have no ge- at all: telefonieren becomes telefoniert.",
+        "examples": [
+          {"de": "Er hat gestern eingekauft.", "en": "He went shopping yesterday.", "highlight": ["eingekauft"]},
+          {"de": "Wir haben am Abend ferngesehen.", "en": "We watched TV in the evening.", "highlight": ["ferngesehen"]},
+          {"de": "Sie hat mit ihrer Mutter telefoniert.", "en": "She talked to her mother on the phone.", "highlight": ["telefoniert"]}
+        ],
+        "say_it": "Er hat gestern eingekauft.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Er kauft heute ein.",
+            "after": "Er hat heute eingekauft.",
+            "label_en": "ein + ge + kauft: ge goes in the middle"
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "No ge- for -ieren verbs: telefoniert, fotografiert, studiert. Never getelefoniert."
+          }
+        ]
+      },
+      {
+        "title": "Questions and time words",
+        "explanation_en": "Questions work the same way: hast or haben goes in position 2 (or first in a yes/no question), and the participle stays at the end. Time words like gestern, gestern Abend and am Wochenende show that you are talking about the past.",
+        "examples": [
+          {"de": "Was hast du am Wochenende gemacht?", "en": "What did you do at the weekend?", "highlight": ["hast", "gemacht"]},
+          {"de": "Gestern Abend habe ich gekocht.", "en": "Yesterday evening I cooked.", "highlight": ["habe", "gekocht"]},
+          {"de": "Habt ihr schon eingekauft?", "en": "Have you already done the shopping?", "highlight": ["Habt", "eingekauft"]}
+        ],
+        "say_it": "Was hast du am Wochenende gemacht?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Was", "role": "question_word"},
+              {"text": "hast", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "am Wochenende", "role": "time"},
+              {"text": "gemacht", "role": "verb_part"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "The question word comes first, hast second, the participle last."
+          }
+        ]
+      },
+      {
+        "title": "Monday morning at work",
+        "explanation_en": "Listen to two colleagues talking about their weekend. Every past action uses haben and a participle at the end.",
+        "examples": [
+          {"de": "Am Samstag habe ich lange geschlafen.", "en": "On Saturday I slept in.", "highlight": ["habe", "geschlafen"]}
+        ],
+        "say_it": "Am Samstag habe ich lange geschlafen.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "What did you do at the weekend?",
+            "lines": [
+              {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Hallo Max! Was hast du am Wochenende gemacht?", "en": "Hi Max! What did you do at the weekend?", "highlight": ["hast", "gemacht"]},
+              {"speaker": "Max", "avatar": "man_office_worker", "de": "Am Samstag habe ich lange geschlafen.", "en": "On Saturday I slept in.", "highlight": ["habe", "geschlafen"]},
+              {"speaker": "Max", "avatar": "man_office_worker", "de": "Dann habe ich eingekauft und gekocht.", "en": "Then I went shopping and cooked.", "highlight": ["habe", "eingekauft", "gekocht"]},
+              {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Was hast du gekocht?", "en": "What did you cook?", "highlight": ["hast", "gekocht"]},
+              {"speaker": "Max", "avatar": "man_office_worker", "de": "Spaghetti. Und am Abend habe ich einen Film gesehen. Und du?", "en": "Spaghetti. And in the evening I watched a film. And you?", "highlight": ["habe", "gesehen"]},
+              {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Ich habe Deutsch gelernt und mit meiner Mutter telefoniert.", "en": "I studied German and talked to my mother on the phone.", "highlight": ["habe", "gelernt", "telefoniert"]},
+              {"speaker": "Max", "avatar": "man_office_worker", "de": "Hast du auch Sport gemacht?", "en": "Did you do any sport too?", "highlight": ["Hast", "gemacht"]},
+              {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Nein, am Sonntag habe ich nur ferngesehen.", "en": "No, on Sunday I only watched TV.", "highlight": ["habe", "ferngesehen"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with the Perfekt: the participle in the wrong place, a regular ending on an irregular verb, and ge- in the wrong place.",
+        "examples": [
+          {"de": "Ich habe Deutsch gelernt.", "en": "I learned German.", "highlight": ["gelernt"]}
+        ],
+        "say_it": "Ich habe Pizza gegessen.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich habe gelernt Deutsch.", "en": null},
+            "right": {"de": "Ich habe Deutsch gelernt.", "en": "I learned German."},
+            "note_en": "The participle goes to the very end."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich habe Pizza geesst.", "en": null},
+            "right": {"de": "Ich habe Pizza gegessen.", "en": "I ate pizza."},
+            "note_en": "essen is irregular: gegessen."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er hat gestern geeinkauft.", "en": null},
+            "right": {"de": "Er hat gestern eingekauft.", "en": "He went shopping yesterday."},
+            "note_en": "In separable verbs ge goes between the prefix and the stem."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Perfekt = haben in position 2 + past participle at the end",
+      "Regular verbs: ge- + stem + -t (gekauft, gelernt); stems ending in -t or -d take -et (gearbeitet)",
+      "Many common verbs are irregular and end in -en (gegessen, getrunken, gesehen, geschrieben)",
+      "Separable verbs: ge in the middle (eingekauft); -ieren verbs: no ge- (telefoniert)"
+    ],
+    "vocab": [
+      {"de": "machen, hat gemacht", "en": "to do, to make", "audio": true},
+      {"de": "kaufen, hat gekauft", "en": "to buy", "audio": true, "picture": "shopping_cart"},
+      {"de": "lernen, hat gelernt", "en": "to learn", "audio": true, "picture": "books"},
+      {"de": "spielen, hat gespielt", "en": "to play", "audio": true, "picture": "soccer_ball"},
+      {"de": "kochen, hat gekocht", "en": "to cook", "audio": true, "picture": "cooking"},
+      {"de": "arbeiten, hat gearbeitet", "en": "to work", "audio": true, "picture": "briefcase"},
+      {"de": "hören, hat gehört", "en": "to hear, to listen to", "audio": true, "picture": "headphone"},
+      {"de": "essen, hat gegessen", "en": "to eat", "audio": true, "picture": "fork_and_knife"},
+      {"de": "trinken, hat getrunken", "en": "to drink", "audio": true, "picture": "hot_beverage"},
+      {"de": "sehen, hat gesehen", "en": "to see", "audio": true, "picture": "eyes"},
+      {"de": "schreiben, hat geschrieben", "en": "to write", "audio": true, "picture": "writing_hand"},
+      {"de": "lesen, hat gelesen", "en": "to read", "audio": true, "picture": "open_book"},
+      {"de": "schlafen, hat geschlafen", "en": "to sleep", "audio": true, "picture": "person_in_bed"},
+      {"de": "nehmen, hat genommen", "en": "to take", "audio": true},
+      {"de": "einkaufen, hat eingekauft", "en": "to go shopping", "audio": true, "picture": "shopping_bags"},
+      {"de": "fernsehen, hat ferngesehen", "en": "to watch TV", "audio": true, "picture": "television"},
+      {"de": "anrufen, hat angerufen", "en": "to call (on the phone)", "audio": true, "picture": "telephone_receiver"},
+      {"de": "telefonieren, hat telefoniert", "en": "to talk on the phone", "audio": true, "picture": "mobile_phone"},
+      {"de": "fotografieren, hat fotografiert", "en": "to take photos", "audio": true, "picture": "camera"},
+      {"de": "studieren, hat studiert", "en": "to study (at university)", "audio": true, "picture": "graduation_cap"},
+      {"de": "gestern", "en": "yesterday", "audio": true},
+      {"de": "gestern Abend", "en": "yesterday evening", "audio": true},
+      {"de": "am Wochenende", "en": "at the weekend", "audio": true},
+      {"de": "schon", "en": "already, yet", "audio": true},
+      {"de": "der Film", "en": "film", "audio": true, "picture": "film_projector"},
+      {"de": "die E-Mail", "en": "email", "audio": true, "picture": "e_mail"},
+      {"de": "der Sport", "en": "sport", "audio": true, "picture": "running_shoe"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-perfekt-01-01",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben.",
+      "prompt_de": "Ich ___ Pizza gegessen.",
+      "expected": ["Ich habe Pizza gegessen."],
+      "wrong_answers": ["Ich hat Pizza gegessen."],
+      "hint_en": "ich goes with habe.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-02",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of kaufen.",
+      "prompt_de": "Wir haben Brot ___.",
+      "expected": ["Wir haben Brot gekauft."],
+      "wrong_answers": ["Wir haben Brot gekaufen.", "Wir haben Brot kauft."],
+      "hint_en": "kaufen is regular: ge- + stem + -t.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-03",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of essen.",
+      "prompt_de": "Hast du schon ___?",
+      "expected": ["Hast du schon gegessen?"],
+      "wrong_answers": ["Hast du schon geesst?"],
+      "hint_en": "essen is irregular: the participle ends in -en.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-04",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of einkaufen.",
+      "prompt_de": "Er hat gestern ___.",
+      "expected": ["Er hat gestern eingekauft."],
+      "wrong_answers": ["Er hat gestern geeinkauft."],
+      "hint_en": "einkaufen is separable: ge goes in the middle.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-05",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of telefonieren.",
+      "prompt_de": "Sie hat mit ihrer Mutter ___.",
+      "expected": ["Sie hat mit ihrer Mutter telefoniert."],
+      "wrong_answers": ["Sie hat mit ihrer Mutter getelefoniert."],
+      "hint_en": "Verbs ending in -ieren have no ge-.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-06",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of arbeiten.",
+      "prompt_de": "Ich habe gestern viel ___.",
+      "expected": ["Ich habe gestern viel gearbeitet."],
+      "wrong_answers": ["Ich habe gestern viel gearbeit."],
+      "hint_en": "The stem ends in -t, so add -et.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-07",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right participle.",
+      "prompt_de": "Wir haben einen Film ___.",
+      "choices": ["gesehen", "gesieht", "gesehet"],
+      "expected": ["gesehen"],
+      "wrong_answers": ["gesieht"],
+      "hint_en": "sehen is irregular.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-08",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich habe gelernt Deutsch.", "Ich habe Deutsch gelernt.", "Ich Deutsch habe gelernt."],
+      "expected": ["Ich habe Deutsch gelernt."],
+      "wrong_answers": ["Ich habe gelernt Deutsch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-09",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: gestern / ich / ferngesehen / habe",
+      "expected": ["Ich habe gestern ferngesehen.", "Gestern habe ich ferngesehen."],
+      "wrong_answers": ["Ich habe ferngesehen gestern.", "Gestern ich habe ferngesehen."],
+      "hint_en": "habe in position 2, the participle at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-10",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order to make a question: hast / was / gemacht / du / am Wochenende",
+      "expected": ["Was hast du am Wochenende gemacht?"],
+      "wrong_answers": ["Was du hast am Wochenende gemacht?", "Was hast du gemacht am Wochenende?"],
+      "hint_en": "Question word first, hast second, the participle last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-11",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I drank a coffee.",
+      "expected": ["Ich habe einen Kaffee getrunken."],
+      "wrong_answers": ["Ich habe einen Kaffee getrinkt.", "Ich habe getrunken einen Kaffee."],
+      "hint_en": "trinken is irregular.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-12",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We wrote an email.",
+      "expected": ["Wir haben eine E-Mail geschrieben."],
+      "wrong_answers": ["Wir haben eine E-Mail geschreibt.", "Wir haben geschrieben eine E-Mail."],
+      "hint_en": "schreiben is irregular.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-13",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Er hat gestern eingekauft.",
+      "expected": ["Er hat gestern eingekauft."],
+      "wrong_answers": ["Er hat gestern geeinkauft."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-14",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did Anna do yesterday?",
+      "audio_de": "Anna hat gestern Fußball gespielt.",
+      "choices": ["Fußball gespielt", "Gitarre gespielt", "ein Buch gelesen"],
+      "expected": ["Fußball gespielt"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-15",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did the speaker have this morning?",
+      "audio_de": "Ich habe heute Morgen einen Tee getrunken und ein Brot gegessen.",
+      "choices": ["einen Tee und ein Brot", "einen Kaffee und ein Brot", "einen Tee und einen Apfel"],
+      "expected": ["einen Tee und ein Brot"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-16",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What did Tom do at the weekend?",
+      "choices": ["Er hat gekocht und ferngesehen.", "Er hat gearbeitet und gelesen.", "Er hat Fußball gespielt."],
+      "expected": ["Er hat gekocht und ferngesehen."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "After the weekend",
+          "lines": [
+            {"speaker": "Anna", "avatar": "woman", "de": "Hallo Tom! Was hast du am Wochenende gemacht?", "en": "Hi Tom! What did you do at the weekend?", "highlight": ["hast", "gemacht"]},
+            {"speaker": "Tom", "avatar": "man", "de": "Am Samstag habe ich Pasta gekocht.", "en": "On Saturday I cooked pasta.", "highlight": ["habe", "gekocht"]},
+            {"speaker": "Anna", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
+            {"speaker": "Tom", "avatar": "man", "de": "Am Sonntag habe ich nur ferngesehen.", "en": "On Sunday I only watched TV.", "highlight": ["habe", "ferngesehen"]},
+            {"speaker": "Anna", "avatar": "woman", "de": "Hast du auch Deutsch gelernt?", "en": "Did you study German too?", "highlight": ["Hast", "gelernt"]},
+            {"speaker": "Tom", "avatar": "man", "de": "Nein, leider nicht.", "en": "No, unfortunately not.", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-17",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did Lisa buy?",
+      "audio_de": "Lisa hat im Supermarkt Käse und Brot gekauft.",
+      "choices": ["Käse und Brot", "Käse und Milch", "Brot und Äpfel"],
+      "expected": ["Käse und Brot"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-18",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich habe Pizza gegessen.",
+      "expected": ["Ich habe Pizza gegessen."],
+      "wrong_answers": ["Ich habe Pizza geesst."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-19",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir haben einen Film gesehen.",
+      "expected": ["Wir haben einen Film gesehen."],
+      "wrong_answers": ["Wir haben einen Film gesieht."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-20",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er hat mit seiner Mutter telefoniert.",
+      "expected": ["Er hat mit seiner Mutter telefoniert."],
+      "wrong_answers": ["Er hat mit seiner Mutter getelefoniert."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-21",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I bought a book.",
+      "expected": ["Ich habe ein Buch gekauft."],
+      "wrong_answers": ["Ich habe gekauft ein Buch.", "Ich habe ein Buch gekaufen."],
+      "hint_en": "The participle goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-22",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you did yesterday evening.",
+      "prompt_de": "Was hast du gestern Abend gemacht?",
+      "expected": ["Ich habe ferngesehen.", "Ich habe ein Buch gelesen.", "Ich habe gekocht.", "Ich habe Musik gehört."],
+      "wrong_answers": ["Ich habe gelesen ein Buch.", "Ich habe geferngesehen.", "Ich habe Musik gehören."],
+      "accept_rule": "Any Perfekt sentence with habe in position 2 and a correct participle at the end.",
+      "hint_en": "Start with Ich habe ... and put the participle last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-23",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question: say whether you have eaten yet.",
+      "prompt_de": "Hast du schon gegessen?",
+      "expected": ["Ja, ich habe schon gegessen.", "Nein, ich habe noch nicht gegessen."],
+      "wrong_answers": ["Ja, ich habe schon geesst.", "Nein, ich habe noch nicht geesst."],
+      "accept_rule": "Yes or no with ich habe ... gegessen; the participle of essen must be gegessen.",
+      "hint_en": "essen – gegessen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-24",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Anna did yesterday. Start with \"Anna hat gestern ...\".",
+      "expected": ["Anna hat gestern ein Buch gelesen, gekocht und Musik gehört."],
+      "wrong_answers": ["Anna hat gestern ein Buch gelest, gekocht und Musik gehört.", "Anna hat gestern gelesen ein Buch, gekocht und gehört Musik."],
+      "accept_rule": "Anna hat + the three activities (reading, cooking, listening to music), each with a correct participle at the end of its part.",
+      "hint_en": "lesen – gelesen, kochen – gekocht, hören – gehört.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "open_book", "label_de": null},
+            {"picture": "cooking", "label_de": null},
+            {"picture": "headphone", "label_de": null}
+          ],
+          "caption_en": "What did Anna do yesterday?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-perfekt-01-25",
+      "lesson_id": "A1-perfekt-01",
+      "skill_id": "grammar.perfekt_haben",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A colleague asks about your weekend. Say that you worked on Saturday and watched a film on Sunday.",
+      "prompt_de": "Was hast du am Wochenende gemacht?",
+      "expected": ["Am Samstag habe ich gearbeitet und am Sonntag habe ich einen Film gesehen.", "Ich habe am Samstag gearbeitet und am Sonntag einen Film gesehen."],
+      "wrong_answers": ["Am Samstag ich habe gearbeitet und am Sonntag ich habe einen Film gesehen.", "Ich habe am Samstag gearbeitet und am Sonntag einen Film gesieht."],
+      "accept_rule": "Both activities in the Perfekt with haben in position 2 and the participles gearbeitet and gesehen at the end.",
+      "hint_en": "After Am Samstag the verb habe comes next.",
+      "difficulty": 3
+    }
+  ]
+}

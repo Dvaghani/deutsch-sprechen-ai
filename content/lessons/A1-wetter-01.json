@@ -1,0 +1,595 @@
+{
+  "lesson": {
+    "lesson_id": "A1-wetter-01",
+    "skill_ids": ["vocab.weather"],
+    "level": "A1",
+    "goal": "Talk about the weather, the temperature and the seasons",
+    "slides": [
+      {
+        "title": "Wie ist das Wetter?",
+        "explanation_en": "Germans talk about the weather a lot. Ask \"Wie ist das Wetter?\" (what is the weather like?). Learn the weather words with their article: das Wetter is neuter.",
+        "examples": [
+          {"de": "Wie ist das Wetter heute?", "en": "What is the weather like today?", "highlight": ["Wetter"]},
+          {"de": "Das Wetter ist schön.", "en": "The weather is nice.", "highlight": ["schön"]},
+          {"de": "Das Wetter ist schlecht.", "en": "The weather is bad.", "highlight": ["schlecht"]}
+        ],
+        "say_it": "Wie ist das Wetter heute?",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Weather",
+            "items": [
+              {"de": "die Sonne", "en": "sun", "picture": "sun"},
+              {"de": "die Wolke", "en": "cloud", "picture": "cloud"},
+              {"de": "der Regen", "en": "rain", "picture": "cloud_with_rain"},
+              {"de": "der Schnee", "en": "snow", "picture": "snowflake"},
+              {"de": "der Wind", "en": "wind", "picture": "wind_face"},
+              {"de": "der Nebel", "en": "fog", "picture": "fog"},
+              {"de": "das Gewitter", "en": "thunderstorm", "picture": "cloud_with_lightning"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Es regnet, es schneit",
+        "explanation_en": "Weather verbs always have es as their subject: es regnet (it is raining), es schneit (it is snowing). The verb already says everything, so there is no ist. For the sun say: Die Sonne scheint.",
+        "examples": [
+          {"de": "Es regnet.", "en": "It is raining.", "highlight": ["regnet"]},
+          {"de": "Es schneit.", "en": "It is snowing.", "highlight": ["schneit"]},
+          {"de": "Die Sonne scheint.", "en": "The sun is shining.", "highlight": ["scheint"]}
+        ],
+        "say_it": "Es regnet.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Es ist regnet.",
+            "after": "Es regnet.",
+            "label_en": "regnen is already the verb: no ist"
+          },
+          {
+            "type": "word_order",
+            "tokens": [{"text": "Heute", "role": "time"}, {"text": "regnet", "role": "verb"}, {"text": "es", "role": "subject"}],
+            "highlight_position": 2,
+            "caption_en": "The verb stays in position 2, so es moves behind it: Heute regnet es."
+          }
+        ]
+      },
+      {
+        "title": "Es ist kalt, es ist sonnig",
+        "explanation_en": "For other weather, use es ist and an adjective: es ist warm, kalt, heiß, sonnig, windig or bewölkt (cloudy). Never drop the es: German sentences need a subject.",
+        "examples": [
+          {"de": "Es ist sehr kalt.", "en": "It is very cold.", "highlight": ["Es ist", "kalt"]},
+          {"de": "Heute ist es sonnig.", "en": "It is sunny today.", "highlight": ["ist es", "sonnig"]},
+          {"de": "Es ist windig und bewölkt.", "en": "It is windy and cloudy.", "highlight": ["windig", "bewölkt"]}
+        ],
+        "say_it": "Es ist sehr kalt.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Es ist ...",
+            "items": [
+              {"de": "warm", "en": "warm", "picture": null},
+              {"de": "heiß", "en": "hot", "picture": "hot_face"},
+              {"de": "kühl", "en": "cool", "picture": null},
+              {"de": "kalt", "en": "cold", "picture": "cold_face"},
+              {"de": "sonnig", "en": "sunny", "picture": "sun"},
+              {"de": "bewölkt", "en": "cloudy", "picture": "cloud"},
+              {"de": "windig", "en": "windy", "picture": "wind_face"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Es ist kalt, not Ist kalt. The es must be there."
+          }
+        ]
+      },
+      {
+        "title": "How warm is it?",
+        "explanation_en": "Temperature is given in degrees Celsius: der Grad. Say \"Es sind zwanzig Grad\" with sind, because the number is more than one. Below zero is minus: Es sind minus fünf Grad.",
+        "examples": [
+          {"de": "Es sind zwanzig Grad.", "en": "It is twenty degrees.", "highlight": ["sind", "Grad"]},
+          {"de": "Heute sind es nur zehn Grad.", "en": "It is only ten degrees today.", "highlight": ["sind es"]},
+          {"de": "Im Winter sind es oft minus fünf Grad.", "en": "In winter it is often minus five degrees.", "highlight": ["minus"]}
+        ],
+        "say_it": "Es sind zwanzig Grad.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Grad", "article": "der", "plural": "Grad", "en": "degree", "picture": "thermometer"},
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "Germany uses Celsius. Twenty degrees is a pleasant warm day, thirty degrees is very hot."
+          }
+        ]
+      },
+      {
+        "title": "The four seasons: im Winter",
+        "explanation_en": "All four seasons are masculine: der Frühling, der Sommer, der Herbst, der Winter. To say when, use im (in dem): im Sommer, im Winter.",
+        "examples": [
+          {"de": "Im Sommer ist es heiß.", "en": "In summer it is hot.", "highlight": ["Im Sommer"]},
+          {"de": "Im Winter schneit es oft.", "en": "In winter it often snows.", "highlight": ["Im Winter"]},
+          {"de": "Im Herbst ist es windig.", "en": "In autumn it is windy.", "highlight": ["Im Herbst"]}
+        ],
+        "say_it": "Im Winter schneit es oft.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Seasons",
+            "items": [
+              {"de": "der Frühling", "en": "spring", "picture": "cherry_blossom"},
+              {"de": "der Sommer", "en": "summer", "picture": "beach_with_umbrella"},
+              {"de": "der Herbst", "en": "autumn", "picture": "fallen_leaf"},
+              {"de": "der Winter", "en": "winter", "picture": "snowman"}
+            ]
+          },
+          {
+            "type": "transform",
+            "before": "In Sommer ist es heiß.",
+            "after": "Im Sommer ist es heiß.",
+            "label_en": "Seasons take im"
+          }
+        ]
+      },
+      {
+        "title": "What do you do in this weather?",
+        "explanation_en": "The weather often comes with advice. Use the imperative you already know: Nimm den Regenschirm mit! Zieh eine Jacke an!",
+        "examples": [
+          {"de": "Es regnet. Nimm den Regenschirm mit!", "en": "It is raining. Take the umbrella with you!", "highlight": ["Nimm", "mit"]},
+          {"de": "Es ist kalt. Zieh eine Jacke an!", "en": "It is cold. Put on a jacket!", "highlight": ["Zieh", "an"]},
+          {"de": "Die Sonne scheint. Wir spielen im Park.", "en": "The sun is shining. We are playing in the park.", "highlight": ["scheint"]}
+        ],
+        "say_it": "Es regnet. Nimm den Regenschirm mit!",
+        "blocks": [{"type": "noun_card", "noun": "Regenschirm", "article": "der", "plural": "Regenschirme", "en": "umbrella", "picture": "umbrella"}]
+      },
+      {
+        "title": "A phone call",
+        "explanation_en": "Listen to the dialogue. Lisa lives in Munich and her mum lives in Hamburg. They compare the weather.",
+        "examples": [{"de": "Hier scheint die Sonne.", "en": "The sun is shining here.", "highlight": ["scheint"]}],
+        "say_it": "Hier scheint die Sonne.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "On the phone",
+            "lines": [
+              {
+                "speaker": "Lisa",
+                "avatar": "woman",
+                "de": "Hallo Mama! Wie ist das Wetter in Hamburg?",
+                "en": "Hi Mum! What's the weather like in Hamburg?",
+                "highlight": ["Wetter"]
+              },
+              {
+                "speaker": "Mama",
+                "avatar": "old_woman",
+                "de": "Nicht so gut. Es regnet und es ist windig. Und in München?",
+                "en": "Not so good. It's raining and it's windy. And in Munich?",
+                "highlight": ["regnet", "windig"]
+              },
+              {
+                "speaker": "Lisa",
+                "avatar": "woman",
+                "de": "Hier scheint die Sonne. Es ist warm, fast zwanzig Grad.",
+                "en": "The sun is shining here. It's warm, almost twenty degrees.",
+                "highlight": ["scheint", "warm", "zwanzig Grad"]
+              },
+              {
+                "speaker": "Mama",
+                "avatar": "old_woman",
+                "de": "Schön! Hier sind es nur zwölf Grad.",
+                "en": "Nice! It's only twelve degrees here.",
+                "highlight": ["zwölf Grad"]
+              },
+              {
+                "speaker": "Lisa",
+                "avatar": "woman",
+                "de": "Im Frühling ist das Wetter in Hamburg oft schlecht, oder?",
+                "en": "In spring the weather in Hamburg is often bad, isn't it?",
+                "highlight": ["Im Frühling"]
+              },
+              {
+                "speaker": "Mama",
+                "avatar": "old_woman",
+                "de": "Ja, aber morgen ist es sonnig. Dann gehe ich im Park spazieren.",
+                "en": "Yes, but tomorrow it'll be sunny. Then I'll go for a walk in the park.",
+                "highlight": ["sonnig"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with the weather: an extra ist with a weather verb, a missing es, and in instead of im with a season.",
+        "examples": [{"de": "Im Sommer ist es heiß.", "en": "In summer it is hot.", "highlight": ["Im", "es"]}],
+        "say_it": "Es regnet.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Es ist regnet.", "en": null},
+            "right": {"de": "Es regnet.", "en": "It is raining."},
+            "note_en": "regnen is the verb itself, so no ist."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ist kalt.", "en": null},
+            "right": {"de": "Es ist kalt.", "en": "It is cold."},
+            "note_en": "Weather sentences need es."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "In Sommer ist es heiß.", "en": null},
+            "right": {"de": "Im Sommer ist es heiß.", "en": "In summer it is hot."},
+            "note_en": "Seasons take im."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Ask \"Wie ist das Wetter?\"",
+      "Weather verbs take es and no ist: Es regnet. Es schneit. Die Sonne scheint",
+      "Es ist + adjective: Es ist kalt, warm, sonnig, windig; never drop es",
+      "Temperature: Es sind zwanzig Grad",
+      "The seasons are masculine and take im: im Sommer, im Winter"
+    ],
+    "vocab": [
+      {"de": "das Wetter", "en": "weather", "audio": true, "picture": "sun_behind_cloud"},
+      {"de": "die Sonne", "en": "sun", "audio": true, "picture": "sun"},
+      {"de": "die Wolke", "en": "cloud", "audio": true, "picture": "cloud"},
+      {"de": "der Regen", "en": "rain", "audio": true, "picture": "cloud_with_rain"},
+      {"de": "der Schnee", "en": "snow", "audio": true, "picture": "snowflake"},
+      {"de": "der Wind", "en": "wind", "audio": true, "picture": "wind_face"},
+      {"de": "der Nebel", "en": "fog", "audio": true, "picture": "fog"},
+      {"de": "das Gewitter", "en": "thunderstorm", "audio": true, "picture": "cloud_with_lightning"},
+      {"de": "der Regenschirm", "en": "umbrella", "audio": true, "picture": "umbrella"},
+      {"de": "der Grad", "en": "degree", "audio": true, "picture": "thermometer"},
+      {"de": "der Frühling", "en": "spring", "audio": true, "picture": "cherry_blossom"},
+      {"de": "der Sommer", "en": "summer", "audio": true, "picture": "beach_with_umbrella"},
+      {"de": "der Herbst", "en": "autumn", "audio": true, "picture": "fallen_leaf"},
+      {"de": "der Winter", "en": "winter", "audio": true, "picture": "snowman"},
+      {"de": "regnen", "en": "to rain", "audio": true, "picture": "cloud_with_rain"},
+      {"de": "schneien", "en": "to snow", "audio": true, "picture": "cloud_with_snow"},
+      {"de": "scheinen", "en": "to shine", "audio": true, "picture": "sun"},
+      {"de": "warm", "en": "warm", "audio": true},
+      {"de": "heiß", "en": "hot", "audio": true, "picture": "hot_face"},
+      {"de": "kühl", "en": "cool", "audio": true},
+      {"de": "kalt", "en": "cold", "audio": true, "picture": "cold_face"},
+      {"de": "sonnig", "en": "sunny", "audio": true, "picture": "sun"},
+      {"de": "bewölkt", "en": "cloudy", "audio": true, "picture": "cloud"},
+      {"de": "windig", "en": "windy", "audio": true, "picture": "wind_face"},
+      {"de": "schön", "en": "nice, beautiful", "audio": true},
+      {"de": "schlecht", "en": "bad", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-wetter-01-01",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of regnen.",
+      "prompt_de": "Es ___.",
+      "expected": ["Es regnet."],
+      "wrong_answers": ["Es ist regnet.", "Es regnen."],
+      "hint_en": "regnen is the verb itself.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-02",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the missing word.",
+      "prompt_de": "___ ist sehr warm.",
+      "expected": ["Es ist sehr warm."],
+      "wrong_answers": ["Ist sehr warm.", "Er ist sehr warm."],
+      "hint_en": "Weather sentences need this little word.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-03",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with in, im or am.",
+      "prompt_de": "___ Winter schneit es oft.",
+      "expected": ["Im Winter schneit es oft."],
+      "wrong_answers": ["In Winter schneit es oft.", "Am Winter schneit es oft."],
+      "hint_en": "Seasons take im.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-04",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of scheinen.",
+      "prompt_de": "Die Sonne ___.",
+      "expected": ["Die Sonne scheint."],
+      "wrong_answers": ["Die Sonne ist scheint.", "Die Sonne scheinen."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-05",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with der, die or das.",
+      "prompt_de": "___ Herbst ist oft windig.",
+      "expected": ["Der Herbst ist oft windig."],
+      "wrong_answers": ["Die Herbst ist oft windig.", "Das Herbst ist oft windig."],
+      "hint_en": "All seasons are masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-06",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Es ist regnet.", "Es regnet.", "Ist regnet."],
+      "expected": ["Es regnet."],
+      "wrong_answers": ["Es ist regnet."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-07",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "It is snowing. Choose the right word.",
+      "prompt_de": "Es schneit. Es ist ___.",
+      "choices": ["kalt", "heiß", "sonnig"],
+      "expected": ["kalt"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-08",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "Wie ist ___ Wetter heute?",
+      "choices": ["der", "die", "das"],
+      "expected": ["das"],
+      "wrong_answers": ["der"],
+      "hint_en": "Wetter is neuter.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-09",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order, starting with heute: regnet / heute / es",
+      "expected": ["Heute regnet es."],
+      "wrong_answers": ["Heute es regnet."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-10",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order, starting with im: es / im / heiß / Sommer / ist",
+      "expected": ["Im Sommer ist es heiß."],
+      "wrong_answers": ["Im Sommer es ist heiß."],
+      "hint_en": "The verb comes second, es comes after it.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-11",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: It is cold and windy.",
+      "expected": ["Es ist kalt und windig."],
+      "wrong_answers": ["Ist kalt und windig.", "Es kalt und windig."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-12",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: In spring the sun often shines.",
+      "expected": ["Im Frühling scheint oft die Sonne.", "Im Frühling scheint die Sonne oft."],
+      "wrong_answers": ["In Frühling scheint die Sonne oft.", "Im Frühling die Sonne scheint oft."],
+      "hint_en": "Start with Im Frühling; the verb comes second.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-13",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Heute scheint die Sonne.",
+      "expected": ["Heute scheint die Sonne."],
+      "wrong_answers": ["Heute die Sonne scheint."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-14",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the weather like?",
+      "audio_de": "Es regnet und es ist kalt.",
+      "choices": ["Es regnet und es ist kalt.", "Die Sonne scheint und es ist warm.", "Es schneit und es ist windig."],
+      "expected": ["Es regnet und es ist kalt."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-15",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How warm is it?",
+      "audio_de": "Heute sind es fünfundzwanzig Grad.",
+      "choices": ["fünfzehn Grad", "fünfundzwanzig Grad", "zweiundzwanzig Grad"],
+      "expected": ["fünfundzwanzig Grad"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-16",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which season is it?",
+      "audio_de": "Es ist sehr kalt und es schneit oft. Wir fahren Ski.",
+      "choices": ["der Sommer", "der Winter", "der Frühling"],
+      "expected": ["der Winter"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-17",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does Paul take with him?",
+      "choices": ["den Regenschirm", "eine Jacke", "einen Schal"],
+      "expected": ["den Regenschirm"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Before work",
+          "lines": [
+            {"speaker": "Paul", "avatar": "man", "de": "Wie ist das Wetter heute?", "en": "What's the weather like today?", "highlight": ["Wetter"]},
+            {
+              "speaker": "Sara",
+              "avatar": "woman",
+              "de": "Es ist bewölkt, und am Nachmittag regnet es.",
+              "en": "It's cloudy, and in the afternoon it's going to rain.",
+              "highlight": ["bewölkt", "regnet"]
+            },
+            {"speaker": "Paul", "avatar": "man", "de": "Oh nein! Ich gehe heute zu Fuß zur Arbeit.", "en": "Oh no! I'm walking to work today.", "highlight": []},
+            {"speaker": "Sara", "avatar": "woman", "de": "Dann nimm den Regenschirm mit!", "en": "Then take the umbrella with you!", "highlight": ["Regenschirm"]},
+            {"speaker": "Paul", "avatar": "man", "de": "Gute Idee. Danke!", "en": "Good idea. Thanks!", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-18",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Es regnet.",
+      "expected": ["Es regnet."],
+      "wrong_answers": ["Es ist regnet."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-19",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Im Winter ist es kalt.",
+      "expected": ["Im Winter ist es kalt."],
+      "wrong_answers": ["Im Winter ist kalt.", "In Winter ist es kalt."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-20",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Die Sonne scheint.",
+      "expected": ["Die Sonne scheint."],
+      "wrong_answers": ["Die Sonne ist scheint."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-21",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what the weather is like today.",
+      "prompt_de": "Wie ist das Wetter heute?",
+      "expected": ["Es regnet.", "Es schneit.", "Die Sonne scheint.", "Es ist kalt.", "Es ist warm.", "Es ist sonnig.", "Es ist bewölkt."],
+      "wrong_answers": ["Es ist regnet.", "Ist kalt.", "Ist warm.", "Es ist schneit."],
+      "accept_rule": "Any weather sentence: es + a weather verb without ist (Es regnet), es ist + an adjective, or Die Sonne scheint. Several sentences are fine.",
+      "hint_en": "Es regnet, but Es ist kalt.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-22",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what the weather is like in summer where you live.",
+      "prompt_de": "Wie ist das Wetter im Sommer?",
+      "expected": ["Im Sommer ist es heiß.", "Im Sommer ist es warm.", "Im Sommer scheint oft die Sonne.", "Im Sommer regnet es oft."],
+      "wrong_answers": ["In Sommer ist es heiß.", "Im Sommer ist heiß.", "Im Sommer es ist heiß."],
+      "accept_rule": "A weather sentence that starts with Im Sommer, with the verb in position 2 and es after it (Im Sommer ist es ...).",
+      "hint_en": "Im Sommer + verb + es.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-23",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: It is snowing and it is very cold.",
+      "expected": ["Es schneit und es ist sehr kalt."],
+      "wrong_answers": ["Es ist schneit und es ist sehr kalt.", "Es schneit und ist sehr kalt."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-24",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what the weather is like.",
+      "expected": ["Es regnet und es ist windig."],
+      "wrong_answers": ["Es ist regnet und es ist windig.", "Es regnet und ist windig."],
+      "accept_rule": "Es regnet (no ist) and es ist windig, in either order; Der Wind ist stark is also fine.",
+      "hint_en": "One weather verb, one adjective.",
+      "difficulty": 3,
+      "blocks": [{"type": "picture_scene", "pictures": [{"picture": "cloud_with_rain"}, {"picture": "wind_face"}], "caption_en": "What is the weather like?"}]
+    },
+    {
+      "exercise_id": "ex-a1-wetter-01-25",
+      "lesson_id": "A1-wetter-01",
+      "skill_id": "vocab.weather",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "Your friend phones from Spain. Tell them that it is raining here and that it is only ten degrees.",
+      "prompt_de": "Hallo! Wie ist das Wetter bei euch?",
+      "expected": ["Es regnet und es sind nur zehn Grad.", "Hier regnet es und es sind nur zehn Grad."],
+      "wrong_answers": ["Es ist regnet und es sind nur zehn Grad.", "Regnet und nur zehn Grad."],
+      "accept_rule": "Es regnet (or Hier regnet es) without ist, and the temperature with Grad; es ist nur zehn Grad, common in speech, is also fine.",
+      "hint_en": "Es regnet. Es sind ... Grad.",
+      "difficulty": 3
+    }
+  ]
+}

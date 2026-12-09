@@ -8,7 +8,7 @@ One phase at a time. Each phase ends with the full `check` command passing, a re
 | 1. Speech test | done |
 | 2. LLM adapter | done |
 | 3. Domain core and database | done |
-| 4. Content pipeline | not started |
+| 4. Content pipeline | done |
 | 5. Web app shell and writing drill | not started |
 | 6. Mistake engine | not started |
 | 7. Speaking drill end to end | not started |

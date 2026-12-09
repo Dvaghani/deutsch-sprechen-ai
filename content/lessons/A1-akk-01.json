@@ -1,0 +1,591 @@
+{
+  "lesson": {
+    "lesson_id": "A1-akk-01",
+    "skill_ids": ["grammar.accusative.articles"],
+    "level": "A1",
+    "goal": "Use den, einen and keinen for masculine direct objects",
+    "slides": [
+      {
+        "title": "Who does what to whom",
+        "explanation_en": "Every sentence has a subject: the person or thing doing the action. Many verbs also have a direct object: the person or thing the action is done to. The subject is in the nominative case, the direct object in the accusative case. To find the object, ask \"Wen oder was?\" (whom or what?).",
+        "examples": [
+          {"de": "Der Mann sieht den Hund.", "en": "The man sees the dog.", "highlight": ["den", "Hund"]},
+          {"de": "Ich kaufe einen Kuchen.", "en": "I am buying a cake.", "highlight": ["einen", "Kuchen"]}
+        ],
+        "say_it": "Ich sehe den Hund.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Der Mann", "role": "subject"},
+              {"text": "sieht", "role": "verb"},
+              {"text": "den Hund", "role": "object"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "Der Mann does the seeing (nominative). Den Hund is what he sees (accusative)."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Ask \"Wen oder was sieht der Mann?\" The answer, den Hund, is the accusative object."
+          }
+        ]
+      },
+      {
+        "title": "Only masculine changes: der becomes den",
+        "explanation_en": "In the accusative only the masculine article changes: der becomes den. Feminine die, neuter das and plural die stay exactly the same as in the nominative.",
+        "examples": [
+          {"de": "Ich sehe den Mann.", "en": "I see the man.", "highlight": ["den"]},
+          {"de": "Wir kaufen den Tisch.", "en": "We are buying the table.", "highlight": ["den"]},
+          {"de": "Er trinkt den Kaffee.", "en": "He is drinking the coffee.", "highlight": ["den"]}
+        ],
+        "say_it": "Ich sehe den Mann.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "rows": ["definite"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Ich sehe der Hund.",
+            "after": "Ich sehe den Hund.",
+            "label_en": "Masculine object: der becomes den"
+          }
+        ]
+      },
+      {
+        "title": "ein becomes einen, kein becomes keinen",
+        "explanation_en": "The indefinite article follows the same rule. Masculine ein becomes einen, and the negative kein becomes keinen. Feminine eine and keine, neuter ein and kein, and plural keine do not change.",
+        "examples": [
+          {"de": "Ich habe einen Bruder.", "en": "I have a brother.", "highlight": ["einen"]},
+          {"de": "Er braucht keinen Stift.", "en": "He doesn't need a pen.", "highlight": ["keinen"]},
+          {"de": "Sie hat keinen Hund.", "en": "She doesn't have a dog.", "highlight": ["keinen"]}
+        ],
+        "say_it": "Ich habe einen Bruder.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "rows": ["indefinite", "negative"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Ich habe ein Bruder.",
+            "after": "Ich habe einen Bruder.",
+            "label_en": "Masculine object: ein becomes einen"
+          }
+        ]
+      },
+      {
+        "title": "Feminine, neuter and plural stay the same",
+        "explanation_en": "Don't change what doesn't change. A feminine object keeps die or eine, a neuter object keeps das or ein, and a plural object keeps die or keine.",
+        "examples": [
+          {"de": "Ich sehe die Katze.", "en": "I see the cat.", "highlight": ["die"]},
+          {"de": "Er kauft ein Buch.", "en": "He is buying a book.", "highlight": ["ein"]},
+          {"de": "Wir haben keine Kinder.", "en": "We don't have any children.", "highlight": ["keine"]}
+        ],
+        "say_it": "Er kauft ein Buch.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Katze", "article": "die", "plural": "Katzen", "en": "cat", "picture": "cat"},
+          {"type": "noun_card", "noun": "Buch", "article": "das", "plural": "Bücher", "en": "book", "picture": "open_book"},
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Don't over-correct: Ich kaufe die Lampe stays die Lampe, and Ich habe ein Auto stays ein Auto."
+          }
+        ]
+      },
+      {
+        "title": "Masculine nouns you will use a lot",
+        "explanation_en": "These everyday nouns are all masculine, so as objects they take den, einen or keinen. Learn them with der so you know when the article changes.",
+        "examples": [
+          {"de": "Ich möchte einen Apfel.", "en": "I would like an apple.", "highlight": ["einen"]},
+          {"de": "Hast du einen Schlüssel?", "en": "Do you have a key?", "highlight": ["einen"]}
+        ],
+        "say_it": "Ich möchte einen Apfel.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Masculine nouns",
+            "items": [
+              {"de": "der Hund", "en": "dog", "picture": "dog"},
+              {"de": "der Apfel", "en": "apple", "picture": "red_apple"},
+              {"de": "der Kaffee", "en": "coffee", "picture": "hot_beverage"},
+              {"de": "der Tee", "en": "tea", "picture": "teacup_without_handle"},
+              {"de": "der Kuchen", "en": "cake", "picture": "shortcake"},
+              {"de": "der Käse", "en": "cheese", "picture": "cheese_wedge"},
+              {"de": "der Stift", "en": "pen", "picture": "pen"},
+              {"de": "der Stuhl", "en": "chair", "picture": "chair"},
+              {"de": "der Schlüssel", "en": "key", "picture": "key"},
+              {"de": "der Computer", "en": "computer", "picture": "laptop"},
+              {"de": "der Bruder", "en": "brother", "picture": "boy"},
+              {"de": "der Mann", "en": "man", "picture": "man"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Verbs that take an accusative object",
+        "explanation_en": "Many everyday verbs take an accusative object: haben, sehen, kaufen, brauchen, möchten, trinken, essen, nehmen and suchen. haben is the most common one, and it is irregular in the du and er/sie/es forms.",
+        "examples": [
+          {"de": "Ich brauche einen Stift.", "en": "I need a pen.", "highlight": ["einen"]},
+          {"de": "Er nimmt den Bus.", "en": "He takes the bus.", "highlight": ["den"]},
+          {"de": "Wir suchen einen Tisch.", "en": "We are looking for a table.", "highlight": ["einen"]}
+        ],
+        "say_it": "Ich brauche einen Stift.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "haben",
+            "en": "to have",
+            "tense": "present",
+            "forms": {"ich": "habe", "du": "hast", "er_sie_es": "hat", "wir": "haben", "ihr": "habt", "sie_Sie": "haben"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "du hast and er/sie/es hat drop the b."
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Verbs with an accusative object",
+            "items": [
+              {"de": "haben", "en": "to have", "picture": null},
+              {"de": "sehen", "en": "to see", "picture": "eyes"},
+              {"de": "kaufen", "en": "to buy", "picture": "shopping_cart"},
+              {"de": "brauchen", "en": "to need", "picture": null},
+              {"de": "trinken", "en": "to drink", "picture": "hot_beverage"},
+              {"de": "essen", "en": "to eat", "picture": "fork_and_knife"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "In the café",
+        "explanation_en": "Listen to the dialogue. Every order is an accusative object: einen Kaffee, einen Tee, ein Stück Kuchen. Notice that Stück is neuter, so ein stays ein.",
+        "examples": [
+          {"de": "Ich möchte einen Kaffee, bitte.", "en": "I would like a coffee, please.", "highlight": ["einen"]}
+        ],
+        "say_it": "Ich möchte einen Kaffee, bitte.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Ordering in a café",
+            "lines": [
+              {"speaker": "Kellner", "avatar": "man", "de": "Guten Tag! Was möchten Sie?", "en": "Good afternoon! What would you like?", "highlight": []},
+              {"speaker": "Tom", "avatar": "man_student", "de": "Ich möchte einen Kaffee, bitte.", "en": "I would like a coffee, please.", "highlight": ["einen"]},
+              {"speaker": "Kellner", "avatar": "man", "de": "Möchten Sie auch einen Kuchen?", "en": "Would you also like a cake?", "highlight": ["einen"]},
+              {"speaker": "Tom", "avatar": "man_student", "de": "Nein, danke. Ich habe keinen Hunger.", "en": "No, thank you. I'm not hungry.", "highlight": ["keinen"]},
+              {"speaker": "Anna", "avatar": "woman", "de": "Ich nehme einen Tee und ein Stück Kuchen.", "en": "I'll have a tea and a piece of cake.", "highlight": ["einen", "ein"]},
+              {"speaker": "Kellner", "avatar": "man", "de": "Gern. Einen Kaffee, einen Tee und ein Stück Kuchen.", "en": "Sure. One coffee, one tea and a piece of cake.", "highlight": ["Einen", "einen", "ein"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with this rule. In each case the noun is masculine and it is the object, so the article has to change.",
+        "examples": [
+          {"de": "Ich habe einen Hund.", "en": "I have a dog.", "highlight": ["einen"]}
+        ],
+        "say_it": "Ich habe einen Hund.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich habe ein Hund.", "en": null},
+            "right": {"de": "Ich habe einen Hund.", "en": "I have a dog."},
+            "note_en": "Hund is masculine and the object of haben, so ein becomes einen."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich sehe der Mann.", "en": null},
+            "right": {"de": "Ich sehe den Mann.", "en": "I see the man."},
+            "note_en": "Mann is masculine and the object of sehen, so der becomes den."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er hat kein Bruder.", "en": null},
+            "right": {"de": "Er hat keinen Bruder.", "en": "He doesn't have a brother."},
+            "note_en": "Bruder is masculine and the object of haben, so kein becomes keinen."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "The direct object takes the accusative; ask \"Wen oder was?\" to find it",
+      "Masculine only: der -> den, ein -> einen, kein -> keinen",
+      "Feminine, neuter and plural articles do not change",
+      "haben, sehen, kaufen, brauchen, möchten, trinken, essen, nehmen and suchen take an accusative object"
+    ],
+    "vocab": [
+      {"de": "der Hund", "en": "dog", "audio": true, "picture": "dog"},
+      {"de": "die Katze", "en": "cat", "audio": true, "picture": "cat"},
+      {"de": "der Bruder", "en": "brother", "audio": true, "picture": "boy"},
+      {"de": "der Mann", "en": "man", "audio": true, "picture": "man"},
+      {"de": "die Frau", "en": "woman", "audio": true, "picture": "woman"},
+      {"de": "das Kind", "en": "child", "audio": true, "picture": "child"},
+      {"de": "der Kaffee", "en": "coffee", "audio": true, "picture": "hot_beverage"},
+      {"de": "der Tee", "en": "tea", "audio": true, "picture": "teacup_without_handle"},
+      {"de": "der Kuchen", "en": "cake", "audio": true, "picture": "shortcake"},
+      {"de": "das Stück", "en": "piece", "audio": true},
+      {"de": "der Apfel", "en": "apple", "audio": true, "picture": "red_apple"},
+      {"de": "der Käse", "en": "cheese", "audio": true, "picture": "cheese_wedge"},
+      {"de": "das Brot", "en": "bread", "audio": true, "picture": "bread"},
+      {"de": "der Stift", "en": "pen", "audio": true, "picture": "pen"},
+      {"de": "das Buch", "en": "book", "audio": true, "picture": "open_book"},
+      {"de": "der Tisch", "en": "table", "audio": true},
+      {"de": "der Stuhl", "en": "chair", "audio": true, "picture": "chair"},
+      {"de": "die Lampe", "en": "lamp", "audio": true, "picture": "light_bulb"},
+      {"de": "der Schlüssel", "en": "key", "audio": true, "picture": "key"},
+      {"de": "der Computer", "en": "computer", "audio": true, "picture": "laptop"},
+      {"de": "das Auto", "en": "car", "audio": true, "picture": "automobile"},
+      {"de": "der Bus", "en": "bus", "audio": true, "picture": "bus"},
+      {"de": "der Hunger", "en": "hunger", "audio": true},
+      {"de": "haben", "en": "to have", "audio": true},
+      {"de": "sehen", "en": "to see", "audio": true, "picture": "eyes"},
+      {"de": "kaufen", "en": "to buy", "audio": true, "picture": "shopping_cart"},
+      {"de": "brauchen", "en": "to need", "audio": true},
+      {"de": "nehmen", "en": "to take", "audio": true},
+      {"de": "suchen", "en": "to look for", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-akk-01-01",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Ich habe ___ Bruder.",
+      "expected": ["Ich habe einen Bruder."],
+      "wrong_answers": ["Ich habe ein Bruder."],
+      "hint_en": "Bruder is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-02",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of der.",
+      "prompt_de": "Ich sehe ___ Hund.",
+      "expected": ["Ich sehe den Hund."],
+      "wrong_answers": ["Ich sehe der Hund."],
+      "hint_en": "Hund is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-03",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of die.",
+      "prompt_de": "Wir kaufen ___ Lampe.",
+      "expected": ["Wir kaufen die Lampe."],
+      "wrong_answers": ["Wir kaufen den Lampe."],
+      "hint_en": "Lampe is feminine. Does a feminine article change?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-04",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of kein.",
+      "prompt_de": "Sie hat ___ Hund.",
+      "expected": ["Sie hat keinen Hund."],
+      "wrong_answers": ["Sie hat kein Hund."],
+      "hint_en": "kein changes like ein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-05",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of ein.",
+      "prompt_de": "Er braucht ___ Auto.",
+      "expected": ["Er braucht ein Auto."],
+      "wrong_answers": ["Er braucht einen Auto."],
+      "hint_en": "Auto is neuter: das Auto.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-06",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "Ich möchte ___ Tee.",
+      "choices": ["ein", "einen", "eine"],
+      "expected": ["einen"],
+      "wrong_answers": ["ein"],
+      "hint_en": "Tee is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-07",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich sehe der Mann.", "Ich sehe den Mann.", "Ich sehe die Mann."],
+      "expected": ["Ich sehe den Mann."],
+      "wrong_answers": ["Ich sehe der Mann."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-08",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Wir kaufen einen Buch.", "Wir kaufen ein Buch.", "Wir kaufen eine Buch."],
+      "expected": ["Wir kaufen ein Buch."],
+      "wrong_answers": ["Wir kaufen einen Buch."],
+      "hint_en": "Buch is neuter: das Buch.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-09",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Kaffee / möchte / einen / ich",
+      "expected": ["Ich möchte einen Kaffee."],
+      "wrong_answers": ["Ich einen Kaffee möchte."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-10",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: hat / keinen / Bruder / sie",
+      "expected": ["Sie hat keinen Bruder."],
+      "wrong_answers": ["Sie keinen Bruder hat."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-11",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He is buying a cake.",
+      "expected": ["Er kauft einen Kuchen."],
+      "wrong_answers": ["Er kauft ein Kuchen."],
+      "hint_en": "Kuchen is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-12",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We need a table.",
+      "expected": ["Wir brauchen einen Tisch."],
+      "wrong_answers": ["Wir brauchen ein Tisch."],
+      "hint_en": "Tisch is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-13",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I see the cat and the dog.",
+      "expected": ["Ich sehe die Katze und den Hund."],
+      "wrong_answers": ["Ich sehe die Katze und der Hund.", "Ich sehe den Katze und den Hund."],
+      "hint_en": "Katze is feminine, Hund is masculine.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-14",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich habe einen Bruder.",
+      "expected": ["Ich habe einen Bruder."],
+      "wrong_answers": ["Ich habe ein Bruder."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-15",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is he drinking?",
+      "audio_de": "Er trinkt einen Tee.",
+      "choices": ["einen Tee", "einen Kaffee", "ein Wasser"],
+      "expected": ["einen Tee"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-16",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which pet do they have?",
+      "audio_de": "Wir haben keinen Hund, aber eine Katze.",
+      "choices": ["einen Hund", "eine Katze", "keine Tiere"],
+      "expected": ["eine Katze"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-17",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does the customer buy?",
+      "choices": ["einen Apfel und einen Kuchen", "eine Banane und ein Brot", "einen Käse und einen Tee"],
+      "expected": ["einen Apfel und einen Kuchen"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At the market",
+          "lines": [
+            {"speaker": "Verkäuferin", "avatar": "woman", "de": "Guten Morgen! Was möchten Sie?", "en": "Good morning! What would you like?", "highlight": []},
+            {"speaker": "Kunde", "avatar": "man", "de": "Ich hätte gern einen Apfel und einen Kuchen.", "en": "I would like an apple and a cake.", "highlight": ["einen"]},
+            {"speaker": "Verkäuferin", "avatar": "woman", "de": "Sonst noch etwas?", "en": "Anything else?", "highlight": []},
+            {"speaker": "Kunde", "avatar": "man", "de": "Nein, danke. Das ist alles.", "en": "No, thank you. That's all.", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-18",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich habe einen Hund.",
+      "expected": ["Ich habe einen Hund."],
+      "wrong_answers": ["Ich habe ein Hund."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-19",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich sehe den Mann.",
+      "expected": ["Ich sehe den Mann."],
+      "wrong_answers": ["Ich sehe der Mann."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-20",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er braucht keinen Stift.",
+      "expected": ["Er braucht keinen Stift."],
+      "wrong_answers": ["Er braucht kein Stift."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-21",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what pets you have.",
+      "prompt_de": "Hast du Haustiere?",
+      "expected": ["Ich habe einen Hund.", "Ich habe keinen Hund."],
+      "wrong_answers": ["Ich habe ein Hund.", "Ich habe kein Hund."],
+      "accept_rule": "Any sentence about pets with a correct accusative article; masculine nouns need einen, keinen or den.",
+      "hint_en": "Hund is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-22",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Order a drink in a café.",
+      "prompt_de": "Was möchten Sie trinken?",
+      "expected": ["Ich möchte einen Kaffee.", "Ich möchte einen Tee."],
+      "wrong_answers": ["Ich möchte ein Kaffee.", "Ich möchte ein Tee."],
+      "accept_rule": "Any drink order with möchte and a correct accusative article.",
+      "hint_en": "Kaffee and Tee are masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-23",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I need a pen.",
+      "expected": ["Ich brauche einen Stift."],
+      "wrong_answers": ["Ich brauche ein Stift."],
+      "hint_en": "Stift is masculine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-24",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what you see. Start with \"Ich sehe ...\".",
+      "expected": ["Ich sehe einen Hund, einen Apfel und einen Kaffee."],
+      "wrong_answers": ["Ich sehe ein Hund, ein Apfel und ein Kaffee."],
+      "accept_rule": "Ich sehe + the three things, each masculine noun with einen (or den).",
+      "hint_en": "Hund, Apfel and Kaffee are all masculine.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "dog", "label_de": "der Hund"},
+            {"picture": "red_apple", "label_de": "der Apfel"},
+            {"picture": "hot_beverage", "label_de": "der Kaffee"}
+          ],
+          "caption_en": "What do you see?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-akk-01-25",
+      "lesson_id": "A1-akk-01",
+      "skill_id": "grammar.accusative.articles",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are at a market stall. Ask for an apple and a cake.",
+      "prompt_de": "Was möchten Sie?",
+      "expected": ["Ich möchte einen Apfel und einen Kuchen."],
+      "wrong_answers": ["Ich möchte ein Apfel und ein Kuchen."],
+      "accept_rule": "A polite request naming both items, each masculine noun with einen.",
+      "hint_en": "Apfel and Kuchen are masculine.",
+      "difficulty": 3
+    }
+  ]
+}

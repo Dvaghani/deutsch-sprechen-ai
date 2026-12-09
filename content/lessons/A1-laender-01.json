@@ -1,0 +1,607 @@
+{
+  "lesson": {
+    "lesson_id": "A1-laender-01",
+    "skill_ids": ["vocab.countries_languages"],
+    "level": "A1",
+    "goal": "Say where you come from, where you live and which languages you speak",
+    "slides": [
+      {
+        "title": "Where are you from? aus",
+        "explanation_en": "Ask where someone comes from with Woher kommst du? (or politely Woher kommen Sie?). Answer with Ich komme aus and the country. For your country of origin German always uses aus, never von.",
+        "examples": [
+          {"de": "Woher kommst du?", "en": "Where are you from?", "highlight": ["Woher"]},
+          {"de": "Ich komme aus Indien.", "en": "I come from India.", "highlight": ["aus"]},
+          {"de": "Er kommt aus Spanien.", "en": "He comes from Spain.", "highlight": ["aus"]}
+        ],
+        "say_it": "Ich komme aus Indien.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "komme", "role": "verb"},
+              {"text": "aus Indien", "role": "place"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "kommen + aus + country tells where you are from."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Use aus, not von, for the country you come from: Ich komme aus Indien."
+          }
+        ]
+      },
+      {
+        "title": "Where do you live? in",
+        "explanation_en": "Ask where someone lives with Wo wohnst du? (or Wo wohnen Sie?). Answer with Ich wohne in and the city or country. Woher? asks for the origin and takes aus; Wo? asks for the place and takes in.",
+        "examples": [
+          {"de": "Wo wohnst du?", "en": "Where do you live?", "highlight": ["Wo"]},
+          {"de": "Ich wohne in Berlin.", "en": "I live in Berlin.", "highlight": ["in"]},
+          {"de": "Sie wohnt in Österreich.", "en": "She lives in Austria.", "highlight": ["in"]}
+        ],
+        "say_it": "Ich wohne in Berlin.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich komme aus Indien.",
+            "after": "Ich wohne in Deutschland.",
+            "label_en": "Origin: kommen aus. Home now: wohnen in."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Woher kommst du? asks where you are from. Wo wohnst du? asks where you live now."
+          }
+        ]
+      },
+      {
+        "title": "Most countries have no article",
+        "explanation_en": "Most country names are used without an article, so you just say aus Deutschland or in Italien. Country names start with a capital letter.",
+        "examples": [
+          {"de": "Ich komme aus Deutschland.", "en": "I come from Germany.", "highlight": ["Deutschland"]},
+          {"de": "Maria kommt aus Spanien.", "en": "Maria comes from Spain.", "highlight": ["Spanien"]},
+          {"de": "Wir wohnen in Italien.", "en": "We live in Italy.", "highlight": ["Italien"]}
+        ],
+        "say_it": "Ich komme aus Deutschland.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Countries without an article",
+            "items": [
+              {"de": "Deutschland", "en": "Germany", "picture": null},
+              {"de": "Österreich", "en": "Austria", "picture": null},
+              {"de": "Indien", "en": "India", "picture": null},
+              {"de": "Spanien", "en": "Spain", "picture": null},
+              {"de": "England", "en": "England", "picture": null},
+              {"de": "Italien", "en": "Italy", "picture": null},
+              {"de": "Frankreich", "en": "France", "picture": null},
+              {"de": "China", "en": "China", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A few countries have an article",
+        "explanation_en": "A few countries always have an article: die Schweiz, die Türkei and die USA (plural). After aus and in the article changes: die becomes der, and for the USA it becomes den. Learn them as fixed phrases; the reason comes in a later lesson.",
+        "examples": [
+          {"de": "Er kommt aus der Schweiz.", "en": "He comes from Switzerland.", "highlight": ["der"]},
+          {"de": "Ayşe wohnt in der Türkei.", "en": "Ayşe lives in Turkey.", "highlight": ["der"]},
+          {"de": "Wir kommen aus den USA.", "en": "We come from the USA.", "highlight": ["den"]}
+        ],
+        "say_it": "Er kommt aus der Schweiz.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Countries with an article",
+            "items": [
+              {"de": "aus der Schweiz", "en": "from Switzerland", "picture": null},
+              {"de": "in der Schweiz", "en": "in Switzerland", "picture": null},
+              {"de": "aus der Türkei", "en": "from Turkey", "picture": null},
+              {"de": "in der Türkei", "en": "in Turkey", "picture": null},
+              {"de": "aus den USA", "en": "from the USA", "picture": "statue_of_liberty"},
+              {"de": "in den USA", "en": "in the USA", "picture": "statue_of_liberty"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Never drop the article here: aus der Schweiz, aus der Türkei, aus den USA."
+          }
+        ]
+      },
+      {
+        "title": "sprechen: e becomes i",
+        "explanation_en": "Use sprechen (to speak) for languages. It is a little irregular: in the du and er/sie/es forms the e becomes i. All the other forms are regular.",
+        "examples": [
+          {"de": "Ich spreche Deutsch und Englisch.", "en": "I speak German and English.", "highlight": ["spreche"]},
+          {"de": "Sprichst du Spanisch?", "en": "Do you speak Spanish?", "highlight": ["Sprichst"]},
+          {"de": "Er spricht Hindi.", "en": "He speaks Hindi.", "highlight": ["spricht"]}
+        ],
+        "say_it": "Ich spreche Deutsch und Englisch.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "sprechen",
+            "en": "to speak",
+            "tense": "present",
+            "forms": {"ich": "spreche", "du": "sprichst", "er_sie_es": "spricht", "wir": "sprechen", "ihr": "sprecht", "sie_Sie": "sprechen"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "e becomes i in the du and er/sie/es forms: du sprichst, er spricht."
+          }
+        ]
+      },
+      {
+        "title": "Languages",
+        "explanation_en": "Many language names end in -isch: Englisch, Spanisch, Türkisch. After sprechen a language has no article, and it starts with a capital letter. To say you only speak a little, add ein bisschen.",
+        "examples": [
+          {"de": "Wir sprechen Englisch und Hindi.", "en": "We speak English and Hindi.", "highlight": ["Englisch", "Hindi"]},
+          {"de": "Ich spreche ein bisschen Deutsch.", "en": "I speak a little German.", "highlight": ["ein bisschen"]},
+          {"de": "Sie spricht Französisch.", "en": "She speaks French.", "highlight": ["Französisch"]}
+        ],
+        "say_it": "Ich spreche ein bisschen Deutsch.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Languages",
+            "items": [
+              {"de": "Deutsch", "en": "German", "picture": null},
+              {"de": "Englisch", "en": "English", "picture": null},
+              {"de": "Spanisch", "en": "Spanish", "picture": null},
+              {"de": "Hindi", "en": "Hindi", "picture": null},
+              {"de": "Türkisch", "en": "Turkish", "picture": null},
+              {"de": "Italienisch", "en": "Italian", "picture": null},
+              {"de": "Französisch", "en": "French", "picture": null},
+              {"de": "Chinesisch", "en": "Chinese", "picture": null}
+            ]
+          },
+          {
+            "type": "transform",
+            "before": "Ich spreche das Deutsch.",
+            "after": "Ich spreche Deutsch.",
+            "label_en": "No article before a language after sprechen"
+          }
+        ]
+      },
+      {
+        "title": "First day of the German course",
+        "explanation_en": "Listen to the dialogue. The teacher asks the new students where they come from and which languages they speak.",
+        "examples": [
+          {"de": "Ich komme aus der Schweiz.", "en": "I come from Switzerland.", "highlight": ["aus der Schweiz"]}
+        ],
+        "say_it": "Ich komme aus Indien. Ich wohne jetzt in Köln.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "In the classroom",
+            "lines": [
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Guten Morgen! Woher kommen Sie, Ravi?", "en": "Good morning! Where are you from, Ravi?", "highlight": ["Woher"]},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Ich komme aus Indien. Ich wohne jetzt in Köln.", "en": "I come from India. I live in Cologne now.", "highlight": ["aus", "in"]},
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Sprechen Sie Englisch?", "en": "Do you speak English?", "highlight": ["Sprechen"]},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Ja, ich spreche Englisch und Hindi. Und ein bisschen Deutsch!", "en": "Yes, I speak English and Hindi. And a little German!", "highlight": ["spreche", "ein bisschen"]},
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Sehr gut! Und Sie, Laura? Woher kommen Sie?", "en": "Very good! And you, Laura? Where are you from?", "highlight": ["Woher"]},
+              {"speaker": "Laura", "avatar": "woman_student", "de": "Ich komme aus der Schweiz, aus Zürich.", "en": "I come from Switzerland, from Zurich.", "highlight": ["aus der Schweiz"]},
+              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Sprechen Sie auch Französisch?", "en": "Do you speak French too?", "highlight": ["Sprechen"]},
+              {"speaker": "Laura", "avatar": "woman_student", "de": "Ja, ich spreche Deutsch, Französisch und Italienisch.", "en": "Yes, I speak German, French and Italian.", "highlight": ["spreche"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often when they talk about countries and languages.",
+        "examples": [
+          {"de": "Ich komme aus Indien.", "en": "I come from India.", "highlight": ["aus"]}
+        ],
+        "say_it": "Ich komme aus Indien.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich komme von Indien.", "en": null},
+            "right": {"de": "Ich komme aus Indien.", "en": "I come from India."},
+            "note_en": "Your country of origin takes aus."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er kommt aus Schweiz.", "en": null},
+            "right": {"de": "Er kommt aus der Schweiz.", "en": "He comes from Switzerland."},
+            "note_en": "die Schweiz keeps its article: aus der Schweiz."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich spreche das Deutsch.", "en": null},
+            "right": {"de": "Ich spreche Deutsch.", "en": "I speak German."},
+            "note_en": "No article before a language after sprechen."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Du sprechst Englisch.", "en": null},
+            "right": {"de": "Du sprichst Englisch.", "en": "You speak English."},
+            "note_en": "sprechen changes e to i: du sprichst, er spricht."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Origin: Ich komme aus ... (never von)",
+      "Where you live: Ich wohne in ...",
+      "Most countries have no article; die Schweiz, die Türkei and die USA do: aus der Schweiz, aus der Türkei, aus den USA",
+      "Languages: capital letter, no article after sprechen: Ich spreche Deutsch",
+      "sprechen: du sprichst, er/sie/es spricht"
+    ],
+    "vocab": [
+      {"de": "Deutschland", "en": "Germany", "audio": true},
+      {"de": "Österreich", "en": "Austria", "audio": true},
+      {"de": "die Schweiz", "en": "Switzerland", "audio": true},
+      {"de": "Indien", "en": "India", "audio": true},
+      {"de": "die Türkei", "en": "Turkey", "audio": true},
+      {"de": "die USA", "en": "the USA", "audio": true, "picture": "statue_of_liberty"},
+      {"de": "Spanien", "en": "Spain", "audio": true},
+      {"de": "England", "en": "England", "audio": true},
+      {"de": "Italien", "en": "Italy", "audio": true},
+      {"de": "Frankreich", "en": "France", "audio": true},
+      {"de": "China", "en": "China", "audio": true},
+      {"de": "Deutsch", "en": "German (language)", "audio": true},
+      {"de": "Englisch", "en": "English (language)", "audio": true},
+      {"de": "Spanisch", "en": "Spanish (language)", "audio": true},
+      {"de": "Hindi", "en": "Hindi (language)", "audio": true},
+      {"de": "Türkisch", "en": "Turkish (language)", "audio": true},
+      {"de": "Italienisch", "en": "Italian (language)", "audio": true},
+      {"de": "Französisch", "en": "French (language)", "audio": true},
+      {"de": "kommen", "en": "to come", "audio": true},
+      {"de": "wohnen", "en": "to live", "audio": true, "picture": "house"},
+      {"de": "sprechen", "en": "to speak", "audio": true, "picture": "speaking_head"},
+      {"de": "aus", "en": "from", "audio": true},
+      {"de": "Woher kommst du?", "en": "Where are you from?", "audio": true},
+      {"de": "Wo wohnst du?", "en": "Where do you live?", "audio": true},
+      {"de": "das Land", "en": "country", "audio": true, "picture": "world_map"},
+      {"de": "die Sprache", "en": "language", "audio": true, "picture": "speech_balloon"},
+      {"de": "die Stadt", "en": "city, town", "audio": true, "picture": "cityscape"},
+      {"de": "ein bisschen", "en": "a little", "audio": true},
+      {"de": "jetzt", "en": "now", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-laender-01-01",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with aus or in.",
+      "prompt_de": "Ich komme ___ Indien.",
+      "expected": ["Ich komme aus Indien."],
+      "wrong_answers": ["Ich komme von Indien.", "Ich komme in Indien."],
+      "hint_en": "kommen tells your origin.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-02",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with aus or in.",
+      "prompt_de": "Sie wohnt ___ Österreich.",
+      "expected": ["Sie wohnt in Österreich."],
+      "wrong_answers": ["Sie wohnt aus Österreich."],
+      "hint_en": "wohnen tells where you live.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-03",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sprechen.",
+      "prompt_de": "Du ___ Spanisch.",
+      "expected": ["Du sprichst Spanisch."],
+      "wrong_answers": ["Du sprechst Spanisch.", "Du spricht Spanisch."],
+      "hint_en": "e becomes i in the du form.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-04",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the missing article (from die Schweiz).",
+      "prompt_de": "Er kommt aus ___ Schweiz.",
+      "expected": ["Er kommt aus der Schweiz."],
+      "wrong_answers": ["Er kommt aus die Schweiz.", "Er kommt aus Schweiz."],
+      "hint_en": "After aus, die Schweiz becomes der Schweiz.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-05",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich komme von Indien.", "Ich komme aus Indien.", "Ich komme in Indien."],
+      "expected": ["Ich komme aus Indien."],
+      "wrong_answers": ["Ich komme von Indien."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-06",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich spreche das Deutsch.", "Ich spreche Deutsch.", "Ich spreche die Deutsch."],
+      "expected": ["Ich spreche Deutsch."],
+      "wrong_answers": ["Ich spreche das Deutsch."],
+      "hint_en": "Languages take no article after sprechen.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-07",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right article.",
+      "prompt_de": "Wir kommen aus ___ USA.",
+      "choices": ["die", "der", "den"],
+      "expected": ["den"],
+      "wrong_answers": ["die"],
+      "hint_en": "die USA is plural: aus den USA.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-08",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: kommst / du / woher",
+      "expected": ["Woher kommst du?"],
+      "wrong_answers": ["Woher du kommst?"],
+      "hint_en": "The question word first, then the verb.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-09",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: in / wohne / Berlin / ich",
+      "expected": ["Ich wohne in Berlin."],
+      "wrong_answers": ["Ich in Berlin wohne."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-10",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She comes from Turkey.",
+      "expected": ["Sie kommt aus der Türkei."],
+      "wrong_answers": ["Sie kommt aus Türkei.", "Sie kommt von der Türkei."],
+      "hint_en": "die Türkei keeps its article.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-11",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Do you speak English? (to a friend)",
+      "expected": ["Sprichst du Englisch?"],
+      "wrong_answers": ["Sprechst du Englisch?", "Sprichst du das Englisch?"],
+      "hint_en": "du form of sprechen; no article before the language.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-12",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I come from Spain and I live in Germany.",
+      "expected": ["Ich komme aus Spanien und ich wohne in Deutschland.", "Ich komme aus Spanien und wohne in Deutschland."],
+      "wrong_answers": ["Ich komme von Spanien und ich wohne in Deutschland.", "Ich komme aus Spanien und ich wohne aus Deutschland."],
+      "hint_en": "Origin: aus. Where you live: in.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-13",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich komme aus der Schweiz.",
+      "expected": ["Ich komme aus der Schweiz."],
+      "wrong_answers": ["Ich komme aus Schweiz."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-14",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where does Ali come from?",
+      "audio_de": "Ali kommt aus der Türkei. Er wohnt in Berlin.",
+      "choices": ["Turkey", "Germany", "Austria"],
+      "expected": ["Turkey"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-15",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which languages does Sofia speak?",
+      "audio_de": "Sofia spricht Spanisch und Englisch.",
+      "choices": ["Spanish and English", "Spanish and German", "Italian and English"],
+      "expected": ["Spanish and English"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-16",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where does Mark live now?",
+      "audio_de": "Mark kommt aus den USA. Er wohnt jetzt in Österreich.",
+      "choices": ["in Austria", "in the USA", "in Switzerland"],
+      "expected": ["in Austria"],
+      "wrong_answers": ["in the USA"],
+      "hint_en": "Listen for wohnt.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-17",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Where does Priya live?",
+      "choices": ["in Hamburg", "in Mumbai", "in Berlin"],
+      "expected": ["in Hamburg"],
+      "wrong_answers": ["in Mumbai"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In the student café",
+          "lines": [
+            {"speaker": "Jonas", "avatar": "man", "de": "Hallo, ich bin Jonas. Woher kommst du?", "en": "Hello, I'm Jonas. Where are you from?", "highlight": ["Woher"]},
+            {"speaker": "Priya", "avatar": "woman", "de": "Ich komme aus Indien, aus Mumbai.", "en": "I come from India, from Mumbai.", "highlight": ["aus"]},
+            {"speaker": "Jonas", "avatar": "man", "de": "Und wo wohnst du?", "en": "And where do you live?", "highlight": ["wo"]},
+            {"speaker": "Priya", "avatar": "woman", "de": "Ich wohne in Hamburg.", "en": "I live in Hamburg.", "highlight": ["in"]},
+            {"speaker": "Jonas", "avatar": "man", "de": "Sprichst du Deutsch?", "en": "Do you speak German?", "highlight": ["Sprichst"]},
+            {"speaker": "Priya", "avatar": "woman", "de": "Ja, ein bisschen. Ich spreche Hindi und Englisch.", "en": "Yes, a little. I speak Hindi and English.", "highlight": ["ein bisschen", "spreche"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-18",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich komme aus Indien.",
+      "expected": ["Ich komme aus Indien."],
+      "wrong_answers": ["Ich komme von Indien."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-19",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er kommt aus der Schweiz.",
+      "expected": ["Er kommt aus der Schweiz."],
+      "wrong_answers": ["Er kommt aus Schweiz."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-20",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Sprichst du Spanisch?",
+      "expected": ["Sprichst du Spanisch?"],
+      "wrong_answers": ["Sprechst du Spanisch?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-21",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say where you come from.",
+      "prompt_de": "Woher kommen Sie?",
+      "expected": ["Ich komme aus Indien.", "Ich komme aus Deutschland.", "Ich komme aus der Türkei."],
+      "wrong_answers": ["Ich komme von Indien.", "Ich komme von Deutschland.", "Ich komme aus Türkei."],
+      "accept_rule": "Ich komme aus + any country; die Schweiz, die Türkei and die USA keep their article (aus der Schweiz, aus der Türkei, aus den USA).",
+      "hint_en": "Ich komme aus ...",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-22",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say which languages you speak.",
+      "prompt_de": "Sprechen Sie Englisch?",
+      "expected": ["Ja, ich spreche Englisch.", "Ja, ich spreche Englisch und Deutsch.", "Ja, ich spreche Englisch und Hindi."],
+      "wrong_answers": ["Ja, ich spreche das Englisch.", "Ja, ich sprechen Englisch."],
+      "accept_rule": "Ich spreche + one or more languages, without an article; an answer starting with Nein that names other languages is fine too.",
+      "hint_en": "No article before the language.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-23",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: She speaks German and English.",
+      "expected": ["Sie spricht Deutsch und Englisch."],
+      "wrong_answers": ["Sie sprecht Deutsch und Englisch.", "Sie spricht das Deutsch und Englisch."],
+      "hint_en": "er/sie/es form of sprechen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-24",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Look at Emma's profile. Say where she comes from and where she lives.",
+      "expected": ["Emma kommt aus den USA und wohnt in Berlin.", "Emma kommt aus den USA. Sie wohnt in Berlin.", "Emma kommt aus den USA und sie wohnt in Berlin."],
+      "wrong_answers": ["Emma kommt aus USA und wohnt in Berlin.", "Emma kommt aus die USA und wohnt in Berlin."],
+      "accept_rule": "Emma (or Sie) kommt aus den USA, and wohnt in Berlin; aus den USA needs the article den.",
+      "hint_en": "die USA is plural: aus den USA.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "woman", "label_de": "Emma"},
+            {"picture": "statue_of_liberty", "label_de": "die USA"},
+            {"picture": "cityscape", "label_de": "Berlin"}
+          ],
+          "caption_en": "Emma: from the USA, lives in Berlin."
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-laender-01-25",
+      "lesson_id": "A1-laender-01",
+      "skill_id": "vocab.countries_languages",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You meet someone at a party. Say where you come from, where you live and which languages you speak.",
+      "prompt_de": "Hallo! Woher kommst du?",
+      "expected": ["Ich komme aus Indien. Ich wohne in Berlin. Ich spreche Hindi, Englisch und ein bisschen Deutsch.", "Ich komme aus Spanien. Ich wohne in München. Ich spreche Spanisch und Englisch."],
+      "wrong_answers": ["Ich komme von Indien. Ich wohne in Berlin. Ich spreche Hindi, Englisch und ein bisschen Deutsch.", "Ich komme aus Indien. Ich wohne in Berlin. Ich spreche das Hindi und das Englisch."],
+      "accept_rule": "Three facts: Ich komme aus + country, Ich wohne in + place, Ich spreche + languages without an article.",
+      "hint_en": "aus for origin, in for where you live, no article before languages.",
+      "difficulty": 3
+    }
+  ]
+}

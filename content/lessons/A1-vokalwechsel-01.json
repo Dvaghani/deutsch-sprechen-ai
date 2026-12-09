@@ -1,0 +1,695 @@
+{
+  "lesson": {
+    "lesson_id": "A1-vokalwechsel-01",
+    "skill_ids": ["grammar.stem_changing_verbs"],
+    "level": "A1",
+    "goal": "Use the du and er/sie/es forms of verbs that change their stem vowel",
+    "slides": [
+      {
+        "title": "Only du and er/sie/es change",
+        "explanation_en": "Some very common verbs change the vowel in their stem, but only in the du and er/sie/es forms. ich, wir, ihr and sie/Sie keep the normal stem, and the endings are the regular ones you already know.",
+        "examples": [
+          {"de": "Ich spreche Deutsch.", "en": "I speak German.", "highlight": ["spreche"]},
+          {"de": "Du sprichst Englisch.", "en": "You speak English.", "highlight": ["sprichst"]},
+          {"de": "Er spricht gut Deutsch.", "en": "He speaks German well.", "highlight": ["spricht"]}
+        ],
+        "say_it": "Er spricht gut Deutsch.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "sprechen",
+            "en": "to speak",
+            "tense": "present",
+            "forms": {
+              "ich": "spreche",
+              "du": "sprichst",
+              "er_sie_es": "spricht",
+              "wir": "sprechen",
+              "ihr": "sprecht",
+              "sie_Sie": "sprechen"
+            },
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "e becomes i in the du and er/sie/es forms only."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "The change lives only in the du and er/sie/es forms. ich, wir, ihr and sie/Sie stay normal."
+          }
+        ]
+      },
+      {
+        "title": "e becomes i: essen, nehmen, helfen",
+        "explanation_en": "sprechen, essen, nehmen and helfen change e to i. essen has a short form: du isst, because the s of the stem and the s of -st melt together. nehmen also changes its consonants: du nimmst, er nimmt.",
+        "examples": [
+          {"de": "Was isst du gern?", "en": "What do you like to eat?", "highlight": ["isst"]},
+          {"de": "Er nimmt den Bus.", "en": "He takes the bus.", "highlight": ["nimmt"]},
+          {"de": "Sie hilft gern.", "en": "She likes to help.", "highlight": ["hilft"]}
+        ],
+        "say_it": "Was isst du gern?",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "essen",
+            "en": "to eat",
+            "tense": "present",
+            "forms": {"ich": "esse", "du": "isst", "er_sie_es": "isst", "wir": "essen", "ihr": "esst", "sie_Sie": "essen"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "du isst and er isst are the same: the s of the stem and the s of -st merge."
+          },
+          {
+            "type": "conjugation_table",
+            "verb": "nehmen",
+            "en": "to take",
+            "tense": "present",
+            "forms": {
+              "ich": "nehme",
+              "du": "nimmst",
+              "er_sie_es": "nimmt",
+              "wir": "nehmen",
+              "ihr": "nehmt",
+              "sie_Sie": "nehmen"
+            },
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "nehmen also changes h to mm: du nimmst, er nimmt."
+          }
+        ]
+      },
+      {
+        "title": "e becomes ie: lesen, sehen",
+        "explanation_en": "lesen and sehen change e to ie, a long i sound. lesen has the same short form as essen: du liest, er liest.",
+        "examples": [
+          {"de": "Sie liest ein Buch.", "en": "She is reading a book.", "highlight": ["liest"]},
+          {"de": "Siehst du den Hund?", "en": "Do you see the dog?", "highlight": ["Siehst"]},
+          {"de": "Er sieht einen Film.", "en": "He is watching a film.", "highlight": ["sieht"]}
+        ],
+        "say_it": "Sie liest ein Buch.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "lesen",
+            "en": "to read",
+            "tense": "present",
+            "forms": {"ich": "lese", "du": "liest", "er_sie_es": "liest", "wir": "lesen", "ihr": "lest", "sie_Sie": "lesen"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "e becomes ie; du liest has no extra s."
+          },
+          {
+            "type": "conjugation_table",
+            "verb": "sehen",
+            "en": "to see",
+            "tense": "present",
+            "forms": {"ich": "sehe", "du": "siehst", "er_sie_es": "sieht", "wir": "sehen", "ihr": "seht", "sie_Sie": "sehen"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "e becomes ie in the du and er/sie/es forms."
+          }
+        ]
+      },
+      {
+        "title": "a becomes ä: fahren, schlafen",
+        "explanation_en": "fahren and schlafen change a to ä. Write the umlaut carefully: er fährt (he drives) and ihr fahrt (you all drive) sound almost the same, but only the er form has the umlaut.",
+        "examples": [
+          {"de": "Du fährst zu schnell.", "en": "You drive too fast.", "highlight": ["fährst"]},
+          {"de": "Das Baby schläft.", "en": "The baby is sleeping.", "highlight": ["schläft"]},
+          {"de": "Er fährt nach Berlin.", "en": "He is going to Berlin.", "highlight": ["fährt"]}
+        ],
+        "say_it": "Du fährst zu schnell.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "fahren",
+            "en": "to drive, to go",
+            "tense": "present",
+            "forms": {
+              "ich": "fahre",
+              "du": "fährst",
+              "er_sie_es": "fährt",
+              "wir": "fahren",
+              "ihr": "fahrt",
+              "sie_Sie": "fahren"
+            },
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "a becomes ä in the du and er/sie/es forms; ihr fahrt has no umlaut."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "er fährt but ihr fahrt. The umlaut belongs only to du and er/sie/es."
+          }
+        ]
+      },
+      {
+        "title": "All the verbs at a glance",
+        "explanation_en": "Here are the verbs of this lesson with their er form. If you know the er form, you know the du form too: er spricht, du sprichst; er fährt, du fährst.",
+        "examples": [
+          {
+            "de": "Er spricht Spanisch und du sprichst Englisch.",
+            "en": "He speaks Spanish and you speak English.",
+            "highlight": ["spricht", "sprichst"]
+          },
+          {"de": "Sie schläft lange.", "en": "She sleeps late.", "highlight": ["schläft"]}
+        ],
+        "say_it": "Er spricht Spanisch und du sprichst Englisch.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Verbs with a stem change",
+            "items": [
+              {"de": "sprechen, er spricht", "en": "to speak", "picture": "speaking_head"},
+              {"de": "essen, er isst", "en": "to eat", "picture": "fork_and_knife"},
+              {"de": "nehmen, er nimmt", "en": "to take", "picture": null},
+              {"de": "helfen, er hilft", "en": "to help", "picture": null},
+              {"de": "lesen, er liest", "en": "to read", "picture": "open_book"},
+              {"de": "sehen, er sieht", "en": "to see", "picture": "eyes"},
+              {"de": "fahren, er fährt", "en": "to drive, to go", "picture": "automobile"},
+              {"de": "schlafen, er schläft", "en": "to sleep", "picture": "sleeping_face"}
+            ]
+          },
+          {
+            "type": "transform",
+            "before": "Er sprecht Deutsch.",
+            "after": "Er spricht Deutsch.",
+            "label_en": "sprechen: e becomes i"
+          }
+        ]
+      },
+      {
+        "title": "Questions with du",
+        "explanation_en": "In yes/no questions the du form comes first, so the stem change is the first thing you hear. Practise these questions; you will use them all the time.",
+        "examples": [
+          {"de": "Sprichst du Deutsch?", "en": "Do you speak German?", "highlight": ["Sprichst"]},
+          {"de": "Fährst du nach Hause?", "en": "Are you going home?", "highlight": ["Fährst"]},
+          {"de": "Isst du gern Fisch?", "en": "Do you like eating fish?", "highlight": ["Isst"]}
+        ],
+        "say_it": "Sprichst du Deutsch?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Sprichst", "role": "verb"},
+              {"text": "du", "role": "subject"},
+              {"text": "Deutsch", "role": "object"}
+            ],
+            "highlight_position": 1,
+            "caption_en": "Yes/no question: the verb comes first, with its stem change."
+          }
+        ]
+      },
+      {
+        "title": "A slow morning",
+        "explanation_en": "Listen to the dialogue. It is Saturday morning and Max's mother asks what everyone is doing. Notice the du and er/sie forms with a stem change.",
+        "examples": [{"de": "Was liest du?", "en": "What are you reading?", "highlight": ["liest"]}],
+        "say_it": "Was liest du?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Saturday morning at home",
+            "lines": [
+              {
+                "speaker": "Mama",
+                "avatar": "woman",
+                "de": "Max, schläfst du noch?",
+                "en": "Max, are you still asleep?",
+                "highlight": ["schläfst"]
+              },
+              {
+                "speaker": "Max",
+                "avatar": "boy",
+                "de": "Nein, Mama. Ich lese.",
+                "en": "No, Mum. I'm reading.",
+                "highlight": ["lese"]
+              },
+              {
+                "speaker": "Mama",
+                "avatar": "woman",
+                "de": "Was liest du?",
+                "en": "What are you reading?",
+                "highlight": ["liest"]
+              },
+              {
+                "speaker": "Max",
+                "avatar": "boy",
+                "de": "Ein Buch über Fußball. Wo ist Papa?",
+                "en": "A book about football. Where is Dad?",
+                "highlight": []
+              },
+              {
+                "speaker": "Mama",
+                "avatar": "woman",
+                "de": "Papa schläft. Er fährt heute nicht zur Arbeit.",
+                "en": "Dad is asleep. He isn't going to work today.",
+                "highlight": ["schläft", "fährt"]
+              },
+              {"speaker": "Max", "avatar": "boy", "de": "Und Lena?", "en": "And Lena?", "highlight": []},
+              {
+                "speaker": "Mama",
+                "avatar": "woman",
+                "de": "Lena isst ein Brötchen. Und du nimmst heute den Bus!",
+                "en": "Lena is eating a bread roll. And you're taking the bus today!",
+                "highlight": ["isst", "nimmst"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: they use the regular stem in the du or er/sie/es form, or forget the umlaut.",
+        "examples": [{"de": "Er spricht Deutsch.", "en": "He speaks German.", "highlight": ["spricht"]}],
+        "say_it": "Sie liest ein Buch.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er sprecht Deutsch.", "en": null},
+            "right": {"de": "Er spricht Deutsch.", "en": "He speaks German."},
+            "note_en": "sprechen changes e to i: er spricht."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Du fahrst nach Hause.", "en": null},
+            "right": {"de": "Du fährst nach Hause.", "en": "You are going home."},
+            "note_en": "fahren changes a to ä: du fährst."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Sie lest ein Buch.", "en": null},
+            "right": {"de": "Sie liest ein Buch.", "en": "She is reading a book."},
+            "note_en": "lesen changes e to ie: sie liest."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Du esst Brot.", "en": null},
+            "right": {"de": "Du isst Brot.", "en": "You are eating bread."},
+            "note_en": "essen changes e to i: du isst."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "Some verbs change their stem vowel, but only in the du and er/sie/es forms",
+      "e -> i: sprechen (spricht), essen (isst), nehmen (nimmt), helfen (hilft)",
+      "e -> ie: lesen (liest), sehen (sieht)",
+      "a -> ä: fahren (fährt), schlafen (schläft); ihr fahrt has no umlaut"
+    ],
+    "vocab": [
+      {"de": "sprechen, er spricht", "en": "to speak", "audio": true, "picture": "speaking_head"},
+      {"de": "essen, er isst", "en": "to eat", "audio": true, "picture": "fork_and_knife"},
+      {"de": "nehmen, er nimmt", "en": "to take", "audio": true},
+      {"de": "helfen, er hilft", "en": "to help", "audio": true},
+      {"de": "lesen, er liest", "en": "to read", "audio": true},
+      {"de": "sehen, er sieht", "en": "to see", "audio": true, "picture": "eyes"},
+      {"de": "fahren, er fährt", "en": "to drive, to go", "audio": true, "picture": "automobile"},
+      {"de": "schlafen, er schläft", "en": "to sleep", "audio": true, "picture": "sleeping_face"},
+      {"de": "das Buch", "en": "book", "audio": true, "picture": "open_book"},
+      {"de": "die Zeitung", "en": "newspaper", "audio": true, "picture": "newspaper"},
+      {"de": "der Film", "en": "film", "audio": true, "picture": "film_projector"},
+      {"de": "der Bus", "en": "bus", "audio": true, "picture": "bus"},
+      {"de": "der Zug", "en": "train", "audio": true, "picture": "train"},
+      {"de": "das Fahrrad", "en": "bicycle", "audio": true, "picture": "bicycle"},
+      {"de": "das Baby", "en": "baby", "audio": true, "picture": "baby"},
+      {"de": "der Fisch", "en": "fish", "audio": true, "picture": "fish"},
+      {"de": "das Brötchen", "en": "bread roll", "audio": true},
+      {"de": "die Sprache", "en": "language", "audio": true},
+      {"de": "Englisch", "en": "English", "audio": true},
+      {"de": "Spanisch", "en": "Spanish", "audio": true},
+      {"de": "die Arbeit", "en": "work", "audio": true, "picture": "briefcase"},
+      {"de": "die Schule", "en": "school", "audio": true, "picture": "school"},
+      {"de": "schnell", "en": "fast", "audio": true},
+      {"de": "noch", "en": "still", "audio": true},
+      {"de": "viel", "en": "a lot", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-01",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sprechen.",
+      "prompt_de": "Er ___ gut Deutsch.",
+      "expected": ["Er spricht gut Deutsch."],
+      "wrong_answers": ["Er sprecht gut Deutsch."],
+      "hint_en": "e becomes i.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-02",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of fahren.",
+      "prompt_de": "Du ___ zu schnell.",
+      "expected": ["Du fährst zu schnell."],
+      "wrong_answers": ["Du fahrst zu schnell."],
+      "hint_en": "a becomes ä.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-03",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of lesen.",
+      "prompt_de": "Sie ___ ein Buch.",
+      "expected": ["Sie liest ein Buch."],
+      "wrong_answers": ["Sie lest ein Buch.", "Sie liesst ein Buch."],
+      "hint_en": "e becomes ie.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-04",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of essen.",
+      "prompt_de": "Was ___ du gern?",
+      "expected": ["Was isst du gern?"],
+      "wrong_answers": ["Was esst du gern?"],
+      "hint_en": "e becomes i, and the s sounds melt together.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-05",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of schlafen.",
+      "prompt_de": "Das Baby ___.",
+      "expected": ["Das Baby schläft."],
+      "wrong_answers": ["Das Baby schlaft."],
+      "hint_en": "a becomes ä.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-06",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of nehmen.",
+      "prompt_de": "Er ___ den Bus.",
+      "expected": ["Er nimmt den Bus."],
+      "wrong_answers": ["Er nehmt den Bus.", "Er nimt den Bus."],
+      "hint_en": "er nimmt: i and double m.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-07",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of fahren.",
+      "prompt_de": "Wir ___ nach Berlin.",
+      "expected": ["Wir fahren nach Berlin."],
+      "wrong_answers": ["Wir fähren nach Berlin."],
+      "hint_en": "Does wir change?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-08",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of sehen.",
+      "prompt_de": "___ du den Hund?",
+      "choices": ["Sehst", "Siehst", "Sieht"],
+      "expected": ["Siehst"],
+      "wrong_answers": ["Sehst"],
+      "hint_en": "du form: e becomes ie.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-09",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ihr fährt nach Hause.", "Ihr fahrt nach Hause.", "Ihr fahren nach Hause."],
+      "expected": ["Ihr fahrt nach Hause."],
+      "wrong_answers": ["Ihr fährt nach Hause."],
+      "hint_en": "Only du and er/sie/es change.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-10",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She speaks English and German.",
+      "expected": ["Sie spricht Englisch und Deutsch."],
+      "wrong_answers": ["Sie sprecht Englisch und Deutsch."],
+      "hint_en": "sprechen: e becomes i.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-11",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (use du): Do you eat fish?",
+      "expected": ["Isst du Fisch?"],
+      "wrong_answers": ["Esst du Fisch?"],
+      "hint_en": "essen: du isst.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-12",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (use du): Are you taking the train?",
+      "expected": ["Nimmst du den Zug?"],
+      "wrong_answers": ["Nehmst du den Zug?"],
+      "hint_en": "nehmen: du nimmst.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-13",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Du fährst zu schnell.",
+      "expected": ["Du fährst zu schnell."],
+      "wrong_answers": ["Du fahrst zu schnell."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-14",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Lena doing?",
+      "audio_de": "Lena liest ein Buch.",
+      "choices": ["Sie liest ein Buch.", "Sie schläft.", "Sie isst ein Brötchen."],
+      "expected": ["Sie liest ein Buch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-15",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which form do you hear?",
+      "audio_de": "Er fährt nach Hause.",
+      "choices": ["er fährt", "ihr fahrt", "wir fahren"],
+      "expected": ["er fährt"],
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-16",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which languages does Tom speak?",
+      "audio_de": "Tom spricht Englisch und ein bisschen Deutsch.",
+      "choices": ["Englisch und Deutsch", "Englisch und Spanisch", "nur Deutsch"],
+      "expected": ["Englisch und Deutsch"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-17",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What is Dad doing?",
+      "choices": ["Er schläft.", "Er fährt zur Arbeit.", "Er liest."],
+      "expected": ["Er schläft."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "A phone call with Grandma",
+          "lines": [
+            {
+              "speaker": "Oma",
+              "avatar": "old_woman",
+              "de": "Hallo Anna! Was macht ihr heute?",
+              "en": "Hello Anna! What are you all doing today?",
+              "highlight": []
+            },
+            {
+              "speaker": "Anna",
+              "avatar": "girl",
+              "de": "Ich lese, und Tom sieht einen Film.",
+              "en": "I'm reading, and Tom is watching a film.",
+              "highlight": ["lese", "sieht"]
+            },
+            {"speaker": "Oma", "avatar": "old_woman", "de": "Und Papa?", "en": "And Dad?", "highlight": []},
+            {
+              "speaker": "Anna",
+              "avatar": "girl",
+              "de": "Papa schläft. Er arbeitet heute nicht.",
+              "en": "Dad is asleep. He isn't working today.",
+              "highlight": ["schläft"]
+            },
+            {"speaker": "Oma", "avatar": "old_woman", "de": "Und Mama?", "en": "And Mum?", "highlight": []},
+            {
+              "speaker": "Anna",
+              "avatar": "girl",
+              "de": "Mama fährt Fahrrad.",
+              "en": "Mum is cycling.",
+              "highlight": ["fährt"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-18",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er spricht gut Deutsch.",
+      "expected": ["Er spricht gut Deutsch."],
+      "wrong_answers": ["Er sprecht gut Deutsch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-19",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Sie liest ein Buch.",
+      "expected": ["Sie liest ein Buch."],
+      "wrong_answers": ["Sie lest ein Buch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-20",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the question aloud.",
+      "prompt_de": "Nimmst du den Bus?",
+      "expected": ["Nimmst du den Bus?"],
+      "wrong_answers": ["Nehmst du den Bus?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-21",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say which languages you speak.",
+      "prompt_de": "Welche Sprachen sprichst du?",
+      "expected": ["Ich spreche Englisch und Deutsch.", "Ich spreche Deutsch.", "Ich spreche Englisch und ein bisschen Deutsch."],
+      "wrong_answers": ["Ich spriche Englisch und Deutsch.", "Ich spriche Deutsch.", "Ich sprichst Deutsch."],
+      "accept_rule": "Ich spreche + any languages; ich keeps the normal stem.",
+      "hint_en": "ich doesn't change: ich spreche.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-22",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what a friend likes to eat. Start with \"Er isst gern ...\" or \"Sie isst gern ...\".",
+      "prompt_de": "Was isst dein Freund oder deine Freundin gern?",
+      "expected": ["Er isst gern Pizza.", "Sie isst gern Fisch.", "Er isst gern Kuchen."],
+      "wrong_answers": ["Er esst gern Pizza.", "Sie esst gern Fisch.", "Er esst gern Kuchen."],
+      "accept_rule": "Er or sie + isst gern + any food.",
+      "hint_en": "essen: er isst, sie isst.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-23",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German (use du): Do you see the bus?",
+      "expected": ["Siehst du den Bus?"],
+      "wrong_answers": ["Sehst du den Bus?"],
+      "hint_en": "sehen: du siehst.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-24",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what each person is doing.",
+      "expected": ["Tom fährt Fahrrad, Lena schläft und Max isst Pizza.", "Tom fährt Fahrrad. Lena schläft. Max isst Pizza."],
+      "wrong_answers": ["Tom fahrt Fahrrad, Lena schlaft und Max esst Pizza.", "Tom fahrt Fahrrad. Lena schlaft. Max esst Pizza."],
+      "accept_rule": "One sentence per person with the er/sie form: Tom fährt Fahrrad, Lena schläft, Max isst Pizza.",
+      "hint_en": "fahren, schlafen and essen all change in the er/sie form.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "man_biking", "label_de": "Tom"},
+            {"picture": "person_in_bed", "label_de": "Lena"},
+            {"picture": "pizza", "label_de": "Max"}
+          ],
+          "caption_en": "What are they doing?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-vokalwechsel-01-25",
+      "lesson_id": "A1-vokalwechsel-01",
+      "skill_id": "grammar.stem_changing_verbs",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend asks about your family. Say that your brother speaks Spanish and your sister reads a lot.",
+      "prompt_de": "Was machen deine Geschwister gern?",
+      "expected": [
+        "Mein Bruder spricht Spanisch und meine Schwester liest viel.",
+        "Mein Bruder spricht Spanisch. Meine Schwester liest viel."
+      ],
+      "wrong_answers": [
+        "Mein Bruder sprecht Spanisch und meine Schwester lest viel.",
+        "Mein Bruder sprecht Spanisch. Meine Schwester lest viel."
+      ],
+      "accept_rule": "Both facts, with the er/sie forms spricht and liest.",
+      "hint_en": "sprechen: er spricht; lesen: sie liest.",
+      "difficulty": 3
+    }
+  ]
+}

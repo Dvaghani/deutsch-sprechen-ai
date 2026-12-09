@@ -1,0 +1,691 @@
+{
+  "lesson": {
+    "lesson_id": "A1-zeitpraep-01",
+    "skill_ids": ["grammar.time_prepositions"],
+    "level": "A1",
+    "goal": "Say when something happens with um, am and im",
+    "slides": [
+      {
+        "title": "Wann? Three small words",
+        "explanation_en": "To say when something happens, German uses three small words. um goes with clock times, am with days and parts of the day, and im with months and seasons.",
+        "examples": [
+          {"de": "Der Kurs beginnt um neun Uhr.", "en": "The course starts at nine o'clock.", "highlight": ["um"]},
+          {"de": "Ich arbeite am Montag.", "en": "I work on Monday.", "highlight": ["am"]},
+          {"de": "Mein Geburtstag ist im April.", "en": "My birthday is in April.", "highlight": ["im"]}
+        ],
+        "say_it": "Der Kurs beginnt um neun Uhr.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Der Kurs", "role": "subject"},
+              {"text": "beginnt", "role": "verb"},
+              {"text": "um neun Uhr", "role": "time"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "um neun Uhr tells you when."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "um for the clock, am for the day, im for the month and the season."
+          }
+        ]
+      },
+      {
+        "title": "um + clock time",
+        "explanation_en": "Use um with every clock time, official or everyday: um acht Uhr, um halb neun, um Viertel nach zehn. To ask for the exact time say \"Um wie viel Uhr ...?\".",
+        "examples": [
+          {"de": "Ich komme um acht Uhr.", "en": "I'm coming at eight o'clock.", "highlight": ["um"]},
+          {"de": "Der Film beginnt um halb neun.", "en": "The film starts at half past eight.", "highlight": ["um"]},
+          {"de": "Um wie viel Uhr beginnt der Kurs?", "en": "What time does the course start?", "highlight": ["Um"]}
+        ],
+        "say_it": "Ich komme um acht Uhr.",
+        "blocks": [
+          {"type": "clock", "time": "19:30", "formal_de": "neunzehn Uhr dreißig", "informal_de": "halb acht"},
+          {
+            "type": "transform",
+            "before": "Ich komme am acht Uhr.",
+            "after": "Ich komme um acht Uhr.",
+            "label_en": "Clock time: um, not am"
+          }
+        ]
+      },
+      {
+        "title": "am + days",
+        "explanation_en": "Use am with the days of the week and with das Wochenende. Remember am as one word that goes with days; you don't need to know why it looks like this yet.",
+        "examples": [
+          {"de": "Am Montag arbeite ich.", "en": "On Monday I work.", "highlight": ["Am"]},
+          {"de": "Ich habe am Samstag frei.", "en": "I'm off on Saturday.", "highlight": ["am"]},
+          {"de": "Wir spielen am Wochenende Fußball.", "en": "We play football at the weekend.", "highlight": ["am"]}
+        ],
+        "say_it": "Ich habe am Samstag frei.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Days with am",
+            "items": [
+              {"de": "am Montag", "en": "on Monday", "picture": null},
+              {"de": "am Dienstag", "en": "on Tuesday", "picture": null},
+              {"de": "am Mittwoch", "en": "on Wednesday", "picture": null},
+              {"de": "am Donnerstag", "en": "on Thursday", "picture": null},
+              {"de": "am Freitag", "en": "on Friday", "picture": null},
+              {"de": "am Samstag", "en": "on Saturday", "picture": null},
+              {"de": "am Sonntag", "en": "on Sunday", "picture": null},
+              {"de": "am Wochenende", "en": "at the weekend", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "am + parts of the day, but in der Nacht",
+        "explanation_en": "Parts of the day also take am: am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend. The one exception is the night: in der Nacht.",
+        "examples": [
+          {
+            "de": "Ich trinke am Morgen einen Kaffee.",
+            "en": "I drink a coffee in the morning.",
+            "highlight": ["am", "Morgen"]
+          },
+          {"de": "Am Abend lerne ich Deutsch.", "en": "In the evening I study German.", "highlight": ["Am", "Abend"]},
+          {"de": "Ich schlafe in der Nacht.", "en": "I sleep at night.", "highlight": ["in", "der", "Nacht"]}
+        ],
+        "say_it": "Am Abend lerne ich Deutsch.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Parts of the day",
+            "items": [
+              {"de": "am Morgen", "en": "in the morning", "picture": "sunrise"},
+              {"de": "am Vormittag", "en": "in the late morning", "picture": null},
+              {"de": "am Mittag", "en": "at midday", "picture": "sun"},
+              {"de": "am Nachmittag", "en": "in the afternoon", "picture": null},
+              {"de": "am Abend", "en": "in the evening", "picture": "sunset"},
+              {"de": "in der Nacht", "en": "at night", "picture": "night_with_stars"}
+            ]
+          },
+          {"type": "callout", "tone": "warning", "text_en": "Say in der Nacht, never am Nacht."}
+        ]
+      },
+      {
+        "title": "im + months and seasons",
+        "explanation_en": "Use im with the twelve months and the four seasons. All months and seasons are masculine: der Mai, der Sommer.",
+        "examples": [
+          {"de": "Im Sommer fahren wir nach Italien.", "en": "In summer we go to Italy.", "highlight": ["Im"]},
+          {"de": "Mein Geburtstag ist im April.", "en": "My birthday is in April.", "highlight": ["im"]},
+          {"de": "Im Winter ist es kalt.", "en": "In winter it is cold.", "highlight": ["Im"]}
+        ],
+        "say_it": "Mein Geburtstag ist im April.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Die Jahreszeiten",
+            "items": [
+              {"de": "der Frühling", "en": "spring", "picture": "cherry_blossom"},
+              {"de": "der Sommer", "en": "summer", "picture": "beach_with_umbrella"},
+              {"de": "der Herbst", "en": "autumn", "picture": "fallen_leaf"},
+              {"de": "der Winter", "en": "winter", "picture": "snowman"}
+            ]
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Die Monate",
+            "items": [
+              {"de": "der Januar", "en": "January", "picture": null},
+              {"de": "der Februar", "en": "February", "picture": null},
+              {"de": "der März", "en": "March", "picture": null},
+              {"de": "der April", "en": "April", "picture": null},
+              {"de": "der Mai", "en": "May", "picture": null},
+              {"de": "der Juni", "en": "June", "picture": null},
+              {"de": "der Juli", "en": "July", "picture": null},
+              {"de": "der August", "en": "August", "picture": null},
+              {"de": "der September", "en": "September", "picture": null},
+              {"de": "der Oktober", "en": "October", "picture": null},
+              {"de": "der November", "en": "November", "picture": null},
+              {"de": "der Dezember", "en": "December", "picture": "christmas_tree"}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Asking: Wann? and Um wie viel Uhr?",
+        "explanation_en": "Wann? asks when in general; the answer can be a day, a month or a time. \"Um wie viel Uhr?\" asks for the exact clock time. Short answers are natural: Am Freitag. Um acht.",
+        "examples": [
+          {
+            "de": "Wann hast du Zeit? – Am Freitag.",
+            "en": "When do you have time? – On Friday.",
+            "highlight": ["Wann", "Am"]
+          },
+          {"de": "Um wie viel Uhr? – Um acht.", "en": "What time? – At eight.", "highlight": ["Um"]},
+          {
+            "de": "Wann ist dein Geburtstag? – Im Mai.",
+            "en": "When is your birthday? – In May.",
+            "highlight": ["Wann", "Im"]
+          }
+        ],
+        "say_it": "Wann hast du Zeit?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Um wie viel Uhr", "role": "question_word"},
+              {"text": "beginnt", "role": "verb"},
+              {"text": "der Kurs", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Um wie viel Uhr is one question word block; the verb follows it."
+          }
+        ]
+      },
+      {
+        "title": "Making plans",
+        "explanation_en": "Listen to the dialogue. Anna and Ben find a time to play tennis. Notice am Samstag, am Sonntag, am Nachmittag and um zehn Uhr.",
+        "examples": [{"de": "Hast du am Samstag Zeit?", "en": "Do you have time on Saturday?", "highlight": ["am"]}],
+        "say_it": "Hast du am Samstag Zeit?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Finding a time",
+            "lines": [
+              {
+                "speaker": "Anna",
+                "avatar": "woman",
+                "de": "Hast du am Samstag Zeit?",
+                "en": "Do you have time on Saturday?",
+                "highlight": ["am Samstag"]
+              },
+              {
+                "speaker": "Ben",
+                "avatar": "man",
+                "de": "Nein, ich arbeite am Samstag. Aber am Sonntag habe ich Zeit.",
+                "en": "No, I work on Saturday. But I have time on Sunday.",
+                "highlight": ["am Samstag", "am Sonntag"]
+              },
+              {
+                "speaker": "Anna",
+                "avatar": "woman",
+                "de": "Super! Spielen wir am Sonntag Tennis?",
+                "en": "Great! Shall we play tennis on Sunday?",
+                "highlight": ["am Sonntag"]
+              },
+              {
+                "speaker": "Ben",
+                "avatar": "man",
+                "de": "Ja, gern! Um wie viel Uhr?",
+                "en": "Yes, I'd love to! What time?",
+                "highlight": ["Um wie viel Uhr"]
+              },
+              {
+                "speaker": "Anna",
+                "avatar": "woman",
+                "de": "Um zehn Uhr. Am Nachmittag ist es zu warm.",
+                "en": "At ten o'clock. In the afternoon it's too warm.",
+                "highlight": ["Um zehn Uhr", "Am Nachmittag"]
+              },
+              {
+                "speaker": "Ben",
+                "avatar": "man",
+                "de": "Gut. Bis Sonntag!",
+                "en": "Good. See you on Sunday!",
+                "highlight": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with time prepositions. Check what kind of time it is: a clock time, a day, or a month or season.",
+        "examples": [{"de": "Ich komme um acht Uhr.", "en": "I'm coming at eight o'clock.", "highlight": ["um"]}],
+        "say_it": "Am Montag habe ich frei.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich komme am acht Uhr.", "en": null},
+            "right": {"de": "Ich komme um acht Uhr.", "en": "I'm coming at eight o'clock."},
+            "note_en": "Clock times take um."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Im Montag habe ich frei.", "en": null},
+            "right": {"de": "Am Montag habe ich frei.", "en": "I'm off on Monday."},
+            "note_en": "Days take am."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Am Mai ist es warm.", "en": null},
+            "right": {"de": "Im Mai ist es warm.", "en": "It is warm in May."},
+            "note_en": "Months take im."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich schlafe am Nacht.", "en": null},
+            "right": {"de": "Ich schlafe in der Nacht.", "en": "I sleep at night."},
+            "note_en": "The night is the exception: in der Nacht."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "um + clock time: um acht Uhr, um halb neun",
+      "am + day or part of the day: am Montag, am Wochenende, am Abend; but in der Nacht",
+      "im + month or season: im Mai, im Sommer",
+      "Ask \"Wann ...?\" for when and \"Um wie viel Uhr ...?\" for the exact time"
+    ],
+    "vocab": [
+      {"de": "wann", "en": "when", "audio": true},
+      {"de": "Um wie viel Uhr?", "en": "At what time?", "audio": true, "picture": "alarm_clock"},
+      {"de": "der Morgen", "en": "morning", "audio": true, "picture": "sunrise"},
+      {"de": "der Vormittag", "en": "late morning", "audio": true},
+      {"de": "der Mittag", "en": "midday", "audio": true, "picture": "sun"},
+      {"de": "der Nachmittag", "en": "afternoon", "audio": true},
+      {"de": "der Abend", "en": "evening", "audio": true, "picture": "sunset"},
+      {"de": "die Nacht", "en": "night", "audio": true, "picture": "night_with_stars"},
+      {"de": "das Wochenende", "en": "weekend", "audio": true},
+      {"de": "der Frühling", "en": "spring", "audio": true, "picture": "cherry_blossom"},
+      {"de": "der Sommer", "en": "summer", "audio": true, "picture": "beach_with_umbrella"},
+      {"de": "der Herbst", "en": "autumn", "audio": true, "picture": "fallen_leaf"},
+      {"de": "der Winter", "en": "winter", "audio": true, "picture": "snowman"},
+      {"de": "der Januar", "en": "January", "audio": true},
+      {"de": "der Februar", "en": "February", "audio": true},
+      {"de": "der März", "en": "March", "audio": true},
+      {"de": "der April", "en": "April", "audio": true},
+      {"de": "der Mai", "en": "May", "audio": true},
+      {"de": "der Juni", "en": "June", "audio": true},
+      {"de": "der Juli", "en": "July", "audio": true},
+      {"de": "der August", "en": "August", "audio": true},
+      {"de": "der September", "en": "September", "audio": true},
+      {"de": "der Oktober", "en": "October", "audio": true},
+      {"de": "der November", "en": "November", "audio": true},
+      {"de": "der Dezember", "en": "December", "audio": true, "picture": "christmas_tree"},
+      {"de": "der Geburtstag", "en": "birthday", "audio": true, "picture": "birthday_cake"},
+      {"de": "der Kurs", "en": "course, class", "audio": true},
+      {"de": "beginnen", "en": "to start", "audio": true},
+      {"de": "die Zeit", "en": "time", "audio": true, "picture": "hourglass_not_done"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-01",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with um, am or im.",
+      "prompt_de": "Ich komme ___ acht Uhr.",
+      "expected": ["Ich komme um acht Uhr."],
+      "wrong_answers": ["Ich komme am acht Uhr."],
+      "hint_en": "A clock time.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-02",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with um, am or im.",
+      "prompt_de": "Wir haben ___ Montag Deutsch.",
+      "expected": ["Wir haben am Montag Deutsch."],
+      "wrong_answers": ["Wir haben im Montag Deutsch."],
+      "hint_en": "A day.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-03",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with um, am or im.",
+      "prompt_de": "Mein Geburtstag ist ___ Mai.",
+      "expected": ["Mein Geburtstag ist im Mai."],
+      "wrong_answers": ["Mein Geburtstag ist am Mai."],
+      "hint_en": "A month.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-04",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with um, am or im.",
+      "prompt_de": "___ Winter ist es kalt.",
+      "expected": ["Im Winter ist es kalt."],
+      "wrong_answers": ["Am Winter ist es kalt."],
+      "hint_en": "A season.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-05",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap: at night.",
+      "prompt_de": "Ich schlafe ___ Nacht.",
+      "expected": ["Ich schlafe in der Nacht."],
+      "wrong_answers": ["Ich schlafe am Nacht.", "Ich schlafe im Nacht."],
+      "hint_en": "The night is the exception.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-06",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Der Film beginnt ___ halb acht.",
+      "choices": ["um", "am", "im"],
+      "expected": ["um"],
+      "wrong_answers": ["am"],
+      "hint_en": "A clock time.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-07",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Am Sommer fahren wir nach Italien.",
+        "Im Sommer fahren wir nach Italien.",
+        "Um Sommer fahren wir nach Italien."
+      ],
+      "expected": ["Im Sommer fahren wir nach Italien."],
+      "wrong_answers": ["Am Sommer fahren wir nach Italien."],
+      "hint_en": "Seasons take the same word as months.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-08",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: beginnt / um / der Kurs / neun Uhr",
+      "expected": ["Der Kurs beginnt um neun Uhr."],
+      "wrong_answers": ["Der Kurs um neun Uhr beginnt."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-09",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: wie viel / um / beginnt / Uhr / der Film",
+      "expected": ["Um wie viel Uhr beginnt der Film?"],
+      "wrong_answers": ["Um wie viel Uhr der Film beginnt?"],
+      "hint_en": "Start with the question words, then the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-10",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I work on Saturday.",
+      "expected": ["Ich arbeite am Samstag.", "Am Samstag arbeite ich."],
+      "wrong_answers": ["Ich arbeite im Samstag.", "Ich arbeite um Samstag."],
+      "hint_en": "Days take am.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-11",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: My birthday is in July.",
+      "expected": ["Mein Geburtstag ist im Juli."],
+      "wrong_answers": ["Mein Geburtstag ist am Juli."],
+      "hint_en": "Months take im.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-12",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: In the evening we watch a film.",
+      "expected": ["Am Abend sehen wir einen Film.", "Wir sehen am Abend einen Film."],
+      "wrong_answers": ["Im Abend sehen wir einen Film.", "Wir sehen im Abend einen Film."],
+      "hint_en": "Parts of the day take am.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-13",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Der Kurs beginnt um neun Uhr.",
+      "expected": ["Der Kurs beginnt um neun Uhr."],
+      "wrong_answers": ["Der Kurs beginnt am neun Uhr."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-14",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When is the party?",
+      "audio_de": "Die Party ist am Freitag um acht Uhr.",
+      "choices": ["am Freitag um acht", "am Samstag um acht", "am Freitag um elf"],
+      "expected": ["am Freitag um acht"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-15",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When is Maria's birthday?",
+      "audio_de": "Mein Geburtstag ist im Oktober.",
+      "choices": ["im Oktober", "im August", "am Sonntag"],
+      "expected": ["im Oktober"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-16",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When does Tom study German?",
+      "audio_de": "Tom lernt am Abend Deutsch.",
+      "choices": ["am Morgen", "am Nachmittag", "am Abend"],
+      "expected": ["am Abend"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-17",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. When do Lisa and Max meet?",
+      "choices": ["am Freitag um halb sieben", "am Donnerstag um halb sieben", "am Freitag um sieben"],
+      "expected": ["am Freitag um halb sieben"],
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Finding a day",
+          "lines": [
+            {
+              "speaker": "Lisa",
+              "avatar": "woman",
+              "de": "Hast du am Donnerstag Zeit?",
+              "en": "Do you have time on Thursday?",
+              "highlight": ["am Donnerstag"]
+            },
+            {
+              "speaker": "Max",
+              "avatar": "man",
+              "de": "Am Donnerstag nicht, aber am Freitag.",
+              "en": "Not on Thursday, but on Friday.",
+              "highlight": ["Am Donnerstag", "am Freitag"]
+            },
+            {
+              "speaker": "Lisa",
+              "avatar": "woman",
+              "de": "Gut. Um wie viel Uhr?",
+              "en": "Good. What time?",
+              "highlight": ["Um wie viel Uhr"]
+            },
+            {
+              "speaker": "Max",
+              "avatar": "man",
+              "de": "Um halb sieben.",
+              "en": "At half past six.",
+              "highlight": ["Um"]
+            },
+            {
+              "speaker": "Lisa",
+              "avatar": "woman",
+              "de": "Super, bis Freitag!",
+              "en": "Great, see you on Friday!",
+              "highlight": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-18",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich komme um acht Uhr.",
+      "expected": ["Ich komme um acht Uhr."],
+      "wrong_answers": ["Ich komme am acht Uhr."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-19",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Am Montag habe ich frei.",
+      "expected": ["Am Montag habe ich frei."],
+      "wrong_answers": ["Im Montag habe ich frei."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-20",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Im Mai ist es warm.",
+      "expected": ["Im Mai ist es warm."],
+      "wrong_answers": ["Am Mai ist es warm."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-21",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say when your birthday is.",
+      "prompt_de": "Wann ist dein Geburtstag?",
+      "expected": ["Mein Geburtstag ist im Januar.", "Mein Geburtstag ist im Juni.", "Mein Geburtstag ist im Oktober.", "Im Mai."],
+      "wrong_answers": ["Mein Geburtstag ist am Januar.", "Mein Geburtstag ist am Juni.", "Mein Geburtstag ist am Oktober.", "Am Mai."],
+      "accept_rule": "im + any month, as a full sentence (Mein Geburtstag ist im ...) or a short answer (Im ...).",
+      "hint_en": "Months take im.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-22",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say when you study German.",
+      "prompt_de": "Wann lernst du Deutsch?",
+      "expected": [
+        "Ich lerne am Abend Deutsch.",
+        "Am Abend lerne ich Deutsch.",
+        "Ich lerne am Morgen Deutsch.",
+        "Ich lerne am Wochenende Deutsch."
+      ],
+      "wrong_answers": [
+        "Ich lerne im Abend Deutsch.",
+        "Im Abend lerne ich Deutsch.",
+        "Ich lerne im Morgen Deutsch.",
+        "Ich lerne im Wochenende Deutsch."
+      ],
+      "accept_rule": "Any sentence with lernen and a correct time expression: am + day or part of the day, um + clock time, or in der Nacht.",
+      "hint_en": "Parts of the day and days take am.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-23",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: The course starts at half past six.",
+      "expected": ["Der Kurs beginnt um halb sieben."],
+      "wrong_answers": ["Der Kurs beginnt am halb sieben."],
+      "hint_en": "Clock times take um; halb + the next hour.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-24",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Name the four seasons, each with the right little word.",
+      "expected": ["Im Frühling, im Sommer, im Herbst und im Winter."],
+      "wrong_answers": ["Am Frühling, am Sommer, am Herbst und am Winter."],
+      "accept_rule": "The four seasons in the order shown, each with im.",
+      "hint_en": "Seasons take the same word as months.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "cherry_blossom", "label_de": null},
+            {"picture": "beach_with_umbrella", "label_de": null},
+            {"picture": "fallen_leaf", "label_de": null},
+            {"picture": "snowman", "label_de": null}
+          ],
+          "caption_en": "When is it? Say im + the season."
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-zeitpraep-01-25",
+      "lesson_id": "A1-zeitpraep-01",
+      "skill_id": "grammar.time_prepositions",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend wants to meet. Say that you have time on Saturday at three o'clock.",
+      "prompt_de": "Wann hast du Zeit?",
+      "expected": ["Ich habe am Samstag um drei Uhr Zeit.", "Am Samstag um drei Uhr.", "Am Samstag um drei."],
+      "wrong_answers": ["Ich habe im Samstag am drei Uhr Zeit.", "Ich habe am Samstag am drei Uhr Zeit.", "Am Samstag am drei Uhr."],
+      "accept_rule": "A full sentence or short answer with am Samstag and um drei (Uhr).",
+      "hint_en": "Days take am, clock times take um.",
+      "difficulty": 3
+    }
+  ]
+}

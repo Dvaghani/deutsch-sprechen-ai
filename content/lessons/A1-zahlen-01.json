@@ -1,0 +1,598 @@
+{
+  "lesson": {
+    "lesson_id": "A1-zahlen-01",
+    "skill_ids": ["vocab.numbers"],
+    "level": "A1",
+    "goal": "Count from 0 to 100 and say your age, prices and phone numbers",
+    "slides": [
+      {
+        "title": "0 to 12: the basic numbers",
+        "explanation_en": "The numbers from 0 to 12 are single words you simply learn by heart. You need them every day: for your age, prices, phone numbers and the time.",
+        "examples": [
+          {"de": "Er ist elf.", "en": "He is eleven.", "highlight": ["elf"]},
+          {"de": "Das kostet zwei Euro.", "en": "That costs two euros.", "highlight": ["zwei"]},
+          {"de": "Anna ist zwölf Jahre alt.", "en": "Anna is twelve years old.", "highlight": ["zwölf"]}
+        ],
+        "say_it": "eins, zwei, drei, vier, fünf",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "0 to 12",
+            "items": [
+              {"de": "null", "en": "0", "picture": "keycap_0"},
+              {"de": "eins", "en": "1", "picture": "keycap_1"},
+              {"de": "zwei", "en": "2", "picture": "keycap_2"},
+              {"de": "drei", "en": "3", "picture": "keycap_3"},
+              {"de": "vier", "en": "4", "picture": "keycap_4"},
+              {"de": "fünf", "en": "5", "picture": "keycap_5"},
+              {"de": "sechs", "en": "6", "picture": "keycap_6"},
+              {"de": "sieben", "en": "7", "picture": "keycap_7"},
+              {"de": "acht", "en": "8", "picture": "keycap_8"},
+              {"de": "neun", "en": "9", "picture": "keycap_9"},
+              {"de": "zehn", "en": "10", "picture": "keycap_10"},
+              {"de": "elf", "en": "11", "picture": null},
+              {"de": "zwölf", "en": "12", "picture": null}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "On the phone Germans often say zwo instead of zwei, so it doesn't sound like drei."
+          }
+        ]
+      },
+      {
+        "title": "13 to 19: add -zehn",
+        "explanation_en": "From 13 to 19 you put the small number first and add -zehn (ten): drei + zehn = dreizehn. Two numbers drop letters: sechzehn (16) loses the s of sechs, and siebzehn (17) loses the -en of sieben.",
+        "examples": [
+          {"de": "Sie ist dreizehn.", "en": "She is thirteen.", "highlight": ["dreizehn"]},
+          {"de": "Er ist sechzehn Jahre alt.", "en": "He is sixteen years old.", "highlight": ["sechzehn"]},
+          {"de": "Meine Hausnummer ist siebzehn.", "en": "My house number is seventeen.", "highlight": ["siebzehn"]}
+        ],
+        "say_it": "dreizehn, vierzehn, fünfzehn",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "13 to 19",
+            "items": [
+              {"de": "dreizehn", "en": "13", "picture": null},
+              {"de": "vierzehn", "en": "14", "picture": null},
+              {"de": "fünfzehn", "en": "15", "picture": null},
+              {"de": "sechzehn", "en": "16", "picture": null},
+              {"de": "siebzehn", "en": "17", "picture": null},
+              {"de": "achtzehn", "en": "18", "picture": null},
+              {"de": "neunzehn", "en": "19", "picture": null}
+            ]
+          },
+          {
+            "type": "transform",
+            "before": "sechszehn",
+            "after": "sechzehn",
+            "label_en": "16 drops the s of sechs"
+          }
+        ]
+      },
+      {
+        "title": "The tens: -zig",
+        "explanation_en": "The tens end in -zig: zwanzig, vierzig, fünfzig. Watch three of them: 30 is dreißig (with ß, not -zig), 60 is sechzig and 70 is siebzig, which drop letters just like 16 and 17. 100 is hundert.",
+        "examples": [
+          {"de": "Ich bin dreißig Jahre alt.", "en": "I am thirty years old.", "highlight": ["dreißig"]},
+          {"de": "Das kostet fünfzig Euro.", "en": "That costs fifty euros.", "highlight": ["fünfzig"]},
+          {"de": "Er ist siebzig.", "en": "He is seventy.", "highlight": ["siebzig"]}
+        ],
+        "say_it": "zwanzig, dreißig, vierzig",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "The tens",
+            "items": [
+              {"de": "zwanzig", "en": "20", "picture": null},
+              {"de": "dreißig", "en": "30", "picture": null},
+              {"de": "vierzig", "en": "40", "picture": null},
+              {"de": "fünfzig", "en": "50", "picture": null},
+              {"de": "sechzig", "en": "60", "picture": null},
+              {"de": "siebzig", "en": "70", "picture": null},
+              {"de": "achtzig", "en": "80", "picture": null},
+              {"de": "neunzig", "en": "90", "picture": null},
+              {"de": "hundert", "en": "100", "picture": "hundred_points"}
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "dreißig is the odd one out: it is spelled with ß. sechzig and siebzig drop letters, the same way as sechzehn and siebzehn."
+          }
+        ]
+      },
+      {
+        "title": "21 to 99: the small number comes first",
+        "explanation_en": "From 21 to 99 you say the small number first, then und, then the tens, all in one word: einundzwanzig is one-and-twenty. In 21, 31, 41 and so on, eins becomes ein.",
+        "examples": [
+          {"de": "Er ist einundzwanzig.", "en": "He is twenty-one.", "highlight": ["einundzwanzig"]},
+          {"de": "Das kostet fünfundvierzig Euro.", "en": "That costs forty-five euros.", "highlight": ["fünfundvierzig"]},
+          {"de": "Sie ist achtundneunzig Jahre alt.", "en": "She is ninety-eight years old.", "highlight": ["achtundneunzig"]}
+        ],
+        "say_it": "einundzwanzig, zweiundzwanzig, dreiundzwanzig",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "zwanzigeins",
+            "after": "einundzwanzig",
+            "label_en": "Small number + und + tens"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Examples",
+            "items": [
+              {"de": "einundzwanzig", "en": "21", "picture": null},
+              {"de": "zweiunddreißig", "en": "32", "picture": null},
+              {"de": "fünfundvierzig", "en": "45", "picture": null},
+              {"de": "siebenundsechzig", "en": "67", "picture": null},
+              {"de": "neunundneunzig", "en": "99", "picture": null}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "How old are you?",
+        "explanation_en": "Ask someone's age with Wie alt bist du? or, politely, Wie alt sind Sie? Answer with Ich bin ... Jahre alt, or just Ich bin ... with the number. Before a noun, eins becomes ein: ein Jahr.",
+        "examples": [
+          {"de": "Wie alt bist du?", "en": "How old are you?", "highlight": ["Wie", "alt"]},
+          {"de": "Ich bin vierunddreißig Jahre alt.", "en": "I am thirty-four years old.", "highlight": ["vierunddreißig"]},
+          {"de": "Das Baby ist ein Jahr alt.", "en": "The baby is one year old.", "highlight": ["ein", "Jahr"]}
+        ],
+        "say_it": "Ich bin dreißig Jahre alt.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Jahr", "article": "das", "plural": "Jahre", "en": "year", "picture": "spiral_calendar"},
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "bin", "role": "verb"},
+              {"text": "dreißig Jahre alt", "role": "other"}
+            ],
+            "highlight_position": 3,
+            "caption_en": "Ich bin + number + Jahre alt. You can also stop after the number."
+          }
+        ]
+      },
+      {
+        "title": "Prices and phone numbers",
+        "explanation_en": "Ask a price with Wie viel kostet das? and answer with Das kostet ... Euro. Euro stays Euro after a number: fünf Euro. Phone numbers are usually read digit by digit, starting with null.",
+        "examples": [
+          {"de": "Wie viel kostet das?", "en": "How much does that cost?", "highlight": ["Wie viel"]},
+          {"de": "Das kostet zwanzig Euro.", "en": "That costs twenty euros.", "highlight": ["zwanzig"]},
+          {"de": "Die Telefonnummer ist null, eins, sieben, zwei, vier.", "en": "The phone number is 0 1 7 2 4.", "highlight": ["null", "eins", "sieben", "zwei", "vier"]}
+        ],
+        "say_it": "Das kostet zwanzig Euro.",
+        "blocks": [
+          {"type": "noun_card", "noun": "Euro", "article": "der", "plural": "Euro", "en": "euro", "picture": "euro_banknote"},
+          {"type": "noun_card", "noun": "Telefonnummer", "article": "die", "plural": "Telefonnummern", "en": "phone number", "picture": "telephone"}
+        ]
+      },
+      {
+        "title": "At the language school",
+        "explanation_en": "Ravi signs up for a German course. Listen for his age, his phone number and the price of the course.",
+        "examples": [
+          {"de": "Ich bin achtundzwanzig Jahre alt.", "en": "I am twenty-eight years old.", "highlight": ["achtundzwanzig"]}
+        ],
+        "say_it": "Ich bin achtundzwanzig Jahre alt.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Signing up for a course",
+            "lines": [
+              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Guten Tag! Wie heißen Sie?", "en": "Good afternoon! What is your name?", "highlight": []},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Ich heiße Ravi Sharma.", "en": "My name is Ravi Sharma.", "highlight": []},
+              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Wie alt sind Sie?", "en": "How old are you?", "highlight": ["Wie alt"]},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Ich bin achtundzwanzig Jahre alt.", "en": "I am twenty-eight years old.", "highlight": ["achtundzwanzig"]},
+              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Und die Telefonnummer?", "en": "And the phone number?", "highlight": []},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Null, eins, sieben, sechs, drei, fünf, acht, neun.", "en": "0 1 7 6 3 5 8 9.", "highlight": ["Null", "eins", "sieben", "sechs", "drei", "fünf", "acht", "neun"]},
+              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Danke. Der Kurs kostet neunzig Euro.", "en": "Thank you. The course costs ninety euros.", "highlight": ["neunzig"]},
+              {"speaker": "Ravi", "avatar": "man_student", "de": "Neunzig Euro? Gut, danke!", "en": "Ninety euros? Good, thank you!", "highlight": ["Neunzig"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with German numbers: the order in 21 to 99, the spelling of dreißig, and the letters that 16, 17, 60 and 70 drop.",
+        "examples": [
+          {"de": "Er ist einundzwanzig.", "en": "He is twenty-one.", "highlight": ["einundzwanzig"]}
+        ],
+        "say_it": "Er ist einundzwanzig.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Er ist zwanzigeins.", "en": null},
+            "right": {"de": "Er ist einundzwanzig.", "en": "He is twenty-one."},
+            "note_en": "Say the small number first, then und, then the tens."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich bin dreizig.", "en": null},
+            "right": {"de": "Ich bin dreißig.", "en": "I am thirty."},
+            "note_en": "30 is spelled dreißig, with ß."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Sie ist sechszehn.", "en": null},
+            "right": {"de": "Sie ist sechzehn.", "en": "She is sixteen."},
+            "note_en": "16 drops the s of sechs: sechzehn. 60 does the same: sechzig."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Das kostet siebenzehn Euro.", "en": null},
+            "right": {"de": "Das kostet siebzehn Euro.", "en": "That costs seventeen euros."},
+            "note_en": "17 drops the -en of sieben: siebzehn. 70 does the same: siebzig."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "0 to 12 are single words: null, eins, zwei ... elf, zwölf",
+      "13 to 19 add -zehn; sechzehn and siebzehn drop letters",
+      "The tens end in -zig, but 30 is dreißig",
+      "21 to 99: small number + und + tens, in one word: einundzwanzig",
+      "Age: Ich bin ... Jahre alt. Price: Das kostet ... Euro."
+    ],
+    "vocab": [
+      {"de": "null", "en": "zero", "audio": true, "picture": "keycap_0"},
+      {"de": "eins", "en": "one", "audio": true, "picture": "keycap_1"},
+      {"de": "zwei", "en": "two", "audio": true, "picture": "keycap_2"},
+      {"de": "drei", "en": "three", "audio": true, "picture": "keycap_3"},
+      {"de": "vier", "en": "four", "audio": true, "picture": "keycap_4"},
+      {"de": "fünf", "en": "five", "audio": true, "picture": "keycap_5"},
+      {"de": "sechs", "en": "six", "audio": true, "picture": "keycap_6"},
+      {"de": "sieben", "en": "seven", "audio": true, "picture": "keycap_7"},
+      {"de": "acht", "en": "eight", "audio": true, "picture": "keycap_8"},
+      {"de": "neun", "en": "nine", "audio": true, "picture": "keycap_9"},
+      {"de": "zehn", "en": "ten", "audio": true, "picture": "keycap_10"},
+      {"de": "elf", "en": "eleven", "audio": true},
+      {"de": "zwölf", "en": "twelve", "audio": true},
+      {"de": "dreizehn", "en": "thirteen", "audio": true},
+      {"de": "sechzehn", "en": "sixteen", "audio": true},
+      {"de": "siebzehn", "en": "seventeen", "audio": true},
+      {"de": "zwanzig", "en": "twenty", "audio": true},
+      {"de": "einundzwanzig", "en": "twenty-one", "audio": true},
+      {"de": "dreißig", "en": "thirty", "audio": true},
+      {"de": "vierzig", "en": "forty", "audio": true},
+      {"de": "fünfzig", "en": "fifty", "audio": true},
+      {"de": "sechzig", "en": "sixty", "audio": true},
+      {"de": "siebzig", "en": "seventy", "audio": true},
+      {"de": "achtzig", "en": "eighty", "audio": true},
+      {"de": "neunzig", "en": "ninety", "audio": true},
+      {"de": "hundert", "en": "one hundred", "audio": true, "picture": "hundred_points"},
+      {"de": "das Jahr", "en": "year", "audio": true, "picture": "spiral_calendar"},
+      {"de": "der Euro", "en": "euro", "audio": true, "picture": "euro_banknote"},
+      {"de": "die Telefonnummer", "en": "phone number", "audio": true, "picture": "telephone"},
+      {"de": "Wie alt bist du?", "en": "How old are you?", "audio": true, "picture": "birthday_cake"}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-zahlen-01-01",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the number 30 as a word.",
+      "prompt_de": "Ich bin ___ Jahre alt.",
+      "expected": ["Ich bin dreißig Jahre alt."],
+      "wrong_answers": ["Ich bin dreizig Jahre alt."],
+      "hint_en": "30 is the odd one out among the tens.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-02",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the number 16 as a word.",
+      "prompt_de": "Sie ist ___ Jahre alt.",
+      "expected": ["Sie ist sechzehn Jahre alt."],
+      "wrong_answers": ["Sie ist sechszehn Jahre alt."],
+      "hint_en": "16 drops a letter of sechs.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-03",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the number 17 as a word.",
+      "prompt_de": "Meine Hausnummer ist ___.",
+      "expected": ["Meine Hausnummer ist siebzehn."],
+      "wrong_answers": ["Meine Hausnummer ist siebenzehn."],
+      "hint_en": "17 drops the -en of sieben.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-04",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the number 21 as a word.",
+      "prompt_de": "Er ist ___.",
+      "expected": ["Er ist einundzwanzig."],
+      "wrong_answers": ["Er ist zwanzigeins.", "Er ist zwanzigundeins."],
+      "hint_en": "Small number first, then und, then the tens.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-05",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which word means 12?",
+      "choices": ["zwei", "zwölf", "zwanzig"],
+      "expected": ["zwölf"],
+      "wrong_answers": ["zwanzig"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-06",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which word means 45?",
+      "choices": ["vierundfünfzig", "fünfundvierzig", "vierzigfünf"],
+      "expected": ["fünfundvierzig"],
+      "wrong_answers": ["vierundfünfzig", "vierzigfünf"],
+      "hint_en": "Say the small number first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-07",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Das kostet sechszig Euro.", "Das kostet sechzig Euro.", "Das kostet sechsig Euro."],
+      "expected": ["Das kostet sechzig Euro."],
+      "wrong_answers": ["Das kostet sechszig Euro."],
+      "hint_en": "60 drops the s of sechs, like 16.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-08",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: alt / bist / wie / du",
+      "expected": ["Wie alt bist du?"],
+      "wrong_answers": ["Wie bist du alt?"],
+      "hint_en": "Wie and alt stay together at the start.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-09",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Euro / kostet / das / zehn",
+      "expected": ["Das kostet zehn Euro."],
+      "wrong_answers": ["Das zehn Euro kostet."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-10",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I am twenty-five years old.",
+      "expected": ["Ich bin fünfundzwanzig Jahre alt."],
+      "wrong_answers": ["Ich bin zwanzigfünf Jahre alt."],
+      "hint_en": "Small number + und + tens, in one word.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-11",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: That costs ninety-nine euros.",
+      "expected": ["Das kostet neunundneunzig Euro."],
+      "wrong_answers": ["Das kostet neunzigneun Euro.", "Das kostet neunundneunzig Euros."],
+      "hint_en": "Euro stays Euro after a number.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-12",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: How old is Anna? She is thirteen.",
+      "expected": ["Wie alt ist Anna? Sie ist dreizehn.", "Wie alt ist Anna? Sie ist dreizehn Jahre alt."],
+      "wrong_answers": ["Wie alt ist Anna? Sie ist dreißig.", "Wie alt ist Anna? Sie ist dreizig."],
+      "hint_en": "13 ends in -zehn, 30 is dreißig.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-13",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence. Write the number as a word.",
+      "audio_de": "Ich bin dreißig Jahre alt.",
+      "expected": ["Ich bin dreißig Jahre alt."],
+      "wrong_answers": ["Ich bin dreizig Jahre alt."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-14",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How old is Tom?",
+      "audio_de": "Tom ist vierzehn Jahre alt.",
+      "choices": ["4", "14", "40"],
+      "expected": ["14"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-15",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How much does it cost?",
+      "audio_de": "Das kostet siebenundsechzig Euro.",
+      "choices": ["67 euros", "76 euros", "60 euros"],
+      "expected": ["67 euros"],
+      "wrong_answers": ["76 euros"],
+      "hint_en": "German says the small number first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-16",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the phone number?",
+      "audio_de": "Die Telefonnummer ist null, eins, sieben, zwei, acht.",
+      "choices": ["01728", "01782", "01278"],
+      "expected": ["01728"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-17",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. How old is Lena?",
+      "choices": ["22", "25", "52"],
+      "expected": ["22"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At a party",
+          "lines": [
+            {"speaker": "Ben", "avatar": "man", "de": "Hallo! Ich bin Ben. Wie heißt du?", "en": "Hello! I'm Ben. What's your name?", "highlight": []},
+            {"speaker": "Lena", "avatar": "woman", "de": "Ich heiße Lena.", "en": "My name is Lena.", "highlight": []},
+            {"speaker": "Ben", "avatar": "man", "de": "Wie alt bist du, Lena?", "en": "How old are you, Lena?", "highlight": ["Wie alt"]},
+            {"speaker": "Lena", "avatar": "woman", "de": "Ich bin zweiundzwanzig. Und du?", "en": "I'm twenty-two. And you?", "highlight": ["zweiundzwanzig"]},
+            {"speaker": "Ben", "avatar": "man", "de": "Ich bin fünfundzwanzig.", "en": "I'm twenty-five.", "highlight": ["fünfundzwanzig"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-18",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich bin dreißig Jahre alt.",
+      "expected": ["Ich bin dreißig Jahre alt."],
+      "wrong_answers": ["Ich bin dreizig Jahre alt."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-19",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er ist einundzwanzig.",
+      "expected": ["Er ist einundzwanzig."],
+      "wrong_answers": ["Er ist zwanzigeins."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-20",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das kostet sechzehn Euro.",
+      "expected": ["Das kostet sechzehn Euro."],
+      "wrong_answers": ["Das kostet sechszehn Euro.", "Das kostet sechzig Euro."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-21",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say how old you are.",
+      "prompt_de": "Wie alt bist du?",
+      "expected": ["Ich bin fünfundzwanzig Jahre alt.", "Ich bin dreißig Jahre alt.", "Ich bin zweiunddreißig."],
+      "wrong_answers": ["Ich bin zwanzigfünf Jahre alt.", "Ich bin dreizig Jahre alt."],
+      "accept_rule": "Ich bin + any age as a correct German number, with or without Jahre alt; from 21 the small number comes first (fünfundzwanzig).",
+      "hint_en": "Ich bin ... Jahre alt.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-22",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: That costs forty-eight euros.",
+      "expected": ["Das kostet achtundvierzig Euro."],
+      "wrong_answers": ["Das kostet vierzigacht Euro.", "Das kostet vierundachtzig Euro."],
+      "hint_en": "Small number first: acht + und + vierzig.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-23",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "The price tag shows 85 euros. Say the price. Start with \"Das kostet ...\".",
+      "expected": ["Das kostet fünfundachtzig Euro."],
+      "wrong_answers": ["Das kostet achtundfünfzig Euro.", "Das kostet achtzigfünf Euro."],
+      "accept_rule": "Das kostet fünfundachtzig Euro, or just fünfundachtzig Euro; the 5 must come before the 80.",
+      "hint_en": "Read 85 as 5 and 80.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "keycap_8", "label_de": null},
+            {"picture": "keycap_5", "label_de": null},
+            {"picture": "euro_banknote", "label_de": null}
+          ],
+          "caption_en": "How much is it?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-zahlen-01-24",
+      "lesson_id": "A1-zahlen-01",
+      "skill_id": "vocab.numbers",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A new classmate asks your name and age. Say your name and that you are 27.",
+      "prompt_de": "Hallo! Wie heißt du? Und wie alt bist du?",
+      "expected": ["Ich heiße Tom. Ich bin siebenundzwanzig.", "Ich heiße Tom. Ich bin siebenundzwanzig Jahre alt.", "Ich bin Tom. Ich bin siebenundzwanzig Jahre alt."],
+      "wrong_answers": ["Ich heiße Tom. Ich bin zwanzigsieben.", "Ich heiße Tom. Ich bin siebenzwanzig."],
+      "accept_rule": "Any name with Ich heiße or Ich bin, then Ich bin siebenundzwanzig, with or without Jahre alt.",
+      "hint_en": "27 = sieben + und + zwanzig.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "lesson": {
+    "lesson_id": "A1-tagesablauf-01",
+    "skill_ids": ["vocab.daily_routine"],
+    "level": "A1",
+    "goal": "Describe your day in order with zuerst, dann and danach",
+    "slides": [
+      {
+        "title": "My morning",
+        "explanation_en": "These are the verbs for a normal morning. aufstehen is separable, so auf goes to the end: Ich stehe um sechs Uhr auf. duschen and frühstücken are regular verbs: ich dusche, ich frühstücke.",
+        "examples": [
+          {"de": "Ich stehe um halb sieben auf.", "en": "I get up at half past six.", "highlight": ["stehe", "auf"]},
+          {"de": "Ich dusche und frühstücke.", "en": "I take a shower and have breakfast.", "highlight": ["dusche", "frühstücke"]},
+          {"de": "Ich trinke einen Kaffee.", "en": "I drink a coffee.", "highlight": ["trinke"]}
+        ],
+        "say_it": "Ich stehe um halb sieben auf.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "In the morning",
+            "items": [
+              {"de": "aufstehen", "en": "to get up", "picture": "alarm_clock"},
+              {"de": "duschen", "en": "to take a shower", "picture": "shower"},
+              {"de": "Zähne putzen", "en": "to brush your teeth", "picture": "toothbrush"},
+              {"de": "frühstücken", "en": "to have breakfast", "picture": "croissant"},
+              {"de": "Kaffee trinken", "en": "to drink coffee", "picture": "hot_beverage"}
+            ]
+          },
+          {
+            "type": "clock",
+            "time": "06:30",
+            "formal_de": "sechs Uhr dreißig",
+            "informal_de": "halb sieben"
+          }
+        ]
+      },
+      {
+        "title": "First, then, after that",
+        "explanation_en": "To tell your day in order, use zuerst (first), dann (then) and danach (after that). They take position 1, so the verb comes right after them, and then the subject: Dann frühstücke ich.",
+        "examples": [
+          {"de": "Zuerst stehe ich auf.", "en": "First I get up.", "highlight": ["Zuerst", "stehe"]},
+          {"de": "Dann frühstücke ich.", "en": "Then I have breakfast.", "highlight": ["Dann", "frühstücke"]},
+          {"de": "Danach fahre ich zur Arbeit.", "en": "After that I go to work.", "highlight": ["Danach", "fahre"]}
+        ],
+        "say_it": "Dann frühstücke ich.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Dann", "role": "time"},
+              {"text": "frühstücke", "role": "verb"},
+              {"text": "ich", "role": "subject"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "dann in position 1, the verb in position 2, the subject after it."
+          },
+          {
+            "type": "transform",
+            "before": "Ich frühstücke.",
+            "after": "Dann frühstücke ich.",
+            "label_en": "dann goes first: the verb stays second, ich moves behind it"
+          }
+        ]
+      },
+      {
+        "title": "Work and shopping",
+        "explanation_en": "zur Arbeit fahren (to go to work) and nach Hause kommen (to come home) are fixed phrases: learn them as one piece. fahren has a stem change: du fährst, er fährt.",
+        "examples": [
+          {"de": "Um acht Uhr fahre ich zur Arbeit.", "en": "At eight o'clock I go to work.", "highlight": ["fahre"]},
+          {"de": "Ich arbeite bis fünf Uhr.", "en": "I work until five o'clock.", "highlight": ["arbeite"]},
+          {"de": "Um sechs Uhr komme ich nach Hause.", "en": "At six o'clock I come home.", "highlight": ["komme"]}
+        ],
+        "say_it": "Um acht Uhr fahre ich zur Arbeit.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "During the day",
+            "items": [
+              {"de": "zur Arbeit fahren", "en": "to go to work", "picture": "bus"},
+              {"de": "arbeiten", "en": "to work", "picture": "briefcase"},
+              {"de": "einkaufen", "en": "to go shopping", "picture": "shopping_cart"},
+              {"de": "nach Hause kommen", "en": "to come home", "picture": "house"}
+            ]
+          },
+          {
+            "type": "conjugation_table",
+            "verb": "fahren",
+            "en": "to go (by vehicle), to drive",
+            "tense": "present",
+            "forms": {"ich": "fahre", "du": "fährst", "er_sie_es": "fährt", "wir": "fahren", "ihr": "fahrt", "sie_Sie": "fahren"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "a becomes ä in the du and er/sie/es forms."
+          }
+        ]
+      },
+      {
+        "title": "In the evening",
+        "explanation_en": "In the evening people cook, eat, watch TV and read. fernsehen is separable like aufstehen: Ich sehe fern. schlafen gehen means to go to bed: Ich gehe um elf Uhr schlafen.",
+        "examples": [
+          {"de": "Am Abend koche ich.", "en": "In the evening I cook.", "highlight": ["koche"]},
+          {"de": "Dann sehe ich fern.", "en": "Then I watch TV.", "highlight": ["sehe", "fern"]},
+          {"de": "Um elf Uhr gehe ich schlafen.", "en": "At eleven o'clock I go to bed.", "highlight": ["gehe", "schlafen"]}
+        ],
+        "say_it": "Um elf Uhr gehe ich schlafen.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "In the evening",
+            "items": [
+              {"de": "kochen", "en": "to cook", "picture": "cook"},
+              {"de": "essen", "en": "to eat", "picture": "fork_and_knife"},
+              {"de": "fernsehen", "en": "to watch TV", "picture": "television"},
+              {"de": "lesen", "en": "to read", "picture": "open_book"},
+              {"de": "schlafen gehen", "en": "to go to bed", "picture": "bed"},
+              {"de": "schlafen", "en": "to sleep", "picture": "sleeping_face"}
+            ]
+          },
+          {
+            "type": "clock",
+            "time": "23:00",
+            "formal_de": "dreiundzwanzig Uhr",
+            "informal_de": "elf Uhr"
+          }
+        ]
+      },
+      {
+        "title": "Times of the day",
+        "explanation_en": "Say when you do something with am: am Morgen, am Mittag, am Nachmittag, am Abend. The night is different: in der Nacht. When the time comes first, the verb still comes second.",
+        "examples": [
+          {"de": "Am Morgen trinke ich Kaffee.", "en": "In the morning I drink coffee.", "highlight": ["Am", "trinke"]},
+          {"de": "Am Nachmittag kaufe ich ein.", "en": "In the afternoon I go shopping.", "highlight": ["Am", "kaufe", "ein"]},
+          {"de": "In der Nacht schlafe ich.", "en": "At night I sleep.", "highlight": ["In", "der", "Nacht"]}
+        ],
+        "say_it": "Am Abend lese ich ein Buch.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Times of the day",
+            "items": [
+              {"de": "der Morgen", "en": "morning", "picture": "sunrise"},
+              {"de": "der Mittag", "en": "midday, noon", "picture": "sun"},
+              {"de": "der Nachmittag", "en": "afternoon", "picture": null},
+              {"de": "der Abend", "en": "evening", "picture": "sunset"},
+              {"de": "die Nacht", "en": "night", "picture": "night_with_stars"}
+            ]
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Am Abend", "role": "time"},
+              {"text": "lese", "role": "verb"},
+              {"text": "ich", "role": "subject"},
+              {"text": "ein Buch", "role": "object"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Time in position 1, verb in position 2."
+          }
+        ]
+      },
+      {
+        "title": "Talking about someone else",
+        "explanation_en": "To describe another person's day, use the er/sie form: er steht auf, sie duscht, er frühstückt. Watch the verbs with a stem change: sie fährt, er liest, sie isst, er sieht fern, sie schläft.",
+        "examples": [
+          {"de": "Anna steht um sechs Uhr auf.", "en": "Anna gets up at six o'clock.", "highlight": ["steht", "auf"]},
+          {"de": "Dann fährt sie zur Arbeit.", "en": "Then she goes to work.", "highlight": ["fährt"]},
+          {"de": "Am Abend liest sie ein Buch.", "en": "In the evening she reads a book.", "highlight": ["liest"]}
+        ],
+        "say_it": "Dann fährt sie zur Arbeit.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "lesen",
+            "en": "to read",
+            "tense": "present",
+            "forms": {"ich": "lese", "du": "liest", "er_sie_es": "liest", "wir": "lesen", "ihr": "lest", "sie_Sie": "lesen"},
+            "highlight": ["du", "er_sie_es"],
+            "irregular_note_en": "e becomes ie in the du and er/sie/es forms, and du liest has no extra s."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "The stem change only happens with du and er/sie/es: ich schlafe, but er schläft; ich esse, but sie isst."
+          }
+        ]
+      },
+      {
+        "title": "A normal day",
+        "explanation_en": "Listen to the dialogue. Sara and Jonas compare their days. Notice how zuerst, dann and danach are always followed by the verb.",
+        "examples": [
+          {"de": "Zuerst dusche ich, dann frühstücke ich.", "en": "First I take a shower, then I have breakfast.", "highlight": ["Zuerst", "dann"]}
+        ],
+        "say_it": "Zuerst dusche ich, dann frühstücke ich.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "What does your day look like?",
+            "lines": [
+              {"speaker": "Jonas", "avatar": "man", "de": "Wann stehst du auf, Sara?", "en": "When do you get up, Sara?", "highlight": ["stehst", "auf"]},
+              {"speaker": "Sara", "avatar": "woman", "de": "Ich stehe um sechs Uhr auf. Zuerst dusche ich, dann frühstücke ich.", "en": "I get up at six o'clock. First I take a shower, then I have breakfast.", "highlight": ["Zuerst", "dusche", "dann", "frühstücke"]},
+              {"speaker": "Jonas", "avatar": "man", "de": "So früh! Und wann fährst du zur Arbeit?", "en": "So early! And when do you go to work?", "highlight": ["fährst"]},
+              {"speaker": "Sara", "avatar": "woman", "de": "Um sieben Uhr. Und du?", "en": "At seven o'clock. And you?", "highlight": []},
+              {"speaker": "Jonas", "avatar": "man", "de": "Ich stehe um acht Uhr auf. Ich arbeite zu Hause.", "en": "I get up at eight o'clock. I work at home.", "highlight": ["arbeite"]},
+              {"speaker": "Sara", "avatar": "woman", "de": "Und was machst du am Abend?", "en": "And what do you do in the evening?", "highlight": []},
+              {"speaker": "Jonas", "avatar": "man", "de": "Am Abend koche ich und danach sehe ich fern.", "en": "In the evening I cook and after that I watch TV.", "highlight": ["koche", "danach", "sehe", "fern"]},
+              {"speaker": "Sara", "avatar": "woman", "de": "Ich lese am Abend. Um zehn Uhr gehe ich schlafen.", "en": "I read in the evening. At ten o'clock I go to bed.", "highlight": ["lese", "schlafen"]}
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often. After zuerst, dann, danach or a time, the verb comes next, and the subject follows the verb.",
+        "examples": [
+          {"de": "Dann frühstücke ich.", "en": "Then I have breakfast.", "highlight": ["frühstücke"]}
+        ],
+        "say_it": "Zuerst stehe ich auf.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Dann ich frühstücke.", "en": null},
+            "right": {"de": "Dann frühstücke ich.", "en": "Then I have breakfast."},
+            "note_en": "After dann the verb comes next, then the subject."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Zuerst ich stehe auf.", "en": null},
+            "right": {"de": "Zuerst stehe ich auf.", "en": "First I get up."},
+            "note_en": "After zuerst the verb comes next, then the subject."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Am Abend ich sehe fern.", "en": null},
+            "right": {"de": "Am Abend sehe ich fern.", "en": "In the evening I watch TV."},
+            "note_en": "A time in position 1 also pushes the subject behind the verb."
+          }
+        ]
+      }
+    ],
+    "key_points": [
+      "zuerst, dann, danach: first, then, after that",
+      "After zuerst, dann, danach or a time, the verb comes next and the subject follows it",
+      "Separable verbs split: Ich stehe auf, Ich kaufe ein, Ich sehe fern",
+      "Fixed phrases: zur Arbeit fahren, nach Hause kommen, schlafen gehen",
+      "am Morgen, am Mittag, am Nachmittag, am Abend, but in der Nacht"
+    ],
+    "vocab": [
+      {"de": "aufstehen", "en": "to get up", "audio": true, "picture": "alarm_clock"},
+      {"de": "duschen", "en": "to take a shower", "audio": true, "picture": "shower"},
+      {"de": "Zähne putzen", "en": "to brush your teeth", "audio": true, "picture": "toothbrush"},
+      {"de": "frühstücken", "en": "to have breakfast", "audio": true, "picture": "croissant"},
+      {"de": "arbeiten", "en": "to work", "audio": true, "picture": "briefcase"},
+      {"de": "zur Arbeit fahren", "en": "to go to work", "audio": true, "picture": "bus"},
+      {"de": "nach Hause kommen", "en": "to come home", "audio": true, "picture": "house"},
+      {"de": "einkaufen", "en": "to go shopping", "audio": true, "picture": "shopping_cart"},
+      {"de": "kochen", "en": "to cook", "audio": true, "picture": "cook"},
+      {"de": "essen", "en": "to eat", "audio": true, "picture": "fork_and_knife"},
+      {"de": "fernsehen", "en": "to watch TV", "audio": true, "picture": "television"},
+      {"de": "lesen", "en": "to read", "audio": true, "picture": "open_book"},
+      {"de": "schlafen", "en": "to sleep", "audio": true, "picture": "sleeping_face"},
+      {"de": "schlafen gehen", "en": "to go to bed", "audio": true, "picture": "bed"},
+      {"de": "das Frühstück", "en": "breakfast", "audio": true, "picture": "croissant"},
+      {"de": "das Mittagessen", "en": "lunch", "audio": true, "picture": "fork_and_knife_with_plate"},
+      {"de": "das Abendessen", "en": "dinner", "audio": true, "picture": "pot_of_food"},
+      {"de": "die Arbeit", "en": "work", "audio": true, "picture": "briefcase"},
+      {"de": "der Morgen", "en": "morning", "audio": true, "picture": "sunrise"},
+      {"de": "der Mittag", "en": "midday, noon", "audio": true, "picture": "sun"},
+      {"de": "der Nachmittag", "en": "afternoon", "audio": true},
+      {"de": "der Abend", "en": "evening", "audio": true, "picture": "sunset"},
+      {"de": "die Nacht", "en": "night", "audio": true, "picture": "night_with_stars"},
+      {"de": "zuerst", "en": "first", "audio": true},
+      {"de": "dann", "en": "then", "audio": true},
+      {"de": "danach", "en": "after that", "audio": true},
+      {"de": "früh", "en": "early", "audio": true},
+      {"de": "spät", "en": "late", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-01",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of frühstücken.",
+      "prompt_de": "Dann ___ ich.",
+      "expected": ["Dann frühstücke ich."],
+      "wrong_answers": ["Dann ich frühstücke."],
+      "hint_en": "After dann the verb comes next.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-02",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Complete the sentence with the right form of aufstehen.",
+      "prompt_de": "Zuerst ___ ich ___.",
+      "expected": ["Zuerst stehe ich auf."],
+      "wrong_answers": ["Zuerst ich stehe auf.", "Zuerst aufstehe ich."],
+      "hint_en": "aufstehen is separable.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-03",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of fahren.",
+      "prompt_de": "Danach ___ ich zur Arbeit.",
+      "expected": ["Danach fahre ich zur Arbeit."],
+      "wrong_answers": ["Danach ich fahre zur Arbeit."],
+      "hint_en": "After danach the verb comes next.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-04",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of fahren.",
+      "prompt_de": "Er ___ um acht Uhr zur Arbeit.",
+      "expected": ["Er fährt um acht Uhr zur Arbeit."],
+      "wrong_answers": ["Er fahrt um acht Uhr zur Arbeit."],
+      "hint_en": "fahren has a stem change with er: a becomes ä.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-05",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Um elf Uhr gehe ich ___.",
+      "choices": ["schlafen", "frühstücken", "aufstehen"],
+      "expected": ["schlafen"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-06",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Dann ich koche.", "Dann koche ich.", "Dann kochen ich."],
+      "expected": ["Dann koche ich."],
+      "wrong_answers": ["Dann ich koche."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-07",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order, starting with dann: dusche / ich / dann",
+      "expected": ["Dann dusche ich."],
+      "wrong_answers": ["Dann ich dusche."],
+      "hint_en": "dann, verb, subject.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-08",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: um sieben Uhr / ich / nach Hause / komme",
+      "expected": ["Ich komme um sieben Uhr nach Hause.", "Um sieben Uhr komme ich nach Hause."],
+      "wrong_answers": ["Um sieben Uhr ich komme nach Hause."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-09",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: ich / am Abend / fern / sehe",
+      "expected": ["Am Abend sehe ich fern.", "Ich sehe am Abend fern."],
+      "wrong_answers": ["Am Abend ich sehe fern.", "Ich sehe fern am Abend."],
+      "hint_en": "fern goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-10",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: In the evening I cook.",
+      "expected": ["Am Abend koche ich.", "Ich koche am Abend."],
+      "wrong_answers": ["Am Abend ich koche."],
+      "hint_en": "am Abend = in the evening.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-11",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: First I take a shower, then I have breakfast.",
+      "expected": ["Zuerst dusche ich, dann frühstücke ich.", "Zuerst dusche ich und dann frühstücke ich."],
+      "wrong_answers": ["Zuerst ich dusche, dann ich frühstücke."],
+      "hint_en": "zuerst and dann are each followed by the verb.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-12",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Danach fahre ich zur Arbeit.",
+      "expected": ["Danach fahre ich zur Arbeit."],
+      "wrong_answers": ["Danach ich fahre zur Arbeit."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-13",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When does Paul get up?",
+      "audio_de": "Paul steht um halb sechs auf.",
+      "choices": ["um halb sechs", "um sechs Uhr", "um halb sieben"],
+      "expected": ["um halb sechs"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-14",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Lisa do first?",
+      "audio_de": "Zuerst duscht Lisa, dann frühstückt sie.",
+      "choices": ["Sie duscht.", "Sie frühstückt.", "Sie liest."],
+      "expected": ["Sie duscht."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-15",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When does Maria come home?",
+      "audio_de": "Maria arbeitet bis fünf Uhr. Um sechs Uhr kommt sie nach Hause.",
+      "choices": ["um fünf Uhr", "um sechs Uhr", "um sieben Uhr"],
+      "expected": ["um sechs Uhr"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-16",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does Ben do this evening?",
+      "choices": ["Er kauft ein, kocht und liest.", "Er sieht fern und schläft.", "Er arbeitet und kocht."],
+      "expected": ["Er kauft ein, kocht und liest."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Plans for the evening",
+          "lines": [
+            {"speaker": "Anna", "avatar": "woman", "de": "Was machst du heute Abend, Ben?", "en": "What are you doing this evening, Ben?", "highlight": []},
+            {"speaker": "Ben", "avatar": "man", "de": "Zuerst kaufe ich ein. Dann koche ich.", "en": "First I go shopping. Then I cook.", "highlight": ["Zuerst", "Dann"]},
+            {"speaker": "Anna", "avatar": "woman", "de": "Und danach?", "en": "And after that?", "highlight": ["danach"]},
+            {"speaker": "Ben", "avatar": "man", "de": "Danach lese ich ein Buch. Um zehn Uhr gehe ich schlafen.", "en": "After that I read a book. At ten o'clock I go to bed.", "highlight": ["Danach"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-17",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Zuerst stehe ich auf.",
+      "expected": ["Zuerst stehe ich auf."],
+      "wrong_answers": ["Zuerst ich stehe auf."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-18",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Dann frühstücke ich.",
+      "expected": ["Dann frühstücke ich."],
+      "wrong_answers": ["Dann ich frühstücke."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-19",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Um elf Uhr gehe ich schlafen.",
+      "expected": ["Um elf Uhr gehe ich schlafen."],
+      "wrong_answers": ["Um elf Uhr ich gehe schlafen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-20",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say when you go to work.",
+      "prompt_de": "Wann fährst du zur Arbeit?",
+      "expected": ["Ich fahre um acht Uhr zur Arbeit.", "Um acht Uhr fahre ich zur Arbeit."],
+      "wrong_answers": ["Um acht Uhr ich fahre zur Arbeit."],
+      "accept_rule": "Any time with fahren in position 2 and zur Arbeit; if the time comes first, the verb follows it directly.",
+      "hint_en": "Ich fahre um ... Uhr zur Arbeit.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-21",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you do first in the morning, and what you do then. Use zuerst and dann.",
+      "prompt_de": "Was machst du am Morgen?",
+      "expected": ["Zuerst stehe ich auf, dann dusche ich.", "Zuerst stehe ich auf, dann frühstücke ich."],
+      "wrong_answers": ["Zuerst ich stehe auf, dann ich dusche.", "Zuerst ich stehe auf, dann ich frühstücke."],
+      "accept_rule": "Two morning activities with zuerst and dann, each followed directly by the verb and then ich.",
+      "hint_en": "Zuerst + verb + ich, dann + verb + ich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-22",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: After that I go shopping.",
+      "expected": ["Danach kaufe ich ein."],
+      "wrong_answers": ["Danach ich kaufe ein.", "Danach einkaufe ich."],
+      "hint_en": "einkaufen is separable.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-23",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Describe Tom's morning in order. Use zuerst, dann and danach.",
+      "expected": ["Zuerst steht Tom auf, dann duscht er und danach frühstückt er.", "Zuerst steht Tom auf, dann duscht er, danach frühstückt er."],
+      "wrong_answers": ["Zuerst Tom steht auf, dann er duscht und danach er frühstückt."],
+      "accept_rule": "The three activities in picture order (get up, shower, breakfast), each with zuerst, dann or danach followed directly by the verb and then the subject.",
+      "hint_en": "aufstehen, duschen, frühstücken.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "alarm_clock", "label_de": null},
+            {"picture": "shower", "label_de": null},
+            {"picture": "croissant", "label_de": null}
+          ],
+          "caption_en": "Tom's morning"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a1-tagesablauf-01-24",
+      "lesson_id": "A1-tagesablauf-01",
+      "skill_id": "vocab.daily_routine",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A new colleague asks about your evening. Say that first you cook and then you watch TV.",
+      "prompt_de": "Was machst du am Abend?",
+      "expected": ["Zuerst koche ich, dann sehe ich fern.", "Zuerst koche ich und dann sehe ich fern."],
+      "wrong_answers": ["Zuerst ich koche, dann ich sehe fern.", "Zuerst koche ich, dann fernsehe ich."],
+      "accept_rule": "Both activities in order, zuerst and dann each followed by the verb, fern at the end.",
+      "hint_en": "fernsehen: ich sehe ... fern.",
+      "difficulty": 3
+    }
+  ]
+}
