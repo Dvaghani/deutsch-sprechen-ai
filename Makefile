@@ -11,7 +11,7 @@ export npm_config_cache ?= $(ROOT)/.cache/npm
 export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
-	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips
+	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -69,6 +69,10 @@ record-clip:
 
 review-clips:
 	cd "$(ROOT)" && uv run python backend/scripts/review_clips.py $(ARGS)
+
+# LLM delay (Phase 2, real calls on the Pro plan). Example: make llm-latency ARGS="--calls 5 --model haiku"
+llm-latency:
+	cd "$(ROOT)" && uv run python backend/scripts/llm_latency.py $(ARGS)
 
 test-integration:
 	cd "$(ROOT)" && uv run pytest -m integration

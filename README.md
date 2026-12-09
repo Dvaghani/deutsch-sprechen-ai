@@ -110,6 +110,16 @@ output says which. Options go through `ARGS`: `--margin 0 1 2 4` (unsure thresho
 
 Settings (env prefix `TUTOR_`, see `.env.example`): `TUTOR_MODELS_DIR`, `TUTOR_STT_THREADS`.
 
+## LLM adapter (Phase 2)
+
+Code talks to the `LLMClient` port (`backend/app/ports/llm.py`): `generate(prompt_id, variables, ResponseModel)` returns a validated Pydantic instance. The only backend so far calls the `claude` CLI in print mode, signed in with the Pro plan (`ANTHROPIC_API_KEY` is removed from the child environment, so it never bills an API key). Prompts are files in `backend/prompts/<name>.md`: first line `version: <n>`, then the text with `{{name}}` slots. An invalid answer is retried once with the validation error, then raises `LLMResponseValidationError`. Each call logs prompt id, version, model, attempts, latency and outcome at INFO; full prompts and raw output only at DEBUG.
+
+```bash
+make llm-latency ARGS="--calls 5 --model haiku"   # real calls; median and worst latency
+```
+
+Settings: `TUTOR_LLM_BACKEND`, `TUTOR_LLM_COMMAND`, `TUTOR_LLM_MODEL`, `TUTOR_LLM_TIMEOUT_S`, `TUTOR_PROMPTS_DIR` (see `.env.example`).
+
 ## Attribution and licences
 
 - **Parakeet TDT 0.6B v3** speech-to-text model by NVIDIA, licensed CC BY 4.0

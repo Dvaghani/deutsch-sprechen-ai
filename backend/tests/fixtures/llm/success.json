@@ -1,0 +1,19 @@
+{
+  "type": "result",
+  "subtype": "success",
+  "is_error": false,
+  "result": "{\"word\":\"Hund\",\"gender\":\"m\"}",
+  "structured_output": {
+    "word": "Hund",
+    "gender": "m"
+  },
+  "duration_ms": 1132,
+  "duration_api_ms": 1826,
+  "total_cost_usd": 0.00047,
+  "terminal_reason": "completed",
+  "num_turns": 2,
+  "api_error_status": null,
+  "stop_reason": "tool_use",
+  "session_id": "00000000-0000-4000-8000-000000000001",
+  "uuid": "00000000-0000-4000-8000-000000000002"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "result",
+  "subtype": "success",
+  "is_error": true,
+  "result": "There's an issue with the selected model (nonexistent-model-x). It may not exist or you may not have access to it.",
+  "duration_ms": 729,
+  "duration_api_ms": 0,
+  "total_cost_usd": 0,
+  "terminal_reason": "api_error",
+  "num_turns": 1,
+  "api_error_status": 404,
+  "stop_reason": "stop_sequence",
+  "session_id": "00000000-0000-4000-8000-000000000001",
+  "uuid": "00000000-0000-4000-8000-000000000002",
+  "api_error_type": "not_found_error"
+}
