@@ -266,7 +266,9 @@ def test_download_fetches_only_the_requested_pictures(tmp_path: Path) -> None:
     fetcher = served(m)
     result = download_pictures(fetcher, m, ["dog"], tmp_path / "out")
     assert result.downloaded == ("dog",)
-    assert [p.name for p in (tmp_path / "out").iterdir()] == sorted(["dog.svg", LICENSE_FILE_NAME])
+    assert sorted(p.name for p in (tmp_path / "out").iterdir()) == sorted(
+        ["dog.svg", LICENSE_FILE_NAME]
+    )
     assert fetcher.requests == [raw_url(TEST_COMMIT, "assets/Dog/Flat/dog_flat.svg")]
     assert (tmp_path / "out" / "dog.svg").read_bytes() == SVG
 
