@@ -12,7 +12,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.adapters.audio.runtime import AudioRuntime
 from app.adapters.audio.settings_file import AudioChoicesStore
 from app.adapters.db.engine import create_db_engine, create_session_factory
-from app.adapters.llm.factory import create_live_llm, create_llm
+from app.adapters.llm.choices import create_live_llm_choices
+from app.adapters.llm.factory import create_llm
 from app.adapters.stt.ctc_models import create_phoneme_scorer
 from app.adapters.stt.factory import create_stt
 from app.adapters.tts.budget import TtsBudget
@@ -35,7 +36,7 @@ from app.api.deps import LEARNER_ID_HEADER
 from app.api.lexicon import build_lexicon_payload
 from app.api.static import mount_frontend
 from app.domain.quota import DailyQuota
-from app.ports.llm import AsyncCloseable, LLMClient
+from app.ports.llm import AsyncCloseable, LlmChoices, LLMClient
 from app.ports.speech import CandidateScorer, MultilingualSpeaker, SpeechToText
 from app.settings import Settings, get_settings
 
@@ -52,6 +53,7 @@ def configure_logging(settings: Settings) -> None:
 SpeakerFactory = Callable[[Settings], MultilingualSpeaker]
 SttFactory = Callable[[Settings], SpeechToText]
 LLMFactory = Callable[[Settings], LLMClient]
+LlmChoicesFactory = Callable[[Settings], LlmChoices]
 DrillScorerFactory = Callable[[Settings], CandidateScorer]
 
 
@@ -78,6 +80,19 @@ async def _close_llms(*clients: LLMClient | None) -> None:
             await client.aclose()
 
 
+def _build_live_choices(
+    settings: Settings, factory: LLMFactory | None, choices_factory: LlmChoicesFactory
+) -> LlmChoices | None:
+    """Build the live tutor's model registry once (or a one-model registry from ``factory``)."""
+    try:
+        if factory is not None:
+            return LlmChoices.single(factory(settings))
+        return choices_factory(settings)
+    except Exception:  # startup boundary: log it, keep the rest of the app available
+        logger.exception("Could not build the live LLM clients; the live tutor is scripted")
+        return None
+
+
 def _build_drill_scorer(settings: Settings, factory: DrillScorerFactory) -> CandidateScorer | None:
     """Load the phoneme drill checker once. Without it (switched off, model or espeak-ng
     missing) the app still works: drills grade the transcript instead."""
@@ -100,6 +115,7 @@ def create_app(
     stt_factory: SttFactory = _default_stt_factory,
     llm_factory: LLMFactory = create_llm,
     live_llm_factory: LLMFactory | None = None,
+    live_llm_choices_factory: LlmChoicesFactory = create_live_llm_choices,
     drill_scorer_factory: DrillScorerFactory = create_phoneme_scorer,
 ) -> FastAPI:
     settings = settings or get_settings()
@@ -136,18 +152,18 @@ def create_app(
         await run_in_threadpool(runtime.start)
         app.state.audio_runtime = runtime
         app.state.llm = _build_llm(settings, llm_factory)
-        if live_llm_factory is not None:
-            app.state.live_llm = _build_llm(settings, live_llm_factory)
-        elif settings.live_llm_backend == settings.llm_backend and app.state.llm is not None:
-            app.state.live_llm = app.state.llm
-        else:
-            app.state.live_llm = await run_in_threadpool(_build_llm, settings, create_live_llm)
+        live_choices = await run_in_threadpool(
+            _build_live_choices, settings, live_llm_factory, live_llm_choices_factory
+        )
+        app.state.live_llm_choices = live_choices
+        app.state.live_llm = live_choices.default if live_choices is not None else None
         app.state.drill_scorer = await run_in_threadpool(
             _build_drill_scorer, settings, drill_scorer_factory
         )
         logger.info("Application started")
         yield
-        await _close_llms(app.state.llm, app.state.live_llm)
+        live_clients = live_choices.clients() if live_choices is not None else ()
+        await _close_llms(app.state.llm, *live_clients)
         engine.dispose()
         logger.info("Application stopped")
 

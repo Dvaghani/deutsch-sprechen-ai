@@ -129,7 +129,11 @@ export interface ApiClient {
     signal?: AbortSignal,
   ): Promise<ExerciseCheckResponse>;
   askTutor(request: TutorAskRequest, signal?: AbortSignal): Promise<TutorAskResponse>;
-  startLiveSession(lessonId: string, signal?: AbortSignal): Promise<LiveSessionSnapshot>;
+  startLiveSession(
+    lessonId: string,
+    signal?: AbortSignal,
+    llmModel?: string | null,
+  ): Promise<LiveSessionSnapshot>;
   getLiveSession(sessionId: string, signal?: AbortSignal): Promise<LiveSessionSnapshot>;
   endLiveSession(sessionId: string, signal?: AbortSignal): Promise<EndLiveSessionResponse>;
   streamLiveTurn(
@@ -534,7 +538,11 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
       );
     },
 
-    startLiveSession(lessonId: string, signal?: AbortSignal): Promise<LiveSessionSnapshot> {
+    startLiveSession(
+      lessonId: string,
+      signal?: AbortSignal,
+      llmModel?: string | null,
+    ): Promise<LiveSessionSnapshot> {
       return requestJson(
         "/api/live/sessions",
         LiveSessionSnapshotSchema,
@@ -544,7 +552,11 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
             Accept: "application/json",
             "Content-Type": "application/json",
           },
-          body: JSON.stringify({ lesson_id: lessonId }),
+          body: JSON.stringify(
+            llmModel !== undefined && llmModel !== null
+              ? { lesson_id: lessonId, llm_model: llmModel }
+              : { lesson_id: lessonId },
+          ),
         },
         signal,
       );

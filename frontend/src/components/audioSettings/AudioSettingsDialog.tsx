@@ -1,5 +1,6 @@
 import { Loader2, X } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 
 import { ApiError, type ApiClient } from "../../api/client";
 import { useAudioPlayback } from "../../contexts/audioPlayback";
@@ -7,6 +8,7 @@ import type { AudioChoicesUpdate, AudioSettings } from "../../domain/schemas";
 import { useAudioDevices } from "../../hooks/useAudioDevices";
 import { MicrophoneSection } from "./MicrophoneSection";
 import { OutputSection } from "./OutputSection";
+import { TutorModelSection } from "./TutorModelSection";
 import { RecognitionSection } from "./RecognitionSection";
 import { VoiceSection } from "./VoiceSection";
 
@@ -86,7 +88,9 @@ export function AudioSettingsDialog({ apiClient, onClose }: AudioSettingsDialogP
     [apiClient, clearAudioCache],
   );
 
-  return (
+  // Rendered into <body>: a header with backdrop-filter would otherwise become the containing
+  // block of this position:fixed overlay and clip it to the header's height.
+  return createPortal(
     <div
       className="drawer-backdrop"
       role="presentation"
@@ -131,6 +135,7 @@ export function AudioSettingsDialog({ apiClient, onClose }: AudioSettingsDialogP
                   void save(update);
                 }}
               />
+              <TutorModelSection settings={settings} />
               <RecognitionSection
                 settings={settings}
                 busy={saving}
@@ -149,6 +154,7 @@ export function AudioSettingsDialog({ apiClient, onClose }: AudioSettingsDialogP
           ) : null}
         </div>
       </aside>
-    </div>
+    </div>,
+    document.body,
   );
 }

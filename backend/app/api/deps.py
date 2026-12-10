@@ -16,7 +16,7 @@ from app.adapters.tts.budget import TtsBudget
 from app.adapters.tts.usage_log import TtsUsageLog
 from app.domain.quota import DailyQuota
 from app.domain.schemas import Learner
-from app.ports.llm import LLMClient
+from app.ports.llm import LlmChoices, LLMClient
 from app.ports.repositories import AlreadyExistsError, NotFoundError
 from app.ports.speech import CandidateScorer, MultilingualSpeaker, SpeechToText
 from app.settings import Settings
@@ -122,6 +122,12 @@ def get_live_llm(request: Request) -> LLMClient | None:
     return llm
 
 
+def get_live_llm_choices(request: Request) -> LlmChoices | None:
+    """The live tutor's selectable models, or ``None`` if the live LLM could not be built."""
+    choices: LlmChoices | None = request.app.state.live_llm_choices
+    return choices
+
+
 def get_drill_scorer(request: Request) -> CandidateScorer | None:
     """The phoneme drill checker loaded at startup, or ``None`` when disabled or unavailable."""
     scorer: CandidateScorer | None = request.app.state.drill_scorer
@@ -145,5 +151,6 @@ SpeakerDep = Annotated[MultilingualSpeaker | None, Depends(get_speaker)]
 SttDep = Annotated[SpeechToText | None, Depends(get_stt)]
 LLMDep = Annotated[LLMClient | None, Depends(get_llm)]
 LiveLLMDep = Annotated[LLMClient | None, Depends(get_live_llm)]
+LiveLlmChoicesDep = Annotated[LlmChoices | None, Depends(get_live_llm_choices)]
 DrillScorerDep = Annotated[CandidateScorer | None, Depends(get_drill_scorer)]
 DrillUnsureMarginDep = Annotated[float, Depends(get_drill_unsure_margin)]

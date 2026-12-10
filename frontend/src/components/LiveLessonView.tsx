@@ -50,6 +50,7 @@ import { LiveVisual } from "./LiveVisual";
 import { SpeechCaption } from "./SpeechCaption";
 import { ErrorState, LoadingState } from "./StateViews";
 import { TutorPresence, type PresenceState } from "./TutorPresence";
+import { startLiveSessionWithStoredModel } from "../domain/tutorModel";
 
 export interface LiveLessonViewProps {
   readonly lessonId: string;
@@ -421,8 +422,7 @@ function LiveLessonSession({
     let active = true;
     const controller = new AbortController();
 
-    apiClient
-      .startLiveSession(lessonId, controller.signal)
+    startLiveSessionWithStoredModel(apiClient, lessonId, controller.signal)
       .then((snapshot: LiveSessionSnapshot) => {
         if (!active || controller.signal.aborted) {
           return;

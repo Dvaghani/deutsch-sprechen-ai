@@ -9,6 +9,7 @@ import {
 } from "../audio/speechCapture";
 import { AudioPlaybackProvider } from "../contexts/AudioPlaybackProvider";
 import type { AudioSettings } from "../domain/schemas";
+import { clearStoredTutorModel, readStoredTutorModel } from "../domain/tutorModel";
 import { AudioSettingsButton } from "./AudioSettingsButton";
 
 function jsonResponse(body: unknown, status = 200): Response {
@@ -56,6 +57,13 @@ function settingsBody(
     },
     stt_switching: null,
     public_mode: false,
+    llm: {
+      default: "qwen",
+      options: [
+        { value: "qwen", label: "Qwen 3.8 27B" },
+        { value: "gpt", label: "GPT-OSS 120B" },
+      ],
+    },
   };
 }
 
@@ -147,6 +155,7 @@ beforeEach(() => {
   revokeObjectUrl = vi.fn();
   URL.revokeObjectURL = revokeObjectUrl;
   window.localStorage.clear();
+  clearStoredTutorModel();
   installMediaDevices(DEVICES);
 });
 
@@ -426,5 +435,76 @@ describe("Output device on the global audio controller", () => {
       value: () => Promise.resolve(),
     });
     expect(supportsOutputDeviceSelection()).toBe(true);
+  });
+});
+
+describe("Audio & voice settings dialog placement", () => {
+  it("is mounted under document.body, not inside the header that contains the button", async () => {
+    const apiClient = createApiClient({
+      fetchImpl: vi.fn(() => Promise.resolve(jsonResponse(settingsBody()))),
+    });
+    render(
+      <AudioPlaybackProvider apiClient={apiClient}>
+        <header className="app-header">
+          <nav>
+            <AudioSettingsButton apiClient={apiClient} />
+          </nav>
+        </header>
+      </AudioPlaybackProvider>,
+    );
+    openDialog();
+
+    const dialog = await screen.findByRole("dialog", { name: "Audio & voice settings" });
+    expect(dialog.closest("header")).toBeNull();
+    expect(dialog.closest("nav")).toBeNull();
+    expect(dialog.parentElement?.parentElement).toBe(document.body);
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+});
+
+describe("Tutor model picker", () => {
+  it("lists the server's models with the default selected and a next-lesson hint", async () => {
+    renderButton(vi.fn(() => Promise.resolve(jsonResponse(settingsBody()))));
+    openDialog();
+
+    const qwen = await screen.findByRole("radio", { name: /Qwen 3.8 27B/ });
+    expect(qwen).toBeChecked();
+    expect(screen.getByRole("radio", { name: /GPT-OSS 120B/ })).not.toBeChecked();
+    expect(screen.getByText("Applies to the next live lesson you start.")).toBeInTheDocument();
+  });
+
+  it("stays usable on the public site and saves the choice in this browser only", async () => {
+    const fetchImpl = vi.fn(() =>
+      Promise.resolve(jsonResponse({ ...settingsBody(), public_mode: true })),
+    );
+    renderButton(fetchImpl);
+    openDialog();
+
+    const gpt = await screen.findByRole("radio", { name: /GPT-OSS 120B/ });
+    expect(gpt).toBeEnabled();
+    fireEvent.click(gpt);
+
+    expect(gpt).toBeChecked();
+    expect(readStoredTutorModel()).toBe("gpt");
+    expect(window.localStorage.getItem("tutor.llmModel")).toBe("gpt");
+    expect(fetchImpl).toHaveBeenCalledTimes(1); // nothing is sent to the server
+  });
+
+  it("shows the server default when the stored model is no longer offered", async () => {
+    window.localStorage.setItem("tutor.llmModel", "retired-model");
+    renderButton(vi.fn(() => Promise.resolve(jsonResponse(settingsBody()))));
+    openDialog();
+
+    expect(await screen.findByRole("radio", { name: /Qwen 3.8 27B/ })).toBeChecked();
+  });
+
+  it("hides the section when the server offers no models", async () => {
+    const body = { ...settingsBody(), llm: { default: "", options: [] } };
+    renderButton(vi.fn(() => Promise.resolve(jsonResponse(body))));
+    openDialog();
+
+    await screen.findByRole("radio", { name: /Whisper/ });
+    expect(screen.queryByText("Tutor model")).toBeNull();
   });
 });

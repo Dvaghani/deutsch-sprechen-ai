@@ -10,23 +10,38 @@ from app.adapters.llm.prompts import FilePromptLoader
 from app.ports.llm import LLMClient
 from app.settings import LlmBackend, Settings
 
-__all__ = ["LlmBackend", "create_live_llm", "create_llm"]
+__all__ = ["LlmBackend", "build_backend", "configured_model", "create_live_llm", "create_llm"]
 
 
-def _build_backend(backend: LlmBackend, settings: Settings) -> LLMClient:
+def configured_model(backend: LlmBackend, settings: Settings) -> str:
+    """The model id the settings name for ``backend``."""
+    if backend == "claude_code":
+        return settings.llm_model
+    if backend == "agy":
+        return settings.agy_model
+    if backend == "gemini_vertex":
+        return settings.gemini_model
+    if backend == "groq":
+        return settings.groq_model
+    assert_never(backend)
+
+
+def build_backend(backend: LlmBackend, settings: Settings, model: str | None = None) -> LLMClient:
+    """Build one client; ``model`` overrides the model the settings name for ``backend``."""
+    chosen = model or configured_model(backend, settings)
     loader = FilePromptLoader(settings.prompts_dir)
     if backend == "claude_code":
         return ClaudeCliLLMClient(
             loader,
             command=settings.llm_command,
-            model=settings.llm_model,
+            model=chosen,
             timeout_s=settings.llm_timeout_s,
         )
     if backend == "agy":
         return AgyCliLLMClient(
             loader,
             command=settings.agy_command,
-            model=settings.agy_model,
+            model=chosen,
             timeout_s=settings.agy_timeout_s,
         )
     if backend == "gemini_vertex":
@@ -34,7 +49,7 @@ def _build_backend(backend: LlmBackend, settings: Settings) -> LLMClient:
             loader,
             project_id=settings.google_project_id,
             location=settings.gemini_location,
-            model=settings.gemini_model,
+            model=chosen,
             timeout_s=settings.gemini_timeout_s,
             thinking_budget=settings.gemini_thinking_budget,
             credentials_file=settings.google_credentials_file,
@@ -43,7 +58,7 @@ def _build_backend(backend: LlmBackend, settings: Settings) -> LLMClient:
         return GroqClient(
             loader,
             api_key=settings.groq_api_key,
-            model=settings.groq_model,
+            model=chosen,
             reasoning_effort=settings.groq_reasoning_effort,
             timeout_s=settings.groq_timeout_s,
         )
@@ -52,9 +67,9 @@ def _build_backend(backend: LlmBackend, settings: Settings) -> LLMClient:
 
 def create_llm(settings: Settings) -> LLMClient:
     """Build the default LLM client (used for offline / non-streaming jobs and Ask the tutor)."""
-    return _build_backend(settings.llm_backend, settings)
+    return build_backend(settings.llm_backend, settings)
 
 
 def create_live_llm(settings: Settings) -> LLMClient:
     """Build the live conversational tutor LLM client (``TUTOR_LIVE_LLM_BACKEND``)."""
-    return _build_backend(settings.live_llm_backend, settings)
+    return build_backend(settings.live_llm_backend, settings)

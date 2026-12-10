@@ -93,6 +93,9 @@ class Settings(BaseSettings):
     # Live conversational tutor LLM. The claude CLI (llm_model) for now: Gemini on Vertex needs a
     # paid billing account, which the GCP free trial is not. gemini_vertex streams when enabled.
     live_llm_backend: LlmBackend = "claude_code"
+    # Models a learner may pick for the live tutor (JSON list in the env). Unset: a per-backend
+    # default list. The backend's configured model is always offered and is the default.
+    live_llm_models: list[str] | None = None
     gemini_model: str = Field(default=DEFAULT_GEMINI_MODEL, min_length=1)
     gemini_location: str = Field(default=DEFAULT_GEMINI_LOCATION, pattern=r"^[a-z0-9-]+$")
     gemini_timeout_s: float = Field(default=DEFAULT_GEMINI_TIMEOUT_S, gt=0)
@@ -116,6 +119,9 @@ class Settings(BaseSettings):
     # Google Cloud speech (text-to-speech, and optional speech-to-text). Credentials come from
     # GOOGLE_APPLICATION_CREDENTIALS or google_credentials_file; never put key contents in settings.
     google_credentials_file: Path | None = None
+    # True where Application Default Credentials come from the environment (for example a GCE
+    # VM's service account): there is no key file to find, so availability cannot check for one.
+    google_adc_available: bool = False
     google_project_id: str | None = Field(default=None, min_length=1)
     google_timeout_s: float = Field(default=DEFAULT_GOOGLE_TIMEOUT_S, gt=0)
     google_tts_voice_de: str = Field(
@@ -145,6 +151,17 @@ class Settings(BaseSettings):
     @classmethod
     def _blank_groq_key_is_unset(cls, value: object) -> object:
         return None if isinstance(value, str) and not value.strip() else value
+
+    @field_validator("live_llm_models")
+    @classmethod
+    def _live_models_valid(cls, value: list[str] | None) -> list[str] | None:
+        if value is None:
+            return None
+        if not value or any(not model.strip() for model in value):
+            raise ValueError("must be a non-empty list of non-blank model ids")
+        if len(set(value)) != len(value):
+            raise ValueError("must not contain duplicates")
+        return value
 
     @field_validator("google_tts_persona_female")
     @classmethod

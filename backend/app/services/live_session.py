@@ -96,7 +96,7 @@ from app.domain.schemas import (
     StoppedAt,
 )
 from app.domain.session_plan import SessionPlan, plan_session_start
-from app.ports.llm import LLMClient, LLMError, LLMRateLimitError, LLMUnsupportedError
+from app.ports.llm import LlmChoices, LLMClient, LLMError, LLMRateLimitError, LLMUnsupportedError
 from app.ports.repositories import NotFoundError
 from app.ports.speech import (
     AudioClip,
@@ -488,14 +488,25 @@ class LiveSessionService:
         session_factory: SessionFactory,
         llm: LLMClient | None,
         *,
+        llm_choices: LlmChoices | None = None,
         clock: Callable[[], datetime] = lambda: datetime.now(UTC),
     ) -> None:
         self._session_factory = session_factory
         self._llm = llm
+        self._llm_choices = llm_choices
         self._clock = clock
 
-    async def start_session(self, learner_id: str, lesson_id: str) -> LiveSessionSnapshot:
-        return await run_in_threadpool(self._start_session_sync, learner_id, lesson_id)
+    def _llm_for(self, state: ConductorState) -> LLMClient | None:
+        """The client for the model this session was started with (else the default one)."""
+        choices = self._llm_choices
+        if choices is not None and state.llm_model is not None and state.llm_model in choices:
+            return choices.get(state.llm_model)
+        return self._llm
+
+    async def start_session(
+        self, learner_id: str, lesson_id: str, *, llm_model: str | None = None
+    ) -> LiveSessionSnapshot:
+        return await run_in_threadpool(self._start_session_sync, learner_id, lesson_id, llm_model)
 
     async def get_session(self, learner_id: str, session_id: str) -> LiveSessionSnapshot:
         return await run_in_threadpool(self._get_session_sync, learner_id, session_id)
@@ -738,9 +749,9 @@ class LiveSessionService:
         ttft_ms: float | None = None
         started = time.perf_counter()
 
-        if self._llm is not None:
+        if self._llm_for(ctx.state) is not None:
             try:
-                async for event in self._stream_or_generate(briefing):
+                async for event in self._stream_or_generate(self._llm_for(ctx.state), briefing):
                     if event[0] == "delta":
                         raw_delta = event[1]
                         if ttft_ms is None and raw_delta:
@@ -901,9 +912,8 @@ class LiveSessionService:
         )
 
     async def _stream_or_generate(
-        self, briefing: Mapping[str, str]
+        self, llm: LLMClient | None, briefing: Mapping[str, str]
     ) -> AsyncIterator[tuple[Literal["delta"], str] | tuple[Literal["final"], TutorTurnReply]]:
-        llm = self._llm
         if llm is None:
             return
         try:
@@ -956,7 +966,8 @@ class LiveSessionService:
                 kind="open", correct=None, needs_llm_check=False, checked_by="none"
             )
 
-        if self._llm is None:
+        llm = self._llm_for(ctx.state)
+        if llm is None:
             if looks_like_english_answer(learner_text, ctx.allowed_vocab):
                 return AnswerEvaluation(
                     kind="answered_in_english",
@@ -985,7 +996,7 @@ class LiveSessionService:
             else ctx.plan.lesson.goal
         )
         try:
-            reply = await self._llm.generate(
+            reply = await llm.generate(
                 MISTAKE_CHECK_PROMPT_ID,
                 {
                     "level": ctx.state.level,
@@ -1034,7 +1045,8 @@ class LiveSessionService:
         ctx: _TurnContext,
         last_answer_wrong: bool,
     ) -> str | None:
-        if self._llm is None:
+        llm = self._llm_for(ctx.state)
+        if llm is None:
             return None
         examples = [
             f"- {ex.de} ({ex.en})"
@@ -1044,7 +1056,7 @@ class LiveSessionService:
         vocab_hint = ", ".join(v.de for v in ctx.plan.lesson.vocab[:16])
         allowed_examples = "\n".join(examples) + (f"\nVocab: {vocab_hint}" if vocab_hint else "")
         try:
-            rewrite = await self._llm.generate(
+            rewrite = await llm.generate(
                 TUTOR_REWRITE_PROMPT_ID,
                 {
                     "original_say": original_say,
@@ -1209,7 +1221,8 @@ class LiveSessionService:
         active_patterns: Sequence[Pattern],
     ) -> SessionSummary:
         fallback = build_fallback_session_summary(plan, state, today, errors)
-        if self._llm is None:
+        llm = self._llm_for(state)
+        if llm is None:
             return fallback
 
         errors_text = (
@@ -1234,7 +1247,7 @@ class LiveSessionService:
             f"free_correct={state.session_correct_free}, errors={state.session_error_count}"
         )
         try:
-            draft = await self._llm.generate(
+            draft = await llm.generate(
                 SESSION_SUMMARY_PROMPT_ID,
                 {
                     "session_id": state.session_id,
@@ -1269,7 +1282,9 @@ class LiveSessionService:
 
     # --- Synchronous DB helpers (always invoked via run_in_threadpool) --------------------
 
-    def _start_session_sync(self, learner_id: str, lesson_id: str) -> LiveSessionSnapshot:
+    def _start_session_sync(
+        self, learner_id: str, lesson_id: str, llm_model: str | None
+    ) -> LiveSessionSnapshot:
         now = self._clock()
         with session_scope(self._session_factory) as session:
             ensure_learner(session, learner_id, now)
@@ -1287,7 +1302,9 @@ class LiveSessionService:
                 today=now.date(),
             )
             plan = build_lesson_phase_plan(lesson, exercises, session_plan)
-            state = initial_conductor_state(_new_session_id(), plan)
+            state = initial_conductor_state(_new_session_id(), plan).model_copy(
+                update={"llm_model": llm_model}
+            )
             SqlLiveSessionRepository(session).save(learner_id, state, now)
             return _build_snapshot(
                 plan=plan,

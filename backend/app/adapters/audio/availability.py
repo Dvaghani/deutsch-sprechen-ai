@@ -38,7 +38,7 @@ def google_credentials_reason(settings: Settings) -> str | None:
         if path.is_file():
             return None
         return "Google credentials file not found; check TUTOR_GOOGLE_CREDENTIALS_FILE"
-    if (Path.home() / ADC_RELATIVE_PATH).is_file():
+    if settings.google_adc_available or (Path.home() / ADC_RELATIVE_PATH).is_file():
         return None
     return "Google is not configured: set GOOGLE_APPLICATION_CREDENTIALS to a service-account key"
 

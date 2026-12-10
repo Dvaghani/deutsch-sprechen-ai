@@ -19,6 +19,7 @@ from app.api.deps import (
     DrillScorerDep,
     DrillUnsureMarginDep,
     LearnerIdDep,
+    LiveLlmChoicesDep,
     LiveLLMDep,
     SessionFactoryDep,
     SttDep,
@@ -54,6 +55,8 @@ class StartLiveSessionRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     lesson_id: IdStr
+    # The tutor model the learner picked in settings; None means the server default.
+    llm_model: Annotated[str, StringConstraints(min_length=1, max_length=100)] | None = None
 
 
 class LiveTurnRequest(BaseModel):
@@ -176,10 +179,17 @@ async def start_live_session(
     session_factory: SessionFactoryDep,
     learner_id: LearnerIdDep,
     live_llm: LiveLLMDep,
+    llm_choices: LiveLlmChoicesDep,
 ) -> LiveSessionSnapshot:
-    service = LiveSessionService(session_factory, live_llm)
+    if body.llm_model is not None and llm_choices is not None and body.llm_model not in llm_choices:
+        allowed = ", ".join(option.value for option in llm_choices.options())
+        raise HTTPException(
+            status_code=422,
+            detail=f"Unknown tutor model {body.llm_model!r}. Choose one of: {allowed}.",
+        )
+    service = LiveSessionService(session_factory, live_llm, llm_choices=llm_choices)
     try:
-        return await service.start_session(learner_id, body.lesson_id)
+        return await service.start_session(learner_id, body.lesson_id, llm_model=body.llm_model)
     except NotFoundError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
 
@@ -190,8 +200,9 @@ async def get_live_session(
     session_factory: SessionFactoryDep,
     learner_id: LearnerIdDep,
     live_llm: LiveLLMDep,
+    llm_choices: LiveLlmChoicesDep,
 ) -> LiveSessionSnapshot:
-    service = LiveSessionService(session_factory, live_llm)
+    service = LiveSessionService(session_factory, live_llm, llm_choices=llm_choices)
     try:
         return await service.get_session(learner_id, session_id)
     except NotFoundError as exc:
@@ -205,8 +216,9 @@ async def live_session_turn(
     session_factory: SessionFactoryDep,
     learner_id: LearnerIdDep,
     live_llm: LiveLLMDep,
+    llm_choices: LiveLlmChoicesDep,
 ) -> StreamingResponse:
-    service = LiveSessionService(session_factory, live_llm)
+    service = LiveSessionService(session_factory, live_llm, llm_choices=llm_choices)
     await _require_open_session(service, learner_id, session_id)
     events = service.stream_turn(
         learner_id, session_id, body.text, source=body.source, is_opening=body.opening
@@ -224,6 +236,7 @@ async def live_session_turn_audio(
     session_factory: SessionFactoryDep,
     learner_id: LearnerIdDep,
     live_llm: LiveLLMDep,
+    llm_choices: LiveLlmChoicesDep,
     stt: SttDep,
     scorer: DrillScorerDep,
     unsure_margin: DrillUnsureMarginDep,
@@ -232,7 +245,7 @@ async def live_session_turn_audio(
     if stt is None:
         raise HTTPException(status_code=503, detail=STT_UNAVAILABLE_MESSAGE)
     clip = await run_in_threadpool(read_wav_upload, file)
-    service = LiveSessionService(session_factory, live_llm)
+    service = LiveSessionService(session_factory, live_llm, llm_choices=llm_choices)
     await _require_open_session(service, learner_id, session_id)
     events = service.stream_audio_turn(
         learner_id, session_id, clip, stt=stt, scorer=scorer, unsure_margin=unsure_margin
@@ -246,8 +259,9 @@ async def end_live_session(
     session_factory: SessionFactoryDep,
     learner_id: LearnerIdDep,
     live_llm: LiveLLMDep,
+    llm_choices: LiveLlmChoicesDep,
 ) -> EndLiveSessionResponse:
-    service = LiveSessionService(session_factory, live_llm)
+    service = LiveSessionService(session_factory, live_llm, llm_choices=llm_choices)
     try:
         summary = await service.end_session(learner_id, session_id)
     except NotFoundError as exc:

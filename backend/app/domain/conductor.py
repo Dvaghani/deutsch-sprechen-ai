@@ -316,6 +316,8 @@ class ConductorState(DomainModel):
     session_error_count: Annotated[int, Field(ge=0)] = 0
     session_error_pattern_ids: tuple[str, ...] = ()
     session_wins: tuple[str, ...] = ()
+    # The tutor model this learner chose when the session started (None: the server default).
+    llm_model: Annotated[str, Field(min_length=1, max_length=100)] | None = None
 
 
 @dataclass(frozen=True)

@@ -122,6 +122,18 @@ class AudioOptions(BaseModel):
     male_personas: list[PersonaOption]
 
 
+class LlmModelOption(BaseModel):
+    value: str
+    label: str
+
+
+class LlmSettingsView(BaseModel):
+    """The live tutor models a learner may pick (empty when the tutor is unavailable)."""
+
+    default: str = ""
+    options: list[LlmModelOption] = Field(default_factory=list)
+
+
 class AudioSettingsView(BaseModel):
     current: AudioChoices
     options: AudioOptions
@@ -129,3 +141,4 @@ class AudioSettingsView(BaseModel):
     stt_switching: SttChoice | None = None
     # Public site: voice and recognition choices are fixed on the server (PUT answers 403).
     public_mode: bool = False
+    llm: LlmSettingsView = Field(default_factory=LlmSettingsView)

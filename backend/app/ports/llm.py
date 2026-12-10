@@ -112,3 +112,65 @@ class AsyncCloseable(Protocol):
     """An ``LLMClient`` holding a connection pool implements this; the app calls it on shutdown."""
 
     async def aclose(self) -> None: ...
+
+
+class UnknownLlmModelError(ValueError):
+    """A model id that is not in the allow-list of ``LlmChoices``."""
+
+
+@dataclass(frozen=True)
+class LlmOption:
+    """One model a learner can pick: the id sent by the front end and its human label."""
+
+    value: str
+    label: str
+
+
+class LlmChoices:
+    """The allowed live-tutor models, each with its own ready client (built once at startup).
+
+    Read-only after construction, so one instance is shared by all requests.
+    """
+
+    def __init__(
+        self,
+        clients: Mapping[str, LLMClient],
+        labels: Mapping[str, str],
+        default_id: str,
+    ) -> None:
+        if default_id not in clients:
+            raise ValueError(f"default model {default_id!r} has no client")
+        self._clients = dict(clients)
+        self._labels = {model_id: labels.get(model_id, model_id) for model_id in self._clients}
+        self._default_id = default_id
+
+    @classmethod
+    def single(cls, client: LLMClient, model_id: str = "default") -> "LlmChoices":
+        """A registry with exactly one model."""
+        return cls({model_id: client}, {}, model_id)
+
+    @property
+    def default_id(self) -> str:
+        return self._default_id
+
+    @property
+    def default(self) -> LLMClient:
+        return self._clients[self._default_id]
+
+    def options(self) -> tuple[LlmOption, ...]:
+        return tuple(LlmOption(value=i, label=self._labels[i]) for i in self._clients)
+
+    def __contains__(self, model_id: object) -> bool:
+        return model_id in self._clients
+
+    def get(self, model_id: str | None = None) -> LLMClient:
+        """The client for ``model_id`` (the default for ``None``); raise on an unknown id."""
+        if model_id is None:
+            return self.default
+        try:
+            return self._clients[model_id]
+        except KeyError:
+            raise UnknownLlmModelError(f"Unknown tutor model {model_id!r}") from None
+
+    def clients(self) -> tuple[LLMClient, ...]:
+        return tuple(self._clients.values())

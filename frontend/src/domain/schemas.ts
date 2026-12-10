@@ -703,6 +703,12 @@ const PersonaOptionSchema = z.strictObject({
   label: NonEmptyTextSchema,
 });
 
+export const LlmSettingsSchema = z.strictObject({
+  default: z.string(),
+  options: z.array(PersonaOptionSchema),
+});
+export type LlmSettings = z.infer<typeof LlmSettingsSchema>;
+
 export const AudioSettingsSchema = z.strictObject({
   current: AudioChoicesSchema,
   options: z.strictObject({
@@ -715,6 +721,8 @@ export const AudioSettingsSchema = z.strictObject({
   stt_switching: SttChoiceSchema.nullable(),
   /** The public site: voice and recognition choices are fixed on the server. */
   public_mode: z.boolean().default(false),
+  /** The live tutor models a learner may pick (empty when the tutor is unavailable). */
+  llm: LlmSettingsSchema,
 });
 export type AudioSettings = z.infer<typeof AudioSettingsSchema>;
 
