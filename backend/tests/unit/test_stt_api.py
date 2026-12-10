@@ -11,7 +11,7 @@ from fastapi.testclient import TestClient
 from sqlalchemy import Engine
 
 from app.adapters.audio.wav import encode_wav_bytes
-from app.api.stt import MAX_STT_UPLOAD_BYTES
+from app.api.audio_upload import MAX_STT_UPLOAD_BYTES
 from app.main import create_app
 from app.ports.speech import STT_SAMPLE_RATE, AudioClip, SpeechError
 from app.settings import Settings

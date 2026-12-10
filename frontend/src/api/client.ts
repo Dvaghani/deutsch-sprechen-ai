@@ -23,9 +23,11 @@ import {
   LiveDeltaEventSchema,
   LiveDoneEventSchema,
   LiveErrorEventSchema,
+  LiveNoSpeechEventSchema,
   LiveReplaceEventSchema,
   LiveSentenceEventSchema,
   LiveSessionSnapshotSchema,
+  LiveTranscriptEventSchema,
   SlideProgressRequestSchema,
   SpeechRequestSchema,
   SttResponseSchema,
@@ -46,6 +48,7 @@ import {
   type LiveActionsEvent,
   type LiveDoneEvent,
   type LiveSessionSnapshot,
+  type LiveTranscriptEvent,
   type SttResponse,
   type TtsUsageSummary,
   type TutorAskRequest,
@@ -97,6 +100,10 @@ export interface LiveTurnStreamRequest {
 }
 
 export interface LiveTurnStreamHandlers {
+  /** Audio turns only: the recognised text, always the first event. */
+  readonly onTranscript?: (event: LiveTranscriptEvent) => void;
+  /** Audio turns only: nothing intelligible was said; the stream ends and nothing was saved. */
+  readonly onNoSpeech?: () => void;
   readonly onDelta?: (text: string) => void;
   readonly onSentence?: (index: number, markup: string) => void;
   readonly onReplace?: (say: string) => void;
@@ -127,6 +134,13 @@ export interface ApiClient {
   streamLiveTurn(
     sessionId: string,
     request: LiveTurnStreamRequest,
+    handlers: LiveTurnStreamHandlers,
+    signal?: AbortSignal,
+  ): Promise<void>;
+  /** Spoken turn: uploads the 16 kHz mono WAV; the backend transcribes, checks and streams the reply. */
+  streamLiveAudioTurn(
+    sessionId: string,
+    wavBlob: Blob,
     handlers: LiveTurnStreamHandlers,
     signal?: AbortSignal,
   ): Promise<void>;
@@ -213,7 +227,16 @@ function dispatchSseBlock(rawBlock: string, handlers: LiveTurnStreamHandlers): v
   } catch {
     return;
   }
-  if (eventName === "delta") {
+  if (eventName === "transcript") {
+    const res = LiveTranscriptEventSchema.safeParse(parsedJson);
+    if (res.success) {
+      handlers.onTranscript?.(res.data);
+    }
+  } else if (eventName === "no_speech") {
+    if (LiveNoSpeechEventSchema.safeParse(parsedJson).success) {
+      handlers.onNoSpeech?.();
+    }
+  } else if (eventName === "delta") {
     const res = LiveDeltaEventSchema.safeParse(parsedJson);
     if (res.success) {
       handlers.onDelta?.(res.data.text);
@@ -345,6 +368,62 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
     }
 
     return parsed.data;
+  }
+
+  async function streamSse(
+    path: string,
+    init: RequestInit,
+    handlers: LiveTurnStreamHandlers,
+    signal?: AbortSignal,
+  ): Promise<void> {
+    const response = await executeFetch(
+      path,
+      init,
+      signal,
+      options.timeoutMs ?? TUTOR_REQUEST_TIMEOUT_MS,
+    );
+
+    if (response.body === null) {
+      const fullText = await response.text();
+      for (const block of fullText.split(/\r?\n\r?\n/)) {
+        if (block.trim().length > 0) {
+          dispatchSseBlock(block, handlers);
+        }
+      }
+      return;
+    }
+
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder("utf-8");
+    let buffer = "";
+    try {
+      let finished = false;
+      while (!finished) {
+        const { done, value } = await reader.read();
+        if (done) {
+          finished = true;
+          continue;
+        }
+        buffer += decoder.decode(value, { stream: true });
+        const blocks = buffer.split(/\r?\n\r?\n/);
+        buffer = blocks.pop() ?? "";
+        for (const block of blocks) {
+          if (block.trim().length > 0) {
+            dispatchSseBlock(block, handlers);
+          }
+        }
+      }
+      buffer += decoder.decode();
+      if (buffer.trim().length > 0) {
+        dispatchSseBlock(buffer, handlers);
+      }
+    } finally {
+      try {
+        reader.releaseLock();
+      } catch {
+        // Reader may already be closed/released on abort.
+      }
+    }
   }
 
   return {
@@ -480,13 +559,13 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
       );
     },
 
-    async streamLiveTurn(
+    streamLiveTurn(
       sessionId: string,
       request: LiveTurnStreamRequest,
       handlers: LiveTurnStreamHandlers,
       signal?: AbortSignal,
     ): Promise<void> {
-      const response = await executeFetch(
+      return streamSse(
         `/api/live/sessions/${encodeURIComponent(sessionId)}/turn`,
         {
           method: "POST",
@@ -500,51 +579,29 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
             opening: request.opening ?? false,
           }),
         },
+        handlers,
         signal,
-        options.timeoutMs ?? TUTOR_REQUEST_TIMEOUT_MS,
       );
+    },
 
-      if (response.body === null) {
-        const fullText = await response.text();
-        for (const block of fullText.split(/\r?\n\r?\n/)) {
-          if (block.trim().length > 0) {
-            dispatchSseBlock(block, handlers);
-          }
-        }
-        return;
-      }
-
-      const reader = response.body.getReader();
-      const decoder = new TextDecoder("utf-8");
-      let buffer = "";
-      try {
-        let finished = false;
-        while (!finished) {
-          const { done, value } = await reader.read();
-          if (done) {
-            finished = true;
-            continue;
-          }
-          buffer += decoder.decode(value, { stream: true });
-          const blocks = buffer.split(/\r?\n\r?\n/);
-          buffer = blocks.pop() ?? "";
-          for (const block of blocks) {
-            if (block.trim().length > 0) {
-              dispatchSseBlock(block, handlers);
-            }
-          }
-        }
-        buffer += decoder.decode();
-        if (buffer.trim().length > 0) {
-          dispatchSseBlock(buffer, handlers);
-        }
-      } finally {
-        try {
-          reader.releaseLock();
-        } catch {
-          // Reader may already be closed/released on abort.
-        }
-      }
+    streamLiveAudioTurn(
+      sessionId: string,
+      wavBlob: Blob,
+      handlers: LiveTurnStreamHandlers,
+      signal?: AbortSignal,
+    ): Promise<void> {
+      const formData = new FormData();
+      formData.append("file", wavBlob, "speech.wav");
+      return streamSse(
+        `/api/live/sessions/${encodeURIComponent(sessionId)}/turn-audio`,
+        {
+          method: "POST",
+          headers: { Accept: "text/event-stream" },
+          body: formData,
+        },
+        handlers,
+        signal,
+      );
     },
 
     async synthesizeSpeech(markup: string, signal?: AbortSignal): Promise<Blob> {

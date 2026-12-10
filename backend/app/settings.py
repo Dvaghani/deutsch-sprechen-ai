@@ -18,6 +18,7 @@ LogLevel = Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
 LlmBackend = Literal["claude_code", "agy", "gemini_vertex"]
 SttBackend = Literal["whisper", "google"]
 TtsBackend = Literal["google"]
+DrillChecker = Literal["phoneme", "off"]
 
 VITE_DEV_ORIGIN = "http://localhost:5173"
 
@@ -29,6 +30,7 @@ DEFAULT_GEMINI_MODEL = "gemini-3.8-flash"
 DEFAULT_GEMINI_LOCATION = "global"
 DEFAULT_GEMINI_TIMEOUT_S = 30.0
 DEFAULT_GEMINI_THINKING_BUDGET = 0
+DEFAULT_DRILL_UNSURE_MARGIN_NATS = 2.0
 DEFAULT_DATABASE_URL = f"sqlite:///{REPO_ROOT / 'data' / 'tutor.db'}"
 
 WHISPER_DIRNAME = "faster-whisper-small"
@@ -73,6 +75,11 @@ class Settings(BaseSettings):
     gemini_location: str = Field(default=DEFAULT_GEMINI_LOCATION, pattern=r"^[a-z0-9-]+$")
     gemini_timeout_s: float = Field(default=DEFAULT_GEMINI_TIMEOUT_S, gt=0)
     gemini_thinking_budget: int = Field(default=DEFAULT_GEMINI_THINKING_BUDGET, ge=0)
+    # Spoken drill answers: the phoneme model scores the expected and known-wrong sentences against
+    # the audio (see ADR 0006). "off" skips loading it (about 2 GB of RAM); drills then grade the
+    # transcript. A margin below drill_unsure_margin_nats gives a soft "did you mean ...?".
+    drill_checker: DrillChecker = "phoneme"
+    drill_unsure_margin_nats: float = Field(default=DEFAULT_DRILL_UNSURE_MARGIN_NATS, gt=0)
     prompts_dir: Path = REPO_ROOT / "backend" / "prompts"
     content_dir: Path = REPO_ROOT / "content"
     tts_backend: TtsBackend = "google"

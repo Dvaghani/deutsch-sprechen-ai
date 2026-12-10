@@ -24,6 +24,7 @@ from app.domain.base import DomainModel, Text
 from app.domain.content import CommonError, SkillItemSpec
 from app.domain.mastery import PracticeContext, PracticeOutcome
 from app.domain.mistake_engine import AnswerEvaluation
+from app.domain.patterns import plain_label
 from app.domain.schemas import (
     CefrLevel,
     ErrorRecord,
@@ -71,6 +72,10 @@ FREE_USE_TURN_BUDGET = 6
 WRAP_UP_TURN_BUDGET = 2
 WARMUP_EMPTY_TURN_BUDGET = 2
 RECENT_HISTORY_TURNS = 6
+NEXT_STEP_STAY = (
+    "Stay on the current item. End your reply with one clear question or request about "
+    "the current item."
+)
 
 
 # --- Structured LLM actions & reply -------------------------------------------------------
@@ -221,6 +226,19 @@ class PhaseItem:
     examples: tuple[tuple[str, str], ...] = ()
     say_it: str | None = None
     pattern_id: str | None = None
+    # What the learner sees on the stage card. ``title`` and ``prompt_en`` brief the tutor LLM
+    # and may hold instructions ("Ask the learner to ..."), so they never go to the screen when
+    # these are set.
+    card_title: str | None = None
+    card_prompt: str | None = None
+
+    @property
+    def learner_title(self) -> str:
+        return self.card_title or self.title
+
+    @property
+    def learner_prompt(self) -> str:
+        return self.card_prompt or self.prompt_en
 
 
 @dataclass(frozen=True)
@@ -382,6 +400,8 @@ def _warmup_items(
                 ),
                 skill_id=pat.rule_id or lesson.skill_ids[0],
                 pattern_id=pat.pattern_id,
+                card_title=plain_label(pat),
+                card_prompt="Say one short German sentence that uses this.",
             )
         )
     if not items:
@@ -395,6 +415,8 @@ def _warmup_items(
                     "if they are ready to start."
                 ),
                 skill_id=lesson.skill_ids[0],
+                card_title="Welcome",
+                card_prompt=f"Today: {lesson.goal}",
             )
         )
     return tuple(items), resume_note, warmup_patterns
@@ -431,6 +453,7 @@ def _guided_items(lesson: Lesson) -> tuple[PhaseItem, ...]:
                         phase="guided_practice",
                         title=f"Quick check ({slide.title})",
                         prompt_en=check.question,
+                        card_title=slide.title,
                         expected=check.expected,
                         hint_en=check.hint_en,
                         skill_id=primary_skill,
@@ -445,6 +468,8 @@ def _guided_items(lesson: Lesson) -> tuple[PhaseItem, ...]:
                     phase="guided_practice",
                     title=f"Say it aloud ({slide.title})",
                     prompt_en=f"Ask the learner to say this German sentence aloud: {slide.say_it}",
+                    card_title=slide.title,
+                    card_prompt="Say this sentence out loud.",
                     prompt_de=slide.say_it,
                     expected=(slide.say_it,),
                     skill_id=primary_skill,
@@ -477,6 +502,7 @@ def _drill_items(exercises: Sequence[Exercise]) -> tuple[PhaseItem, ...]:
             phase="drill",
             title=f"Drill ({ex.type.replace('_', ' ')})",
             prompt_en=ex.prompt_en,
+            card_title=ex.type.replace("_", " ").capitalize(),
             prompt_de=ex.prompt_de,
             expected=ex.expected,
             wrong_answers=ex.wrong_answers,
@@ -759,8 +785,9 @@ def advance_conductor(
 
     eval_kind = evaluation.kind if evaluation is not None else "open"
 
-    # Empty input, help requests, or off-topic turns stay on the current item and never advance.
-    if eval_kind in ("empty", "help_requested", "off_topic"):
+    # Empty input, help requests, off-topic turns and answers the speech checker could not tell
+    # apart stay on the current item: they never advance it, count as an attempt or break a streak.
+    if eval_kind in ("empty", "help_requested", "off_topic", "unsure"):
         if eval_kind == "help_requested":
             item_hint_given = True
     else:
@@ -959,6 +986,13 @@ def advance_conductor(
 # --- Briefing builder & scripted fallback -------------------------------------------------
 
 
+DIALOGUE_LISTEN_FIRST_NOTE = (
+    "This step shows a dialogue on screen. Tell the learner to listen to the conversation "
+    "first (with the 'Listen to the conversation' button on the card), then come back and "
+    "say the sentence. Keep your own reply short; do not read the dialogue aloud yourself."
+)
+
+
 def _format_current_item(plan: LessonPhasePlan, state: ConductorState) -> str:
     item = plan.current_item(state)
     if item is None:
@@ -991,6 +1025,11 @@ def _format_current_item(plan: LessonPhasePlan, state: ConductorState) -> str:
             for b_idx in item.block_indices
         ]
         lines.append("Slide blocks you can show with show_block: " + ", ".join(blocks_desc))
+        if any(
+            plan.lesson.slides[item.slide_index].blocks[b_idx].type == "dialogue"
+            for b_idx in item.block_indices
+        ):
+            lines.append(DIALOGUE_LISTEN_FIRST_NOTE)
     return "\n".join(lines)
 
 
@@ -1006,6 +1045,21 @@ def _format_evaluation(evaluation: AnswerEvaluation | None) -> str:
     if evaluation is None:
         return "(Opening turn: no learner answer yet.)"
     lines = [f"Result: {evaluation.kind} (checked by: {evaluation.checked_by})"]
+    if evaluation.kind == "unsure":
+        lines.append(
+            "The speech checker could not tell what the learner said. "
+            f"It may have heard {evaluation.heard!r}; the answer is {evaluation.target!r}. "
+            "Do NOT say the answer was wrong. Ask warmly whether they meant the answer, say it "
+            "as a whole German sentence, and ask them to say it once more. They can replay "
+            "their own answer on screen."
+        )
+    elif evaluation.checked_by == "phoneme" and evaluation.heard:
+        lines.append(
+            f"Heard by the pronunciation checker: {evaluation.heard!r}. Follow the correction "
+            "policy; once the corrected sentence has been given, ask the learner to say it once."
+            if evaluation.correct is False
+            else f"Heard by the pronunciation checker: {evaluation.heard!r}."
+        )
     if evaluation.matched_expected:
         lines.append(f"Matched expected: {evaluation.matched_expected}")
     if evaluation.errors:
@@ -1037,6 +1091,52 @@ def _format_recent_turns(messages: Sequence[LiveMessage]) -> str:
     return "\n".join(f"{'Learner' if m.role == 'learner' else 'Tutor'}: {m.text}" for m in recent)
 
 
+def format_next_step(
+    plan: LessonPhasePlan,
+    state: ConductorState,
+    preview: TransitionResult,
+    *,
+    is_opening: bool,
+) -> str:
+    """What the reply must end with, decided by the brain from a preview of its own transition."""
+    if is_opening:
+        return (
+            "This is the opening turn. Greet the learner briefly, then ask for the current "
+            "item above."
+        )
+    if preview.session_completed:
+        return (
+            "This reply ends the lesson. Say a warm goodbye and name one thing the learner did "
+            "well. Do not ask a new question."
+        )
+    if preview.advanced_phase:
+        new_phase = preview.state.phase
+        goal = plan.phase_spec(new_phase).goal
+        return _moving_on_text(
+            plan,
+            preview,
+            lead=(
+                f"The brain moves on now, from {LIVE_PHASE_LABELS[state.phase]} to "
+                f"{LIVE_PHASE_LABELS[new_phase]}. Name the new phase's goal briefly: {goal}"
+            ),
+        )
+    if preview.advanced_item:
+        return _moving_on_text(plan, preview, lead="The brain moves on to the next item now.")
+    return NEXT_STEP_STAY
+
+
+def _moving_on_text(plan: LessonPhasePlan, preview: TransitionResult, *, lead: str) -> str:
+    return "\n".join(
+        [
+            lead,
+            "Upcoming item (the learner sees it on screen now):",
+            _format_current_item(plan, preview.state),
+            "Acknowledge the learner's answer in one short sentence, then introduce and ask "
+            "for THIS upcoming item. Do not ask the old item again.",
+        ]
+    )
+
+
 def build_turn_briefing(
     *,
     plan: LessonPhasePlan,
@@ -1045,6 +1145,7 @@ def build_turn_briefing(
     evaluation: AnswerEvaluation | None,
     active_patterns: Sequence[Pattern],
     skill_specs: Sequence[SkillItemSpec],
+    next_step: str = NEXT_STEP_STAY,
 ) -> dict[str, str]:
     """Build the compact prompt variables for ``backend/prompts/tutor_turn.md``."""
     spec = plan.phase_spec(state.phase)
@@ -1076,6 +1177,7 @@ def build_turn_briefing(
         "active_patterns": _format_patterns(active_patterns),
         "allowed_vocab_hint": vocab_hint or "(use only words from the examples above)",
         "recent_turns": _format_recent_turns(state.messages),
+        "next_step": next_step,
     }
 
 
@@ -1108,6 +1210,12 @@ def scripted_fallback_say(
             return "Good, now try saying that in German."
         if evaluation.kind == "off_topic":
             return f"Good question! Let us stay focused on today's goal: {plan.lesson.goal}."
+        if evaluation.kind == "unsure" and evaluation.target:
+            target_de = _ensure_german_sentence(evaluation.target)
+            return (
+                f"I'm not quite sure what I heard. Did you mean this? {target_de} "
+                "Please say it once more."
+            )
         if evaluation.correct is False:
             if state.item_attempts == 0 and state.level in ("A1", "A2"):
                 hint = (

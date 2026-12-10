@@ -638,6 +638,73 @@
   margin-left: auto;
 }
 
+/* Labelled "Listen to the conversation" button (live lesson stage) */
+.dialogue__listen {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0.75rem;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.dialogue__listen:hover,
+.dialogue__listen--playing {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.dialogue__listen:hover:not(.dialogue__listen--playing) {
+  background: var(--accent-hover);
+}
+
+.dialogue__listen:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Long dialogues in the live stage: tighter so the whole card fits without scrolling */
+.block-dialogue--compact .dialogue__list {
+  gap: 0.3rem;
+}
+
+.block-dialogue--compact .dialogue-line {
+  gap: 0.4rem;
+}
+
+.block-dialogue--compact .dialogue-line__avatar {
+  width: 26px;
+  height: 26px;
+}
+
+.block-dialogue--compact .dialogue-line__bubble {
+  max-width: 90%;
+  padding: 0.3rem 0.6rem;
+}
+
+.block-dialogue--compact .dialogue-line__meta {
+  margin-bottom: 0;
+}
+
+.block-dialogue--compact .dialogue-line__de {
+  font-size: 0.94rem;
+}
+
+.block-dialogue--compact .dialogue-line__en {
+  margin-top: 0;
+  font-size: 0.76rem;
+}
+
 .dialogue-line--playing .dialogue-line__bubble {
   border-color: var(--accent);
 }

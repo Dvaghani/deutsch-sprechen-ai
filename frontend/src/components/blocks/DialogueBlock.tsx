@@ -8,12 +8,25 @@ import type { DialogueBlock as DialogueBlockData } from "../../domain/schemas";
 import { HighlightedGerman } from "../HighlightedGerman";
 import { SpeakButton } from "../SpeakButton";
 
+/** In the live stage, dialogues with at least this many lines use the compact layout to fit. */
+export const COMPACT_DIALOGUE_MIN_LINES = 7;
+
 export interface DialogueBlockProps {
   readonly block: DialogueBlockData;
   readonly active?: boolean;
+  /** Called once when the whole conversation has played to its end (not when stopped). */
+  readonly onConversationFinished?: () => void;
+  /** Show a clearly labelled "Listen to the conversation" button at the top of the block. */
+  readonly prominentPlay?: boolean;
 }
 
-export function DialogueBlock({ block, active = false }: DialogueBlockProps) {
+export function DialogueBlock({
+  block,
+  active = false,
+  onConversationFinished,
+  prominentPlay = false,
+}: DialogueBlockProps) {
+  const compact = prominentPlay && block.lines.length >= COMPACT_DIALOGUE_MIN_LINES;
   const firstSpeaker = block.lines[0]?.speaker;
   const audio = useAudioPlayback();
   const { stopAll } = audio;
@@ -45,35 +58,53 @@ export function DialogueBlock({ block, active = false }: DialogueBlockProps) {
     void audio.playGermanSequence(
       block.lines.map((line) => ({ text: line.de, voice: voices.get(line.speaker) })),
       conversationId,
+      onConversationFinished,
     );
   };
 
+  const playIcon =
+    conversationActive && audio.activeId === null ? (
+      <Loader2 size={16} className="icon-spin" aria-hidden="true" />
+    ) : conversationActive ? (
+      <Square size={13} fill="currentColor" aria-hidden="true" />
+    ) : (
+      <ListMusic size={16} aria-hidden="true" />
+    );
+
   return (
     <section
-      className={`block block-dialogue${active ? " block--active" : ""}`}
+      className={`block block-dialogue${active ? " block--active" : ""}${compact ? " block-dialogue--compact" : ""}`}
       data-block-type="dialogue"
       data-active={active ? "true" : "false"}
       aria-label={block.title_en ?? "Dialogue"}
     >
       <div className="dialogue__head">
         {block.title_en !== null ? <h4 className="block__heading">{block.title_en}</h4> : null}
+        {prominentPlay ? null : (
+          <button
+            type="button"
+            className={`speak-btn speak-btn--sm dialogue__play${conversationActive ? " speak-btn--playing" : ""}`}
+            aria-label={conversationActive ? "Stop conversation" : "Play conversation"}
+            aria-pressed={conversationActive}
+            title={conversationActive ? "Stop conversation" : "Play conversation"}
+            onClick={playConversation}
+          >
+            {playIcon}
+          </button>
+        )}
+      </div>
+      {prominentPlay ? (
         <button
           type="button"
-          className={`speak-btn speak-btn--sm dialogue__play${conversationActive ? " speak-btn--playing" : ""}`}
-          aria-label={conversationActive ? "Stop conversation" : "Play conversation"}
+          className={`dialogue__listen${conversationActive ? " dialogue__listen--playing" : ""}`}
+          aria-label={conversationActive ? "Stop conversation" : "Listen to the conversation"}
           aria-pressed={conversationActive}
-          title={conversationActive ? "Stop conversation" : "Play conversation"}
           onClick={playConversation}
         >
-          {conversationActive && audio.activeId === null ? (
-            <Loader2 size={16} className="icon-spin" aria-hidden="true" />
-          ) : conversationActive ? (
-            <Square size={13} fill="currentColor" aria-hidden="true" />
-          ) : (
-            <ListMusic size={16} aria-hidden="true" />
-          )}
+          {playIcon}
+          <span>{conversationActive ? "Stop" : "Listen to the conversation"}</span>
         </button>
-      </div>
+      ) : null}
       <ol className="dialogue__list">
         {block.lines.map((line, index) => {
           const isSecondary = line.speaker !== firstSpeaker;

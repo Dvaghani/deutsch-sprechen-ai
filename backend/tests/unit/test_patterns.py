@@ -9,6 +9,7 @@ from app.domain.patterns import (
     derive_pattern_id,
     derive_status,
     pattern_id_for,
+    plain_label,
     record_error,
 )
 from app.domain.schemas import ErrorRecord, Pattern
@@ -184,3 +185,20 @@ def test_free_talk_before_an_error_does_not_count_after_the_error() -> None:
 )
 def test_status_rule(streak: int, free_talk: bool, status: str) -> None:
     assert derive_status(streak, free_talk) == status
+
+
+@pytest.mark.parametrize(
+    ("subtype", "expected"),
+    [
+        ("question.formal-w-question", "Formal W-question"),
+        ("greeting.willkommen", "Greeting willkommen"),
+        ("case.accusative.article", "Accusative article"),
+        ("word_order", "Word order"),
+    ],
+)
+def test_plain_label_turns_a_subtype_into_plain_words(subtype: str, expected: str) -> None:
+    assert plain_label(pattern(subtype=subtype)) == expected
+
+
+def test_plain_label_falls_back_to_the_description_without_a_subtype() -> None:
+    assert plain_label(pattern(subtype=None, description="Uses der for den")) == "Uses der for den"

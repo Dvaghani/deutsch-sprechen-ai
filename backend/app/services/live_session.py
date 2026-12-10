@@ -5,6 +5,7 @@ session planner to the database repositories and the streaming ``LLMClient`` por
 Database I/O runs via ``run_in_threadpool`` so the asyncio event loop is never blocked.
 """
 
+import asyncio
 import logging
 import time
 import uuid
@@ -49,11 +50,19 @@ from app.domain.conductor import (
     build_lesson_phase_plan,
     build_turn_briefing,
     common_errors_for_lesson,
+    format_next_step,
     initial_conductor_state,
     live_phase_to_session_phase,
     scripted_fallback_say,
 )
-from app.domain.content import LessonBundle, SkillItemSpec
+from app.domain.content import CommonError, LessonBundle, SkillItemSpec
+from app.domain.drill_check import (
+    DrillCandidates,
+    DrillVerdict,
+    decide_drill_answer,
+    drill_candidates,
+    is_drill_attempt,
+)
 from app.domain.level_guard import (
     SentenceBuffer,
     build_allowed_vocab,
@@ -67,6 +76,8 @@ from app.domain.mistake_engine import (
     AnswerEvaluation,
     MistakeCheckReply,
     evaluate_answer_in_code,
+    evaluation_from_drill_verdict,
+    is_help_request,
     looks_like_english_answer,
     sanitize_llm_mistakes,
 )
@@ -86,12 +97,23 @@ from app.domain.schemas import (
 from app.domain.session_plan import SessionPlan, plan_session_start
 from app.ports.llm import LLMClient, LLMError, LLMUnsupportedError
 from app.ports.repositories import NotFoundError
+from app.ports.speech import (
+    AudioClip,
+    CandidateScorer,
+    CandidateScores,
+    SpeechToText,
+    Transcript,
+)
 
 logger = logging.getLogger(__name__)
 
 
 class SessionCompletedError(Exception):
     """Raised when a turn is sent to a live session that has already ended."""
+
+
+class SpeechRecognitionFailedError(Exception):
+    """Speech-to-text failed for an audio turn; the learner can retry or type instead."""
 
 
 class TutorRewriteReply(DomainModel):
@@ -123,8 +145,12 @@ class PhaseStatusView(DomainModel):
     status: Literal["done", "active", "pending"]
 
 
+CheckKind = Literal["warmup", "quick_check", "say_it", "drill"]
+
+
 class ActiveCheckView(DomainModel):
     item_id: str
+    kind: CheckKind = "quick_check"
     title: str
     prompt_en: str
     prompt_de: str | None = None
@@ -156,9 +182,25 @@ class EvaluationView(DomainModel):
     correct: bool | None
     checked_by: str
     error_count: int
+    heard: str | None = None  # phoneme results: the candidate sentence the checker heard
+    target: str | None = None  # phoneme results: the right sentence
 
 
 # --- Stream events emitted by LiveSessionService.stream_turn ------------------------------
+
+
+@dataclass(frozen=True)
+class LiveTranscriptEvent:
+    """What speech recognition heard (audio turns only); always the first event."""
+
+    text: str
+    stt_ms: float
+    check_ms: float | None  # phoneme scoring time; ``None`` when the drill checker did not run
+
+
+@dataclass(frozen=True)
+class LiveNoSpeechEvent:
+    """The audio held no recognisable speech; nothing was evaluated or saved."""
 
 
 @dataclass(frozen=True)
@@ -197,10 +239,20 @@ class LiveDoneEvent:
     ttft_ms: float | None
     guard_rewrote: bool
     used_fallback: bool
+    # Milliseconds; a key is present only when measured. stt, check and evaluate are the duration
+    # of that step (stt and check run at the same time); first_delta, first_sentence and total
+    # count from when the turn started being handled.
+    timings_ms: dict[str, float]
 
 
 LiveStreamEvent = (
-    LiveDeltaEvent | LiveSentenceEvent | LiveReplaceEvent | LiveActionsEvent | LiveDoneEvent
+    LiveTranscriptEvent
+    | LiveNoSpeechEvent
+    | LiveDeltaEvent
+    | LiveSentenceEvent
+    | LiveReplaceEvent
+    | LiveActionsEvent
+    | LiveDoneEvent
 )
 
 
@@ -213,6 +265,54 @@ class _TurnContext:
     active_patterns: tuple[Pattern, ...]
     allowed_vocab: frozenset[str]
     session_errors: tuple[ErrorRecord, ...]
+
+
+def _skill_spec_for(ctx: _TurnContext, item: PhaseItem | None) -> SkillItemSpec | None:
+    """The skill an answer to ``item`` is graded against (the lesson's first skill as a default)."""
+    if item is not None and item.skill_id is not None:
+        return ctx.skills_by_id.get(item.skill_id)
+    return ctx.lesson_skills[0] if ctx.lesson_skills else None
+
+
+class _TurnTimer:
+    """Milliseconds since a turn started being handled, per named step."""
+
+    def __init__(self) -> None:
+        self._started = time.perf_counter()
+        self.timings_ms: dict[str, float] = {}
+
+    def elapsed_ms(self) -> float:
+        return (time.perf_counter() - self._started) * 1000
+
+    def record(self, name: str, ms: float) -> None:
+        self.timings_ms[name] = ms
+
+    def mark(self, name: str) -> None:
+        """Record the time now for ``name`` unless it was already marked (first occurrence wins)."""
+        self.timings_ms.setdefault(name, self.elapsed_ms())
+
+
+TURN_LOG_STEPS = ("stt", "check", "evaluate", "first_delta", "first_sentence", "total")
+
+
+def format_turn_log(
+    session_id: str, source: str, checked_by: str, timings_ms: Mapping[str, float]
+) -> str:
+    """One log line of ids and numbers only (never learner text); ``-`` marks an unmeasured step."""
+    steps = " ".join(
+        f"{name}_ms={timings_ms[name]:.0f}" if name in timings_ms else f"{name}_ms=-"
+        for name in TURN_LOG_STEPS
+    )
+    return f"live_turn session={session_id} source={source} checked_by={checked_by} {steps}"
+
+
+async def _run_blocking_timed[**P, R](
+    func: Callable[P, R], *args: P.args, **kwargs: P.kwargs
+) -> tuple[R, float]:
+    """Run blocking ``func`` in a worker thread; return its result and the milliseconds it took."""
+    started = time.perf_counter()
+    result = await run_in_threadpool(func, *args, **kwargs)
+    return result, (time.perf_counter() - started) * 1000
 
 
 def _resolve_board(lesson: Lesson, refs: Sequence[BoardItemRef]) -> tuple[ResolvedBoardItem, ...]:
@@ -245,12 +345,21 @@ def _resolve_active_check(plan: LessonPhasePlan, state: ConductorState) -> Activ
     )
     return ActiveCheckView(
         item_id=item.item_id,
-        title=item.title,
-        prompt_en=item.prompt_en,
+        kind=_check_kind(item),
+        title=item.learner_title,
+        prompt_en=item.learner_prompt,
         prompt_de=item.prompt_de,
         choices=exercise.choices if exercise is not None else (),
         blocks=exercise.blocks if exercise is not None else (),
     )
+
+
+def _check_kind(item: PhaseItem) -> CheckKind:
+    if item.phase == "warmup":
+        return "warmup"
+    if item.phase == "drill":
+        return "drill"
+    return "say_it" if item.say_it is not None else "quick_check"
 
 
 def _build_phase_statuses(current: LivePhase, completed: bool) -> tuple[PhaseStatusView, ...]:
@@ -334,6 +443,32 @@ def _new_session_id() -> str:
     return f"live-{uuid.uuid4().hex[:12]}"
 
 
+@dataclass(frozen=True)
+class _ReplyResolution:
+    """The final tutor reply and the sentences still to be spoken after the streamed ones."""
+
+    say: str
+    new_sentences: tuple[str, ...] = ()
+    rewrote: bool = False
+    used_fallback: bool = False
+    # True only when nothing of the turn was spoken yet and the whole reply is replaced.
+    replaces_reply: bool = False
+
+
+def _split_sentences(text: str) -> tuple[str, ...]:
+    """Split speech markup into sentences the way the streaming path does."""
+    buffer = SentenceBuffer()
+    return tuple([*buffer.push(text), *buffer.flush()])
+
+
+def _scripted_continuation(ctx: _TurnContext, state: ConductorState) -> tuple[str, ...]:
+    """A safe scripted line that asks for the next step, or nothing if it fails the guard."""
+    say = scripted_fallback_say(ctx.plan, state, None)
+    if not check_tutor_speech(say, ctx.allowed_vocab).ok:
+        return ()
+    return _split_sentences(say)
+
+
 class LiveSessionService:
     """Application service for live conversational lessons."""
 
@@ -385,22 +520,194 @@ class LiveSessionService:
         source: ErrorSource = "text",
         is_opening: bool = False,
     ) -> AsyncIterator[LiveStreamEvent]:
-        ctx = await run_in_threadpool(self._load_turn_context_sync, learner_id, session_id)
-        if ctx.state.completed:
-            raise SessionCompletedError(f"Live session {session_id!r} is already completed")
-
-        now = self._clock()
-        current_item = ctx.plan.current_item(ctx.state)
+        timer = _TurnTimer()
+        ctx = await self._load_open_context(learner_id, session_id)
         evaluation: AnswerEvaluation | None = None
         if not is_opening:
+            evaluation_started = time.perf_counter()
             evaluation = await self._evaluate_learner_turn(
                 ctx=ctx,
-                item=current_item,
+                item=ctx.plan.current_item(ctx.state),
                 learner_text=learner_text,
                 source=source,
             )
+            timer.record("evaluate", (time.perf_counter() - evaluation_started) * 1000)
+        async for event in self._run_turn(
+            learner_id=learner_id,
+            ctx=ctx,
+            learner_text=learner_text,
+            source=source,
+            is_opening=is_opening,
+            evaluation=evaluation,
+            timer=timer,
+        ):
+            yield event
 
+    async def stream_audio_turn(
+        self,
+        learner_id: str,
+        session_id: str,
+        clip: AudioClip,
+        *,
+        stt: SpeechToText,
+        scorer: CandidateScorer | None,
+        unsure_margin: float,
+    ) -> AsyncIterator[LiveStreamEvent]:
+        """A spoken turn: transcribe and (for a drill with known-wrong answers) phoneme-score the
+        clip at the same time, then grade by the phoneme verdict when the answer is an attempt."""
+        timer = _TurnTimer()
+        ctx = await self._load_open_context(learner_id, session_id)
+        item = ctx.plan.current_item(ctx.state)
+        common_errors = common_errors_for_lesson(ctx.plan.lesson, ctx.skills_by_id)
+        candidates = (
+            drill_candidates(item.expected, item.wrong_answers, common_errors)
+            if item is not None
+            else None
+        )
+        transcript, verdict = await self._listen(
+            session_id, clip, stt, scorer, candidates, unsure_margin, timer
+        )
+        text = transcript.text
+        yield LiveTranscriptEvent(
+            text=text,
+            stt_ms=timer.timings_ms["stt"],
+            check_ms=timer.timings_ms.get("check"),
+        )
+        if not text.strip():
+            yield LiveNoSpeechEvent()
+            return
+
+        evaluation_started = time.perf_counter()
+        evaluation = None
+        if verdict is not None and candidates is not None and item is not None:
+            evaluation = self._evaluate_spoken_drill(
+                ctx=ctx,
+                item=item,
+                transcript=text,
+                candidates=candidates,
+                verdict=verdict,
+                common_errors=common_errors,
+            )
+        if evaluation is None:
+            evaluation = await self._evaluate_learner_turn(
+                ctx=ctx, item=item, learner_text=text, source="speech"
+            )
+        timer.record("evaluate", (time.perf_counter() - evaluation_started) * 1000)
+        async for event in self._run_turn(
+            learner_id=learner_id,
+            ctx=ctx,
+            learner_text=text,
+            source="speech",
+            is_opening=False,
+            evaluation=evaluation,
+            timer=timer,
+        ):
+            yield event
+
+    async def _load_open_context(self, learner_id: str, session_id: str) -> _TurnContext:
+        ctx = await run_in_threadpool(self._load_turn_context_sync, learner_id, session_id)
+        if ctx.state.completed:
+            raise SessionCompletedError(f"Live session {session_id!r} is already completed")
+        return ctx
+
+    async def _listen(
+        self,
+        session_id: str,
+        clip: AudioClip,
+        stt: SpeechToText,
+        scorer: CandidateScorer | None,
+        candidates: DrillCandidates | None,
+        unsure_margin: float,
+        timer: _TurnTimer,
+    ) -> tuple[Transcript, DrillVerdict | None]:
+        """Transcribe and score the clip concurrently in worker threads, recording both times."""
+        if scorer is None or candidates is None:
+            transcript, stt_ms = await self._transcribe(session_id, clip, stt)
+            timer.record("stt", stt_ms)
+            return transcript, None
+        (transcript, stt_ms), scored = await asyncio.gather(
+            self._transcribe(session_id, clip, stt),
+            self._score(session_id, clip, scorer, candidates),
+        )
+        timer.record("stt", stt_ms)
+        if scored is None:
+            return transcript, None
+        scores, check_ms = scored
+        timer.record("check", check_ms)
+        return transcript, decide_drill_answer(candidates, scores.log_likelihoods, unsure_margin)
+
+    @staticmethod
+    async def _transcribe(
+        session_id: str, clip: AudioClip, stt: SpeechToText
+    ) -> tuple[Transcript, float]:
+        try:
+            return await _run_blocking_timed(stt.transcribe, clip)
+        except Exception as exc:  # any model failure ends the turn with one message
+            logger.warning("live_turn STT failed session=%s: %s", session_id, exc)
+            raise SpeechRecognitionFailedError from exc
+
+    @staticmethod
+    async def _score(
+        session_id: str, clip: AudioClip, scorer: CandidateScorer, candidates: DrillCandidates
+    ) -> tuple[CandidateScores, float] | None:
+        """Phoneme scores and their time, or ``None``: a failing checker only costs the verdict."""
+        try:
+            return await _run_blocking_timed(scorer.score, clip, candidates.all)
+        except Exception as exc:  # the transcript path still grades the answer
+            logger.warning("live_turn drill checker failed session=%s: %s", session_id, exc)
+            return None
+
+    def _evaluate_spoken_drill(
+        self,
+        *,
+        ctx: _TurnContext,
+        item: PhaseItem,
+        transcript: str,
+        candidates: DrillCandidates,
+        verdict: DrillVerdict,
+        common_errors: Sequence[CommonError],
+    ) -> AnswerEvaluation | None:
+        """The phoneme verdict as an evaluation, or ``None`` when the transcript is not an answer
+        to this drill (help request, English, a side remark): those take the normal path."""
+        if (
+            is_help_request(transcript)
+            or looks_like_english_answer(transcript, ctx.allowed_vocab)
+            or not is_drill_attempt(transcript, candidates)
+        ):
+            return None
+        return evaluation_from_drill_verdict(
+            verdict,
+            expected=item.expected,
+            wrong_answers=item.wrong_answers,
+            common_errors=common_errors,
+            skill_spec=_skill_spec_for(ctx, item),
+            session_id=ctx.state.session_id,
+            exercise_id=item.exercise_id,
+            source="speech",
+            error_id_factory=_error_id_factory,
+        )
+
+    async def _run_turn(
+        self,
+        *,
+        learner_id: str,
+        ctx: _TurnContext,
+        learner_text: str,
+        source: ErrorSource,
+        is_opening: bool,
+        evaluation: AnswerEvaluation | None,
+        timer: _TurnTimer,
+    ) -> AsyncIterator[LiveStreamEvent]:
+        """Stream the tutor's reply to an evaluated turn, then advance and persist the session."""
+        session_id = ctx.state.session_id
+        now = self._clock()
+        current_item = ctx.plan.current_item(ctx.state)
         last_answer_wrong = evaluation is not None and evaluation.correct is False
+        # Preview the brain's own move so the reply can lead into what comes next. Evaluation
+        # drives every move that matters here; LLM actions are only hints.
+        preview = advance_conductor(
+            ctx.plan, ctx.state, evaluation, (), now=now, is_opening=is_opening
+        )
         briefing = build_turn_briefing(
             plan=ctx.plan,
             state=ctx.state,
@@ -408,13 +715,14 @@ class LiveSessionService:
             evaluation=evaluation,
             active_patterns=ctx.active_patterns,
             skill_specs=ctx.lesson_skills,
+            next_step=format_next_step(ctx.plan, ctx.state, preview, is_opening=is_opening),
         )
 
         # Stream the tutor's reply, checking each completed sentence before emitting it for TTS.
         raw_reply: TutorTurnReply | None = None
         streamed_deltas: list[str] = []
         sentence_buf = SentenceBuffer()
-        emitted_sentences = 0
+        spoken: list[str] = []
         guard_clean_so_far = True
         ttft_ms: float | None = None
         started = time.perf_counter()
@@ -426,6 +734,7 @@ class LiveSessionService:
                         raw_delta = event[1]
                         if ttft_ms is None and raw_delta:
                             ttft_ms = (time.perf_counter() - started) * 1000
+                            timer.mark("first_delta")
                         clean_delta = strip_markdown(raw_delta) if "**" in raw_delta else raw_delta
                         streamed_deltas.append(raw_delta)
                         yield LiveDeltaEvent(text=clean_delta)
@@ -435,11 +744,12 @@ class LiveSessionService:
                             check = check_tutor_speech(
                                 sentence,
                                 ctx.allowed_vocab,
-                                last_answer_wrong=(last_answer_wrong and emitted_sentences == 0),
+                                last_answer_wrong=(last_answer_wrong and not spoken),
                             )
                             if check.ok:
-                                yield LiveSentenceEvent(index=emitted_sentences, markup=sentence)
-                                emitted_sentences += 1
+                                timer.mark("first_sentence")
+                                yield LiveSentenceEvent(index=len(spoken), markup=sentence)
+                                spoken.append(sentence)
                             else:
                                 guard_clean_so_far = False
                     else:
@@ -448,59 +758,31 @@ class LiveSessionService:
                 logger.warning("live_turn LLM error session=%s: %s", session_id, exc)
                 raw_reply = None
 
-        # Validate the full reply, retry once with tutor_rewrite, then scripted fallback.
-        guard_rewrote = False
-        used_fallback = False
+        # Validate the reply; what was already spoken is never taken back.
         raw_actions: tuple[TutorAction, ...] = raw_reply.actions if raw_reply is not None else ()
-        candidate_say = raw_reply.say if raw_reply is not None else ""
-
-        if candidate_say:
-            full_check = check_tutor_speech(
-                candidate_say,
-                ctx.allowed_vocab,
-                last_answer_wrong=last_answer_wrong,
-            )
-            if full_check.ok:
-                final_say = candidate_say
-            else:
-                logger.info(
-                    "live_turn guard violation session=%s issues=%d",
-                    session_id,
-                    len(full_check.issues),
-                )
-                rewritten = await self._attempt_rewrite(
-                    original_say=candidate_say,
-                    issues=full_check.issues,
-                    ctx=ctx,
-                    last_answer_wrong=last_answer_wrong,
-                )
-                if rewritten is not None:
-                    final_say = rewritten
-                    guard_rewrote = True
-                else:
-                    final_say = scripted_fallback_say(ctx.plan, ctx.state, evaluation)
-                    used_fallback = True
-        else:
-            final_say = scripted_fallback_say(ctx.plan, ctx.state, evaluation)
-            used_fallback = True
-
+        resolution = await self._resolve_reply(
+            ctx=ctx,
+            evaluation=evaluation,
+            preview_state=preview.state,
+            spoken=spoken,
+            trailing=sentence_buf.flush(),
+            candidate_say=raw_reply.say if raw_reply is not None else "",
+            guard_clean_so_far=guard_clean_so_far,
+            last_answer_wrong=last_answer_wrong,
+        )
+        guard_rewrote = resolution.rewrote
+        used_fallback = resolution.used_fallback
         # Strip any residual markdown defensively before anything reaches the client or TTS.
-        final_say = strip_markdown(final_say)
+        final_say = strip_markdown(resolution.say)
 
-        # Emit either remaining buffered sentences or a clean replacement when rewritten/fallback.
-        if guard_rewrote or used_fallback or not guard_clean_so_far:
+        if resolution.replaces_reply:
             if streamed_deltas:
                 yield LiveReplaceEvent(say=final_say)
             else:
                 yield LiveDeltaEvent(text=final_say)
-            repl_buf = SentenceBuffer()
-            repl_sentences = repl_buf.push(final_say) + repl_buf.flush()
-            for idx, sentence in enumerate(repl_sentences):
-                yield LiveSentenceEvent(index=idx, markup=sentence)
-        else:
-            for trailing in sentence_buf.flush():
-                yield LiveSentenceEvent(index=emitted_sentences, markup=trailing)
-                emitted_sentences += 1
+        for idx, sentence in enumerate(resolution.new_sentences, start=len(spoken)):
+            timer.mark("first_sentence")
+            yield LiveSentenceEvent(index=idx, markup=sentence)
 
         # A tutor-made table or example list must use taught German only, like its speech.
         raw_actions, dropped_visuals = keep_level_safe_visuals(raw_actions, ctx.allowed_vocab)
@@ -571,6 +853,8 @@ class LiveSessionService:
                 correct=evaluation.correct,
                 checked_by=evaluation.checked_by,
                 error_count=len(evaluation.errors),
+                heard=evaluation.heard,
+                target=evaluation.target,
             )
             if evaluation is not None
             else None
@@ -583,6 +867,15 @@ class LiveSessionService:
             phases=_build_phase_statuses(final_state.phase, final_state.completed),
             evaluation=eval_view,
         )
+        timer.record("total", timer.elapsed_ms())
+        logger.info(
+            format_turn_log(
+                session_id,
+                source,
+                evaluation.checked_by if evaluation is not None else "none",
+                timer.timings_ms,
+            )
+        )
         yield LiveDoneEvent(
             session_id=session_id,
             phase=final_state.phase,
@@ -592,6 +885,7 @@ class LiveSessionService:
             ttft_ms=ttft_ms,
             guard_rewrote=guard_rewrote,
             used_fallback=used_fallback,
+            timings_ms=dict(timer.timings_ms),
         )
 
     async def _stream_or_generate(
@@ -625,11 +919,7 @@ class LiveSessionService:
         source: ErrorSource,
     ) -> AnswerEvaluation:
         phase = ctx.state.phase
-        skill_spec = (
-            ctx.skills_by_id.get(item.skill_id)
-            if item is not None and item.skill_id is not None
-            else (ctx.lesson_skills[0] if ctx.lesson_skills else None)
-        )
+        skill_spec = _skill_spec_for(ctx, item)
         common_errors = common_errors_for_lesson(ctx.plan.lesson, ctx.skills_by_id)
         allow_open = phase == "free_use" or (phase == "warmup" and bool(ctx.plan.warmup_patterns))
 
@@ -761,6 +1051,139 @@ class LiveSessionService:
             last_answer_wrong=last_answer_wrong,
         )
         return rewrite.say if recheck.ok else None
+
+    async def _resolve_reply(
+        self,
+        *,
+        ctx: _TurnContext,
+        evaluation: AnswerEvaluation | None,
+        preview_state: ConductorState,
+        spoken: Sequence[str],
+        trailing: Sequence[str],
+        candidate_say: str,
+        guard_clean_so_far: bool,
+        last_answer_wrong: bool,
+    ) -> _ReplyResolution:
+        """Decide the final reply and which sentences still go out after the streamed ones."""
+        full_check = (
+            check_tutor_speech(
+                candidate_say, ctx.allowed_vocab, last_answer_wrong=last_answer_wrong
+            )
+            if candidate_say
+            else None
+        )
+        if full_check is not None and full_check.ok and guard_clean_so_far:
+            return _ReplyResolution(say=candidate_say, new_sentences=tuple(trailing))
+        if spoken:
+            return await self._continue_after_speech(
+                ctx=ctx,
+                preview_state=preview_state,
+                spoken=spoken,
+                candidate_say=candidate_say,
+                issue_count=len(full_check.issues) if full_check is not None else 0,
+            )
+        return await self._replace_unspoken_reply(
+            ctx=ctx,
+            evaluation=evaluation,
+            candidate_say=candidate_say,
+            issues=full_check.issues if full_check is not None else (),
+            last_answer_wrong=last_answer_wrong,
+        )
+
+    async def _replace_unspoken_reply(
+        self,
+        *,
+        ctx: _TurnContext,
+        evaluation: AnswerEvaluation | None,
+        candidate_say: str,
+        issues: Sequence[str],
+        last_answer_wrong: bool,
+    ) -> _ReplyResolution:
+        """Nothing was spoken yet, so the whole reply may be rewritten or replaced."""
+        if not candidate_say:
+            say = scripted_fallback_say(ctx.plan, ctx.state, evaluation)
+            return _ReplyResolution(
+                say=say,
+                new_sentences=_split_sentences(say),
+                used_fallback=True,
+                replaces_reply=True,
+            )
+        if issues:
+            logger.info(
+                "live_turn guard violation session=%s issues=%d", ctx.state.session_id, len(issues)
+            )
+            rewritten = await self._attempt_rewrite(
+                original_say=candidate_say,
+                issues=issues,
+                ctx=ctx,
+                last_answer_wrong=last_answer_wrong,
+            )
+            if rewritten is not None:
+                return _ReplyResolution(
+                    say=rewritten,
+                    new_sentences=_split_sentences(rewritten),
+                    rewrote=True,
+                    replaces_reply=True,
+                )
+            say = scripted_fallback_say(ctx.plan, ctx.state, evaluation)
+            return _ReplyResolution(
+                say=say,
+                new_sentences=_split_sentences(say),
+                used_fallback=True,
+                replaces_reply=True,
+            )
+        return _ReplyResolution(
+            say=candidate_say, new_sentences=_split_sentences(candidate_say), replaces_reply=True
+        )
+
+    async def _continue_after_speech(
+        self,
+        *,
+        ctx: _TurnContext,
+        preview_state: ConductorState,
+        spoken: Sequence[str],
+        candidate_say: str,
+        issue_count: int,
+    ) -> _ReplyResolution:
+        """Keep the spoken prefix; fix, replace or drop only the rest of the reply."""
+        prefix = " ".join(spoken)
+        remainder = _split_sentences(candidate_say)[len(spoken) :] if candidate_say else None
+        if remainder is not None and not remainder:
+            logger.info(
+                "live_turn reply already spoken session=%s issues=%d",
+                ctx.state.session_id,
+                issue_count,
+            )
+            return _ReplyResolution(say=prefix)
+        continuation: tuple[str, ...] = ()
+        rewrote = False
+        if remainder is not None:
+            remainder_text = " ".join(remainder)
+            check = check_tutor_speech(remainder_text, ctx.allowed_vocab)
+            if check.ok:
+                continuation = tuple(remainder)
+            else:
+                rewritten = await self._attempt_rewrite(
+                    original_say=remainder_text,
+                    issues=check.issues,
+                    ctx=ctx,
+                    last_answer_wrong=False,
+                )
+                if rewritten is not None:
+                    continuation = _split_sentences(rewritten)
+                    rewrote = True
+        if continuation:
+            return _ReplyResolution(
+                say=f"{prefix} {' '.join(continuation)}",
+                new_sentences=continuation,
+                rewrote=rewrote,
+            )
+        scripted = _scripted_continuation(ctx, preview_state)
+        return _ReplyResolution(
+            say=f"{prefix} {' '.join(scripted)}" if scripted else prefix,
+            new_sentences=scripted,
+            used_fallback=bool(scripted),
+        )
 
     async def _write_session_summary(
         self,

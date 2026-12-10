@@ -13,7 +13,13 @@ export type SpeechCaptureStatus = "idle" | "starting" | "listening" | "thinking"
 
 export interface UseSpeechCaptureOptions {
   readonly apiClient: ApiClient;
-  readonly onTranscript: (text: string) => void;
+  /** Receives the cleaned transcript from POST /api/stt; unused when `onAudio` is set. */
+  readonly onTranscript?: (text: string) => void;
+  /**
+   * When set, the encoded 16 kHz mono WAV goes to this callback instead of POST /api/stt
+   * (the caller uploads it itself and shows its own thinking state); status returns to "idle".
+   */
+  readonly onAudio?: (wav: Blob) => void;
   readonly onListeningStart?: () => void;
 }
 
@@ -29,11 +35,13 @@ export interface SpeechCaptureState {
 
 /**
  * Manages microphone recording (Silero VAD + push-to-talk), stops all playing audio on mic start,
- * encodes 16 kHz mono WAV, uploads to POST /api/stt, and delivers raw transcripts.
+ * encodes 16 kHz mono WAV, and either hands it to `onAudio` or uploads it to POST /api/stt and
+ * delivers the raw transcript.
  */
 export function useSpeechCapture({
   apiClient,
   onTranscript,
+  onAudio,
   onListeningStart,
 }: UseSpeechCaptureOptions): SpeechCaptureState {
   const { stopAll } = useAudioPlayback();
@@ -47,11 +55,16 @@ export function useSpeechCapture({
   const runIdRef = useRef(0);
   const mountedRef = useRef(true);
   const onTranscriptRef = useRef(onTranscript);
+  const onAudioRef = useRef(onAudio);
   const onListeningStartRef = useRef(onListeningStart);
 
   useEffect(() => {
     onTranscriptRef.current = onTranscript;
   }, [onTranscript]);
+
+  useEffect(() => {
+    onAudioRef.current = onAudio;
+  }, [onAudio]);
 
   useEffect(() => {
     onListeningStartRef.current = onListeningStart;
@@ -91,6 +104,13 @@ export function useSpeechCapture({
 
       try {
         const wavBlob = encodeWav16kMono(samples);
+        const handOff = onAudioRef.current;
+        if (handOff !== undefined) {
+          uploadAbortRef.current = null;
+          setStatus("idle");
+          handOff(wavBlob);
+          return;
+        }
         const result = await apiClient.transcribeSpeech(wavBlob, controller.signal);
         if (!isCurrent()) {
           return;
@@ -103,7 +123,7 @@ export function useSpeechCapture({
           setError("Didn't catch any words. Try speaking a little louder, or type below.");
           return;
         }
-        onTranscriptRef.current(cleaned);
+        onTranscriptRef.current?.(cleaned);
       } catch (err) {
         if (!isCurrent()) {
           return;

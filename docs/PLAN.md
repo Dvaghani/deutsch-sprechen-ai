@@ -12,7 +12,7 @@ One phase at a time. Each phase ends with the full `check` command passing, a re
 | 4b. Lesson proofreading and narration scripts | done |
 | 5. Web app shell and writing drill | done |
 | 6. The tutor brain teaches a lesson live | in progress |
-| 7. Voice polish and the drill checker | not started |
+| 7. Voice polish and the drill checker | in progress |
 | 8. The brain across the whole curriculum | not started |
 
 Update the status column at the end of each phase.
@@ -109,6 +109,16 @@ The original idea: the LLM holds the curriculum as guidance and teaches me in a 
 
 - Measure and cut the spoken round trip: streaming STT if needed, a faster live LLM (Gemini on Vertex or self-hosted Gemma 4), starting TTS on the first sentence, barge-in.
 - The phoneme CTC drill-answer checker (`wav2vec2-lv-60-espeak-cv-ft` + `espeak-ng`) inside live drills, with soft feedback on hard-to-hear pairs and immediate repetition of the corrected sentence.
+
+Built:
+
+- [x] **Drill rules (pure domain):** `backend/app/domain/drill_check.py` builds the candidates (expected, item wrong answers and curated common errors, at most 8), knows hard-to-hear pairs, turns phoneme log-likelihoods into a `correct` / `incorrect` / `unsure` verdict (margin `TUTOR_DRILL_UNSURE_MARGIN_NATS`, default 2.0) and guards against scoring a side remark as an answer.
+- [x] **Evaluation:** `AnswerEvaluation` gains kind `unsure`, `checked_by="phoneme"`, `heard` and `target`; an unsure answer never advances the item, counts as an attempt or breaks the streak; `tutor_turn.md` version 3 and the scripted fallback ask "did you mean ...?" and for one repetition.
+- [x] **`POST /api/live/sessions/{id}/turn-audio`:** one request per spoken answer; STT and phoneme scoring run in parallel worker threads, the phoneme verdict overrides the transcript for drill grading (and skips the `mistake_check` LLM call), SSE `transcript` / `no_speech` events and `done.timings_ms`, one `live_turn` log line per turn. The scorer loads once at startup (`TUTOR_DRILL_CHECKER`, `off` to skip); ADR 0006.
+- [x] **Measuring:** `make live-roundtrip` times a spoken turn on the laptop with the real STT, checker and live LLM (throw-away database).
+- [x] **Front end:** spoken live turns post the WAV to `/turn-audio` (`useSpeechCapture` `onAudio`, `apiClient.streamLiveAudioTurn`); the learner message appears when the `transcript` event arrives; `no_speech` shows a hint; on an unsure answer the check card offers "Play my answer" (kept in memory only) and "Hear it correctly" (TTS on click only); after a confident wrong answer only "Play my answer", so self-correction stays possible.
+- [x] **Measured** (`make live-roundtrip`, Google STT, `claude -p` sonnet, median from the server receiving the audio): tutor's first word 2.3 s with the phoneme verdict against 4.1 s on the old transcript + `mistake_check` path (STT 0.9-1.1 s and check about 1.1 s in parallel, no LLM check, LLM first word about 1.05 s). The browser adds the 1.2 s VAD end-of-turn wait and the first sentence's TTS. Details in ADR 0006.
+- [ ] Not done: Smart Turn v3 (end-of-turn model instead of the fixed 1.2 s silence), Google streaming TTS for the first sentence, a faster live LLM (needs paid GCP billing).
 
 **Done when** a live drill uses the phoneme checker and the round-trip time on my laptop is measured and reported.
 

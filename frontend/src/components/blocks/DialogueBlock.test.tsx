@@ -1,10 +1,11 @@
 import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import type { ComponentProps } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { createApiClient } from "../../api/client";
 import { AudioPlaybackProvider } from "../../contexts/AudioPlaybackProvider";
 import { DialogueBlockSchema, type DialogueBlock as DialogueBlockData } from "../../domain/schemas";
-import { DialogueBlock } from "./DialogueBlock";
+import { COMPACT_DIALOGUE_MIN_LINES, DialogueBlock } from "./DialogueBlock";
 
 class FakeAudio {
   static instances: FakeAudio[] = [];
@@ -54,7 +55,7 @@ const BLOCK: DialogueBlockData = DialogueBlockSchema.parse({
   ],
 });
 
-function setup() {
+function setup(props: Partial<ComponentProps<typeof DialogueBlock>> = {}) {
   const requested: string[] = [];
   const fetchMock = vi.fn<typeof fetch>((input) => {
     requested.push(
@@ -70,7 +71,7 @@ function setup() {
   const apiClient = createApiClient({ fetchImpl: fetchMock });
   const view = render(
     <AudioPlaybackProvider apiClient={apiClient}>
-      <DialogueBlock block={BLOCK} />
+      <DialogueBlock block={BLOCK} {...props} />
     </AudioPlaybackProvider>,
   );
   return { requested, ...view };
@@ -188,5 +189,74 @@ describe("DialogueBlock voices", () => {
     unmount();
 
     expect(FakeAudio.instances[0]?.paused).toBe(true);
+  });
+
+  it("calls onConversationFinished once after the last line ends, never after Stop", async () => {
+    const onFinished = vi.fn();
+    setup({ onConversationFinished: onFinished });
+
+    fireEvent.click(screen.getByRole("button", { name: "Play conversation" }));
+    for (let index = 0; index < 3; index += 1) {
+      await waitFor(() => {
+        expect(FakeAudio.instances).toHaveLength(index + 1);
+      });
+      expect(onFinished).not.toHaveBeenCalled();
+      act(() => {
+        FakeAudio.instances[index]?.emitEnded();
+      });
+    }
+    expect(onFinished).toHaveBeenCalledTimes(1);
+
+    fireEvent.click(screen.getByRole("button", { name: "Play conversation" }));
+    await waitFor(() => {
+      expect(FakeAudio.instances).toHaveLength(4);
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Stop conversation" }));
+    act(() => {
+      FakeAudio.instances[3]?.emitEnded();
+    });
+    expect(FakeAudio.instances).toHaveLength(4);
+    expect(onFinished).toHaveBeenCalledTimes(1);
+  });
+
+  it("uses the compact layout only for long dialogues in the live stage", () => {
+    const longBlock = DialogueBlockSchema.parse({
+      ...BLOCK,
+      lines: Array.from({ length: COMPACT_DIALOGUE_MIN_LINES }, (_, idx) => ({
+        speaker: idx % 2 === 0 ? "Anna" : "Ben",
+        voice: idx % 2 === 0 ? "female" : "male",
+        avatar: null,
+        de: `Satz ${String(idx)}`,
+        en: `Line ${String(idx)}`,
+      })),
+    });
+    const { container, unmount } = setup({ block: longBlock, prominentPlay: true });
+    expect(container.querySelector(".block-dialogue--compact")).not.toBeNull();
+    unmount();
+
+    const slides = setup({ block: longBlock });
+    expect(slides.container.querySelector(".block-dialogue--compact")).toBeNull();
+    slides.unmount();
+
+    const shortLive = setup({ prominentPlay: true });
+    expect(shortLive.container.querySelector(".block-dialogue--compact")).toBeNull();
+  });
+
+  it("with prominentPlay shows one labelled button instead of the icon-only one", async () => {
+    setup({ prominentPlay: true });
+    expect(screen.queryByRole("button", { name: "Play conversation" })).not.toBeInTheDocument();
+    const listen = screen.getByRole("button", { name: "Listen to the conversation" });
+    expect(listen).toHaveTextContent("Listen to the conversation");
+
+    fireEvent.click(listen);
+    await waitFor(() => {
+      expect(FakeAudio.instances).toHaveLength(1);
+    });
+    const stop = screen.getByRole("button", { name: "Stop conversation" });
+    expect(stop).toHaveTextContent("Stop");
+    expect(stop).toHaveAttribute("aria-pressed", "true");
+    fireEvent.click(stop);
+    expect(FakeAudio.instances[0]?.paused).toBe(true);
+    expect(screen.getByRole("button", { name: "Listen to the conversation" })).toBeInTheDocument();
   });
 });

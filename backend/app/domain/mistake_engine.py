@@ -10,12 +10,13 @@ Pure domain logic, no I/O. Answers to drills and checks are compared in code fir
 """
 
 from collections.abc import Callable, Mapping, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Literal
 
 from app.domain.answer_check import check_exact_answer
 from app.domain.base import DomainModel, Text
 from app.domain.content import CommonError, SkillItemSpec
+from app.domain.drill_check import DrillVerdict
 from app.domain.schemas import (
     ErrorCategory,
     ErrorRecord,
@@ -36,6 +37,7 @@ EvaluationKind = Literal[
     "answered_in_english",
     "empty",
     "open",
+    "unsure",
 ]
 
 _HELP_PHRASES: frozenset[str] = frozenset(
@@ -147,7 +149,10 @@ class AnswerEvaluation:
     matched_expected: str | None = None
     errors: tuple[ErrorRecord, ...] = ()
     needs_llm_check: bool = False
-    checked_by: Literal["code", "llm", "none"] = "code"
+    checked_by: Literal["code", "llm", "phoneme", "none"] = "code"
+    # Set by the phoneme drill checker: the candidate sentence it heard and the right one.
+    heard: str | None = None
+    target: str | None = None
 
 
 def is_help_request(text: str) -> bool:
@@ -312,6 +317,46 @@ def evaluate_answer_in_code(
         needs_llm_check=True,
         checked_by="code",
     )
+
+
+def evaluation_from_drill_verdict(
+    verdict: DrillVerdict,
+    *,
+    expected: Sequence[str],
+    wrong_answers: Sequence[str],
+    common_errors: Sequence[CommonError],
+    skill_spec: SkillItemSpec | None,
+    session_id: str,
+    exercise_id: str | None,
+    source: ErrorSource,
+    error_id_factory: Callable[[], str],
+) -> AnswerEvaluation:
+    """Turn a phoneme verdict into an evaluation.
+
+    The heard sentence is one of the candidates, so the code-first comparison gives the right
+    correct or known-wrong record (with its curated rule) without a second implementation.
+    An unsure verdict is neither right nor wrong: it scores nothing and records no error.
+    """
+    if verdict.kind == "unsure":
+        return AnswerEvaluation(
+            kind="unsure",
+            correct=None,
+            checked_by="phoneme",
+            heard=verdict.heard,
+            target=verdict.target,
+        )
+    code_eval = evaluate_answer_in_code(
+        learner_text=verdict.heard,
+        expected=expected,
+        wrong_answers=wrong_answers,
+        common_errors=common_errors,
+        skill_spec=skill_spec,
+        session_id=session_id,
+        exercise_id=exercise_id,
+        source=source,
+        error_id_factory=error_id_factory,
+    )
+    return replace(code_eval, checked_by="phoneme", heard=verdict.heard, target=verdict.target)
 
 
 def sanitize_llm_mistakes(

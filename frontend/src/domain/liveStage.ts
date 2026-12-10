@@ -1,10 +1,14 @@
 import type {
   ActiveCheckView,
+  CheckKind,
   LiveMessage,
   ResolvedBoardItem,
   ShowVisualAction,
   TutorAction,
 } from "./schemas";
+
+/** "current": still on the tutor's board / the active check. "past": kept for review only. */
+export type StageItemStatus = "current" | "past";
 
 export type StageItem =
   | {
@@ -15,13 +19,20 @@ export type StageItem =
   | {
       readonly id: string;
       readonly kind: "block";
+      readonly status: StageItemStatus;
       readonly boardItem: ResolvedBoardItem;
     }
   | {
       readonly id: string;
       readonly kind: "check";
+      readonly status: StageItemStatus;
       readonly check: ActiveCheckView;
     };
+
+/** Most stage items kept per session; the oldest are dropped beyond this to bound memory. */
+export const MAX_STAGE_HISTORY = 40;
+/** Most navigation dots shown at once (a window around the focused item). */
+export const MAX_STAGE_DOTS = 9;
 
 export interface StageState {
   readonly items: readonly StageItem[];
@@ -120,6 +131,7 @@ export function stageStateFromSnapshot(snapshot: {
           upsertAtEnd(items, {
             id: blockItemId(boardItem.slide_index, boardItem.block_index),
             kind: "block",
+            status: "current",
             boardItem,
           });
         }
@@ -128,6 +140,7 @@ export function stageStateFromSnapshot(snapshot: {
           upsertAtEnd(items, {
             id: checkItemId(snapshot.activeCheck.item_id),
             kind: "check",
+            status: "current",
             check: snapshot.activeCheck,
           });
         }
@@ -138,14 +151,14 @@ export function stageStateFromSnapshot(snapshot: {
   for (const boardItem of snapshot.board) {
     const id = blockItemId(boardItem.slide_index, boardItem.block_index);
     if (!items.some((entry) => entry.id === id)) {
-      items.push({ id, kind: "block", boardItem });
+      items.push({ id, kind: "block", status: "current", boardItem });
     }
   }
 
   if (snapshot.activeCheck !== null) {
     const id = checkItemId(snapshot.activeCheck.item_id);
     if (!items.some((entry) => entry.id === id)) {
-      items.push({ id, kind: "check", check: snapshot.activeCheck });
+      items.push({ id, kind: "check", status: "current", check: snapshot.activeCheck });
     }
   }
 
@@ -160,7 +173,9 @@ export function stageStateFromSnapshot(snapshot: {
  * Applies a turn's actions, board, and active check to the stage using the "newest wins" rule:
  * - Each new visual, lesson block, or active check put up this turn is placed at the end and
  *   automatically becomes the focused item.
- * - Cleared check cards are removed once no longer active.
+ * - The whole session stays navigable: a block that left the board and a check that is no longer
+ *   active are kept as "past" items with their last-known content (capped at MAX_STAGE_HISTORY,
+ *   oldest dropped first).
  * - Conversational turns that put up nothing new preserve the learner's current stage selection.
  */
 export function applyTurnActionsToStage(prev: StageState, update: StageTurnUpdate): StageState {
@@ -171,23 +186,20 @@ export function applyTurnActionsToStage(prev: StageState, update: StageTurnUpdat
     boardById.set(blockItemId(entry.slide_index, entry.block_index), entry);
   }
 
-  const items: StageItem[] = [];
-  for (const existing of prev.items) {
+  const items: StageItem[] = prev.items.map((existing): StageItem => {
     if (existing.kind === "check") {
-      if (existing.id === activeCheckId && update.activeCheck !== null) {
-        items.push({ id: existing.id, kind: "check", check: update.activeCheck });
-      }
-      continue;
+      return existing.id === activeCheckId && update.activeCheck !== null
+        ? { id: existing.id, kind: "check", status: "current", check: update.activeCheck }
+        : { ...existing, status: "past" };
     }
     if (existing.kind === "block") {
       const updatedBlock = boardById.get(existing.id);
-      if (updatedBlock !== undefined) {
-        items.push({ id: existing.id, kind: "block", boardItem: updatedBlock });
-      }
-      continue;
+      return updatedBlock !== undefined
+        ? { id: existing.id, kind: "block", status: "current", boardItem: updatedBlock }
+        : { ...existing, status: "past" };
     }
-    items.push(existing);
-  }
+    return existing;
+  });
 
   let nextVisualSeq = prev.nextVisualSeq;
   let hasNewFocus = false;
@@ -206,6 +218,7 @@ export function applyTurnActionsToStage(prev: StageState, update: StageTurnUpdat
         upsertAtEnd(items, {
           id: blockItemId(boardItem.slide_index, boardItem.block_index),
           kind: "block",
+          status: "current",
           boardItem,
         });
         hasNewFocus = true;
@@ -215,6 +228,7 @@ export function applyTurnActionsToStage(prev: StageState, update: StageTurnUpdat
         upsertAtEnd(items, {
           id: checkItemId(update.activeCheck.item_id),
           kind: "check",
+          status: "current",
           check: update.activeCheck,
         });
         hasNewFocus = true;
@@ -225,28 +239,55 @@ export function applyTurnActionsToStage(prev: StageState, update: StageTurnUpdat
   for (const boardItem of update.board) {
     const id = blockItemId(boardItem.slide_index, boardItem.block_index);
     if (!items.some((entry) => entry.id === id)) {
-      items.push({ id, kind: "block", boardItem });
+      items.push({ id, kind: "block", status: "current", boardItem });
       hasNewFocus = true;
     }
   }
 
   if (update.activeCheck !== null && activeCheckId !== null) {
     if (!items.some((entry) => entry.id === activeCheckId)) {
-      items.push({ id: activeCheckId, kind: "check", check: update.activeCheck });
+      items.push({
+        id: activeCheckId,
+        kind: "check",
+        status: "current",
+        check: update.activeCheck,
+      });
       hasNewFocus = true;
     }
   }
 
+  const dropped = Math.max(0, items.length - MAX_STAGE_HISTORY);
+  const kept = dropped > 0 ? items.slice(dropped) : items;
+
   let focusIndex: number;
-  if (items.length === 0) {
+  if (kept.length === 0) {
     focusIndex = -1;
   } else if (hasNewFocus || prev.focusIndex < 0) {
-    focusIndex = items.length - 1;
+    focusIndex = kept.length - 1;
   } else {
-    focusIndex = Math.min(prev.focusIndex, items.length - 1);
+    focusIndex = Math.max(0, Math.min(prev.focusIndex - dropped, kept.length - 1));
   }
 
-  return { items, focusIndex, nextVisualSeq };
+  return { items: kept, focusIndex, nextVisualSeq };
+}
+
+/** The window of item indexes (start inclusive, end exclusive) the navigation dots show. */
+export function stageDotWindow(
+  total: number,
+  focusIndex: number,
+  maxDots = MAX_STAGE_DOTS,
+): { readonly start: number; readonly end: number } {
+  if (total <= maxDots) {
+    return { start: 0, end: Math.max(0, total) };
+  }
+  const focus = Math.max(0, Math.min(total - 1, focusIndex));
+  const start = Math.max(0, Math.min(total - maxDots, focus - Math.floor(maxDots / 2)));
+  return { start, end: start + maxDots };
+}
+
+/** True when the item is a block or check that is no longer on the tutor's board. */
+export function isPastStageItem(item: StageItem): boolean {
+  return item.kind !== "visual" && item.status === "past";
 }
 
 export function setStageFocusIndex(state: StageState, nextIndex: number): StageState {
@@ -343,4 +384,60 @@ export function selectTranscriptWindow(
     totalCount,
     hiddenCount: Math.max(0, totalCount - sliced.length),
   };
+}
+
+/**
+ * Short plain-words label for a recurring-mistake chip, e.g. subtype "question.formal-w-question"
+ * becomes "Formal W-question". Falls back to the pattern's description when it has no subtype.
+ */
+export function focusChipLabel(pattern: {
+  readonly description: string;
+  readonly subtype?: string | null;
+}): string {
+  const subtype = pattern.subtype?.trim() ?? "";
+  if (subtype === "") {
+    return pattern.description;
+  }
+  const segments = subtype.split(".").filter((segment) => segment !== "");
+  const last = segments[segments.length - 1] ?? subtype;
+  const lastWords = splitWords(last);
+  const previous = segments[segments.length - 2];
+  const words =
+    lastWords.length === 1 && previous !== undefined
+      ? [...splitWords(previous), ...lastWords]
+      : lastWords;
+  const label = joinSingleLetters(words).join(" ");
+  return label.charAt(0).toUpperCase() + label.slice(1);
+}
+
+function splitWords(text: string): string[] {
+  return text.split(/[-_\s]+/).filter((word) => word !== "");
+}
+
+/** "w", "question" -> "W-question", so a lone letter never stands as its own word. */
+function joinSingleLetters(words: readonly string[]): string[] {
+  const out: string[] = [];
+  for (let idx = 0; idx < words.length; idx += 1) {
+    const word = words[idx] ?? "";
+    const next = words[idx + 1];
+    if (word.length === 1 && next !== undefined) {
+      out.push(`${word.toUpperCase()}-${next}`);
+      idx += 1;
+    } else {
+      out.push(word);
+    }
+  }
+  return out;
+}
+
+const CHECK_KIND_LABELS: Readonly<Record<CheckKind, string>> = {
+  warmup: "Warm-up",
+  quick_check: "Quick check",
+  say_it: "Say it aloud",
+  drill: "Practice",
+};
+
+/** The small label above a check card on the stage. */
+export function checkKindLabel(kind: CheckKind): string {
+  return CHECK_KIND_LABELS[kind];
 }

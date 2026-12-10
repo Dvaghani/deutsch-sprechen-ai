@@ -847,8 +847,12 @@ export const ResolvedBoardItemSchema = z.strictObject({
 });
 export type ResolvedBoardItem = z.infer<typeof ResolvedBoardItemSchema>;
 
+export const CheckKindSchema = z.enum(["warmup", "quick_check", "say_it", "drill"]);
+export type CheckKind = z.infer<typeof CheckKindSchema>;
+
 export const ActiveCheckViewSchema = z.strictObject({
   item_id: NonEmptyTextSchema,
+  kind: CheckKindSchema.default("quick_check"),
   title: NonEmptyTextSchema,
   prompt_en: NonEmptyTextSchema,
   prompt_de: z.string().nullable().optional().default(null),
@@ -946,8 +950,19 @@ export const LiveEvaluationViewSchema = z.strictObject({
   correct: z.boolean().nullable(),
   checked_by: z.string(),
   error_count: z.number().int().min(0),
+  heard: z.string().nullable().default(null),
+  target: z.string().nullable().default(null),
 });
 export type LiveEvaluationView = z.infer<typeof LiveEvaluationViewSchema>;
+
+export const LiveTranscriptEventSchema = z.strictObject({
+  text: z.string(),
+  stt_ms: z.number(),
+  check_ms: z.number().nullable().default(null),
+});
+export type LiveTranscriptEvent = z.infer<typeof LiveTranscriptEventSchema>;
+
+export const LiveNoSpeechEventSchema = z.strictObject({});
 
 export const LiveDeltaEventSchema = z.strictObject({
   text: z.string(),
@@ -981,6 +996,7 @@ export const LiveDoneEventSchema = z.strictObject({
   ttft_ms: z.number().nullable().optional().default(null),
   guard_rewrote: z.boolean().optional().default(false),
   used_fallback: z.boolean().optional().default(false),
+  timings_ms: z.record(z.string(), z.number()).default({}),
 });
 export type LiveDoneEvent = z.infer<typeof LiveDoneEventSchema>;
 

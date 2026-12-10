@@ -180,6 +180,18 @@ export class AudioController {
     this.objectUrls.clear();
   };
 
+  /** Drop one fetched clip and revoke its object URL (e.g. a replaced recording of the learner). */
+  forget = (cacheKey: string): void => {
+    const url = this.objectUrls.get(cacheKey);
+    if (url === undefined) {
+      return;
+    }
+    this.objectUrls.delete(cacheKey);
+    if (typeof URL.revokeObjectURL === "function") {
+      URL.revokeObjectURL(url);
+    }
+  };
+
   private isStale(token: number, signal?: AbortSignal): boolean {
     return this.disposed || token !== this.generation || signal?.aborted === true;
   }

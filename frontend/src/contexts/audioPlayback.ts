@@ -21,11 +21,13 @@ export interface AudioPlaybackContextValue {
   /**
    * Play German lines one after the other, each in its own voice, through the same controller
    * (so Stop, Escape and any other clip stop it). ``ownerId(index)`` is the id the controller
-   * reports while line ``index`` is loading or playing.
+   * reports while line ``index`` is loading or playing. ``onComplete`` is called once when the
+   * last line's clip ends naturally (never when stopped or superseded).
    */
   readonly playGermanSequence: (
     lines: readonly SequenceLine[],
     ownerId: (index: number) => string,
+    onComplete?: () => void,
   ) => Promise<void>;
   /**
    * Play mixed-language speech markup via POST /api/speech (e.g. tutor reply).
@@ -38,6 +40,8 @@ export interface AudioPlaybackContextValue {
   readonly supportsOutputSelection: boolean;
   /** Send this and all later clips to the output device ("" = system default); saved locally. */
   readonly setOutputDevice: (deviceId: string) => Promise<void>;
+  /** Drop one fetched clip by its cache key and revoke its object URL. */
+  readonly forgetClip: (cacheKey: string) => void;
   /** Drop every fetched clip, e.g. after the voice changed. Stops playback. */
   readonly clearAudioCache: () => void;
 }
@@ -68,6 +72,7 @@ const NOOP_CONTEXT: AudioPlaybackContextValue = {
   stopAll: () => undefined,
   supportsOutputSelection: false,
   setOutputDevice: () => Promise.resolve(),
+  forgetClip: () => undefined,
   clearAudioCache: () => undefined,
 };
 

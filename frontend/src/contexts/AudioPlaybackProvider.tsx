@@ -80,6 +80,13 @@ export function AudioPlaybackProvider({ apiClient, children }: AudioPlaybackProv
     controller.clearCache();
   }, [controller]);
 
+  const forgetClip = useCallback(
+    (cacheKey: string) => {
+      controller.forget(cacheKey);
+    },
+    [controller],
+  );
+
   const playClip = useCallback(
     (request: AudioPlayRequest): Promise<AudioPlayOutcome> => {
       return controller.play(request);
@@ -106,12 +113,23 @@ export function AudioPlaybackProvider({ apiClient, children }: AudioPlaybackProv
   );
 
   const playGermanSequence = useCallback(
-    async (lines: readonly SequenceLine[], ownerId: (index: number) => string): Promise<void> => {
+    async (
+      lines: readonly SequenceLine[],
+      ownerId: (index: number) => string,
+      onComplete?: () => void,
+    ): Promise<void> => {
       // Each clip starts the next when it ends; stop() never calls onEnded, so it ends the chain.
       const playFrom = async (index: number): Promise<void> => {
         const line = lines[index];
-        const normalized = line === undefined ? "" : normalizeSayText(line.text);
-        if (line === undefined || normalized.length === 0) {
+        if (line === undefined) {
+          // Only reached from the last clip's natural end, never after stop().
+          if (index > 0) {
+            onComplete?.();
+          }
+          return;
+        }
+        const normalized = normalizeSayText(line.text);
+        if (normalized.length === 0) {
           return;
         }
         await controller.play({
@@ -160,6 +178,7 @@ export function AudioPlaybackProvider({ apiClient, children }: AudioPlaybackProv
       stopAll,
       supportsOutputSelection: supportsOutputDeviceSelection(),
       setOutputDevice,
+      forgetClip,
       clearAudioCache,
     }),
     [
@@ -173,6 +192,7 @@ export function AudioPlaybackProvider({ apiClient, children }: AudioPlaybackProv
       playSpeechMarkup,
       stopAll,
       setOutputDevice,
+      forgetClip,
       clearAudioCache,
     ],
   );

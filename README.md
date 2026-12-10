@@ -235,6 +235,14 @@ Click **Start live lesson** on any lesson card (or switch to **Live lesson** in 
 - **Guards & memory:** drills/checks are evaluated in code first (`answer_check`), the LLM mistake engine runs only on other answers with strict `rule_id` validation, German output is checked against the taught vocabulary (`level_guard`) with one rewrite then scripted fallback, markdown is stripped and refused, and mistakes/patterns/mastery/session summaries persist per `learner_id` so errors return in the next session's warm-up.
 - **Eval:** `make tutor-eval` runs the 11 scripted learner scenarios in `eval/tutor/scenarios.json` offline (pass `ARGS="--live --max-scenarios 3 --show"` for the configured live LLM, printing the conversation; in live mode a turn that falls back to a scripted line fails).
 
+## Spoken drills and the drill checker (Phase 7)
+
+A spoken live answer goes to `POST /api/live/sessions/{id}/turn-audio` (a WAV `file`). The server transcribes it and, when the current item has known-wrong answers, scores the expected and wrong sentences against the audio with the phoneme model (`wav2vec2-lv-60-espeak-cv-ft` + `espeak-ng`) at the same time. A confident phoneme verdict grades the answer (right or wrong, with the heard sentence recorded as the mistake) and skips the LLM mistake check; a narrow margin or a hard-to-hear pair (-e/-er, umlauts, final -e/-n) becomes a soft "did you mean ...?" and the item stays open. The reply streams as SSE: `transcript`, then `delta`, `sentence`, `actions`, `done` (with `timings_ms`), or `no_speech` / `error`. The model is loaded once at startup (about 3 s, 2 GB of RAM): set `TUTOR_DRILL_CHECKER=off` to skip it (drills then grade the transcript). `TUTOR_DRILL_UNSURE_MARGIN_NATS` (default 2.0) is the margin. Design: `docs/adr/0006-phoneme-verdict-in-live-drills.md`. In the live screen the VAD-captured WAV goes straight to this endpoint (`streamLiveAudioTurn`); on an unsure or phoneme-flagged answer the check card shows "Play my answer" (the last recording, kept in memory only) and "Hear it correctly" (the target sentence, spoken only on click). In dev builds one `[live-turn]` console line per turn shows `timings_ms` and the browser wait from end of speech to the first tutor sentence event.
+
+```bash
+make live-roundtrip ARGS="--clip eval/stt_errors/01.wav --turns 3"   # real STT, checker and live LLM; throw-away database
+```
+
 ## Attribution and licences
 
 - **wav2vec2-lv-60-espeak-cv-ft** (phoneme model) by Meta AI, Apache-2.0; ONNX export

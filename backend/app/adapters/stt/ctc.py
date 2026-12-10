@@ -32,6 +32,7 @@ from app.ports.speech import (
 logger = logging.getLogger(__name__)
 
 NORMALIZATION_EPSILON = 1e-7  # same as the Hugging Face Wav2Vec2 feature extractor
+ORT_ALLOW_SPINNING = "session.intra_op.allow_spinning"
 
 FloatArray = npt.NDArray[np.float32]
 TextToTargets = Callable[[str], CtcTargets]
@@ -70,6 +71,9 @@ class CtcCandidateScorer:
         started = time.perf_counter()
         options = ort.SessionOptions()
         options.intra_op_num_threads = threads
+        # Idle worker threads sleep instead of spinning, so a finished scoring run does not keep
+        # CPU cores busy while the next step (the tutor LLM subprocess) starts.
+        options.add_session_config_entry(ORT_ALLOW_SPINNING, "0")
         session = ort.InferenceSession(
             str(config.model_path), sess_options=options, providers=["CPUExecutionProvider"]
         )

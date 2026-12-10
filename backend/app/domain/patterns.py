@@ -50,6 +50,43 @@ def pattern_id_for(error: ErrorRecord) -> str:
     return error.pattern_id or derive_pattern_id(error.category, error.subtype, error.rule_id)
 
 
+def plain_label(pattern: Pattern) -> str:
+    """Short plain-words name of a pattern for the learner, e.g. subtype
+    ``question.formal-w-question`` becomes "Formal W-question" (the frontend's
+    ``focusChipLabel`` follows the same rule). Without a subtype, the description is used."""
+    subtype = (pattern.subtype or "").strip()
+    if not subtype:
+        return pattern.description
+    segments = [segment for segment in subtype.split(".") if segment]
+    last_words = _words(segments[-1]) if segments else _words(subtype)
+    words = (
+        [*_words(segments[-2]), *last_words]
+        if len(last_words) == 1 and len(segments) >= 2
+        else last_words
+    )
+    label = " ".join(_join_single_letters(words))
+    return label[:1].upper() + label[1:]
+
+
+def _words(text: str) -> list[str]:
+    return [word for word in re.split(r"[-_\s]+", text) if word]
+
+
+def _join_single_letters(words: list[str]) -> list[str]:
+    """``["w", "question"]`` becomes ``["W-question"]``: a lone letter never stands alone."""
+    out: list[str] = []
+    idx = 0
+    while idx < len(words):
+        word = words[idx]
+        if len(word) == 1 and idx + 1 < len(words):
+            out.append(f"{word.upper()}-{words[idx + 1]}")
+            idx += 2
+        else:
+            out.append(word)
+            idx += 1
+    return out
+
+
 def default_description(error: ErrorRecord) -> str:
     return f"Recurring {error.category} error: {error.subtype}"
 

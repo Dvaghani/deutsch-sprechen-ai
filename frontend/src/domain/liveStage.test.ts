@@ -1,12 +1,23 @@
 import { describe, expect, it } from "vitest";
 
-import type { ActiveCheckView, LiveMessage, ResolvedBoardItem, ShowVisualAction } from "./schemas";
+import {
+  ActiveCheckViewSchema,
+  type ActiveCheckView,
+  type LiveMessage,
+  type ResolvedBoardItem,
+  type ShowVisualAction,
+} from "./schemas";
 import {
   applyTurnActionsToStage,
+  checkKindLabel,
   createEmptyStageState,
+  focusChipLabel,
   resolveStageView,
+  isPastStageItem,
+  MAX_STAGE_HISTORY,
   selectTranscriptWindow,
   setStageFocusIndex,
+  stageDotWindow,
   stageItemLabel,
   stageStateFromSnapshot,
 } from "./liveStage";
@@ -53,6 +64,7 @@ const VISUAL_EXAMPLES: ShowVisualAction = {
 
 const ACTIVE_CHECK: ActiveCheckView = {
   item_id: "chk-1",
+  kind: "quick_check",
   title: "Quick check",
   prompt_en: "Say: I see the dog.",
   prompt_de: null,
@@ -125,18 +137,19 @@ describe("liveStage newest-wins focus rules", () => {
       item: { kind: "check", check: ACTIVE_CHECK },
     });
 
-    // Turn 4: check finishes (activeCheck becomes null) -> stale check is removed cleanly.
+    // Turn 4: check finishes (activeCheck becomes null) -> the check stays as a past item.
     state = applyTurnActionsToStage(state, {
       actions: [{ type: "record_attempt", item_id: "chk-1", correct: true }],
       board: [BLOCK_0],
       activeCheck: null,
     });
-    expect(state.items).toHaveLength(2);
+    expect(state.items).toHaveLength(3);
+    expect(state.items[2]).toMatchObject({ kind: "check", status: "past", check: ACTIVE_CHECK });
     expect(resolveStageView(state, false)).toMatchObject({
       mode: "item",
-      index: 1,
-      total: 2,
-      item: { kind: "visual", visual: VISUAL_TABLE },
+      index: 2,
+      total: 3,
+      item: { kind: "check", status: "past" },
     });
   });
 
@@ -218,6 +231,103 @@ describe("liveStage newest-wins focus rules", () => {
   });
 });
 
+describe("stage history", () => {
+  function boardItem(index: number): ResolvedBoardItem {
+    return {
+      slide_index: index,
+      block_index: 0,
+      slide_title: `Slide ${String(index)}`,
+      block: { type: "callout", tone: "tip", text_en: `Tip ${String(index)}` },
+    };
+  }
+
+  function showBlock(state: ReturnType<typeof createEmptyStageState>, index: number) {
+    return applyTurnActionsToStage(state, {
+      actions: [{ type: "show_block", slide_index: index, block_index: 0 }],
+      board: [boardItem(index)],
+      activeCheck: null,
+    });
+  }
+
+  it("keeps blocks that left the board as past items with their last content", () => {
+    let state = createEmptyStageState();
+    for (let idx = 0; idx < 6; idx += 1) {
+      state = showBlock(state, idx);
+    }
+    expect(state.items).toHaveLength(6);
+    expect(state.items.map(stageItemLabel)[0]).toBe("Slide 0");
+    expect(state.items[0]).toMatchObject({ kind: "block", status: "past" });
+    expect(state.items[5]).toMatchObject({ kind: "block", status: "current" });
+    expect(state.items.map(isPastStageItem)).toEqual([true, true, true, true, true, false]);
+  });
+
+  it("makes a past block current again when it is re-shown, moving it to the end", () => {
+    let state = createEmptyStageState();
+    state = showBlock(state, 0);
+    state = showBlock(state, 1);
+    state = showBlock(state, 0);
+    expect(state.items.map(stageItemLabel)).toEqual(["Slide 1", "Slide 0"]);
+    expect(state.items[1]).toMatchObject({ status: "current" });
+    expect(state.focusIndex).toBe(1);
+  });
+
+  it("marks a finished check as past and keeps its last content", () => {
+    let state = applyTurnActionsToStage(createEmptyStageState(), {
+      actions: [{ type: "ask_check", item_id: "chk-1" }],
+      board: [],
+      activeCheck: ACTIVE_CHECK,
+    });
+    expect(state.items[0]).toMatchObject({ kind: "check", status: "current" });
+    state = applyTurnActionsToStage(state, { actions: [], board: [], activeCheck: null });
+    expect(state.items[0]).toMatchObject({ kind: "check", status: "past", check: ACTIVE_CHECK });
+  });
+
+  it("caps history and focuses the newest item when something new arrives", () => {
+    let state = createEmptyStageState();
+    for (let idx = 0; idx < MAX_STAGE_HISTORY; idx += 1) {
+      state = showBlock(state, idx);
+    }
+    state = applyTurnActionsToStage(state, {
+      actions: [VISUAL_TABLE],
+      board: [boardItem(MAX_STAGE_HISTORY - 1)],
+      activeCheck: null,
+    });
+    expect(state.items).toHaveLength(MAX_STAGE_HISTORY);
+    expect(state.items[0]?.id).toBe("block:1:0");
+    expect(state.focusIndex).toBe(MAX_STAGE_HISTORY - 1);
+  });
+
+  it("keeps the selected item when the oldest are dropped by the cap", () => {
+    let state = createEmptyStageState();
+    for (let idx = 0; idx < MAX_STAGE_HISTORY; idx += 1) {
+      state = showBlock(state, idx);
+    }
+    state = setStageFocusIndex(state, 10);
+    const selectedId = state.items[10]?.id;
+    const overflowing: ReturnType<typeof createEmptyStageState> = {
+      ...state,
+      items: [
+        ...state.items,
+        ...state.items.slice(0, 2).map((it) => ({ ...it, id: `x:${it.id}` })),
+      ],
+    };
+    const capped = applyTurnActionsToStage(overflowing, {
+      actions: [],
+      board: [],
+      activeCheck: null,
+    });
+    expect(capped.items).toHaveLength(MAX_STAGE_HISTORY);
+    expect(capped.items[capped.focusIndex]?.id).toBe(selectedId);
+  });
+
+  it("windows the navigation dots around the focused item", () => {
+    expect(stageDotWindow(4, 2)).toEqual({ start: 0, end: 4 });
+    expect(stageDotWindow(30, 0)).toEqual({ start: 0, end: 9 });
+    expect(stageDotWindow(30, 15)).toEqual({ start: 11, end: 20 });
+    expect(stageDotWindow(30, 29)).toEqual({ start: 21, end: 30 });
+  });
+});
+
 describe("selectTranscriptWindow", () => {
   const sampleMessages: readonly LiveMessage[] = [
     { role: "tutor", text: "Line one", phase: "warmup", actions: [] },
@@ -263,5 +373,43 @@ describe("selectTranscriptWindow", () => {
     expect(win.hiddenCount).toBe(0);
     expect(win.entries).toHaveLength(5);
     expect(win.entries.every((e) => e.fade === "latest")).toBe(true);
+  });
+});
+
+describe("focusChipLabel", () => {
+  it.each([
+    ["question.formal-w-question", "Formal W-question"],
+    ["verb.incomplete-sentence", "Incomplete sentence"],
+    ["greeting.wellbeing", "Greeting wellbeing"],
+    ["accusative.articles", "Accusative articles"],
+    ["word_order", "Word order"],
+  ])("turns subtype %s into plain words", (subtype, expected) => {
+    expect(focusChipLabel({ description: "Recurring grammar error: x", subtype })).toBe(expected);
+  });
+
+  it("uses the description when there is no subtype", () => {
+    expect(focusChipLabel({ description: "Uses der instead of den", subtype: null })).toBe(
+      "Uses der instead of den",
+    );
+    expect(focusChipLabel({ description: "Uses der instead of den" })).toBe(
+      "Uses der instead of den",
+    );
+  });
+});
+
+describe("check card kicker", () => {
+  it("labels each check kind in plain words", () => {
+    expect(checkKindLabel("warmup")).toBe("Warm-up");
+    expect(checkKindLabel("quick_check")).toBe("Quick check");
+    expect(checkKindLabel("say_it")).toBe("Say it aloud");
+    expect(checkKindLabel("drill")).toBe("Practice");
+  });
+
+  it("defaults a check without a kind to a quick check", () => {
+    const { kind, ...withoutKind } = ACTIVE_CHECK;
+    expect(kind).toBe("quick_check");
+    expect(ActiveCheckViewSchema.parse({ ...withoutKind }).kind).toBe("quick_check");
+    expect(ActiveCheckViewSchema.parse({ ...ACTIVE_CHECK, kind: "warmup" }).kind).toBe("warmup");
+    expect(() => ActiveCheckViewSchema.parse({ ...ACTIVE_CHECK, kind: "lecture" })).toThrow();
   });
 });

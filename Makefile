@@ -12,7 +12,7 @@ export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
 	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency migrate \
-	speak content-check content-load blocks-catalog pictures-manifest pictures app narration-audio lexicon-forms tutor-eval
+	speak content-check content-load blocks-catalog pictures-manifest pictures app narration-audio lexicon-forms tutor-eval live-roundtrip
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -95,6 +95,12 @@ llm-latency:
 # ARGS="--live --max-scenarios 3" to run against Vertex AI Gemini (billed).
 tutor-eval:
 	cd "$(ROOT)" && uv run python backend/scripts/tutor_eval.py $(ARGS)
+
+# Server-side timing of a spoken live turn (real STT, phoneme checker and live LLM; throw-away
+# database). Example: make live-roundtrip ARGS="--clip eval/stt_errors/01.wav --turns 3"
+# --tts also times Google text-to-speech for the first sentence (billed).
+live-roundtrip:
+	cd "$(ROOT)" && uv run python backend/scripts/live_roundtrip.py $(ARGS)
 
 test-integration:
 	cd "$(ROOT)" && uv run pytest -m integration

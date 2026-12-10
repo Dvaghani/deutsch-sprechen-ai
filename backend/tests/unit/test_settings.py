@@ -83,3 +83,25 @@ def test_learner_id_defaults_to_me_and_reads_from_env(monkeypatch: pytest.Monkey
 def test_invalid_learner_id_is_rejected(bad_id: str) -> None:
     with pytest.raises(ValidationError):
         Settings(_env_file=None, learner_id=bad_id)
+
+
+def test_drill_checker_defaults_to_phoneme_with_a_two_nat_margin(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.delenv("TUTOR_DRILL_CHECKER", raising=False)
+    monkeypatch.delenv("TUTOR_DRILL_UNSURE_MARGIN_NATS", raising=False)
+    settings = Settings(_env_file=None)
+    assert settings.drill_checker == "phoneme"
+    assert settings.drill_unsure_margin_nats == 2.0
+
+
+def test_drill_checker_settings_are_validated(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("TUTOR_DRILL_CHECKER", "off")
+    assert Settings(_env_file=None).drill_checker == "off"
+    monkeypatch.setenv("TUTOR_DRILL_CHECKER", "whisper")
+    with pytest.raises(ValidationError):
+        Settings(_env_file=None)
+    monkeypatch.setenv("TUTOR_DRILL_CHECKER", "off")
+    monkeypatch.setenv("TUTOR_DRILL_UNSURE_MARGIN_NATS", "0")
+    with pytest.raises(ValidationError):
+        Settings(_env_file=None)

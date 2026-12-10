@@ -1,6 +1,7 @@
 """FastAPI application factory."""
 
 import logging
+import time
 from collections.abc import AsyncIterator, Callable
 from contextlib import asynccontextmanager
 
@@ -12,6 +13,7 @@ from app.adapters.audio.runtime import AudioRuntime
 from app.adapters.audio.settings_file import AudioChoicesStore
 from app.adapters.db.engine import create_db_engine, create_session_factory
 from app.adapters.llm.factory import create_live_llm, create_llm
+from app.adapters.stt.ctc_models import create_phoneme_scorer
 from app.adapters.stt.factory import create_stt
 from app.adapters.tts.factory import CachingSpeakerFactory
 from app.adapters.tts.usage_log import TtsUsageLog
@@ -31,7 +33,7 @@ from app.api import (
 from app.api.lexicon import build_lexicon_payload
 from app.api.static import mount_frontend
 from app.ports.llm import LLMClient
-from app.ports.speech import MultilingualSpeaker, SpeechToText
+from app.ports.speech import CandidateScorer, MultilingualSpeaker, SpeechToText
 from app.settings import Settings, get_settings
 
 logger = logging.getLogger(__name__)
@@ -47,6 +49,7 @@ def configure_logging(settings: Settings) -> None:
 SpeakerFactory = Callable[[Settings], MultilingualSpeaker]
 SttFactory = Callable[[Settings], SpeechToText]
 LLMFactory = Callable[[Settings], LLMClient]
+DrillScorerFactory = Callable[[Settings], CandidateScorer]
 
 
 def _default_stt_factory(settings: Settings) -> SpeechToText:
@@ -63,6 +66,21 @@ def _build_llm(settings: Settings, factory: LLMFactory) -> LLMClient | None:
         return None
 
 
+def _build_drill_scorer(settings: Settings, factory: DrillScorerFactory) -> CandidateScorer | None:
+    """Load the phoneme drill checker once. Without it (switched off, model or espeak-ng
+    missing) the app still works: drills grade the transcript instead."""
+    if settings.drill_checker == "off":
+        return None
+    started = time.perf_counter()
+    try:
+        scorer = factory(settings)
+    except Exception as exc:  # startup boundary: log it, keep the app available
+        logger.warning("drill checker disabled: %s", exc)
+        return None
+    logger.info("Drill checker loaded in %.1f s", time.perf_counter() - started)
+    return scorer
+
+
 def create_app(
     settings: Settings | None = None,
     *,
@@ -70,6 +88,7 @@ def create_app(
     stt_factory: SttFactory = _default_stt_factory,
     llm_factory: LLMFactory = create_llm,
     live_llm_factory: LLMFactory | None = None,
+    drill_scorer_factory: DrillScorerFactory = create_phoneme_scorer,
 ) -> FastAPI:
     settings = settings or get_settings()
     speaker_factory = speaker_factory or CachingSpeakerFactory()
@@ -80,6 +99,7 @@ def create_app(
         engine = create_db_engine(settings.database_url)
         app.state.session_factory = create_session_factory(engine)
         app.state.learner_id = settings.learner_id
+        app.state.drill_unsure_margin = settings.drill_unsure_margin_nats
         usage_log = TtsUsageLog(settings.tts_usage_log_path)
         app.state.tts_usage_log = usage_log
         # Load the learner dictionary once at startup.
@@ -103,6 +123,9 @@ def create_app(
             app.state.live_llm = app.state.llm
         else:
             app.state.live_llm = await run_in_threadpool(_build_llm, settings, create_live_llm)
+        app.state.drill_scorer = await run_in_threadpool(
+            _build_drill_scorer, settings, drill_scorer_factory
+        )
         logger.info("Application started")
         yield
         engine.dispose()

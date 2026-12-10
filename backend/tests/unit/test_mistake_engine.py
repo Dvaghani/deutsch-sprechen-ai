@@ -1,11 +1,14 @@
 """Unit tests for code-first answer evaluation and LLM mistake sanitization."""
 
 from app.domain.content import CommonError
+from app.domain.drill_check import DrillVerdict, DrillVerdictKind
 from app.domain.mistake_engine import (
+    AnswerEvaluation,
     DetectedError,
     MistakeCheckReply,
     compute_diff_span,
     evaluate_answer_in_code,
+    evaluation_from_drill_verdict,
     is_help_request,
     looks_like_english_answer,
     sanitize_llm_mistakes,
@@ -165,3 +168,50 @@ def test_helpers_help_english_and_diff_span() -> None:
     span = compute_diff_span("Ich habe ein Hund.", "Ich habe einen Hund.")
     assert span is not None
     assert (span.wrong, span.right) == ("ein", "einen")
+
+
+RIGHT = "Ich sehe den Hund."
+WRONG = "Ich sehe der Hund."
+
+
+def _from_verdict(kind: DrillVerdictKind, heard: str) -> AnswerEvaluation:
+    verdict = DrillVerdict(kind=kind, heard=heard, target=RIGHT, margin=5.0, hard_pair=False)
+    return evaluation_from_drill_verdict(
+        verdict,
+        expected=(RIGHT,),
+        wrong_answers=(WRONG,),
+        common_errors=(CommonError(wrong=WRONG, right=RIGHT, note_en="Hund is masculine."),),
+        skill_spec=skill("grammar.accusative.articles", order=120),
+        session_id="s-1",
+        exercise_id="ex-1",
+        source="speech",
+        error_id_factory=_next_id,
+    )
+
+
+def test_phoneme_correct_verdict_is_a_correct_evaluation() -> None:
+    ev = _from_verdict("correct", RIGHT)
+    assert (ev.kind, ev.correct, ev.checked_by) == ("correct", True, "phoneme")
+    assert (ev.heard, ev.target) == (RIGHT, RIGHT)
+    assert ev.errors == ()
+
+
+def test_phoneme_incorrect_verdict_records_the_heard_sentence_with_the_curated_rule() -> None:
+    ev = _from_verdict("incorrect", WRONG)
+    assert (ev.kind, ev.correct, ev.checked_by) == ("incorrect", False, "phoneme")
+    assert (ev.heard, ev.target) == (WRONG, RIGHT)
+    assert len(ev.errors) == 1
+    error = ev.errors[0]
+    assert error.learner_said == WRONG
+    assert error.correct == RIGHT
+    assert error.rule_id == "grammar.accusative.articles"
+    assert error.source == "speech"
+    assert error.explanation_en == "Hund is masculine."
+
+
+def test_phoneme_unsure_verdict_scores_nothing_and_records_no_error() -> None:
+    ev = _from_verdict("unsure", WRONG)
+    assert (ev.kind, ev.correct, ev.checked_by) == ("unsure", None, "phoneme")
+    assert (ev.heard, ev.target) == (WRONG, RIGHT)
+    assert ev.errors == ()
+    assert not ev.needs_llm_check

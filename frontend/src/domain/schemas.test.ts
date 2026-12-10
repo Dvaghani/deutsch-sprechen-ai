@@ -7,6 +7,9 @@ import {
   ExerciseSchema,
   LessonBundleSchema,
   LessonSummaryListSchema,
+  LiveDoneEventSchema,
+  LiveEvaluationViewSchema,
+  LiveTranscriptEventSchema,
   NarrationCueSchema,
   NarrationSchema,
 } from "./schemas";
@@ -271,5 +274,62 @@ describe("Zod schema validation", () => {
         difficulty: 1,
       }).success,
     ).toBe(false);
+  });
+});
+
+describe("live turn event schemas", () => {
+  const oldEvaluation = { kind: "correct", correct: true, checked_by: "llm", error_count: 0 };
+
+  it("parses an old evaluation without heard/target and defaults them to null", () => {
+    const parsed = LiveEvaluationViewSchema.parse(oldEvaluation);
+    expect(parsed.heard).toBeNull();
+    expect(parsed.target).toBeNull();
+  });
+
+  it("parses a phoneme evaluation and an unsure result with null correct", () => {
+    const parsed = LiveEvaluationViewSchema.parse({
+      kind: "unsure",
+      correct: null,
+      checked_by: "phoneme",
+      error_count: 0,
+      heard: "der Hund",
+      target: "den Hund",
+    });
+    expect(parsed.kind).toBe("unsure");
+    expect(parsed.correct).toBeNull();
+    expect(parsed.target).toBe("den Hund");
+  });
+
+  it("still rejects unknown keys on the evaluation", () => {
+    expect(LiveEvaluationViewSchema.safeParse({ ...oldEvaluation, surprise: 1 }).success).toBe(
+      false,
+    );
+  });
+
+  it("parses done events with and without timings_ms", () => {
+    const base = { session_id: "s1", phase: "warmup", completed: false, say: "Gut." };
+    expect(LiveDoneEventSchema.parse(base).timings_ms).toEqual({});
+    expect(
+      LiveDoneEventSchema.parse({ ...base, timings_ms: { stt: 3, total: 9 } }).timings_ms,
+    ).toEqual({
+      stt: 3,
+      total: 9,
+    });
+    expect(LiveDoneEventSchema.safeParse({ ...base, timings_ms: { stt: "x" } }).success).toBe(
+      false,
+    );
+    expect(LiveDoneEventSchema.safeParse({ ...base, extra: 1 }).success).toBe(false);
+  });
+
+  it("parses transcript events with a null or numeric check_ms", () => {
+    expect(
+      LiveTranscriptEventSchema.parse({ text: "hallo", stt_ms: 12, check_ms: null }).check_ms,
+    ).toBeNull();
+    expect(
+      LiveTranscriptEventSchema.parse({ text: "hallo", stt_ms: 12, check_ms: 4 }).check_ms,
+    ).toBe(4);
+    expect(LiveTranscriptEventSchema.safeParse({ text: "x", stt_ms: 1, other: 1 }).success).toBe(
+      false,
+    );
   });
 });

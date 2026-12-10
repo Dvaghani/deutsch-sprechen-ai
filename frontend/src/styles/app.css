@@ -3111,6 +3111,13 @@
   gap: 6px;
   max-height: 215px;
   overflow-y: auto;
+  scrollbar-width: none;
+  /* Older text fades out at the top edge instead of being cut off hard. */
+  mask-image: linear-gradient(to bottom, transparent 0, #000 26px);
+}
+
+.live-transcript__feed::-webkit-scrollbar {
+  display: none;
 }
 
 .live-transcript__feed--expanded {
@@ -3124,11 +3131,6 @@
   font-size: 0.8rem;
   color: var(--text-muted);
   padding: 4px 2px;
-}
-
-.live-transcript__sentinel {
-  height: 1px;
-  list-style: none;
 }
 
 .live-t-msg {
@@ -3372,7 +3374,7 @@
   display: flex;
   flex-direction: column;
   padding: 16px clamp(20px, 3.6vw, 48px) 18px;
-  overflow-y: auto;
+  overflow: hidden;
   gap: 10px;
 }
 
@@ -3381,32 +3383,19 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 6px 10px;
-  font-size: 0.76rem;
-  color: var(--text-muted);
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
   flex-shrink: 0;
 }
 
-.live-stage__resume {
-  color: var(--text-secondary);
-}
-
-.live-stage__patterns {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-}
-
-.live-stage__patterns-label {
-  font-weight: 600;
-  color: var(--text-muted);
-}
-
 .live-pattern-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-size: 0.73rem;
-  padding: 2px 9px;
+  padding: 3px 10px;
   border-radius: 999px;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -3420,9 +3409,12 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  /* Safe centring: content taller than the stage starts at the top instead of being cut off above. */
+  justify-content: safe center;
   gap: 14px;
 }
 
+/* The card is laid out at its natural size and scaled to fit the stage (see useFitScale). */
 .live-stage__card {
   width: 100%;
   max-width: 660px;
@@ -3433,6 +3425,36 @@
   box-shadow: var(--live-stage-shadow);
 }
 
+.live-stage__card--fit {
+  width: 660px;
+  max-width: none;
+  transform-origin: top left;
+}
+
+/* The area between the pattern chips and the history nav; nothing inside it scrolls. */
+.live-stage__fit {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-items: safe center;
+  overflow: hidden;
+}
+
+.live-stage__fit-box {
+  flex: none;
+  width: 100%;
+  max-width: 660px;
+}
+
+.live-stage__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .live-stage__kicker {
   display: block;
   font-size: 0.7rem;
@@ -3441,6 +3463,18 @@
   text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 4px;
+}
+
+.live-stage__badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-alt);
+  color: var(--text-muted);
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
 }
 
 .live-stage__block {
@@ -3573,6 +3607,15 @@
   animation: live-visual-enter 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+.live-check-card__head {
+  display: flex;
+  flex-direction: column;
+}
+
+.live-check-card--past .live-check-card__title {
+  color: var(--text-secondary);
+}
+
 .live-check-card__title {
   margin: 0;
   font-size: clamp(1.18rem, 1.8vw, 1.44rem);
@@ -3604,6 +3647,55 @@
   flex-wrap: wrap;
   gap: 8px;
   margin-top: 6px;
+}
+
+.live-replay {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md, 10px);
+  border: 1px solid var(--live-stage-border);
+  background: var(--live-learner-bg);
+}
+
+.live-replay__note {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.live-replay__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.live-replay__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--live-stage-border);
+  background: var(--live-stage-bg);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 550;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.live-replay__btn:hover {
+  background: var(--bg-surface-alt);
+}
+
+.live-replay__btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .live-summary {
@@ -4001,6 +4093,11 @@
     border-radius: 16px;
   }
 
+  .live-stage__fit {
+    flex: none;
+    overflow: visible;
+  }
+
   .live-visual__table thead th,
   .live-visual__table tbody th,
   .live-visual__table tbody td {
@@ -4028,5 +4125,311 @@
 
   .presence {
     --orb-size: 118px;
+  }
+}
+
+/* --- Large screens: the live screen scales up in two tiers -------------------------------
+   Tier 1 fits ~1600x900 and up (1080p), tier 2 ~2200x1200 and up (1440p, 4K scaled).
+   The tutor rail is resized with explicit values (it must keep fitting the window height).
+   The slide navigation uses `zoom`. The stage card is scaled by `useFitScale` up to the same
+   tier maximum (1.25 and 1.4, see `maxZoomForViewport`) and down so it always fits the stage
+   without scrolling; its layout width stays 660px. */
+@media (min-width: 1600px) and (min-height: 900px) {
+  .live-phases {
+    gap: 10px;
+    padding: 10px 32px 11px;
+  }
+
+  .live-phase {
+    min-width: 92px;
+    gap: 5px;
+  }
+
+  .live-phase__label {
+    font-size: 0.9rem;
+  }
+
+  .live-phase__bar {
+    height: 3px;
+  }
+
+  .live-phase--active .live-phase__bar {
+    height: 4px;
+  }
+
+  .live-rail {
+    padding: 18px 30px 18px;
+    gap: 10px;
+  }
+
+  .live-rail__header,
+  .live-transcript,
+  .live-rail__orb,
+  .live-rail__foot {
+    max-width: 480px;
+  }
+
+  .live-rail__header {
+    gap: 10px;
+  }
+
+  .live-rail__lesson-id {
+    font-size: 0.82rem;
+    padding: 3px 9px;
+  }
+
+  .live-rail__title {
+    font-size: 1.02rem;
+  }
+
+  .live-transcript {
+    gap: 9px;
+  }
+
+  .live-transcript__label {
+    font-size: 0.82rem;
+  }
+
+  .live-transcript__btn {
+    font-size: 0.88rem;
+    padding: 3px 12px;
+  }
+
+  .live-transcript__feed {
+    max-height: 290px;
+    gap: 8px;
+  }
+
+  .live-transcript__empty {
+    font-size: 0.98rem;
+  }
+
+  .live-t-msg {
+    font-size: 1.04rem;
+    padding: 8px 12px;
+  }
+
+  .live-t-msg__who {
+    font-size: 0.78rem;
+  }
+
+  .live-t-msg__replay {
+    font-size: 0.82rem;
+  }
+
+  .live-rail__note {
+    font-size: 0.98rem;
+  }
+
+  .live-lesson .presence:not(.presence--compact) {
+    --orb-size: 180px;
+    gap: 10px;
+  }
+
+  .live-lesson .presence--compact {
+    --orb-size: 84px;
+  }
+
+  .live-rail .presence__status {
+    max-width: 30rem;
+    font-size: 1.06rem;
+  }
+
+  .live-rail .presence--compact .presence__status {
+    font-size: 1rem;
+  }
+
+  .live-rail__foot {
+    gap: 10px;
+    padding-top: 10px;
+  }
+
+  .live-type-form {
+    max-width: 440px;
+  }
+
+  .live-type-form__input {
+    font-size: 1.02rem;
+    padding: 6px 12px;
+  }
+
+  .live-type-form__send {
+    font-size: 0.92rem;
+    padding: 7px 15px;
+  }
+
+  .live-ctrl-btn {
+    font-size: 0.92rem;
+    padding: 6px 12px;
+    gap: 6px;
+  }
+
+  .live-stage {
+    padding: 22px clamp(28px, 3.6vw, 64px) 24px;
+    gap: 14px;
+  }
+
+  .live-stage__memory {
+    gap: 8px;
+  }
+
+  .live-pattern-chip {
+    font-size: 0.92rem;
+    padding: 4px 13px;
+    gap: 6px;
+  }
+
+  .live-stage__nav {
+    zoom: 1.25;
+  }
+}
+
+@media (min-width: 2200px) and (min-height: 1200px) {
+  .live-phases {
+    gap: 12px;
+    padding: 12px 40px 13px;
+  }
+
+  .live-phase {
+    min-width: 112px;
+    gap: 6px;
+  }
+
+  .live-phase__label {
+    font-size: 1.05rem;
+  }
+
+  .live-phase__bar {
+    height: 4px;
+  }
+
+  .live-phase--active .live-phase__bar {
+    height: 5px;
+  }
+
+  .live-rail {
+    padding: 22px 36px 22px;
+    gap: 12px;
+  }
+
+  .live-rail__header,
+  .live-transcript,
+  .live-rail__orb,
+  .live-rail__foot {
+    max-width: 560px;
+  }
+
+  .live-rail__header {
+    gap: 12px;
+  }
+
+  .live-rail__lesson-id {
+    font-size: 0.96rem;
+    padding: 3px 11px;
+  }
+
+  .live-rail__title {
+    font-size: 1.2rem;
+  }
+
+  .live-transcript {
+    gap: 11px;
+  }
+
+  .live-transcript__label {
+    font-size: 0.96rem;
+  }
+
+  .live-transcript__btn {
+    font-size: 1.02rem;
+    padding: 4px 14px;
+  }
+
+  .live-transcript__feed {
+    max-height: 370px;
+    gap: 10px;
+  }
+
+  .live-transcript__empty {
+    font-size: 1.15rem;
+  }
+
+  .live-t-msg {
+    font-size: 1.22rem;
+    padding: 10px 14px;
+  }
+
+  .live-t-msg__who {
+    font-size: 0.9rem;
+  }
+
+  .live-t-msg__replay {
+    font-size: 0.96rem;
+  }
+
+  .live-rail__note {
+    font-size: 1.15rem;
+  }
+
+  .live-lesson .presence:not(.presence--compact) {
+    --orb-size: 220px;
+    gap: 12px;
+  }
+
+  .live-lesson .presence--compact {
+    --orb-size: 100px;
+  }
+
+  .live-rail .presence__status {
+    max-width: 36rem;
+    font-size: 1.25rem;
+  }
+
+  .live-rail .presence--compact .presence__status {
+    font-size: 1.18rem;
+  }
+
+  .live-rail__foot {
+    gap: 12px;
+    padding-top: 12px;
+  }
+
+  .live-type-form {
+    max-width: 520px;
+  }
+
+  .live-type-form__input {
+    font-size: 1.2rem;
+    padding: 8px 14px;
+  }
+
+  .live-type-form__send {
+    font-size: 1.06rem;
+    padding: 9px 18px;
+  }
+
+  .live-ctrl-btn {
+    font-size: 1.06rem;
+    padding: 7px 14px;
+    gap: 7px;
+  }
+
+  .live-stage {
+    padding: 28px clamp(36px, 3.6vw, 88px) 30px;
+    gap: 18px;
+  }
+
+  .live-stage__memory {
+    gap: 10px;
+  }
+
+  .live-pattern-chip {
+    font-size: 1.08rem;
+    padding: 5px 16px;
+    gap: 7px;
+  }
+
+  .live-stage__nav {
+    zoom: 1.4;
   }
 }

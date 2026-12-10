@@ -15,7 +15,7 @@ from app.adapters.tts.usage_log import TtsUsageLog
 from app.domain.schemas import Learner
 from app.ports.llm import LLMClient
 from app.ports.repositories import AlreadyExistsError, NotFoundError
-from app.ports.speech import MultilingualSpeaker, SpeechToText
+from app.ports.speech import CandidateScorer, MultilingualSpeaker, SpeechToText
 
 DEFAULT_NATIVE_LANGUAGE = "en"
 
@@ -88,6 +88,17 @@ def get_live_llm(request: Request) -> LLMClient | None:
     return llm
 
 
+def get_drill_scorer(request: Request) -> CandidateScorer | None:
+    """The phoneme drill checker loaded at startup, or ``None`` when disabled or unavailable."""
+    scorer: CandidateScorer | None = request.app.state.drill_scorer
+    return scorer
+
+
+def get_drill_unsure_margin(request: Request) -> float:
+    margin: float = request.app.state.drill_unsure_margin
+    return margin
+
+
 AudioRuntimeDep = Annotated[AudioRuntime, Depends(get_audio_runtime)]
 SessionFactoryDep = Annotated[SessionFactory, Depends(get_session_factory)]
 SessionDep = Annotated[Session, Depends(get_session)]
@@ -98,3 +109,5 @@ SpeakerDep = Annotated[MultilingualSpeaker | None, Depends(get_speaker)]
 SttDep = Annotated[SpeechToText | None, Depends(get_stt)]
 LLMDep = Annotated[LLMClient | None, Depends(get_llm)]
 LiveLLMDep = Annotated[LLMClient | None, Depends(get_live_llm)]
+DrillScorerDep = Annotated[CandidateScorer | None, Depends(get_drill_scorer)]
+DrillUnsureMarginDep = Annotated[float, Depends(get_drill_unsure_margin)]

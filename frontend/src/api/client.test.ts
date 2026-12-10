@@ -235,3 +235,122 @@ describe("createApiClient", () => {
     expect(usage.month.by_backend.google).toBe(120);
   });
 });
+
+function sseResponse(blocks: readonly string[], status = 200): Response {
+  return new Response(blocks.join("\n\n") + "\n\n", {
+    status,
+    headers: { "Content-Type": "text/event-stream" },
+  });
+}
+
+function sse(event: string, data: unknown): string {
+  return `event: ${event}\ndata: ${JSON.stringify(data)}`;
+}
+
+const DONE_EVENT = {
+  session_id: "s1",
+  phase: "warmup",
+  completed: false,
+  say: "Gut.",
+  timings_ms: { stt: 300, total: 900 },
+};
+
+describe("streamLiveAudioTurn", () => {
+  it("posts the WAV as multipart to /turn-audio and dispatches transcript, deltas and done", async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(
+        sseResponse([
+          sse("transcript", { text: "der Hund", stt_ms: 310, check_ms: 120 }),
+          sse("delta", { text: "Gut." }),
+          sse("sentence", { index: 0, markup: "Gut." }),
+          sse("done", DONE_EVENT),
+        ]),
+      );
+    const client = createApiClient({ fetchImpl: fetchMock });
+    const events: string[] = [];
+    let timings: Record<string, number> = {};
+
+    await client.streamLiveAudioTurn("s 1", new Blob(["RIFF"], { type: "audio/wav" }), {
+      onTranscript: (ev) => events.push(`transcript:${ev.text}:${String(ev.check_ms)}`),
+      onDelta: (text) => events.push(`delta:${text}`),
+      onSentence: (index) => events.push(`sentence:${String(index)}`),
+      onDone: (ev) => {
+        timings = ev.timings_ms;
+        events.push("done");
+      },
+    });
+
+    expect(events).toEqual(["transcript:der Hund:120", "delta:Gut.", "sentence:0", "done"]);
+    expect(timings).toEqual({ stt: 300, total: 900 });
+    const [url, init] = fetchMock.mock.calls[0] ?? [];
+    expect(url).toBe("/api/live/sessions/s%201/turn-audio");
+    expect(init?.method).toBe("POST");
+    expect(init?.body).toBeInstanceOf(FormData);
+    expect((init?.body as FormData).get("file")).toBeInstanceOf(Blob);
+  });
+
+  it("dispatches no_speech and stops", async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(
+        sseResponse([
+          sse("transcript", { text: "", stt_ms: 200, check_ms: null }),
+          sse("no_speech", {}),
+        ]),
+      );
+    const client = createApiClient({ fetchImpl: fetchMock });
+    const onNoSpeech = vi.fn();
+    const onDone = vi.fn();
+
+    await client.streamLiveAudioTurn("s1", new Blob(["x"]), { onNoSpeech, onDone });
+
+    expect(onNoSpeech).toHaveBeenCalledOnce();
+    expect(onDone).not.toHaveBeenCalled();
+  });
+
+  it("delivers an in-stream error event", async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(
+        sseResponse([
+          sse("transcript", { text: "", stt_ms: 5, check_ms: null }),
+          sse("error", { detail: "Speech recognition failed. Please try again or type instead." }),
+        ]),
+      );
+    const client = createApiClient({ fetchImpl: fetchMock });
+    const onError = vi.fn();
+
+    await client.streamLiveAudioTurn("s1", new Blob(["x"]), { onError });
+
+    expect(onError).toHaveBeenCalledWith(
+      "Speech recognition failed. Please try again or type instead.",
+    );
+  });
+
+  it("turns a 503 before the stream opens into an http ApiError with the detail", async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(jsonResponse({ detail: "Speech recognition is unavailable." }, 503));
+    const client = createApiClient({ fetchImpl: fetchMock });
+
+    await expect(client.streamLiveAudioTurn("s1", new Blob(["x"]), {})).rejects.toMatchObject({
+      kind: "http",
+      status: 503,
+      message: "Speech recognition is unavailable.",
+    });
+  });
+
+  it("still streams typed turns through /turn with the same parser", async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(sseResponse([sse("delta", { text: "Hi" }), sse("done", DONE_EVENT)]));
+    const client = createApiClient({ fetchImpl: fetchMock });
+    const onDelta = vi.fn();
+
+    await client.streamLiveTurn("s1", { text: "hallo" }, { onDelta });
+
+    expect(onDelta).toHaveBeenCalledWith("Hi");
+    expect(fetchMock.mock.calls[0]?.[0]).toBe("/api/live/sessions/s1/turn");
+  });
+});
