@@ -54,7 +54,7 @@ from app.domain.mistake_engine import (
 )
 from app.domain.schemas import ErrorSource, Pattern
 from app.domain.speech_markup import narration_style_issues
-from app.ports.llm import LLMClient
+from app.ports.llm import AsyncCloseable, LLMClient
 from app.services.live_session import (
     LiveActionsEvent,
     LiveDoneEvent,
@@ -403,19 +403,23 @@ async def run_eval_suite(
     )
     selected = suite.scenarios[:max_scenarios] if max_scenarios is not None else suite.scenarios
     results: list[ScenarioResult] = []
-    for scenario in selected:
-        results.append(
-            await run_scenario(
-                scenario,
-                lesson_id=suite.lesson_id,
-                llm=llm,
-                skills_list=skills,
-                bundles_list=bundles,
-                allowed_vocab=allowed_vocab,
-                valid_skill_ids=valid_skill_ids,
-                require_llm_reply=mode == "live",
+    try:
+        for scenario in selected:
+            results.append(
+                await run_scenario(
+                    scenario,
+                    lesson_id=suite.lesson_id,
+                    llm=llm,
+                    skills_list=skills,
+                    bundles_list=bundles,
+                    allowed_vocab=allowed_vocab,
+                    valid_skill_ids=valid_skill_ids,
+                    require_llm_reply=mode == "live",
+                )
             )
-        )
+    finally:
+        if isinstance(llm, AsyncCloseable):
+            await llm.aclose()
     return results
 
 

@@ -10,7 +10,7 @@ from typing import get_args
 
 from app.adapters.llm.factory import create_llm
 from app.domain.latency_probe import NounFacts
-from app.ports.llm import LLMClient, LLMError
+from app.ports.llm import AsyncCloseable, LLMClient, LLMError
 from app.settings import LlmBackend, Settings, get_settings
 
 DEFAULT_CALLS = 5
@@ -39,6 +39,9 @@ async def time_calls(llm: LLMClient, calls: int) -> list[float]:
     return latencies
 
 
+MODEL_FIELDS: dict[str, str] = {"agy": "agy_model", "groq": "groq_model"}
+
+
 def apply_overrides(settings: Settings, backend: LlmBackend | None, model: str | None) -> Settings:
     """Return settings with the chosen backend, and ``model`` set on that backend's model field."""
     updates: dict[str, str] = {}
@@ -46,12 +49,12 @@ def apply_overrides(settings: Settings, backend: LlmBackend | None, model: str |
         updates["llm_backend"] = backend
     selected = backend or settings.llm_backend
     if model:
-        updates["agy_model" if selected == "agy" else "llm_model"] = model
+        updates[MODEL_FIELDS.get(selected, "llm_model")] = model
     return settings.model_copy(update=updates)
 
 
 def active_model(settings: Settings) -> str:
-    return settings.agy_model if settings.llm_backend == "agy" else settings.llm_model
+    return str(getattr(settings, MODEL_FIELDS.get(settings.llm_backend, "llm_model")))
 
 
 async def main(args: argparse.Namespace) -> int:
@@ -59,7 +62,11 @@ async def main(args: argparse.Namespace) -> int:
     model = active_model(settings)
     llm = create_llm(settings)
     print(f"LLM backend {settings.llm_backend}, model {model}, {args.calls} calls")
-    latencies = await time_calls(llm, args.calls)
+    try:
+        latencies = await time_calls(llm, args.calls)
+    finally:
+        if isinstance(llm, AsyncCloseable):
+            await llm.aclose()
     failed = args.calls - len(latencies)
     if latencies:
         print(
@@ -81,8 +88,9 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     )
     parser.add_argument(
         "--model",
-        help="model for the chosen backend, overriding TUTOR_LLM_MODEL or TUTOR_AGY_MODEL "
-        "(e.g. haiku, sonnet, opus for claude_code; gemini-4-neon-low for agy)",
+        help="model for the chosen backend, overriding TUTOR_LLM_MODEL, TUTOR_AGY_MODEL or "
+        "TUTOR_GROQ_MODEL (e.g. haiku, sonnet, opus for claude_code; gemini-4-neon-low for agy; "
+        "openai/gpt-oss-120b for groq)",
     )
     args = parser.parse_args(argv)
     if args.calls < 1:

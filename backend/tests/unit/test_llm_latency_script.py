@@ -28,3 +28,15 @@ def test_no_overrides_keep_settings() -> None:
     base = Settings(_env_file=None)
     assert apply_overrides(base, None, None) == base
     assert active_model(base) == base.llm_model
+
+
+def test_groq_backend_and_model_override_use_the_groq_model_field() -> None:
+    base = Settings(_env_file=None)
+    groq = apply_overrides(base, "groq", "openai/gpt-oss-20b")
+    assert (groq.llm_backend, groq.llm_model, groq.groq_model) == (
+        "groq",
+        base.llm_model,
+        "openai/gpt-oss-20b",
+    )
+    assert active_model(groq) == "openai/gpt-oss-20b"
+    assert active_model(apply_overrides(base, "groq", None)) == base.groq_model

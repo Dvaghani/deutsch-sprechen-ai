@@ -4,7 +4,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 
-from pydantic import Field, field_validator
+from pydantic import AliasChoices, Field, SecretStr, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from app.domain.audio_settings import (
@@ -15,7 +15,8 @@ from app.domain.audio_settings import (
 )
 
 LogLevel = Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
-LlmBackend = Literal["claude_code", "agy", "gemini_vertex"]
+LlmBackend = Literal["claude_code", "agy", "gemini_vertex", "groq"]
+GroqReasoningEffort = Literal["low", "medium", "high"]
 SttBackend = Literal["whisper", "google"]
 TtsBackend = Literal["google"]
 DrillChecker = Literal["phoneme", "off"]
@@ -30,6 +31,8 @@ DEFAULT_GEMINI_MODEL = "gemini-3.8-flash"
 DEFAULT_GEMINI_LOCATION = "global"
 DEFAULT_GEMINI_TIMEOUT_S = 30.0
 DEFAULT_GEMINI_THINKING_BUDGET = 0
+DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b"
+DEFAULT_GROQ_TIMEOUT_S = 20.0
 DEFAULT_DRILL_UNSURE_MARGIN_NATS = 2.0
 DEFAULT_DATABASE_URL = f"sqlite:///{REPO_ROOT / 'data' / 'tutor.db'}"
 
@@ -53,7 +56,9 @@ LEARNER_ID_PATTERN = r"^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
 class Settings(BaseSettings):
     """All runtime configuration. Add a field only when code uses it."""
 
-    model_config = SettingsConfigDict(env_prefix="TUTOR_", env_file=".env", extra="ignore")
+    model_config = SettingsConfigDict(
+        env_prefix="TUTOR_", env_file=".env", extra="ignore", populate_by_name=True
+    )
 
     log_level: LogLevel = "INFO"
     learner_id: str = Field(default=DEFAULT_LEARNER_ID, pattern=LEARNER_ID_PATTERN)
@@ -75,6 +80,14 @@ class Settings(BaseSettings):
     gemini_location: str = Field(default=DEFAULT_GEMINI_LOCATION, pattern=r"^[a-z0-9-]+$")
     gemini_timeout_s: float = Field(default=DEFAULT_GEMINI_TIMEOUT_S, gt=0)
     gemini_thinking_budget: int = Field(default=DEFAULT_GEMINI_THINKING_BUDGET, ge=0)
+    # Groq (OpenAI-compatible API). The key is read from GROQ_API_KEY, the name Groq's own tools use
+    # (TUTOR_GROQ_API_KEY also works); it is a SecretStr so it never shows in a repr or a log.
+    groq_api_key: SecretStr | None = Field(
+        default=None, validation_alias=AliasChoices("GROQ_API_KEY", "TUTOR_GROQ_API_KEY")
+    )
+    groq_model: str = Field(default=DEFAULT_GROQ_MODEL, min_length=1)
+    groq_reasoning_effort: GroqReasoningEffort = "low"
+    groq_timeout_s: float = Field(default=DEFAULT_GROQ_TIMEOUT_S, gt=0)
     # Spoken drill answers: the phoneme model scores the expected and known-wrong sentences against
     # the audio (see ADR 0006). "off" skips loading it (about 2 GB of RAM); drills then grade the
     # transcript. A margin below drill_unsure_margin_nats gives a soft "did you mean ...?".
@@ -110,6 +123,11 @@ class Settings(BaseSettings):
     audio_settings_path: Path = REPO_ROOT / "data" / "audio-settings.json"
     # The built front end (``npm run build``); served at "/" when the folder exists.
     frontend_dist_dir: Path = REPO_ROOT / "frontend" / "dist"
+
+    @field_validator("groq_api_key", mode="before")
+    @classmethod
+    def _blank_groq_key_is_unset(cls, value: object) -> object:
+        return None if isinstance(value, str) and not value.strip() else value
 
     @field_validator("google_tts_persona_female")
     @classmethod

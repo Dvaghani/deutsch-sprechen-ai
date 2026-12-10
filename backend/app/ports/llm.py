@@ -5,7 +5,7 @@ Nothing here may mention a specific backend (Claude Code CLI, Vertex AI, Anthrop
 
 from collections.abc import AsyncIterator, Mapping
 from dataclasses import dataclass
-from typing import Protocol, TypeVar
+from typing import Protocol, TypeVar, runtime_checkable
 
 from pydantic import BaseModel
 
@@ -87,3 +87,10 @@ class LLMClient(Protocol):
         Backends without streaming support raise ``LLMUnsupportedError``.
         """
         ...
+
+
+@runtime_checkable
+class AsyncCloseable(Protocol):
+    """An ``LLMClient`` holding a connection pool implements this; the app calls it on shutdown."""
+
+    async def aclose(self) -> None: ...

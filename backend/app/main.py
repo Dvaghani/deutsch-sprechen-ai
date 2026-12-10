@@ -32,7 +32,7 @@ from app.api import (
 )
 from app.api.lexicon import build_lexicon_payload
 from app.api.static import mount_frontend
-from app.ports.llm import LLMClient
+from app.ports.llm import AsyncCloseable, LLMClient
 from app.ports.speech import CandidateScorer, MultilingualSpeaker, SpeechToText
 from app.settings import Settings, get_settings
 
@@ -64,6 +64,15 @@ def _build_llm(settings: Settings, factory: LLMFactory) -> LLMClient | None:
     except Exception:  # startup boundary: log it, keep the rest of the app available
         logger.exception("Could not build the LLM client; AI tutor is disabled")
         return None
+
+
+async def _close_llms(*clients: LLMClient | None) -> None:
+    """Release the connection pools of LLM clients that hold one (each client once)."""
+    seen: set[int] = set()
+    for client in clients:
+        if isinstance(client, AsyncCloseable) and id(client) not in seen:
+            seen.add(id(client))
+            await client.aclose()
 
 
 def _build_drill_scorer(settings: Settings, factory: DrillScorerFactory) -> CandidateScorer | None:
@@ -128,6 +137,7 @@ def create_app(
         )
         logger.info("Application started")
         yield
+        await _close_llms(app.state.llm, app.state.live_llm)
         engine.dispose()
         logger.info("Application stopped")
 
