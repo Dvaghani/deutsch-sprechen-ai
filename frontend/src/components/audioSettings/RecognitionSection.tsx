@@ -1,9 +1,12 @@
 import type { AudioChoicesUpdate, AudioSettings } from "../../domain/schemas";
+import { PUBLIC_SETTINGS_LOCKED_NOTE } from "../../domain/publicSite";
 import { ChoiceGroup } from "./ChoiceGroup";
 
 export interface RecognitionSectionProps {
   readonly settings: AudioSettings;
   readonly busy: boolean;
+  /** The public site: the server-saved recognition engine cannot be changed. */
+  readonly locked?: boolean;
   /** The engine being loaded right now, if any. */
   readonly switching: string | null;
   readonly onChange: (update: AudioChoicesUpdate) => void;
@@ -12,6 +15,7 @@ export interface RecognitionSectionProps {
 export function RecognitionSection({
   settings,
   busy,
+  locked = false,
   switching,
   onChange,
 }: RecognitionSectionProps) {
@@ -25,12 +29,17 @@ export function RecognitionSection({
         legend="Recognition engine"
         options={settings.options.stt}
         value={settings.current.stt}
-        disabled={busy}
+        disabled={busy || locked}
         loadingValue={switching ?? settings.stt_switching}
         onChange={(value) => {
           onChange({ stt: value as AudioChoicesUpdate["stt"] });
         }}
       />
+      {locked ? (
+        <p className="audio-choice__hint" role="status">
+          {PUBLIC_SETTINGS_LOCKED_NOTE}
+        </p>
+      ) : null}
       <p className="audio-section__note">The Transcribe test above uses this engine.</p>
     </section>
   );

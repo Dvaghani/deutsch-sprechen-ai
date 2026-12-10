@@ -713,6 +713,8 @@ export const AudioSettingsSchema = z.strictObject({
     male_personas: z.array(PersonaOptionSchema),
   }),
   stt_switching: SttChoiceSchema.nullable(),
+  /** The public site: voice and recognition choices are fixed on the server. */
+  public_mode: z.boolean().default(false),
 });
 export type AudioSettings = z.infer<typeof AudioSettingsSchema>;
 

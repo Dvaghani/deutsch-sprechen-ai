@@ -2,6 +2,7 @@ import { Loader2, Square, Volume2 } from "lucide-react";
 import { useId, useState } from "react";
 
 import type { AudioChoicesUpdate, AudioSettings } from "../../domain/schemas";
+import { PUBLIC_SETTINGS_LOCKED_NOTE } from "../../domain/publicSite";
 import { useAudioPlayback } from "../../contexts/audioPlayback";
 
 export const VOICE_TEST_ID = "settings:voice-test";
@@ -10,10 +11,12 @@ export const DEFAULT_VOICE_TEST_TEXT = "Hund is masculine. {de:Der Hund ist groÃ
 export interface VoiceSectionProps {
   readonly settings: AudioSettings;
   readonly busy: boolean;
+  /** The public site: the server-saved voice choices cannot be changed. */
+  readonly locked?: boolean;
   readonly onChange: (update: AudioChoicesUpdate) => void;
 }
 
-export function VoiceSection({ settings, busy, onChange }: VoiceSectionProps) {
+export function VoiceSection({ settings, busy, locked = false, onChange }: VoiceSectionProps) {
   const audio = useAudioPlayback();
   const textId = useId();
   const personaId = useId();
@@ -57,7 +60,7 @@ export function VoiceSection({ settings, busy, onChange }: VoiceSectionProps) {
         <select
           id={personaId}
           value={current.google_persona}
-          disabled={busy || !tts.available}
+          disabled={busy || locked || !tts.available}
           onChange={(event) => {
             onChange({ google_persona: event.target.value });
           }}
@@ -71,6 +74,11 @@ export function VoiceSection({ settings, busy, onChange }: VoiceSectionProps) {
         <p className="audio-section__note">
           {tts.label} <span className="audio-tag">Google Â· billed</span>
         </p>
+        {locked ? (
+          <p className="audio-choice__hint" role="status">
+            {PUBLIC_SETTINGS_LOCKED_NOTE}
+          </p>
+        ) : null}
         {!tts.available && tts.reason !== null ? (
           <p className="audio-choice__hint" role="status">
             Spoken lessons are off: {tts.reason}. Lessons are shown as text.
@@ -86,7 +94,7 @@ export function VoiceSection({ settings, busy, onChange }: VoiceSectionProps) {
             id={femaleId}
             aria-label="Female speaker voice"
             value={current.female_persona}
-            disabled={busy}
+            disabled={busy || locked}
             onChange={(event) => {
               onChange({ female_persona: event.target.value });
             }}
@@ -101,7 +109,7 @@ export function VoiceSection({ settings, busy, onChange }: VoiceSectionProps) {
             id={maleId}
             aria-label="Male speaker voice"
             value={current.male_persona}
-            disabled={busy}
+            disabled={busy || locked}
             onChange={(event) => {
               onChange({ male_persona: event.target.value });
             }}

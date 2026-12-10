@@ -235,3 +235,13 @@ A spoken live answer goes to `POST /api/live/sessions/{id}/turn-audio` (a WAV `f
 ```bash
 make live-roundtrip ARGS="--clip eval/stt_errors/01.wav --turns 3"   # real STT, checker and live LLM; throw-away database
 ```
+
+## Public mode
+
+`TUTOR_PUBLIC_MODE=true` makes one server process safe to host for anonymous visitors (frontend on a static host proxying `/api` to the VM). Local use is unchanged with the default `false`.
+
+- **Learner identity.** The browser makes `web-` plus 32 hex characters once, keeps it in `localStorage` (`tutor.learnerId`, in-memory fallback when storage is blocked) and sends it as `X-Learner-Id` on every API request. In public mode the backend requires it (missing or malformed gives HTTP 400) and uses it as `learner_id`; `ensure_learner` creates the row on first use. Outside public mode the header is ignored and all data stays under `TUTOR_LEARNER_ID` (default `me`).
+- **Locked settings.** `PUT /api/audio-settings` answers 403; `GET /api/audio-settings` carries `public_mode`, and the settings dialog shows the voice and recognition choices read-only (device pickers and the mic test stay usable). The only way to pick the billed Google STT backend per request is that endpoint, so it is closed too.
+- **Daily limits** (UTC day, HTTP 429 with a friendly `detail`; only enforced in public mode): `TUTOR_DAILY_LIVE_TURNS_PER_LEARNER` (40, live `/turn` and `/turn-audio`), `TUTOR_DAILY_LIVE_SESSIONS_PER_LEARNER` (10), `TUTOR_DAILY_TUTOR_ASKS_PER_LEARNER` (20), `TUTOR_DAILY_STT_PER_LEARNER` (200) and `TUTOR_DAILY_TTS_CHARS_GLOBAL` (100000 characters actually sent to Google, cache hits are free; over the cap the speech endpoints answer 503 and the lesson shows captions). Counters live in memory (`DailyQuota`, `backend/app/domain/quota.py`) in one process, so a restart resets them; a second process would need a shared store.
+- **LLM quota.** Groq's free tier answers 429 with a long `retry-after` when the day's tokens are gone. The adapter raises `LLMRateLimitError` (port-level, with `retry_after_s`); a wait over 60 s (or unknown) ends the live turn with an SSE `error` event, or `/api/tutor/ask` with 429, saying "The free tutor has used up today's AI quota. Please come back tomorrow." instead of a scripted line. Shorter limits keep the old behaviour (one short wait, then the scripted fallback). The end-of-session summary still falls back to its scripted text.
+- **Source link.** Every header carries a "Source code" link (`SOURCE_CODE_URL` in `frontend/src/domain/publicSite.ts`), as the AGPL asks.

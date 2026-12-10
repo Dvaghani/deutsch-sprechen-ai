@@ -127,3 +127,5 @@ class AudioSettingsView(BaseModel):
     options: AudioOptions
     # The backend whose model is being loaded right now, if a switch is in progress.
     stt_switching: SttChoice | None = None
+    # Public site: voice and recognition choices are fixed on the server (PUT answers 403).
+    public_mode: bool = False

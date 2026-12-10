@@ -1,0 +1,41 @@
+# Runs on the VM in /opt/tutor (copied there by deploy/remote-deploy.sh).
+# /opt/tutor/.env holds the runtime settings and secrets; it is never in git.
+# TUTOR_IMAGE and PUBLIC_IP come from /opt/tutor/deploy.env, written by the deploy.
+
+services:
+  app:
+    image: ${TUTOR_IMAGE:?set TUTOR_IMAGE}
+    env_file: .env
+    volumes:
+      - tutor-data:/app/data
+      - tutor-models:/app/models
+    restart: unless-stopped
+    stop_grace_period: 25s
+    expose:
+      - "8000"
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+  caddy:
+    image: caddy:2.10.2
+    depends_on: [app]
+    environment:
+      PUBLIC_IP: ${PUBLIC_IP:?set PUBLIC_IP}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+volumes:
+  tutor-data:
+  tutor-models:
+  caddy-data:
+  caddy-config:

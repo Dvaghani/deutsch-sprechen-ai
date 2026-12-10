@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { defaultApiClient, type ApiClient } from "./api/client";
 import { AudioSettingsButton } from "./components/AudioSettingsButton";
 import { BlockGallery } from "./components/BlockGallery";
+import { SourceCodeLink } from "./components/SourceCodeLink";
 import { LessonCatalogView } from "./components/LessonCatalogView";
 import { LessonWorkspaceView, type ThemeMode } from "./components/LessonWorkspaceView";
 import { AudioPlaybackProvider } from "./contexts/AudioPlaybackProvider";
@@ -107,6 +108,7 @@ function AppContent({
                 Block Gallery
               </a>
               <AudioSettingsButton apiClient={apiClient} />
+              <SourceCodeLink />
               <button
                 type="button"
                 className="icon-btn"

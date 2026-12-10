@@ -122,6 +122,17 @@ Built:
 
 **Done when** a live drill uses the phoneme checker and the round-trip time on my laptop is measured and reported.
 
+## Phase 8a: Open-source public beta
+
+Host the app for free for anyone while the GCP credit lasts, and publish the code under the AGPL. Decision and costs: ADR 0007.
+
+- AGPL-3.0-or-later licence, an open-source README, commit emails on the GitHub noreply address.
+- Public mode (`TUTOR_PUBLIC_MODE`): one anonymous learner id per browser (`X-Learner-Id`), voice and speech settings fixed, daily limits per learner and a global daily cap on Google TTS characters, a friendly "come back tomorrow" when Groq's free daily quota is gone, a "Source code" link on every screen.
+- Deployment: front end on Vercel (proxies `/api` to the VM), backend container on one GCE VM with SQLite and the models on disk volumes, Caddy with a Let's Encrypt IP certificate, LLM on Groq.
+- CI/CD: GitHub Actions runs `make check` on every push and pull request; a push to `main` that passes builds the image and rolls it out on the VM (Workload Identity Federation, no keys). Vercel deploys the front end from the same push.
+
+**Done when** a stranger can open the Vercel URL, do a live lesson with voice, come back the next day to their own progress, and a push to `main` updates the site.
+
 ## Phase 8: The brain across the whole curriculum
 
 - The conductor runs every lesson; the brain picks the next lesson level by level from mastery and prerequisites (≥ 0.7), with spaced reviews of earlier points mixed in.

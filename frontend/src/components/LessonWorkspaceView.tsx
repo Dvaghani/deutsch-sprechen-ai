@@ -1,4 +1,5 @@
 import { AudioSettingsButton } from "./AudioSettingsButton";
+import { SourceCodeLink } from "./SourceCodeLink";
 import {
   ArrowLeft,
   BookOpen,
@@ -485,6 +486,7 @@ function ActiveLessonWorkspace({
           </button>
 
           <AudioSettingsButton apiClient={apiClient} />
+          <SourceCodeLink />
 
           {onCycleTheme !== undefined ? (
             <button

@@ -83,6 +83,7 @@ from app.domain.mistake_engine import (
 )
 from app.domain.patterns import apply_session_result, pattern_id_for, record_error
 from app.domain.progress import apply_exercise_attempt, recompute_lesson_progress
+from app.domain.quota import DAILY_AI_QUOTA_MESSAGE
 from app.domain.schemas import (
     CEFR_ORDER,
     ErrorRecord,
@@ -95,7 +96,7 @@ from app.domain.schemas import (
     StoppedAt,
 )
 from app.domain.session_plan import SessionPlan, plan_session_start
-from app.ports.llm import LLMClient, LLMError, LLMUnsupportedError
+from app.ports.llm import LLMClient, LLMError, LLMRateLimitError, LLMUnsupportedError
 from app.ports.repositories import NotFoundError
 from app.ports.speech import (
     AudioClip,
@@ -114,6 +115,16 @@ class SessionCompletedError(Exception):
 
 class SpeechRecognitionFailedError(Exception):
     """Speech-to-text failed for an audio turn; the learner can retry or type instead."""
+
+
+class TutorQuotaExhaustedError(Exception):
+    """The LLM backend's daily quota is gone: the turn ends instead of using a scripted line."""
+
+
+def _raise_if_quota_exhausted(exc: LLMError) -> None:
+    """Re-raise a long rate limit as ``TutorQuotaExhaustedError``; short ones fall through."""
+    if isinstance(exc, LLMRateLimitError) and exc.quota_exhausted:
+        raise TutorQuotaExhaustedError(DAILY_AI_QUOTA_MESSAGE) from exc
 
 
 class TutorRewriteReply(DomainModel):
@@ -755,6 +766,7 @@ class LiveSessionService:
                     else:
                         raw_reply = event[1]
             except LLMError as exc:
+                _raise_if_quota_exhausted(exc)
                 logger.warning("live_turn LLM error session=%s: %s", session_id, exc)
                 raw_reply = None
 
@@ -994,6 +1006,7 @@ class LiveSessionService:
                 error_id_factory=_error_id_factory,
             )
         except LLMError as exc:
+            _raise_if_quota_exhausted(exc)
             logger.warning(
                 "mistake_check failed session=%s, falling back to code heuristic: %s",
                 ctx.state.session_id,
@@ -1042,6 +1055,7 @@ class LiveSessionService:
                 TutorRewriteReply,
             )
         except LLMError as exc:
+            _raise_if_quota_exhausted(exc)
             logger.warning("tutor_rewrite failed session=%s: %s", ctx.state.session_id, exc)
             return None
 

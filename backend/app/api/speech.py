@@ -14,9 +14,17 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, ConfigDict, StringConstraints
 
 from app.adapters.tts.audio_cache import AudioCache, normalize_segment_text
+from app.adapters.tts.budget import TtsBudgetExhaustedError
 from app.adapters.tts.usage_log import TtsUsageSummary
-from app.api.deps import AudioCacheDep, AudioRuntimeDep, SpeakerDep, TtsUsageLogDep
+from app.api.deps import (
+    AudioCacheDep,
+    AudioRuntimeDep,
+    SpeakerDep,
+    TtsBudgetDep,
+    TtsUsageLogDep,
+)
 from app.domain.audio_settings import DialogueRole, DialogueVariant
+from app.domain.quota import DAILY_VOICE_BUDGET_MESSAGE
 from app.domain.speech_markup import (
     SpeechLanguage,
     SpeechMarkupError,
@@ -68,6 +76,8 @@ def cached_segments_response(
     started = time.perf_counter()
     try:
         path, synthesized_count = cache.get_or_create_segments(segments, speaker)
+    except TtsBudgetExhaustedError as exc:
+        raise HTTPException(status_code=503, detail=DAILY_VOICE_BUDGET_MESSAGE) from exc
     except Exception as exc:  # outer boundary: any synthesis failure becomes 503
         logger.exception("%s synthesis failed", kind)
         raise HTTPException(status_code=503, detail="Speech synthesis failed") from exc
@@ -118,6 +128,7 @@ def say_text(
     lang: Annotated[SpeechLanguage, Query(description="Language voice: de or en")],
     text: Annotated[str, Query(description="Plain text to speak (1 to 300 characters)")],
     runtime: AudioRuntimeDep,
+    budget: TtsBudgetDep,
     voice: Annotated[
         DialogueRole, Query(description="narrator (default), or a female or male dialogue voice")
     ] = "narrator",
@@ -134,7 +145,8 @@ def say_text(
     if not normalized:
         raise HTTPException(status_code=422, detail="Text must not be empty")
     segment = SpeechSegment(language=lang, text=normalized)
-    speaker, cache = runtime.voice(voice, variant)
+    voice_speaker, cache = runtime.voice(voice, variant)
+    speaker = budget.wrap(voice_speaker)
     return cached_segments_response(
         [segment],
         cache,

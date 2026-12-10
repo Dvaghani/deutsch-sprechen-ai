@@ -49,6 +49,12 @@ GOOGLE_TTS_MIN_RATE = 0.25
 GOOGLE_TTS_MAX_RATE = 2.0
 
 
+DEFAULT_DAILY_LIVE_TURNS_PER_LEARNER = 40
+DEFAULT_DAILY_TUTOR_ASKS_PER_LEARNER = 20
+DEFAULT_DAILY_STT_PER_LEARNER = 200
+DEFAULT_DAILY_TTS_CHARS_GLOBAL = 100_000
+DEFAULT_DAILY_LIVE_SESSIONS_PER_LEARNER = 10
+
 DEFAULT_LEARNER_ID = "me"
 LEARNER_ID_PATTERN = r"^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
 
@@ -62,6 +68,17 @@ class Settings(BaseSettings):
 
     log_level: LogLevel = "INFO"
     learner_id: str = Field(default=DEFAULT_LEARNER_ID, pattern=LEARNER_ID_PATTERN)
+    # Public beta: anonymous visitors, one learner id per browser (header X-Learner-Id), server-side
+    # voice settings locked, and the daily limits below enforced. Off for local use.
+    public_mode: bool = False
+    # Daily limits (UTC day, in memory, reset on restart); only enforced when public_mode is on.
+    daily_live_turns_per_learner: int = Field(default=DEFAULT_DAILY_LIVE_TURNS_PER_LEARNER, ge=1)
+    daily_tutor_asks_per_learner: int = Field(default=DEFAULT_DAILY_TUTOR_ASKS_PER_LEARNER, ge=1)
+    daily_stt_per_learner: int = Field(default=DEFAULT_DAILY_STT_PER_LEARNER, ge=1)
+    daily_tts_chars_global: int = Field(default=DEFAULT_DAILY_TTS_CHARS_GLOBAL, ge=1)
+    daily_live_sessions_per_learner: int = Field(
+        default=DEFAULT_DAILY_LIVE_SESSIONS_PER_LEARNER, ge=1
+    )
     cors_origins: list[str] = Field(default_factory=lambda: [VITE_DEV_ORIGIN])
     models_dir: Path = REPO_ROOT / "models"
     stt_backend: SttBackend = "whisper"

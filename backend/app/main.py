@@ -15,6 +15,7 @@ from app.adapters.db.engine import create_db_engine, create_session_factory
 from app.adapters.llm.factory import create_live_llm, create_llm
 from app.adapters.stt.ctc_models import create_phoneme_scorer
 from app.adapters.stt.factory import create_stt
+from app.adapters.tts.budget import TtsBudget
 from app.adapters.tts.factory import CachingSpeakerFactory
 from app.adapters.tts.usage_log import TtsUsageLog
 from app.api import (
@@ -30,8 +31,10 @@ from app.api import (
     stt,
     tutor,
 )
+from app.api.deps import LEARNER_ID_HEADER
 from app.api.lexicon import build_lexicon_payload
 from app.api.static import mount_frontend
+from app.domain.quota import DailyQuota
 from app.ports.llm import AsyncCloseable, LLMClient
 from app.ports.speech import CandidateScorer, MultilingualSpeaker, SpeechToText
 from app.settings import Settings, get_settings
@@ -107,7 +110,14 @@ def create_app(
         configure_logging(settings)
         engine = create_db_engine(settings.database_url)
         app.state.session_factory = create_session_factory(engine)
+        app.state.settings = settings
         app.state.learner_id = settings.learner_id
+        # In-memory, one process: the daily counters reset when the server restarts.
+        daily_quota = DailyQuota()
+        app.state.daily_quota = daily_quota
+        app.state.tts_budget = TtsBudget(
+            daily_quota, settings.daily_tts_chars_global, enabled=settings.public_mode
+        )
         app.state.drill_unsure_margin = settings.drill_unsure_margin_nats
         usage_log = TtsUsageLog(settings.tts_usage_log_path)
         app.state.tts_usage_log = usage_log
@@ -146,7 +156,7 @@ def create_app(
         CORSMiddleware,
         allow_origins=settings.cors_origins,
         allow_methods=["GET", "POST", "PUT"],
-        allow_headers=["Content-Type", "If-None-Match"],
+        allow_headers=["Content-Type", "If-None-Match", LEARNER_ID_HEADER],
     )
     app.include_router(health.router)
     app.include_router(audio_settings.router)

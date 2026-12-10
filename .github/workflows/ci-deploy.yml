@@ -1,0 +1,72 @@
+# Every push and pull request runs the full check. A push to main that passes it builds the backend
+# image, pushes it to Artifact Registry and rolls it out on the VM. Vercel deploys the front end on
+# its own from the same push. GCP access uses Workload Identity Federation: no keys in GitHub.
+# Repository variables (not secrets) used below: GCP_PROJECT_ID, GCP_REGION, GCP_ZONE,
+# GCP_WIF_PROVIDER, GCP_DEPLOY_SA, GCP_AR_REPO, GCP_VM_NAME, PUBLIC_IP.
+name: CI and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: make setup
+      - run: make check
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      IMAGE: ${{ vars.GCP_REGION }}-docker.pkg.dev/${{ vars.GCP_PROJECT_ID }}/${{ vars.GCP_AR_REPO }}/backend:${{ github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SA }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - run: gcloud auth configure-docker "${{ vars.GCP_REGION }}-docker.pkg.dev" --quiet
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: ${{ env.IMAGE }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - name: Roll out on the VM
+        run: |
+          gcloud compute scp deploy/compose.yaml deploy/Caddyfile deploy/remote-deploy.sh \
+            "${{ vars.GCP_VM_NAME }}:~/" \
+            --zone "${{ vars.GCP_ZONE }}" --project "${{ vars.GCP_PROJECT_ID }}" \
+            --tunnel-through-iap --quiet
+          gcloud compute ssh "${{ vars.GCP_VM_NAME }}" \
+            --zone "${{ vars.GCP_ZONE }}" --project "${{ vars.GCP_PROJECT_ID }}" \
+            --tunnel-through-iap --quiet \
+            --command "sudo sh ./remote-deploy.sh '${{ env.IMAGE }}' '${{ vars.PUBLIC_IP }}'"

@@ -102,6 +102,9 @@ const BUNDLE_WITH_NARRATION = {
   exercises: [],
 };
 
+// This test walks a whole transcript/panel flow; under a loaded `make check` it can pass 5 s.
+const LONG_FLOW_TIMEOUT_MS = 20_000;
+
 describe("Transcript, collapsible/resizable side panel, Say it aloud, and Voice chat", () => {
   beforeEach(() => {
     FakeAudio.instances = [];
@@ -121,107 +124,112 @@ describe("Transcript, collapsible/resizable side panel, Say it aloud, and Voice 
     vi.unstubAllGlobals();
   });
 
-  it("clicks a transcript line to jump & play from there, collapses/reopens & resizes side panel with persistence", async () => {
-    const requestedUrls: string[] = [];
-    const fetchMock = vi.fn<typeof fetch>((input) => {
-      const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
-      requestedUrls.push(url);
-      if (url === "/api/lessons/A1-akk-01") {
-        return Promise.resolve(jsonResponse(BUNDLE_WITH_NARRATION));
-      }
-      if (url === "/api/lessons/A1-akk-01/progress") {
-        return Promise.resolve(
-          jsonResponse({
-            lesson_id: "A1-akk-01",
-            slide_count: 1,
-            max_slide_seen: 0,
-            slides_seen: 1,
-            exercise_count: 0,
-            exercises_attempted: 0,
-            exercises_correct_first_try: 0,
-            exercises_correct: 0,
-            percent: 100,
-            status: "done",
-            completed_at: null,
-            mistakes: [],
-          }),
-        );
-      }
-      if (url === "/api/lessons?level=A1") {
-        return Promise.resolve(jsonResponse([]));
-      }
-      if (url === "/api/progress/A1-akk-01/slide") {
-        return Promise.resolve(
-          jsonResponse({
-            slides_seen: 1,
-            exercises_done: 0,
-            exercises_correct: 0,
-            percent: 100,
-            status: "done",
-          }),
-        );
-      }
-      if (url === "/api/lexicon") {
-        return Promise.resolve(jsonResponse({ entries: {}, forms: {} }));
-      }
-      if (url === "/api/speech/usage") {
-        return Promise.resolve(
-          jsonResponse({
-            today: { total_chars: 0, by_backend: {} },
-            month: { total_chars: 0, by_backend: {} },
-          }),
-        );
-      }
-      return Promise.resolve(wavResponse());
-    });
+  it(
+    "clicks a transcript line to jump & play from there, collapses/reopens & resizes side panel with persistence",
+    async () => {
+      const requestedUrls: string[] = [];
+      const fetchMock = vi.fn<typeof fetch>((input) => {
+        const url =
+          typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
+        requestedUrls.push(url);
+        if (url === "/api/lessons/A1-akk-01") {
+          return Promise.resolve(jsonResponse(BUNDLE_WITH_NARRATION));
+        }
+        if (url === "/api/lessons/A1-akk-01/progress") {
+          return Promise.resolve(
+            jsonResponse({
+              lesson_id: "A1-akk-01",
+              slide_count: 1,
+              max_slide_seen: 0,
+              slides_seen: 1,
+              exercise_count: 0,
+              exercises_attempted: 0,
+              exercises_correct_first_try: 0,
+              exercises_correct: 0,
+              percent: 100,
+              status: "done",
+              completed_at: null,
+              mistakes: [],
+            }),
+          );
+        }
+        if (url === "/api/lessons?level=A1") {
+          return Promise.resolve(jsonResponse([]));
+        }
+        if (url === "/api/progress/A1-akk-01/slide") {
+          return Promise.resolve(
+            jsonResponse({
+              slides_seen: 1,
+              exercises_done: 0,
+              exercises_correct: 0,
+              percent: 100,
+              status: "done",
+            }),
+          );
+        }
+        if (url === "/api/lexicon") {
+          return Promise.resolve(jsonResponse({ entries: {}, forms: {} }));
+        }
+        if (url === "/api/speech/usage") {
+          return Promise.resolve(
+            jsonResponse({
+              today: { total_chars: 0, by_backend: {} },
+              month: { total_chars: 0, by_backend: {} },
+            }),
+          );
+        }
+        return Promise.resolve(wavResponse());
+      });
 
-    const apiClient = createApiClient({ fetchImpl: fetchMock });
-    render(
-      <AudioPlaybackProvider apiClient={apiClient}>
-        <LexiconProvider apiClient={apiClient}>
-          <LessonWorkspaceView
-            lessonId="A1-akk-01"
-            apiClient={apiClient}
-            onBack={() => undefined}
-            onSelectLesson={() => undefined}
-          />
-        </LexiconProvider>
-      </AudioPlaybackProvider>,
-    );
+      const apiClient = createApiClient({ fetchImpl: fetchMock });
+      render(
+        <AudioPlaybackProvider apiClient={apiClient}>
+          <LexiconProvider apiClient={apiClient}>
+            <LessonWorkspaceView
+              lessonId="A1-akk-01"
+              apiClient={apiClient}
+              onBack={() => undefined}
+              onSelectLesson={() => undefined}
+            />
+          </LexiconProvider>
+        </AudioPlaybackProvider>,
+      );
 
-    // Transcript tab is visible by default with all steps and "Your turn" quick check item.
-    const step1Line = await screen.findByTestId("transcript-step-1");
-    expect(screen.getByTestId("transcript-check-0")).toHaveTextContent(/Your turn/i);
+      // Transcript tab is visible by default with all steps and "Your turn" quick check item.
+      const step1Line = await screen.findByTestId("transcript-step-1");
+      expect(screen.getByTestId("transcript-check-0")).toHaveTextContent(/Your turn/i);
 
-    // Clicking step 1 jumps there, highlights its example cue, and starts playing step 1 audio.
-    fireEvent.click(step1Line);
-    expect(step1Line).toHaveAttribute("data-active", "true");
-    await waitFor(() => {
-      expect(requestedUrls).toContain("/api/narration/A1-akk-01/0/1.wav");
-    });
-    expect(document.querySelector('[data-example-index="0"]')).toHaveAttribute(
-      "data-cue-active",
-      "true",
-    );
-    // Global Stop control is visible while audio plays.
-    expect(
-      await screen.findByTestId("global-stop-audio", {}, { timeout: 5000 }),
-    ).toBeInTheDocument();
+      // Clicking step 1 jumps there, highlights its example cue, and starts playing step 1 audio.
+      fireEvent.click(step1Line);
+      expect(step1Line).toHaveAttribute("data-active", "true");
+      await waitFor(() => {
+        expect(requestedUrls).toContain("/api/narration/A1-akk-01/0/1.wav");
+      });
+      expect(document.querySelector('[data-example-index="0"]')).toHaveAttribute(
+        "data-cue-active",
+        "true",
+      );
+      // Global Stop control is visible while audio plays.
+      expect(
+        await screen.findByTestId("global-stop-audio", {}, { timeout: 5000 }),
+      ).toBeInTheDocument();
 
-    // Keyboard resize of side panel persists width to localStorage.
-    const separator = screen.getByRole("separator", { name: "Resize side panel" });
-    fireEvent.keyDown(separator, { key: "ArrowLeft" });
-    expect(window.localStorage.getItem("tutor.sidePanel.width")).toBe("404");
+      // Keyboard resize of side panel persists width to localStorage.
+      const separator = screen.getByRole("separator", { name: "Resize side panel" });
+      fireEvent.keyDown(separator, { key: "ArrowLeft" });
+      expect(window.localStorage.getItem("tutor.sidePanel.width")).toBe("404");
 
-    // Collapsing panel hides it and saves open=false; reopening restores it.
-    fireEvent.click(screen.getByRole("button", { name: "Collapse side panel" }));
-    expect(screen.getByTestId("side-panel-collapsed")).toBeInTheDocument();
-    expect(window.localStorage.getItem("tutor.sidePanel.open")).toBe("false");
+      // Collapsing panel hides it and saves open=false; reopening restores it.
+      fireEvent.click(screen.getByRole("button", { name: "Collapse side panel" }));
+      expect(screen.getByTestId("side-panel-collapsed")).toBeInTheDocument();
+      expect(window.localStorage.getItem("tutor.sidePanel.open")).toBe("false");
 
-    fireEvent.click(screen.getByRole("button", { name: "Open transcript and tutor panel" }));
-    expect(screen.getByTestId("side-panel-open")).toBeInTheDocument();
-    expect(window.localStorage.getItem("tutor.sidePanel.open")).toBe("true");
-  });
+      fireEvent.click(screen.getByRole("button", { name: "Open transcript and tutor panel" }));
+      expect(screen.getByTestId("side-panel-open")).toBeInTheDocument();
+      expect(window.localStorage.getItem("tutor.sidePanel.open")).toBe("true");
+    },
+    LONG_FLOW_TIMEOUT_MS,
+  );
 
   it("SayItCard shows soft 'I heard: ...' diff on mismatch and continues automatically on match", async () => {
     let activeCallbacks: SpeechCaptureCallbacks | null = null;

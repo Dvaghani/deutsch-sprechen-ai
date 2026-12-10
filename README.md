@@ -96,6 +96,16 @@ The speech models stay in memory: the drill checker needs about 2 GB of RAM and 
 about 0.5 GB more. On a small machine, `TUTOR_DRILL_CHECKER=off` skips the drill checker, and
 drills are then graded from the transcript.
 
+## Hosting
+
+The public beta runs on one Google Compute Engine VM (backend container, SQLite, Caddy with
+HTTPS), with the front end on Vercel and the LLM on Groq. `TUTOR_PUBLIC_MODE=true` gives every
+browser its own anonymous learner and enforces daily limits. Every push to `main` that passes
+`make check` deploys automatically. Setup and costs:
+[docs/adr/0007-public-beta-hosting.md](docs/adr/0007-public-beta-hosting.md); files in
+[deploy/](deploy/), [Dockerfile](Dockerfile) and
+[.github/workflows/ci-deploy.yml](.github/workflows/ci-deploy.yml).
+
 ## Documentation
 
 | Document | What is in it |

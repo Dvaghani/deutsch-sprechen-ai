@@ -23,6 +23,7 @@ from app.api.deps import (
     SessionFactoryDep,
     SttDep,
 )
+from app.api.limits import LiveSessionLimit, LiveTurnLimit
 from app.domain.schemas import ErrorSource, IdStr, SessionSummary
 from app.ports.repositories import NotFoundError
 from app.services.live_session import (
@@ -37,6 +38,7 @@ from app.services.live_session import (
     LiveTranscriptEvent,
     SessionCompletedError,
     SpeechRecognitionFailedError,
+    TutorQuotaExhaustedError,
 )
 
 logger = logging.getLogger(__name__)
@@ -134,6 +136,8 @@ async def _sse_stream(
             yield _event_to_sse(event)
     except SessionCompletedError as exc:
         yield _sse("error", {"detail": str(exc)})
+    except TutorQuotaExhaustedError as exc:
+        yield _sse("error", {"detail": str(exc)})
     except SpeechRecognitionFailedError:
         yield _sse("error", {"detail": SPEECH_FAILED_MESSAGE})
     except Exception:
@@ -161,7 +165,12 @@ async def _require_open_session(
         raise HTTPException(status_code=409, detail="This live session is already completed.")
 
 
-@router.post("/sessions", response_model=LiveSessionSnapshot, status_code=201)
+@router.post(
+    "/sessions",
+    response_model=LiveSessionSnapshot,
+    status_code=201,
+    dependencies=[LiveSessionLimit],
+)
 async def start_live_session(
     body: StartLiveSessionRequest,
     session_factory: SessionFactoryDep,
@@ -189,7 +198,7 @@ async def get_live_session(
         raise HTTPException(status_code=404, detail=str(exc)) from exc
 
 
-@router.post("/sessions/{session_id}/turn")
+@router.post("/sessions/{session_id}/turn", dependencies=[LiveTurnLimit])
 async def live_session_turn(
     session_id: IdStr,
     body: LiveTurnRequest,
@@ -205,7 +214,7 @@ async def live_session_turn(
     return _sse_response(_sse_stream(events, session_id))
 
 
-@router.post("/sessions/{session_id}/turn-audio")
+@router.post("/sessions/{session_id}/turn-audio", dependencies=[LiveTurnLimit])
 async def live_session_turn_audio(
     session_id: IdStr,
     file: Annotated[

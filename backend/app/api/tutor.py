@@ -14,6 +14,8 @@ from pydantic import BaseModel, ConfigDict, Field, StringConstraints, model_vali
 from app.adapters.db.engine import SessionFactory, session_scope
 from app.adapters.db.repositories import SqlContentRepository
 from app.api.deps import LLMDep, SessionFactoryDep
+from app.api.limits import TutorAskLimit
+from app.domain.quota import DAILY_AI_QUOTA_MESSAGE
 from app.domain.schemas import IdStr
 from app.domain.speech_markup import narration_style_issues
 from app.domain.tutor import (
@@ -27,7 +29,7 @@ from app.domain.tutor import (
     build_slide_context,
     format_conversation_history,
 )
-from app.ports.llm import LLMError, LLMTimeoutError
+from app.ports.llm import LLMError, LLMRateLimitError, LLMTimeoutError
 from app.ports.repositories import NotFoundError
 
 logger = logging.getLogger(__name__)
@@ -97,7 +99,7 @@ def _load_context(
         return build_lesson_overview_context(lesson)
 
 
-@router.post("/ask", response_model=TutorAskResponse)
+@router.post("/ask", response_model=TutorAskResponse, dependencies=[TutorAskLimit])
 async def ask_tutor(
     body: TutorAskRequest,
     session_factory: SessionFactoryDep,
@@ -131,6 +133,9 @@ async def ask_tutor(
             detail="The tutor took too long to answer. Please try again.",
         ) from exc
     except LLMError as exc:
+        if isinstance(exc, LLMRateLimitError) and exc.quota_exhausted:
+            logger.warning("tutor_ask: the LLM's daily quota is used up: %s", exc)
+            raise HTTPException(status_code=429, detail=DAILY_AI_QUOTA_MESSAGE) from exc
         logger.error("tutor_ask failed for lesson=%s: %s", body.lesson_id, exc)
         raise HTTPException(
             status_code=503,

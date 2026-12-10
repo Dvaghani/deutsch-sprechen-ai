@@ -14,6 +14,7 @@ from app.adapters.llm.prompts import FilePromptLoader
 from app.ports.llm import (
     AsyncCloseable,
     LLMCallError,
+    LLMRateLimitError,
     LLMResponseValidationError,
     LLMTimeoutError,
     LLMUnsupportedError,
@@ -177,14 +178,27 @@ def test_short_rate_limit_waits_and_retries_once(prompts_dir: Path) -> None:
     assert sleeps.delays == [2.0]
 
 
-@pytest.mark.parametrize("headers", [{"retry-after": "30"}, {}])
+@pytest.mark.parametrize(
+    ("headers", "retry_after_s", "quota_exhausted"),
+    [
+        ({"retry-after": "30"}, 30.0, False),
+        ({"retry-after": "7200"}, 7200.0, True),
+        ({}, None, True),
+    ],
+)
 def test_long_or_unknown_rate_limit_raises_without_waiting(
-    prompts_dir: Path, headers: dict[str, str]
+    prompts_dir: Path,
+    headers: dict[str, str],
+    retry_after_s: float | None,
+    quota_exhausted: bool,
 ) -> None:
     server = Server(httpx2.Response(429, headers=headers))
     sleeps = Sleeps()
-    with pytest.raises(LLMCallError, match="rate limit"):
+    with pytest.raises(LLMRateLimitError, match="rate limit") as info:
         generate(make_client(prompts_dir, server, sleeps))
+    assert info.value.retry_after_s == retry_after_s
+    assert info.value.quota_exhausted is quota_exhausted
+    assert isinstance(info.value, LLMCallError)
     assert sleeps.delays == []
     assert len(server.requests) == 1
 

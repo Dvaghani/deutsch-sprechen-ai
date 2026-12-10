@@ -35,6 +35,7 @@ from app.adapters.llm.groq_schema import groq_strict_schema
 from app.adapters.llm.prompts import FilePromptLoader
 from app.ports.llm import (
     LLMCallError,
+    LLMRateLimitError,
     LLMResponseValidationError,
     LLMStreamEvent,
     LLMTimeoutError,
@@ -291,8 +292,9 @@ class GroqClient:
                 if transport_attempt == 1 and wait is not None and wait <= MAX_RATE_LIMIT_WAIT_S:
                     await self._sleep(wait)
                     continue
-                raise LLMCallError(
-                    f"Groq rate limit reached (retry after {wait if wait is not None else '?'} s)"
+                raise LLMRateLimitError(
+                    f"Groq rate limit reached (retry after {wait if wait is not None else '?'} s)",
+                    retry_after_s=wait,
                 )
             if status >= httpx2.codes.INTERNAL_SERVER_ERROR:
                 if transport_attempt == 1:

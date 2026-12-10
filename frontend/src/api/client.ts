@@ -54,6 +54,7 @@ import {
   type TutorAskRequest,
   type TutorAskResponse,
 } from "../domain/schemas";
+import { LEARNER_ID_HEADER, getLearnerId } from "./learnerId";
 import type { SayVoice } from "../domain/dialogueVoices";
 import type { SpeechLanguage } from "../domain/speechMarkup";
 
@@ -167,7 +168,14 @@ export interface ApiClientOptions {
   readonly baseUrl?: string;
   readonly fetchImpl?: typeof fetch;
   readonly timeoutMs?: number;
+  /** The id sent as X-Learner-Id on every request; defaults to this browser's stored id. */
+  readonly learnerId?: () => string;
 }
+
+/** Request options whose headers are a plain record, so the learner id header can be added. */
+type PlainHeadersInit = Omit<RequestInit, "headers"> & {
+  readonly headers?: Readonly<Record<string, string>>;
+};
 
 function formatZodIssues(error: z.ZodError): string {
   return error.issues
@@ -277,10 +285,11 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
   const baseUrl = normalizeBaseUrl(options.baseUrl ?? "");
   const fetchImpl = options.fetchImpl ?? globalThis.fetch.bind(globalThis);
   const defaultTimeoutMs = options.timeoutMs ?? DEFAULT_REQUEST_TIMEOUT_MS;
+  const learnerId = options.learnerId ?? getLearnerId;
 
   async function executeFetch(
     path: string,
-    init: RequestInit,
+    init: PlainHeadersInit,
     callerSignal?: AbortSignal,
     overrideTimeoutMs?: number,
   ): Promise<Response> {
@@ -306,6 +315,7 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
     try {
       response = await fetchImpl(`${baseUrl}${path}`, {
         ...init,
+        headers: { ...init.headers, [LEARNER_ID_HEADER]: learnerId() },
         signal: controller.signal,
       });
     } catch (error) {
@@ -343,7 +353,7 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
   async function requestJson<TSchema extends z.ZodType>(
     path: string,
     schema: TSchema,
-    init: RequestInit,
+    init: PlainHeadersInit,
     callerSignal?: AbortSignal,
     overrideTimeoutMs?: number,
   ): Promise<z.infer<TSchema>> {
@@ -372,7 +382,7 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
 
   async function streamSse(
     path: string,
-    init: RequestInit,
+    init: PlainHeadersInit,
     handlers: LiveTurnStreamHandlers,
     signal?: AbortSignal,
   ): Promise<void> {

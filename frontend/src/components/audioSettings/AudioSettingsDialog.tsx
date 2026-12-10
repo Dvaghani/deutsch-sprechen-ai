@@ -126,6 +126,7 @@ export function AudioSettingsDialog({ apiClient, onClose }: AudioSettingsDialogP
               <VoiceSection
                 settings={settings}
                 busy={saving}
+                locked={settings.public_mode}
                 onChange={(update) => {
                   void save(update);
                 }}
@@ -133,6 +134,7 @@ export function AudioSettingsDialog({ apiClient, onClose }: AudioSettingsDialogP
               <RecognitionSection
                 settings={settings}
                 busy={saving}
+                locked={settings.public_mode}
                 switching={switchingStt}
                 onChange={(update) => {
                   void save(update);

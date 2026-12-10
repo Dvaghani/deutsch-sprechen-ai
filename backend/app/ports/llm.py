@@ -32,6 +32,24 @@ class LLMCallError(LLMError):
     """The backend failed: it could not be started, exited with an error or returned junk."""
 
 
+# A rate limit that clears sooner than this is a hiccup; a longer (or unknown) wait means the
+# backend's daily quota is used up.
+DAILY_QUOTA_MIN_RETRY_AFTER_S = 60.0
+
+
+class LLMRateLimitError(LLMCallError):
+    """The backend refused the call because of a rate limit or quota."""
+
+    def __init__(self, message: str, retry_after_s: float | None = None) -> None:
+        super().__init__(message)
+        self.retry_after_s = retry_after_s
+
+    @property
+    def quota_exhausted(self) -> bool:
+        """True when waiting will not help soon: the daily quota is gone."""
+        return self.retry_after_s is None or self.retry_after_s > DAILY_QUOTA_MIN_RETRY_AFTER_S
+
+
 class LLMUnsupportedError(LLMError):
     """The backend does not support the requested operation (such as streaming)."""
 

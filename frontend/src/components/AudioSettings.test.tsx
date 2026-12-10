@@ -55,6 +55,7 @@ function settingsBody(
       ],
     },
     stt_switching: null,
+    public_mode: false,
   };
 }
 
@@ -156,6 +157,22 @@ afterEach(() => {
 });
 
 describe("Audio & voice settings dialog", () => {
+  it("is read-only for server-saved choices on the public site, with the reason", async () => {
+    renderButton(
+      vi.fn(() => Promise.resolve(jsonResponse({ ...settingsBody(), public_mode: true }))),
+    );
+    openDialog();
+
+    expect(await screen.findByRole("radio", { name: /Whisper/ })).toBeDisabled();
+    expect(screen.getByLabelText("Female speaker voice")).toBeDisabled();
+    expect(screen.getByLabelText("Male speaker voice")).toBeDisabled();
+    expect(
+      screen.getAllByText("Voice and speech settings are fixed on the public site."),
+    ).toHaveLength(2);
+    // Choices that stay in this browser remain usable.
+    expect(screen.getByLabelText("Test sentence")).toBeEnabled();
+  });
+
   it("shows the options, disables unavailable ones with the reason, and tags Google as billed", async () => {
     renderButton(vi.fn(() => Promise.resolve(jsonResponse(settingsBody()))));
     openDialog();

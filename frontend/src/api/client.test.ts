@@ -353,4 +353,70 @@ describe("streamLiveAudioTurn", () => {
     expect(onDelta).toHaveBeenCalledWith("Hi");
     expect(fetchMock.mock.calls[0]?.[0]).toBe("/api/live/sessions/s1/turn");
   });
+
+  it("sends the learner id header on every request", async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockImplementation(() => Promise.resolve(jsonResponse([])));
+    const client = createApiClient({
+      fetchImpl: fetchMock,
+      learnerId: () => "web-" + "d".repeat(32),
+    });
+
+    await client.listLessons("A1");
+    await client
+      .askTutor({
+        lesson_id: "L",
+        slide_index: null,
+        exercise_id: null,
+        question: "Why?",
+        history: [],
+      })
+      .catch(() => undefined);
+
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    for (const [, init] of fetchMock.mock.calls) {
+      expect(init?.headers).toMatchObject({ "X-Learner-Id": "web-" + "d".repeat(32) });
+    }
+  });
+
+  it("uses this browser's stored id by default", async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockImplementation(() => Promise.resolve(jsonResponse([])));
+    await createApiClient({ fetchImpl: fetchMock }).listLessons("A1");
+    const headers = fetchMock.mock.calls[0]?.[1]?.headers as Record<string, string>;
+    expect(headers["X-Learner-Id"]).toMatch(/^web-[0-9a-f]{32}$/);
+  });
+
+  it("shows the friendly message of a 429 as the error text", async () => {
+    const message = "You've reached today's free practice limit. Come back tomorrow!";
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(jsonResponse({ detail: message }, 429));
+    const client = createApiClient({ fetchImpl: fetchMock });
+
+    await expect(client.startLiveSession("A1-akk-01")).rejects.toMatchObject({
+      kind: "http",
+      status: 429,
+      message,
+    });
+  });
+
+  it("passes an SSE error event's friendly message to the error handler", async () => {
+    const message = "The free tutor has used up today's AI quota. Please come back tomorrow.";
+    const body = `event: error\ndata: ${JSON.stringify({ detail: message })}\n\n`;
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(
+        new Response(body, { status: 200, headers: { "Content-Type": "text/event-stream" } }),
+      );
+    const onError = vi.fn();
+    await createApiClient({ fetchImpl: fetchMock }).streamLiveTurn(
+      "s1",
+      { text: "hi" },
+      { onError },
+    );
+    expect(onError).toHaveBeenCalledWith(message);
+  });
 });

@@ -1,0 +1,33 @@
+# HTTPS for the API on the VM's static IP. Let's Encrypt issues certificates for IP addresses
+# only with the six-day "shortlived" profile; Caddy renews them on its own.
+{
+	admin off
+	# Clients send no SNI when they connect to a bare IP; serve the IP's certificate then.
+	default_sni {$PUBLIC_IP}
+}
+
+https://{$PUBLIC_IP} {
+	tls {
+		issuer acme {
+			profile shortlived
+		}
+	}
+
+	encode zstd gzip
+
+	# Only the API lives here; the front end is on Vercel.
+	@api path /api/*
+	handle @api {
+		request_body {
+			max_size 2MB
+		}
+		reverse_proxy app:8000 {
+			# Server-sent events (live tutor turns) must not be buffered.
+			flush_interval -1
+		}
+	}
+
+	handle {
+		respond "Not found" 404
+	}
+}

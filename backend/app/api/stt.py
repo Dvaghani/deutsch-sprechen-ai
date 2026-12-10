@@ -17,6 +17,7 @@ from app.api.audio_upload import (
     read_wav_upload,
 )
 from app.api.deps import SttDep
+from app.api.limits import SttLimit
 from app.ports.speech import SpeechError
 
 logger = logging.getLogger(__name__)
@@ -34,7 +35,7 @@ class SttResponse(BaseModel):
     latency_s: float
 
 
-@router.post("", response_model=SttResponse)
+@router.post("", response_model=SttResponse, dependencies=[SttLimit])
 def transcribe_speech(
     file: Annotated[
         UploadFile,

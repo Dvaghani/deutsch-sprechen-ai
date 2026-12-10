@@ -1,0 +1,14 @@
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!LICENSE
+!backend/
+!content/
+!deploy/entrypoint.sh
+backend/tests/
+**/__pycache__/
+**/*.pyc
+**/.mypy_cache/
+**/.ruff_cache/
+**/.pytest_cache/
