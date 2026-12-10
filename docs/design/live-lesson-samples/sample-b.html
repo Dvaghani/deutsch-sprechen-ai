@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample B · Editorial Split &amp; Wave-Ribbon Orb — Live German Lesson</title>
+  <style>
+    :root {
+      --bg-page: #f5f8fc;
+      --bg-stage: #ffffff;
+      --bg-tint: #eef3f9;
+      --ink-primary: #172033;
+      --ink-secondary: #495870;
+      --ink-muted: #5a6a82;
+      --hairline: rgba(23, 32, 51, 0.08);
+      --hairline-strong: rgba(23, 32, 51, 0.14);
+
+      --accent: #1d64b8;
+      --accent-soft: #eaf3ff;
+      --accent-border: rgba(29, 100, 184, 0.24);
+      --german-ink: #115e73;
+      --highlight-bg: #dff5ee;
+      --highlight-ink: #0c5443;
+      --danger-ink: #9b2c2c;
+      --danger-bg: #fef2f2;
+
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --focus-ring: 2px solid #1d64b8;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink-primary);
+      background:
+        radial-gradient(circle at 22% 35%, rgba(224, 240, 255, 0.55) 0%, rgba(245, 248, 252, 0) 58%),
+        radial-gradient(circle at 82% 62%, rgba(236, 232, 255, 0.42) 0%, rgba(245, 248, 252, 0) 56%),
+        var(--bg-page);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+
+    button, input {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Full-viewport desktop shell */
+    .shell {
+      height: 100dvh;
+      max-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Thin top progress header */
+    .topbar {
+      flex-shrink: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 16px;
+      padding: 10px 26px;
+      background: rgba(255, 255, 255, 0.72);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .topbar__left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .back-link {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      text-decoration: none;
+      padding: 4px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .back-link:hover {
+      background: var(--bg-tint);
+      color: var(--ink-primary);
+    }
+
+    .lesson-title {
+      font-size: 0.84rem;
+      font-weight: 550;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Segmented hairline phase bar */
+    .phase-track {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+    }
+
+    .phase-seg {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      min-width: 68px;
+    }
+
+    .phase-seg__label {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .phase-seg__bar {
+      width: 100%;
+      height: 2.5px;
+      border-radius: 999px;
+      background: rgba(23, 32, 51, 0.11);
+    }
+
+    .phase-seg--done .phase-seg__label {
+      color: var(--ink-secondary);
+    }
+
+    .phase-seg--done .phase-seg__bar {
+      background: rgba(29, 100, 184, 0.45);
+    }
+
+    .phase-seg--active .phase-seg__label {
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    .phase-seg--active .phase-seg__bar {
+      height: 3px;
+      background: var(--accent);
+    }
+
+    .topbar__right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    /* Subtle stage switch placed cleanly in topbar right or stage header */
+    .phase-badge-mobile {
+      display: none;
+    }
+
+    /* Asymmetric Editorial Split: Wide centered Stage + Calm Floating Tutor Companion */
+    .split {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(320px, 0.95fr);
+      gap: 0;
+      overflow: hidden;
+    }
+
+    /* Main Stage Pane: pure focus, vertically centered, NO scrolling history */
+    .stage-pane {
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px clamp(24px, 4vw, 56px);
+    }
+
+    .stage-canvas {
+      width: 100%;
+      max-width: 640px;
+      padding: 28px 34px 30px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(23, 32, 51, 0.055);
+      box-shadow: 0 24px 60px -36px rgba(23, 32, 51, 0.16);
+    }
+
+    .stage-canvas__top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .stage-canvas__kicker {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 650;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .stage-canvas__title {
+      margin: 0;
+      font-size: clamp(1.22rem, 1.9vw, 1.5rem);
+      font-weight: 650;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      color: var(--ink-primary);
+    }
+
+    .view-switch {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--bg-tint);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .view-switch__btn {
+      border: none;
+      background: transparent;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 550;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .view-switch__btn[aria-pressed="true"] {
+      background: #ffffff;
+      color: var(--ink-primary);
+      box-shadow: 0 1px 3px rgba(23, 32, 51, 0.09);
+    }
+
+    /* Frameless airy table */
+    .stage-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+    }
+
+    .stage-table thead th {
+      text-align: left;
+      font-size: 0.74rem;
+      font-weight: 650;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 0 14px 12px;
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    .stage-table thead th:last-child {
+      color: var(--accent);
+    }
+
+    .stage-table tbody td {
+      padding: 16px 14px;
+      font-size: 1.14rem;
+      font-weight: 550;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .stage-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .stage-table tbody td:first-child {
+      color: var(--ink-secondary);
+      width: 48%;
+    }
+
+    .nom-art {
+      color: var(--ink-muted);
+      font-weight: 450;
+      margin-right: 3px;
+    }
+
+    .acc-art {
+      display: inline-block;
+      padding: 2px 8px;
+      margin-right: 4px;
+      border-radius: 7px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    /* Example list */
+    .ex-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ex-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 4px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .ex-row:last-child {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .ex-row__de {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 550;
+      color: var(--ink-primary);
+    }
+
+    .ex-row__en {
+      margin: 3px 0 0;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .hl {
+      background: var(--highlight-bg);
+      color: var(--highlight-ink);
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-weight: 650;
+    }
+
+    .play-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--hairline-strong);
+      background: #ffffff;
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 150ms ease, transform 150ms ease, border-color 150ms ease;
+    }
+
+    .play-btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      transform: scale(1.05);
+    }
+
+    .play-btn.is-playing {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .reveal-row {
+      animation: rowReveal 400ms cubic-bezier(0.22, 1, 0.36, 1) calc(70ms + var(--i, 0) * 130ms) both;
+    }
+
+    @keyframes rowReveal {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Right Companion Column: Transcript ABOVE Orb, Sculptural SVG Orb, Minimal Controls */
+    .companion-pane {
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 26px 16px;
+      border-left: 1px solid var(--hairline);
+      background: rgba(255, 255, 255, 0.42);
+      gap: 10px;
+    }
+
+    /* Transcript block anchored ABOVE the orb */
+    .transcript-block {
+      width: 100%;
+      max-width: 380px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .transcript-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .transcript-label {
+      font-size: 0.7rem;
+      font-weight: 650;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .transcript-toggle {
+      border: 1px solid var(--hairline);
+      background: rgba(255, 255, 255, 0.8);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 550;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+
+    .transcript-toggle:hover {
+      background: #ffffff;
+      color: var(--ink-primary);
+    }
+
+    .transcript-feed {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .transcript-feed[hidden] {
+      display: none;
+    }
+
+    .t-msg {
+      font-size: 0.84rem;
+      line-height: 1.42;
+      padding: 6px 10px;
+      border-radius: 12px;
+      transition: opacity 200ms ease;
+    }
+
+    .t-msg--oldest { opacity: 0.56; }
+    .t-msg--prev   { opacity: 0.78; }
+    .t-msg--latest { opacity: 1; }
+
+    .t-msg--tutor {
+      border-left: 2.5px solid rgba(29, 100, 184, 0.38);
+      border-radius: 0 10px 10px 0;
+      padding-left: 11px;
+      background: transparent;
+      color: var(--ink-primary);
+    }
+
+    .t-msg--learner {
+      align-self: flex-end;
+      background: rgba(23, 32, 51, 0.048);
+      color: var(--ink-secondary);
+      text-align: right;
+      max-width: 90%;
+    }
+
+    .t-msg__who {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 650;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 1px;
+    }
+
+    .t-msg--tutor .t-msg__who {
+      color: var(--accent);
+    }
+
+    .de-inline {
+      font-style: italic;
+      font-weight: 600;
+      color: var(--german-ink);
+    }
+
+    /* Sculptural SVG Harmonic Wave-Ribbon Orb */
+    .orb-zone {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 0;
+    }
+
+    .orb-btn {
+      position: relative;
+      width: 142px;
+      height: 142px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .orb-btn:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .orb-svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+      display: block;
+    }
+
+    .orb-status {
+      margin: 0;
+      font-size: 0.88rem;
+      font-weight: 550;
+      color: var(--ink-secondary);
+      text-align: center;
+      min-height: 1.35em;
+    }
+
+    /* Inline optional composer */
+    .type-form {
+      width: 100%;
+      max-width: 340px;
+      display: flex;
+      gap: 6px;
+      padding: 4px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--hairline-strong);
+    }
+
+    .type-form[hidden] {
+      display: none;
+    }
+
+    .type-form input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 4px 10px;
+      font-size: 0.82rem;
+      outline: none;
+      min-width: 0;
+    }
+
+    .type-form button {
+      border: none;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 4px 12px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Companion footer: Minimal controls + Demo state switcher */
+    .companion-foot {
+      width: 100%;
+      max-width: 380px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .ctrl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 0.76rem;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+    }
+
+    .ctrl-btn:hover {
+      background: var(--bg-tint);
+      color: var(--ink-primary);
+    }
+
+    .ctrl-btn[aria-pressed="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent-border);
+    }
+
+    .ctrl-btn--end:hover {
+      background: var(--danger-bg);
+      color: var(--danger-ink);
+    }
+
+    .ctrl-btn svg {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
+    }
+
+    /* Demo state pills */
+    .demo-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 3px 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--hairline);
+    }
+
+    .demo-bar__tag {
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding: 0 4px 0 6px;
+    }
+
+    .demo-btn {
+      border: none;
+      background: transparent;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.71rem;
+      font-weight: 550;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+
+    .demo-btn:hover {
+      background: var(--bg-tint);
+      color: var(--ink-primary);
+    }
+
+    .demo-btn[aria-pressed="true"] {
+      background: var(--ink-primary);
+      color: #ffffff;
+    }
+
+    .mic-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0 5px;
+    }
+
+    .mic-pill[hidden] {
+      display: none;
+    }
+
+    .mic-pill__bar {
+      width: 28px;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(23, 32, 51, 0.12);
+      overflow: hidden;
+    }
+
+    .mic-pill__fill {
+      height: 100%;
+      width: 100%;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 14px;
+      left: 20px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--ink-primary);
+      color: #ffffff;
+      font-size: 0.78rem;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(6px);
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-row {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* Shorter laptop viewports */
+    @media (max-height: 700px) and (min-width: 861px) {
+      .stage-canvas { padding: 20px 26px 22px; }
+      .stage-table tbody td { padding: 12px 12px; font-size: 1.05rem; }
+      .companion-pane { padding: 12px 20px 10px; gap: 6px; }
+      .orb-btn { width: 118px; height: 118px; }
+      .t-msg { font-size: 0.8rem; padding: 4px 8px; }
+    }
+
+    @media (max-width: 1120px) {
+      .phase-seg { min-width: 52px; }
+      .lesson-title { display: none; }
+    }
+
+    /* Phone & narrow tablet: stack cleanly, stage first, zero horizontal scroll */
+    @media (max-width: 860px) {
+      html, body {
+        height: auto;
+        overflow-x: hidden;
+        overflow-y: auto;
+      }
+      .shell {
+        height: auto;
+        max-height: none;
+        min-height: 100dvh;
+        overflow: visible;
+      }
+      .topbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 10px 14px;
+        gap: 8px;
+      }
+      .phase-track {
+        order: 3;
+        width: 100%;
+        gap: 5px;
+      }
+      .phase-seg {
+        flex: 1;
+        min-width: 0;
+      }
+      .phase-seg__label {
+        display: none;
+      }
+      .phase-seg--active .phase-seg__label {
+        display: block;
+        font-size: 0.72rem;
+      }
+      .split {
+        display: flex;
+        flex-direction: column;
+        overflow: visible;
+      }
+      .stage-pane {
+        padding: 16px 14px 12px;
+      }
+      .stage-canvas {
+        padding: 18px 16px 20px;
+        border-radius: 16px;
+      }
+      .stage-table thead th,
+      .stage-table tbody td {
+        padding: 11px 8px;
+        font-size: 0.96rem;
+      }
+      .companion-pane {
+        border-left: none;
+        border-top: 1px solid var(--hairline);
+        padding: 16px 14px 22px;
+        gap: 12px;
+      }
+      .transcript-block, .companion-foot {
+        margin-top: 0;
+      }
+      .orb-btn {
+        width: 118px;
+        height: 118px;
+      }
+      .demo-bar {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <!-- Thin segmented progress top bar -->
+    <header class="topbar">
+      <div class="topbar__left">
+        <a class="back-link" href="./index.html">← Samples</a>
+        <span class="lesson-title">A1 · Accusative Articles</span>
+      </div>
+
+      <nav class="phase-track" aria-label="Lesson progress">
+        <div class="phase-seg phase-seg--done" title="Warm-up (completed)">
+          <span class="phase-seg__label">Warm-up</span>
+          <span class="phase-seg__bar" aria-hidden="true"></span>
+        </div>
+        <div class="phase-seg phase-seg--active" aria-current="step" title="Present (current)">
+          <span class="phase-seg__label">Present</span>
+          <span class="phase-seg__bar" aria-hidden="true"></span>
+        </div>
+        <div class="phase-seg" title="Guided practice">
+          <span class="phase-seg__label">Guided practice</span>
+          <span class="phase-seg__bar" aria-hidden="true"></span>
+        </div>
+        <div class="phase-seg" title="Drill">
+          <span class="phase-seg__label">Drill</span>
+          <span class="phase-seg__bar" aria-hidden="true"></span>
+        </div>
+        <div class="phase-seg" title="Free use">
+          <span class="phase-seg__label">Free use</span>
+          <span class="phase-seg__bar" aria-hidden="true"></span>
+        </div>
+        <div class="phase-seg" title="Wrap-up">
+          <span class="phase-seg__label">Wrap-up</span>
+          <span class="phase-seg__bar" aria-hidden="true"></span>
+        </div>
+      </nav>
+
+      <div class="topbar__right"></div>
+    </header>
+
+    <!-- Editorial Split: Center-weighted Stage + Right Companion Rail -->
+    <main class="split">
+      <!-- Center-Left Main Stage -->
+      <section class="stage-pane" aria-label="Current lesson visual">
+        <article class="stage-canvas">
+          <div class="stage-canvas__top">
+            <div>
+              <span class="stage-canvas__kicker" id="stage-kicker">Grammar pattern</span>
+              <h1 class="stage-canvas__title" id="stage-title">Masculine articles: der becomes den</h1>
+            </div>
+            <div class="view-switch" role="group" aria-label="Mockup stage view">
+              <button type="button" class="view-switch__btn" id="view-table" aria-pressed="true">Table</button>
+              <button type="button" class="view-switch__btn" id="view-examples" aria-pressed="false">Examples</button>
+            </div>
+          </div>
+
+          <div id="stage-body"></div>
+        </article>
+      </section>
+
+      <!-- Right Floating Tutor Companion: Transcript ABOVE Orb -->
+      <aside class="companion-pane" aria-label="Tutor presence and recent transcript">
+        <div class="transcript-block">
+          <div class="transcript-head">
+            <span class="transcript-label">Recent dialogue</span>
+            <button type="button" class="transcript-toggle" id="btn-transcript" aria-expanded="true" aria-controls="transcript-feed">
+              <span id="transcript-toggle-text">Hide</span>
+            </button>
+          </div>
+
+          <ul class="transcript-feed" id="transcript-feed" aria-live="polite" aria-label="Last conversation lines">
+            <!-- Rendered by JS -->
+          </ul>
+        </div>
+
+        <div class="orb-zone">
+          <button
+            type="button"
+            class="orb-btn"
+            id="orb-btn"
+            data-state="listening"
+            aria-label="Listening — tap when you are done"
+          >
+            <svg class="orb-svg" viewBox="0 0 180 180" aria-hidden="true">
+              <defs>
+                <radialGradient id="coreGlow" cx="42%" cy="36%" r="62%">
+                  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+                  <stop offset="52%" stop-color="#e3f0ff" stop-opacity="0.88" />
+                  <stop offset="100%" stop-color="#c9dcff" stop-opacity="0.35" />
+                </radialGradient>
+                <linearGradient id="ribbon1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.82" />
+                  <stop offset="100%" stop-color="#6366f1" stop-opacity="0.72" />
+                </linearGradient>
+                <linearGradient id="ribbon2" x1="100%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.75" />
+                  <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.68" />
+                </linearGradient>
+                <linearGradient id="ribbon3" x1="0%" y1="100%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.72" />
+                  <stop offset="100%" stop-color="#f472b6" stop-opacity="0.66" />
+                </linearGradient>
+                <radialGradient id="fillSoft1" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+                  <stop offset="100%" stop-color="#6366f1" stop-opacity="0.06" />
+                </radialGradient>
+                <radialGradient id="fillSoft2" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#c084fc" stop-opacity="0.18" />
+                  <stop offset="100%" stop-color="#f472b6" stop-opacity="0.05" />
+                </radialGradient>
+                <radialGradient id="fillSoft3" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18" />
+                  <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.04" />
+                </radialGradient>
+              </defs>
+
+              <!-- Outer soft acoustic ring (speaking / listening) -->
+              <circle id="svg-halo" cx="90" cy="90" r="64" fill="none" stroke="url(#ribbon1)" stroke-width="1.2" opacity="0.2" />
+              <!-- Interlaced morphing harmonic loops -->
+              <path id="wave-1" fill="url(#fillSoft1)" stroke="url(#ribbon1)" stroke-width="2.5" />
+              <path id="wave-2" fill="url(#fillSoft2)" stroke="url(#ribbon3)" stroke-width="2.2" />
+              <path id="wave-3" fill="url(#fillSoft3)" stroke="url(#ribbon2)" stroke-width="2.0" />
+              <!-- Luminous inner pearl -->
+              <circle id="svg-core" cx="90" cy="90" r="24" fill="url(#coreGlow)" />
+              <circle cx="83" cy="82" r="7" fill="#ffffff" opacity="0.75" />
+            </svg>
+          </button>
+
+          <p class="orb-status" id="orb-status" role="status" aria-live="polite">
+            Listening… take your time
+          </p>
+
+          <form class="type-form" id="type-form" hidden>
+            <label for="type-input" class="sr-only">Type a reply</label>
+            <input id="type-input" type="text" placeholder="Type your reply…" autocomplete="off" />
+            <button type="submit">Send</button>
+          </form>
+        </div>
+
+        <div class="companion-foot">
+          <div class="controls" role="toolbar" aria-label="Session controls">
+            <button type="button" class="ctrl-btn" id="btn-voice" aria-pressed="true" title="Toggle tutor voice">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+              <span>Voice</span>
+            </button>
+            <button type="button" class="ctrl-btn" id="btn-handsfree" aria-pressed="true" title="Toggle hands-free listening">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49"/><path d="M7.76 16.24a6 6 0 0 1 0-8.49"/></svg>
+              <span>Hands-free</span>
+            </button>
+            <button type="button" class="ctrl-btn" id="btn-type" aria-pressed="false" title="Type a reply">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M7 16h10"/></svg>
+              <span>Type</span>
+            </button>
+            <button type="button" class="ctrl-btn ctrl-btn--end" id="btn-end" title="End session">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+              <span>End session</span>
+            </button>
+          </div>
+
+          <div class="demo-bar" role="group" aria-label="Preview orb states">
+            <span class="demo-bar__tag">State</span>
+            <button type="button" class="demo-btn" data-set-state="idle" aria-pressed="false">Idle</button>
+            <button type="button" class="demo-btn" data-set-state="listening" aria-pressed="true">Listening</button>
+            <button type="button" class="demo-btn" data-set-state="thinking" aria-pressed="false">Thinking</button>
+            <button type="button" class="demo-btn" data-set-state="speaking" aria-pressed="false">Speaking</button>
+            <span class="mic-pill" id="mic-pill" aria-label="Simulated mic level">
+              <span class="mic-pill__bar"><span class="mic-pill__fill" id="mic-fill"></span></span>
+            </span>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const stageBody = document.getElementById("stage-body");
+      const stageKicker = document.getElementById("stage-kicker");
+      const stageTitle = document.getElementById("stage-title");
+      const btnTable = document.getElementById("view-table");
+      const btnExamples = document.getElementById("view-examples");
+
+      const transcriptFeed = document.getElementById("transcript-feed");
+      const btnTranscript = document.getElementById("btn-transcript");
+      const transcriptToggleText = document.getElementById("transcript-toggle-text");
+
+      const orbBtn = document.getElementById("orb-btn");
+      const orbStatus = document.getElementById("orb-status");
+      const demoBtns = Array.from(document.querySelectorAll("[data-set-state]"));
+      const micPill = document.getElementById("mic-pill");
+      const micFill = document.getElementById("mic-fill");
+
+      const wave1 = document.getElementById("wave-1");
+      const wave2 = document.getElementById("wave-2");
+      const wave3 = document.getElementById("wave-3");
+      const svgHalo = document.getElementById("svg-halo");
+      const svgCore = document.getElementById("svg-core");
+
+      const btnVoice = document.getElementById("btn-voice");
+      const btnHandsfree = document.getElementById("btn-handsfree");
+      const btnType = document.getElementById("btn-type");
+      const btnEnd = document.getElementById("btn-end");
+      const typeForm = document.getElementById("type-form");
+      const typeInput = document.getElementById("type-input");
+      const toast = document.getElementById("toast");
+
+      let toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("is-visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2000);
+      }
+
+      /* --- Stage Content --- */
+      const TABLE_ROWS = [
+        { nomArt: "der", nomWord: "Hund", accArt: "den", accWord: "Hund" },
+        { nomArt: "der", nomWord: "Mann", accArt: "den", accWord: "Mann" },
+        { nomArt: "ein", nomWord: "Kuchen", accArt: "einen", accWord: "Kuchen" },
+      ];
+
+      const EXAMPLES = [
+        {
+          before: "Ich sehe ",
+          hl: "den Hund",
+          after: " im Park.",
+          en: "I see the dog in the park.",
+          full: "Ich sehe den Hund im Park.",
+        },
+        {
+          before: "Wir kennen ",
+          hl: "den Mann",
+          after: " schon lange.",
+          en: "We have known the man for a long time.",
+          full: "Wir kennen den Mann schon lange.",
+        },
+        {
+          before: "Er backt ",
+          hl: "einen Kuchen",
+          after: " für seine Freunde.",
+          en: "He is baking a cake for his friends.",
+          full: "Er backt einen Kuchen für seine Freunde.",
+        },
+      ];
+
+      function renderTable() {
+        stageKicker.textContent = "Grammar pattern";
+        stageTitle.textContent = "Masculine articles: der becomes den";
+        btnTable.setAttribute("aria-pressed", "true");
+        btnExamples.setAttribute("aria-pressed", "false");
+
+        stageBody.innerHTML = `
+          <table class="stage-table">
+            <thead>
+              <tr>
+                <th scope="col">Nominative</th>
+                <th scope="col">Accusative</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${TABLE_ROWS.map((r, i) => `
+                <tr class="reveal-row" style="--i:${i}">
+                  <td lang="de"><span class="nom-art">${r.nomArt}</span> ${r.nomWord}</td>
+                  <td lang="de"><span class="acc-art">${r.accArt}</span> ${r.accWord}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        `;
+      }
+
+      let playTimer = null;
+      function renderExamples() {
+        stageKicker.textContent = "In context";
+        stageTitle.textContent = "Masculine direct objects in action";
+        btnTable.setAttribute("aria-pressed", "false");
+        btnExamples.setAttribute("aria-pressed", "true");
+
+        stageBody.innerHTML = `
+          <ol class="ex-list">
+            ${EXAMPLES.map((ex, i) => `
+              <li class="ex-row reveal-row" style="--i:${i}">
+                <div>
+                  <p class="ex-row__de" lang="de">${ex.before}<mark class="hl">${ex.hl}</mark>${ex.after}</p>
+                  <p class="ex-row__en">${ex.en}</p>
+                </div>
+                <button type="button" class="play-btn" data-play="${i}" aria-label="Play German sentence: ${ex.full}">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </button>
+              </li>
+            `).join("")}
+          </ol>
+        `;
+
+        stageBody.querySelectorAll("[data-play]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            stageBody.querySelectorAll(".play-btn").forEach((b) => b.classList.remove("is-playing"));
+            btn.classList.add("is-playing");
+            clearTimeout(playTimer);
+            const idx = Number(btn.getAttribute("data-play"));
+            showToast(`Playing: "${EXAMPLES[idx].full}"`);
+            playTimer = setTimeout(() => btn.classList.remove("is-playing"), 1400);
+          });
+        });
+      }
+
+      btnTable.addEventListener("click", renderTable);
+      btnExamples.addEventListener("click", renderExamples);
+      renderTable();
+
+      /* --- Transcript directly above the orb --- */
+      const lines = [
+        {
+          role: "tutor",
+          html: `Only masculine articles shift after <span class="de-inline" lang="de">sehen</span> or <span class="de-inline" lang="de">haben</span>.`,
+        },
+        {
+          role: "learner",
+          html: `So "I see the dog" is <span lang="de">Ich sehe den Hund</span>?`,
+        },
+        {
+          role: "tutor",
+          html: `Spot on! Now try <span class="de-inline" lang="de">Er backt einen Kuchen</span> — hear <span class="de-inline" lang="de">ein → einen</span>?`,
+        },
+      ];
+
+      function renderTranscript() {
+        const recent = lines.slice(-3);
+        const fades = recent.length === 3
+          ? ["t-msg--oldest", "t-msg--prev", "t-msg--latest"]
+          : recent.length === 2
+            ? ["t-msg--prev", "t-msg--latest"]
+            : ["t-msg--latest"];
+
+        transcriptFeed.innerHTML = recent.map((m, i) => `
+          <li class="t-msg t-msg--${m.role} ${fades[i]}">
+            <span class="t-msg__who">${m.role === "tutor" ? "Tutor" : "You"}</span>
+            ${m.html}
+          </li>
+        `).join("");
+      }
+      renderTranscript();
+
+      btnTranscript.addEventListener("click", () => {
+        const open = btnTranscript.getAttribute("aria-expanded") === "true";
+        btnTranscript.setAttribute("aria-expanded", String(!open));
+        transcriptFeed.hidden = open;
+        transcriptToggleText.textContent = open ? "Show" : "Hide";
+      });
+
+      /* --- Controls --- */
+      btnVoice.addEventListener("click", () => {
+        const next = btnVoice.getAttribute("aria-pressed") !== "true";
+        btnVoice.setAttribute("aria-pressed", String(next));
+        showToast(next ? "Tutor voice on" : "Tutor voice muted");
+      });
+      btnHandsfree.addEventListener("click", () => {
+        const next = btnHandsfree.getAttribute("aria-pressed") !== "true";
+        btnHandsfree.setAttribute("aria-pressed", String(next));
+        showToast(next ? "Hands-free on" : "Hands-free off");
+      });
+      btnType.addEventListener("click", () => {
+        const next = btnType.getAttribute("aria-pressed") !== "true";
+        btnType.setAttribute("aria-pressed", String(next));
+        typeForm.hidden = !next;
+        if (next) typeInput.focus();
+      });
+      typeForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const val = typeInput.value.trim();
+        if (!val) return;
+        const safe = val.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+        lines.push({ role: "learner", html: safe });
+        renderTranscript();
+        typeInput.value = "";
+        setOrbState("thinking");
+        if (transcriptFeed.hidden) btnTranscript.click();
+      });
+      btnEnd.addEventListener("click", () => showToast("Demo: session summary would open here"));
+
+      /* --- SVG Harmonic Wave-Ribbon Orb (32-point smooth closed quadratic paths, 30fps cap) --- */
+      const STATE_META = {
+        idle: { status: "Your turn: tap to talk", aria: "Your turn — tap to talk" },
+        listening: { status: "Listening… take your time", aria: "Listening — tap when you are done" },
+        thinking: { status: "Thinking…", aria: "Thinking — tap to interrupt" },
+        speaking: { status: "Speaking… tap to interrupt", aria: "Speaking — tap to interrupt" },
+      };
+
+      const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let reduceMotion = reducedMotionQuery.matches;
+      let currentState = "listening";
+      let phase = 0;
+      let smoothLevel = 0;
+      let lastFrame = 0;
+
+      // Builds a smooth closed SVG path from polar harmonic points (no blur, cheap string build)
+      const POINTS = 28;
+      const CX = 90;
+      const CY = 90;
+
+      function buildClosedWave(baseR, freq1, amp1, phase1, freq2, amp2, phase2, tilt) {
+        const pts = new Array(POINTS);
+        for (let i = 0; i < POINTS; i++) {
+          const theta = (i / POINTS) * Math.PI * 2;
+          const r = baseR
+            + Math.sin(theta * freq1 + phase1) * amp1
+            + Math.cos(theta * freq2 - phase2) * amp2;
+          const x = CX + Math.cos(theta + tilt) * r;
+          const y = CY + Math.sin(theta + tilt) * r;
+          pts[i] = [x, y];
+        }
+        // Smooth closed quadratic spline using midpoints
+        let d = "";
+        for (let i = 0; i < POINTS; i++) {
+          const p0 = pts[i];
+          const p1 = pts[(i + 1) % POINTS];
+          const mx = (p0[0] + p1[0]) * 0.5;
+          const my = (p0[1] + p1[1]) * 0.5;
+          if (i === 0) {
+            const prev = pts[POINTS - 1];
+            d += `M${((prev[0] + p0[0]) * 0.5).toFixed(1)},${((prev[1] + p0[1]) * 0.5).toFixed(1)}`;
+          }
+          d += ` Q${p0[0].toFixed(1)},${p0[1].toFixed(1)} ${mx.toFixed(1)},${my.toFixed(1)}`;
+        }
+        return d + " Z";
+      }
+
+      function renderStaticOrb() {
+        wave1.setAttribute("d", buildClosedWave(50, 3, 5.5, 0.4, 2, 3.5, 1.0, 0.1));
+        wave2.setAttribute("d", buildClosedWave(48, 3, 5.0, 2.5, 2, 4.0, 0.3, -0.2));
+        wave3.setAttribute("d", buildClosedWave(45, 2, 5.5, 4.1, 3, 2.8, 1.9, 0.35));
+        svgHalo.setAttribute("r", "64");
+        svgHalo.setAttribute("opacity", "0.24");
+        svgCore.setAttribute("r", "24");
+      }
+
+      function setOrbState(next) {
+        currentState = next;
+        orbBtn.dataset.state = next;
+        orbStatus.textContent = STATE_META[next].status;
+        orbBtn.setAttribute("aria-label", STATE_META[next].aria);
+        demoBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.setState === next)));
+        micPill.hidden = next !== "listening";
+        if (reduceMotion) renderStaticOrb();
+      }
+
+      demoBtns.forEach((btn) => btn.addEventListener("click", () => setOrbState(btn.dataset.setState)));
+      orbBtn.addEventListener("click", () => {
+        const map = { idle: "listening", listening: "thinking", thinking: "speaking", speaking: "listening" };
+        setOrbState(map[currentState]);
+      });
+
+      function simulateVoice(sec) {
+        const phraseEnv = Math.max(0, Math.sin(sec * 1.45) * 0.62 + 0.38);
+        const syll = 0.5 + 0.5 * Math.sin(sec * 6.8 + Math.cos(sec * 2.2));
+        const overtone = 0.5 + 0.5 * Math.sin(sec * 11.3);
+        return Math.min(1, Math.max(0, phraseEnv * (0.25 + 0.55 * syll + 0.2 * overtone)));
+      }
+
+      function tick(now) {
+        requestAnimationFrame(tick);
+        if (document.hidden || reduceMotion) return;
+        if (now - lastFrame < 33) return; // 30fps cap
+        const dt = Math.min(0.06, (now - lastFrame) / 1000 || 0.033);
+        lastFrame = now;
+        const sec = now * 0.001;
+
+        let speed = 0.6;
+        let baseR = 49;
+        let amp1 = 5.5;
+        let amp2 = 3.5;
+        let haloR = 64;
+        let haloOp = 0.16;
+        let coreR = 24;
+
+        if (currentState === "idle") {
+          speed = 0.55;
+          baseR = 47 + Math.sin(sec * 1.3) * 2.2;
+          amp1 = 5.0;
+          amp2 = 3.0;
+          haloR = 62 + Math.sin(sec * 1.3) * 3;
+          haloOp = 0.14;
+          coreR = 23 + Math.sin(sec * 1.3) * 1.2;
+        } else if (currentState === "listening") {
+          const target = simulateVoice(sec);
+          smoothLevel += (target - smoothLevel) * 0.24;
+          micFill.style.transform = `scaleX(${smoothLevel.toFixed(3)})`;
+          speed = 1.0 + smoothLevel * 3.1;
+          baseR = 48 + smoothLevel * 12;
+          amp1 = 5.5 + smoothLevel * 9.5;
+          amp2 = 3.5 + smoothLevel * 6.0;
+          haloR = 66 + smoothLevel * 16;
+          haloOp = 0.2 + smoothLevel * 0.45;
+          coreR = 24 + smoothLevel * 5.5;
+        } else if (currentState === "thinking") {
+          // Symmetrical calm orbital weave
+          speed = 1.5;
+          baseR = 47;
+          amp1 = 9.5;
+          amp2 = 2.0;
+          haloR = 65;
+          haloOp = 0.28;
+          coreR = 22 + Math.sin(sec * 2.8) * 1.5;
+        } else if (currentState === "speaking") {
+          // Rhythmic acoustic cadence
+          const beat = Math.max(0, Math.sin(sec * 5.6) * 0.58 + Math.sin(sec * 2.4) * 0.42);
+          speed = 1.35 + beat * 1.4;
+          baseR = 49 + beat * 8.5;
+          amp1 = 6.5 + beat * 7.5;
+          amp2 = 4.2 + beat * 4.5;
+          haloR = 64 + ((sec * 28) % 22);
+          haloOp = Math.max(0, 0.45 - ((sec * 28) % 22) * 0.02);
+          coreR = 24 + beat * 4.0;
+        }
+
+        phase += dt * speed;
+
+        if (currentState === "thinking") {
+          // Orderly 2-lobe elliptical orbital ribbons
+          wave1.setAttribute("d", buildClosedWave(baseR, 2, amp1, phase, 4, amp2, phase * 0.5, phase * 0.35));
+          wave2.setAttribute("d", buildClosedWave(baseR, 2, amp1, phase + 2.09, 4, amp2, phase * 0.5, -phase * 0.35));
+          wave3.setAttribute("d", buildClosedWave(baseR - 2, 2, amp1 * 0.85, phase + 4.18, 3, amp2, phase * 0.5, phase * 0.2));
+        } else {
+          wave1.setAttribute("d", buildClosedWave(baseR, 3, amp1, phase, 2, amp2, phase * 0.7, phase * 0.14));
+          wave2.setAttribute("d", buildClosedWave(baseR - 1.5, 3, amp1 * 0.9, -phase * 1.15 + 1.8, 2, amp2 * 1.1, phase * 0.6, -phase * 0.12));
+          wave3.setAttribute("d", buildClosedWave(baseR - 3, 4, amp1 * 0.65, phase * 0.85 + 3.4, 3, amp2 * 0.9, -phase * 0.8, phase * 0.1));
+        }
+
+        svgHalo.setAttribute("r", haloR.toFixed(1));
+        svgHalo.setAttribute("opacity", haloOp.toFixed(3));
+        svgCore.setAttribute("r", coreR.toFixed(1));
+      }
+
+      reducedMotionQuery.addEventListener("change", (e) => {
+        reduceMotion = e.matches;
+        if (reduceMotion) renderStaticOrb();
+      });
+
+      setOrbState("listening");
+      renderStaticOrb();
+      requestAnimationFrame(tick);
+    })();
+  </script>
+</body>
+</html>
