@@ -994,12 +994,13 @@ describe("LiveLessonView", () => {
       expect(screen.queryByTestId("live-answer-replay")).not.toBeInTheDocument();
     });
 
-    it("plays the Mhm. filler for audio turns when replies are spoken", async () => {
+    it("plays no filler sound while the tutor thinks after a spoken turn", async () => {
       const { starts, speechMarkups } = setup([[{ event: "done", data: DONE }]], true);
       await speak(starts, 0);
       await waitFor(() => {
-        expect(speechMarkups).toContain("Mhm.");
+        expect(starts.length).toBeGreaterThan(0);
       });
+      expect(speechMarkups).not.toContain("Mhm.");
     });
 
     it("shows the friendly hint on no_speech, adds no message and does not reopen the mic", async () => {

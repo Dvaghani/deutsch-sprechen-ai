@@ -77,8 +77,6 @@ const LIVE_SPEAK_STORAGE_KEY = "tutor.liveSpeakReplies";
 const LIVE_HANDS_FREE_STORAGE_KEY = "tutor.liveHandsFree";
 const LIVE_TRANSCRIPT_STORAGE_KEY = "tutor.liveTranscript";
 
-/** Short, neutral sound while the tutor thinks after a spoken turn (never praise). */
-const THINKING_FILLER = "Mhm.";
 /** Distance from the bottom (px) within which the transcript keeps following new text. */
 const FEED_PIN_SLACK_PX = 24;
 const TUTOR_SPEECH_ID_PREFIX = "live:";
@@ -266,10 +264,6 @@ function LiveLessonSession({
       setSending(true);
       setStreamingText("");
       awaitingLearnerRef.current = false;
-      if (isAudio && speakRepliesRef.current) {
-        // A soft "Mhm." so the learner hears they were heard; the first real sentence replaces it.
-        void playSpeechMarkup(`live-filler:${turnId}`, THINKING_FILLER);
-      }
 
       let latestPhase: LivePhase = phase;
       let latestActions: LiveMessage["actions"] = [];
@@ -419,7 +413,7 @@ function LiveLessonSession({
         }
       }
     },
-    [apiClient, clearSpeechQueue, enqueueSentence, phase, playSpeechMarkup, setStage, stopAllAudio],
+    [apiClient, clearSpeechQueue, enqueueSentence, phase, setStage, stopAllAudio],
   );
 
   // Start a new live session on mount and stream the opening tutor turn.
