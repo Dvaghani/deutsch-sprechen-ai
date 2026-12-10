@@ -15,7 +15,7 @@ from app.domain.audio_settings import (
 )
 
 LogLevel = Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
-LlmBackend = Literal["claude_code", "agy"]
+LlmBackend = Literal["claude_code", "agy", "gemini_vertex"]
 SttBackend = Literal["whisper", "google"]
 TtsBackend = Literal["google"]
 
@@ -25,6 +25,10 @@ VITE_DEV_ORIGIN = "http://localhost:5173"
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_STT_THREADS = 4
 DEFAULT_LLM_TIMEOUT_S = 90.0
+DEFAULT_GEMINI_MODEL = "gemini-3.8-flash"
+DEFAULT_GEMINI_LOCATION = "global"
+DEFAULT_GEMINI_TIMEOUT_S = 30.0
+DEFAULT_GEMINI_THINKING_BUDGET = 0
 DEFAULT_DATABASE_URL = f"sqlite:///{REPO_ROOT / 'data' / 'tutor.db'}"
 
 WHISPER_DIRNAME = "faster-whisper-small"
@@ -62,6 +66,13 @@ class Settings(BaseSettings):
     agy_command: str = Field(default="agy", min_length=1)
     agy_model: str = Field(default="gemini-4-neon-low", min_length=1)
     agy_timeout_s: float = Field(default=DEFAULT_LLM_TIMEOUT_S, gt=0)
+    # Live conversational tutor LLM. The claude CLI (llm_model) for now: Gemini on Vertex needs a
+    # paid billing account, which the GCP free trial is not. gemini_vertex streams when enabled.
+    live_llm_backend: LlmBackend = "claude_code"
+    gemini_model: str = Field(default=DEFAULT_GEMINI_MODEL, min_length=1)
+    gemini_location: str = Field(default=DEFAULT_GEMINI_LOCATION, pattern=r"^[a-z0-9-]+$")
+    gemini_timeout_s: float = Field(default=DEFAULT_GEMINI_TIMEOUT_S, gt=0)
+    gemini_thinking_budget: int = Field(default=DEFAULT_GEMINI_THINKING_BUDGET, ge=0)
     prompts_dir: Path = REPO_ROOT / "backend" / "prompts"
     content_dir: Path = REPO_ROOT / "content"
     tts_backend: TtsBackend = "google"

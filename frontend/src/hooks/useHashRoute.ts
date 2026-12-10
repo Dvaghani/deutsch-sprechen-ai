@@ -2,9 +2,16 @@ import { useCallback, useEffect, useState } from "react";
 
 import { CefrLevelSchema, type CefrLevel } from "../domain/schemas";
 
+export type LessonEntryMode = "live" | "review";
+
 export type AppRoute =
   | { readonly view: "catalog"; readonly level: CefrLevel }
-  | { readonly view: "lesson"; readonly lessonId: string; readonly startOver?: boolean }
+  | {
+      readonly view: "lesson";
+      readonly lessonId: string;
+      readonly startOver?: boolean;
+      readonly mode?: LessonEntryMode;
+    }
   | { readonly view: "gallery" };
 
 const DEFAULT_LEVEL: CefrLevel = "A1";
@@ -29,9 +36,13 @@ export function parseHashRoute(hash: string): AppRoute {
     if (lessonId.length > 0) {
       const params = new URLSearchParams(rawQuery);
       const startOver = params.get("restart") === "1";
-      return startOver
-        ? { view: "lesson", lessonId, startOver: true }
-        : { view: "lesson", lessonId };
+      const mode: LessonEntryMode | undefined = params.get("mode") === "live" ? "live" : undefined;
+      return {
+        view: "lesson",
+        lessonId,
+        ...(startOver ? { startOver: true } : {}),
+        ...(mode !== undefined ? { mode } : {}),
+      };
     }
   }
   return { view: "catalog", level: DEFAULT_LEVEL };
@@ -43,7 +54,15 @@ export function formatHashRoute(route: AppRoute): string {
       return `#/level/${route.level}`;
     case "lesson": {
       const base = `#/lesson/${encodeURIComponent(route.lessonId)}`;
-      return route.startOver ? `${base}?restart=1` : base;
+      const params = new URLSearchParams();
+      if (route.startOver) {
+        params.set("restart", "1");
+      }
+      if (route.mode === "live") {
+        params.set("mode", "live");
+      }
+      const query = params.toString();
+      return query.length > 0 ? `${base}?${query}` : base;
     }
     case "gallery":
       return "#/gallery";

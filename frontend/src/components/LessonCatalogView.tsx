@@ -1,4 +1,4 @@
-import { ArrowRight, BookOpen, Check, RotateCcw } from "lucide-react";
+import { ArrowRight, BookOpen, Check, MessageCircle, RotateCcw } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { ApiError, pictureUrl, type ApiClient } from "../api/client";
@@ -15,7 +15,10 @@ export interface LessonCatalogViewProps {
   readonly level: CefrLevel;
   readonly apiClient: ApiClient;
   readonly onSelectLevel: (level: CefrLevel) => void;
-  readonly onSelectLesson: (lessonId: string, options?: { readonly startOver?: boolean }) => void;
+  readonly onSelectLesson: (
+    lessonId: string,
+    options?: { readonly startOver?: boolean; readonly mode?: "live" | "review" },
+  ) => void;
 }
 
 type CatalogResult =
@@ -202,7 +205,18 @@ export function LessonCatalogView({
                     <div className="lesson-card__actions">
                       <button
                         type="button"
-                        className={`btn btn--compact ${progress.status === "in_progress" ? "btn--primary" : "btn--secondary"}`}
+                        className="btn btn--compact btn--primary"
+                        onClick={() => {
+                          onSelectLesson(lesson.lesson_id, { mode: "live" });
+                        }}
+                      >
+                        <MessageCircle size={14} aria-hidden="true" />
+                        <span>Start live lesson</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        className="btn btn--compact btn--secondary"
                         onClick={() => {
                           onSelectLesson(lesson.lesson_id);
                         }}

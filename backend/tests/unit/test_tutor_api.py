@@ -1,4 +1,4 @@
-from collections.abc import Iterator, Mapping
+from collections.abc import AsyncIterator, Iterator, Mapping
 from pathlib import Path
 from typing import Any
 
@@ -10,7 +10,7 @@ from app.adapters.db.engine import SessionFactory, create_session_factory, sessi
 from app.adapters.db.repositories import SqlContentRepository
 from app.domain.tutor import TUTOR_ASK_PROMPT_ID, TutorReply
 from app.main import create_app
-from app.ports.llm import LLMCallError, LLMTimeoutError, ResponseT
+from app.ports.llm import LLMCallError, LLMStreamEvent, LLMTimeoutError, ResponseT
 from app.settings import Settings
 from tests.content_builders import bundle, skill
 from tests.fakes.llm import FakeLLMClient
@@ -37,6 +37,16 @@ class ErrorLLMClient:
         variables: Mapping[str, str],
         response_model: type[ResponseT],
     ) -> ResponseT:
+        raise self._error
+
+    def generate_stream(
+        self,
+        prompt_id: str,
+        variables: Mapping[str, str],
+        response_model: type[ResponseT],
+        *,
+        stream_field: str | None = None,
+    ) -> AsyncIterator[LLMStreamEvent[ResponseT]]:
         raise self._error
 
 

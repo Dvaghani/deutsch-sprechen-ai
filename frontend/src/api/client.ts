@@ -10,6 +10,7 @@ import { z } from "zod";
 import {
   AudioChoicesUpdateSchema,
   AudioSettingsSchema,
+  EndLiveSessionResponseSchema,
   ExerciseCheckRequestSchema,
   ExerciseCheckResponseSchema,
   LessonBundleSchema,
@@ -18,6 +19,13 @@ import {
   LessonSummaryListSchema,
   LevelProgressSummarySchema,
   LexiconSchema,
+  LiveActionsEventSchema,
+  LiveDeltaEventSchema,
+  LiveDoneEventSchema,
+  LiveErrorEventSchema,
+  LiveReplaceEventSchema,
+  LiveSentenceEventSchema,
+  LiveSessionSnapshotSchema,
   SlideProgressRequestSchema,
   SpeechRequestSchema,
   SttResponseSchema,
@@ -27,6 +35,7 @@ import {
   type AudioChoicesUpdate,
   type AudioSettings,
   type CefrLevel,
+  type EndLiveSessionResponse,
   type ExerciseCheckResponse,
   type LessonBundle,
   type LessonProgressDetail,
@@ -34,6 +43,9 @@ import {
   type LessonSummary,
   type LevelProgressSummary,
   type Lexicon,
+  type LiveActionsEvent,
+  type LiveDoneEvent,
+  type LiveSessionSnapshot,
   type SttResponse,
   type TtsUsageSummary,
   type TutorAskRequest,
@@ -78,6 +90,21 @@ function sayQuery(lang: SpeechLanguage, text: string, voice?: SayVoice): URLSear
   return query;
 }
 
+export interface LiveTurnStreamRequest {
+  readonly text: string;
+  readonly source?: "text" | "speech";
+  readonly opening?: boolean;
+}
+
+export interface LiveTurnStreamHandlers {
+  readonly onDelta?: (text: string) => void;
+  readonly onSentence?: (index: number, markup: string) => void;
+  readonly onReplace?: (say: string) => void;
+  readonly onActions?: (event: LiveActionsEvent) => void;
+  readonly onDone?: (event: LiveDoneEvent) => void;
+  readonly onError?: (detail: string) => void;
+}
+
 export interface ApiClient {
   listLessons(level: CefrLevel, signal?: AbortSignal): Promise<readonly LessonSummary[]>;
   getLevelProgress(level: CefrLevel, signal?: AbortSignal): Promise<LevelProgressSummary>;
@@ -94,6 +121,15 @@ export interface ApiClient {
     signal?: AbortSignal,
   ): Promise<ExerciseCheckResponse>;
   askTutor(request: TutorAskRequest, signal?: AbortSignal): Promise<TutorAskResponse>;
+  startLiveSession(lessonId: string, signal?: AbortSignal): Promise<LiveSessionSnapshot>;
+  getLiveSession(sessionId: string, signal?: AbortSignal): Promise<LiveSessionSnapshot>;
+  endLiveSession(sessionId: string, signal?: AbortSignal): Promise<EndLiveSessionResponse>;
+  streamLiveTurn(
+    sessionId: string,
+    request: LiveTurnStreamRequest,
+    handlers: LiveTurnStreamHandlers,
+    signal?: AbortSignal,
+  ): Promise<void>;
   synthesizeSpeech(markup: string, signal?: AbortSignal): Promise<Blob>;
   transcribeSpeech(wavBlob: Blob, signal?: AbortSignal): Promise<SttResponse>;
   getLexicon(signal?: AbortSignal): Promise<Lexicon>;
@@ -156,6 +192,58 @@ async function readErrorDetail(response: Response): Promise<string | null> {
     return null;
   }
   return null;
+}
+
+function dispatchSseBlock(rawBlock: string, handlers: LiveTurnStreamHandlers): void {
+  let eventName = "message";
+  const dataLines: string[] = [];
+  for (const rawLine of rawBlock.split(/\r?\n/)) {
+    if (rawLine.startsWith("event:")) {
+      eventName = rawLine.slice("event:".length).trim();
+    } else if (rawLine.startsWith("data:")) {
+      dataLines.push(rawLine.slice("data:".length).trimStart());
+    }
+  }
+  if (dataLines.length === 0) {
+    return;
+  }
+  let parsedJson: unknown;
+  try {
+    parsedJson = JSON.parse(dataLines.join("\n"));
+  } catch {
+    return;
+  }
+  if (eventName === "delta") {
+    const res = LiveDeltaEventSchema.safeParse(parsedJson);
+    if (res.success) {
+      handlers.onDelta?.(res.data.text);
+    }
+  } else if (eventName === "sentence") {
+    const res = LiveSentenceEventSchema.safeParse(parsedJson);
+    if (res.success) {
+      handlers.onSentence?.(res.data.index, res.data.markup);
+    }
+  } else if (eventName === "replace") {
+    const res = LiveReplaceEventSchema.safeParse(parsedJson);
+    if (res.success) {
+      handlers.onReplace?.(res.data.say);
+    }
+  } else if (eventName === "actions") {
+    const res = LiveActionsEventSchema.safeParse(parsedJson);
+    if (res.success) {
+      handlers.onActions?.(res.data);
+    }
+  } else if (eventName === "done") {
+    const res = LiveDoneEventSchema.safeParse(parsedJson);
+    if (res.success) {
+      handlers.onDone?.(res.data);
+    }
+  } else if (eventName === "error") {
+    const res = LiveErrorEventSchema.safeParse(parsedJson);
+    if (res.success) {
+      handlers.onError?.(res.data.detail);
+    }
+  }
 }
 
 export function pictureUrl(pictureId: string): string {
@@ -355,6 +443,108 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
         signal,
         options.timeoutMs ?? TUTOR_REQUEST_TIMEOUT_MS,
       );
+    },
+
+    startLiveSession(lessonId: string, signal?: AbortSignal): Promise<LiveSessionSnapshot> {
+      return requestJson(
+        "/api/live/sessions",
+        LiveSessionSnapshotSchema,
+        {
+          method: "POST",
+          headers: {
+            Accept: "application/json",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ lesson_id: lessonId }),
+        },
+        signal,
+      );
+    },
+
+    getLiveSession(sessionId: string, signal?: AbortSignal): Promise<LiveSessionSnapshot> {
+      return requestJson(
+        `/api/live/sessions/${encodeURIComponent(sessionId)}`,
+        LiveSessionSnapshotSchema,
+        { method: "GET", headers: { Accept: "application/json" } },
+        signal,
+      );
+    },
+
+    endLiveSession(sessionId: string, signal?: AbortSignal): Promise<EndLiveSessionResponse> {
+      return requestJson(
+        `/api/live/sessions/${encodeURIComponent(sessionId)}/end`,
+        EndLiveSessionResponseSchema,
+        { method: "POST", headers: { Accept: "application/json" } },
+        signal,
+        options.timeoutMs ?? TUTOR_REQUEST_TIMEOUT_MS,
+      );
+    },
+
+    async streamLiveTurn(
+      sessionId: string,
+      request: LiveTurnStreamRequest,
+      handlers: LiveTurnStreamHandlers,
+      signal?: AbortSignal,
+    ): Promise<void> {
+      const response = await executeFetch(
+        `/api/live/sessions/${encodeURIComponent(sessionId)}/turn`,
+        {
+          method: "POST",
+          headers: {
+            Accept: "text/event-stream",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            text: request.text,
+            source: request.source ?? "text",
+            opening: request.opening ?? false,
+          }),
+        },
+        signal,
+        options.timeoutMs ?? TUTOR_REQUEST_TIMEOUT_MS,
+      );
+
+      if (response.body === null) {
+        const fullText = await response.text();
+        for (const block of fullText.split(/\r?\n\r?\n/)) {
+          if (block.trim().length > 0) {
+            dispatchSseBlock(block, handlers);
+          }
+        }
+        return;
+      }
+
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder("utf-8");
+      let buffer = "";
+      try {
+        let finished = false;
+        while (!finished) {
+          const { done, value } = await reader.read();
+          if (done) {
+            finished = true;
+            continue;
+          }
+          buffer += decoder.decode(value, { stream: true });
+          const blocks = buffer.split(/\r?\n\r?\n/);
+          buffer = blocks.pop() ?? "";
+          for (const block of blocks) {
+            if (block.trim().length > 0) {
+              dispatchSseBlock(block, handlers);
+            }
+          }
+        }
+        buffer += decoder.decode();
+        if (buffer.trim().length > 0) {
+          dispatchSseBlock(buffer, handlers);
+        }
+      } finally {
+        try {
+          reader.releaseLock();
+        } catch {
+          // Reader may already be closed/released on abort.
+        }
+      }
     },
 
     async synthesizeSpeech(markup: string, signal?: AbortSignal): Promise<Blob> {

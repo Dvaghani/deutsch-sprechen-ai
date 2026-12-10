@@ -24,12 +24,14 @@ EXPECTED_TABLES = {
 
 CONTENT_TABLES = {"skill_items", "lessons", "exercises"}
 PROGRESS_TABLES = {"lesson_progress", "exercise_results"}
+LIVE_SESSION_TABLES = {"live_sessions"}
 
 
 def test_upgrade_head_creates_all_tables(migrated_engine: Engine) -> None:
     tables = set(inspect(migrated_engine).get_table_names())
-    assert tables >= EXPECTED_TABLES | CONTENT_TABLES | PROGRESS_TABLES
-    assert tables - EXPECTED_TABLES - CONTENT_TABLES - PROGRESS_TABLES == {"alembic_version"}
+    all_app_tables = EXPECTED_TABLES | CONTENT_TABLES | PROGRESS_TABLES | LIVE_SESSION_TABLES
+    assert tables >= all_app_tables
+    assert tables - all_app_tables == {"alembic_version"}
 
 
 def test_content_tables_are_shared_and_carry_no_learner_id(migrated_engine: Engine) -> None:
@@ -80,7 +82,7 @@ def test_downgrade_to_0001_drops_only_the_content_tables(
 
 def test_every_table_carries_an_indexed_learner_id(migrated_engine: Engine) -> None:
     inspector = inspect(migrated_engine)
-    for table in EXPECTED_TABLES | PROGRESS_TABLES:
+    for table in EXPECTED_TABLES | PROGRESS_TABLES | LIVE_SESSION_TABLES:
         columns = {c["name"] for c in inspector.get_columns(table)}
         assert "learner_id" in columns, table
         if table == "learners":
@@ -96,10 +98,21 @@ def test_downgrade_to_0003_drops_only_the_progress_tables(
 ) -> None:
     command.downgrade(alembic_config(db_url), "0003")
     tables = set(inspect(migrated_engine).get_table_names())
-    assert not tables & PROGRESS_TABLES
+    assert not tables & (PROGRESS_TABLES | LIVE_SESSION_TABLES)
     assert tables >= EXPECTED_TABLES | CONTENT_TABLES
     command.upgrade(alembic_config(db_url), "head")
-    assert set(inspect(migrated_engine).get_table_names()) >= PROGRESS_TABLES
+    assert set(inspect(migrated_engine).get_table_names()) >= (
+        PROGRESS_TABLES | LIVE_SESSION_TABLES
+    )
+
+
+def test_downgrade_to_0004_drops_only_live_sessions(db_url: str, migrated_engine: Engine) -> None:
+    command.downgrade(alembic_config(db_url), "0004")
+    tables = set(inspect(migrated_engine).get_table_names())
+    assert not tables & LIVE_SESSION_TABLES
+    assert tables >= EXPECTED_TABLES | CONTENT_TABLES | PROGRESS_TABLES
+    command.upgrade(alembic_config(db_url), "head")
+    assert set(inspect(migrated_engine).get_table_names()) >= LIVE_SESSION_TABLES
 
 
 def test_migrated_schema_matches_the_orm_metadata(migrated_engine: Engine) -> None:

@@ -82,6 +82,12 @@ def get_llm(request: Request) -> LLMClient | None:
     return llm
 
 
+def get_live_llm(request: Request) -> LLMClient | None:
+    """The streaming LLM client for live conversational lessons, or ``None`` if unavailable."""
+    llm: LLMClient | None = request.app.state.live_llm
+    return llm
+
+
 AudioRuntimeDep = Annotated[AudioRuntime, Depends(get_audio_runtime)]
 SessionFactoryDep = Annotated[SessionFactory, Depends(get_session_factory)]
 SessionDep = Annotated[Session, Depends(get_session)]
@@ -91,3 +97,4 @@ TtsUsageLogDep = Annotated[TtsUsageLog, Depends(get_tts_usage_log)]
 SpeakerDep = Annotated[MultilingualSpeaker | None, Depends(get_speaker)]
 SttDep = Annotated[SpeechToText | None, Depends(get_stt)]
 LLMDep = Annotated[LLMClient | None, Depends(get_llm)]
+LiveLLMDep = Annotated[LLMClient | None, Depends(get_live_llm)]

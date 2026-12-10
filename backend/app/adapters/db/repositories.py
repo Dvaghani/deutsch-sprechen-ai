@@ -23,11 +23,13 @@ from app.adapters.db.tables import (
     LearnerRow,
     LessonProgressRow,
     LessonRow,
+    LiveSessionRow,
     PatternRow,
     SessionSummaryRow,
     SkillItemRow,
     SkillStateRow,
 )
+from app.domain.conductor import ConductorState
 from app.domain.content import (
     ContentSyncResult,
     LessonBundle,
@@ -386,6 +388,44 @@ class SqlProgressRepository(_Base):
         row.attempts = result.attempts
         row.updated_at = _utc(result.updated_at)
         self._session.flush()
+
+
+class SqlLiveSessionRepository(_Base):
+    """Per-learner persisted live lesson conductor state."""
+
+    def get(self, learner_id: str, session_id: str) -> ConductorState | None:
+        row = self._session.get(LiveSessionRow, (learner_id, session_id))
+        return None if row is None else ConductorState.model_validate(row.state_payload)
+
+    def save(self, learner_id: str, state: ConductorState, now: datetime) -> None:
+        self._require_learner(learner_id)
+        ts = _utc(now)
+        row = self._session.get(LiveSessionRow, (learner_id, state.session_id))
+        if row is None:
+            row = LiveSessionRow(
+                learner_id=learner_id,
+                session_id=state.session_id,
+                created_at=ts,
+            )
+            self._session.add(row)
+        row.lesson_id = state.lesson_id
+        row.phase = state.phase
+        row.completed = state.completed
+        row.state_payload = state.model_dump(mode="json")
+        row.updated_at = ts
+        self._session.flush()
+
+    def latest_for_lesson(self, learner_id: str, lesson_id: str) -> ConductorState | None:
+        row = self._session.scalar(
+            select(LiveSessionRow)
+            .where(
+                LiveSessionRow.learner_id == learner_id,
+                LiveSessionRow.lesson_id == lesson_id,
+            )
+            .order_by(LiveSessionRow.updated_at.desc(), LiveSessionRow.session_id.desc())
+            .limit(1)
+        )
+        return None if row is None else ConductorState.model_validate(row.state_payload)
 
 
 def _skill_values(spec: SkillItemSpec) -> dict[str, Any]:

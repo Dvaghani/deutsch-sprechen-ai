@@ -195,6 +195,24 @@ class ExerciseResultRow(Base):
     updated_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
 
 
+class LiveSessionRow(Base):
+    __tablename__ = "live_sessions"
+    __table_args__ = (
+        Index("ix_live_sessions_learner_id_lesson_id", "learner_id", "lesson_id"),
+        Index("ix_live_sessions_learner_id_updated_at", "learner_id", "updated_at"),
+    )
+
+    learner_id: Mapped[str] = mapped_column(learner_fk(), primary_key=True)
+    session_id: Mapped[str] = mapped_column(String(ID_LENGTH), primary_key=True)
+    lesson_id: Mapped[str] = mapped_column(String(ID_LENGTH))
+    phase: Mapped[str] = mapped_column(String(CATEGORY_LENGTH))
+    completed: Mapped[bool] = mapped_column(Boolean)
+    # Full ConductorState JSON payload so sessions survive restarts cleanly.
+    state_payload: Mapped[dict[str, Any]] = mapped_column(JSON)
+    created_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
+    updated_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
+
+
 class SkillItemRow(Base):
     __tablename__ = "skill_items"
     __table_args__ = (UniqueConstraint("order"),)

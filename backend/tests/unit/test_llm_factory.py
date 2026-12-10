@@ -5,7 +5,7 @@ from pydantic import ValidationError
 
 from app.adapters.llm.agy_cli import AgyCliLLMClient
 from app.adapters.llm.claude_cli import ClaudeCliLLMClient
-from app.adapters.llm.factory import create_llm
+from app.adapters.llm.factory import create_live_llm, create_llm
 from app.settings import Settings
 
 
@@ -66,3 +66,17 @@ def test_invalid_agy_settings_are_rejected(monkeypatch: pytest.MonkeyPatch, name
     monkeypatch.setenv(name, "0" if name.endswith("_S") else "")
     with pytest.raises(ValidationError):
         Settings(_env_file=None)
+
+
+def test_live_llm_defaults_to_claude_cli_with_gemini_settings_ready(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    settings = Settings(_env_file=None)
+    assert settings.live_llm_backend == "claude_code"
+    assert isinstance(create_live_llm(settings), ClaudeCliLLMClient)
+    assert settings.gemini_model == "gemini-3.8-flash"
+    assert settings.gemini_location == "global"
+    assert settings.gemini_thinking_budget == 0
+
+    monkeypatch.setenv("TUTOR_LIVE_LLM_BACKEND", "agy")
+    assert isinstance(create_live_llm(Settings(_env_file=None)), AgyCliLLMClient)

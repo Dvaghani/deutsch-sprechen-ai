@@ -22,6 +22,7 @@ import type {
 } from "../domain/schemas";
 import { useNarrationPlayer } from "../hooks/useNarrationPlayer";
 import { LessonSummaryView } from "./LessonSummaryView";
+import { LiveLessonView } from "./LiveLessonView";
 import { NarrationTranscript } from "./NarrationTranscript";
 import { ReferenceDrawer } from "./ReferenceDrawer";
 import { SlidePlayer } from "./SlidePlayer";
@@ -37,12 +38,13 @@ import {
 import { WorkspaceSidePanel } from "./WorkspaceSidePanel";
 import { WritingDrillPane } from "./WritingDrillPane";
 
-export type LessonStage = "slides" | "exercises" | "summary";
+export type LessonStage = "live" | "slides" | "exercises" | "summary";
 export type ThemeMode = "system" | "light" | "dark";
 
 export interface LessonWorkspaceViewProps {
   readonly lessonId: string;
   readonly startOver?: boolean;
+  readonly initialMode?: "live" | "review";
   readonly apiClient: ApiClient;
   readonly theme?: ThemeMode;
   readonly onCycleTheme?: () => void;
@@ -69,6 +71,7 @@ interface ActiveWorkspaceProps {
   readonly bundle: LessonBundle;
   readonly initialProgress: LessonProgressDetail | null;
   readonly startOver: boolean;
+  readonly initialMode?: "live" | "review";
   readonly nextLesson: { readonly lessonId: string; readonly goal: string } | null;
   readonly apiClient: ApiClient;
   readonly theme?: ThemeMode;
@@ -93,6 +96,7 @@ function ActiveLessonWorkspace({
   bundle,
   initialProgress,
   startOver,
+  initialMode,
   nextLesson,
   apiClient,
   theme = "system",
@@ -104,7 +108,7 @@ function ActiveLessonWorkspace({
   const audio = useAudioPlayback();
   const { stopAll: stopAllAudio } = audio;
 
-  const [stage, setStage] = useState<LessonStage>("slides");
+  const [stage, setStage] = useState<LessonStage>(initialMode === "live" ? "live" : "slides");
   const [slideIndex, setSlideIndex] = useState<number>(() =>
     initialSlideFor(bundle, initialProgress, startOver),
   );
@@ -313,7 +317,7 @@ function ActiveLessonWorkspace({
         };
 
   const hasReference = lesson.key_points.length > 0 || lesson.vocab.length > 0;
-  const stageIndex = stage === "slides" ? 0 : stage === "exercises" ? 1 : 2;
+  const stageIndex = stage === "live" ? -1 : stage === "slides" ? 0 : stage === "exercises" ? 1 : 2;
   const themeTitle =
     theme === "system" ? "Theme: Auto" : theme === "dark" ? "Theme: Dark" : "Theme: Light";
 
@@ -339,6 +343,19 @@ function ActiveLessonWorkspace({
         </div>
 
         <nav className="stage-segments" aria-label="Lesson stages">
+          <button
+            type="button"
+            className={`stage-segment${stage === "live" ? " stage-segment--active" : ""}`}
+            aria-current={stage === "live" ? "step" : undefined}
+            onClick={() => {
+              stopAllAudio();
+              setStage("live");
+            }}
+          >
+            <span className="stage-segment__label">Live lesson</span>
+            <span className="stage-segment__line" aria-hidden="true" />
+          </button>
+
           <button
             type="button"
             className={`stage-segment${stage === "slides" ? " stage-segment--active" : ""}${stageIndex > 0 ? " stage-segment--done" : ""}`}
@@ -489,7 +506,25 @@ function ActiveLessonWorkspace({
         </div>
       </header>
 
-      <div className={`workspace-main${stage === "summary" ? " workspace-main--single" : ""}`}>
+      <div
+        className={`workspace-main${stage === "summary" || stage === "live" ? " workspace-main--single" : ""}`}
+      >
+        {stage === "live" ? (
+          <LiveLessonView
+            lessonId={lesson.lesson_id}
+            lessonGoal={lesson.goal}
+            apiClient={apiClient}
+            onReviewSlides={() => {
+              stopAllAudio();
+              setStage("slides");
+            }}
+            onBackToCatalog={() => {
+              stopAllAudio();
+              onBack(lesson.level);
+            }}
+          />
+        ) : null}
+
         {stage === "slides" ? (
           <div className="workspace-stage">
             <SlidePlayer
@@ -552,7 +587,7 @@ function ActiveLessonWorkspace({
           />
         ) : null}
 
-        {stage !== "summary" ? (
+        {stage !== "summary" && stage !== "live" ? (
           <WorkspaceSidePanel
             open={panelOpen}
             width={panelWidth}
@@ -607,6 +642,7 @@ function findNextLesson(
 export function LessonWorkspaceView({
   lessonId,
   startOver = false,
+  initialMode,
   apiClient,
   theme,
   onCycleTheme,
@@ -614,7 +650,7 @@ export function LessonWorkspaceView({
   onSelectLesson,
 }: LessonWorkspaceViewProps) {
   const [reloadToken, setReloadToken] = useState(0);
-  const requestKey = `${lessonId}:${String(startOver)}:${String(reloadToken)}`;
+  const requestKey = `${lessonId}:${String(startOver)}:${initialMode ?? "review"}:${String(reloadToken)}`;
   const [result, setResult] = useState<BundleResult | null>(null);
 
   useEffect(() => {
@@ -696,6 +732,7 @@ export function LessonWorkspaceView({
       bundle={currentResult.bundle}
       initialProgress={currentResult.initialProgress}
       startOver={startOver}
+      initialMode={initialMode}
       nextLesson={currentResult.nextLesson}
       apiClient={apiClient}
       theme={theme}

@@ -1,9 +1,10 @@
-"""LLM port: one typed, validated call, plus the errors any backend can raise.
+"""LLM port: typed, validated generation and streaming, plus the errors any backend can raise.
 
-Nothing here may mention a specific backend (Claude Code CLI, Anthropic API, ...).
+Nothing here may mention a specific backend (Claude Code CLI, Vertex AI, Anthropic API, ...).
 """
 
-from collections.abc import Mapping
+from collections.abc import AsyncIterator, Mapping
+from dataclasses import dataclass
 from typing import Protocol, TypeVar
 
 from pydantic import BaseModel
@@ -31,6 +32,10 @@ class LLMCallError(LLMError):
     """The backend failed: it could not be started, exited with an error or returned junk."""
 
 
+class LLMUnsupportedError(LLMError):
+    """The backend does not support the requested operation (such as streaming)."""
+
+
 class LLMResponseValidationError(LLMError):
     """The answer still did not match the response model after the one retry."""
 
@@ -38,6 +43,18 @@ class LLMResponseValidationError(LLMError):
         super().__init__(f"Response to prompt {prompt_id!r} failed validation: {validation_error}")
         self.prompt_id = prompt_id
         self.validation_error = validation_error
+
+
+@dataclass(frozen=True)
+class LLMStreamEvent[T: BaseModel]:
+    """One event yielded by ``LLMClient.generate_stream``.
+
+    ``text_delta`` carries incremental text from the streamed field as tokens arrive.
+    The last event carries ``final`` (the validated response model instance).
+    """
+
+    text_delta: str = ""
+    final: T | None = None
 
 
 class LLMClient(Protocol):
@@ -50,5 +67,23 @@ class LLMClient(Protocol):
         """Render prompt ``prompt_id`` with ``variables`` and return a validated answer.
 
         Raise a subclass of ``LLMError`` on any failure.
+        """
+        ...
+
+    def generate_stream(
+        self,
+        prompt_id: str,
+        variables: Mapping[str, str],
+        response_model: type[ResponseT],
+        *,
+        stream_field: str | None = None,
+    ) -> AsyncIterator[LLMStreamEvent[ResponseT]]:
+        """Stream incremental text deltas while generating a validated ``response_model``.
+
+        When ``stream_field`` is set (e.g. ``"say"``), ``text_delta`` yields incremental unescaped
+        chunks of that top-level JSON string field as tokens arrive; otherwise ``text_delta`` yields
+        raw streamed text chunks. The final yielded event has ``final`` populated.
+
+        Backends without streaming support raise ``LLMUnsupportedError``.
         """
         ...

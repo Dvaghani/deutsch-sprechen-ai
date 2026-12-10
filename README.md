@@ -224,7 +224,16 @@ make llm-latency ARGS="--calls 5 --model haiku"   # real calls; median and worst
 make llm-latency ARGS="--backend agy --calls 3"   # same through the Antigravity CLI
 ```
 
-Settings: `TUTOR_LLM_BACKEND`, `TUTOR_LLM_COMMAND`, `TUTOR_LLM_MODEL`, `TUTOR_LLM_TIMEOUT_S`, `TUTOR_AGY_COMMAND`, `TUTOR_AGY_MODEL`, `TUTOR_AGY_TIMEOUT_S`, `TUTOR_PROMPTS_DIR` (see `.env.example`).
+Settings: `TUTOR_LLM_BACKEND`, `TUTOR_LLM_COMMAND`, `TUTOR_LLM_MODEL`, `TUTOR_LLM_TIMEOUT_S`, `TUTOR_AGY_COMMAND`, `TUTOR_AGY_MODEL`, `TUTOR_AGY_TIMEOUT_S`, `TUTOR_LIVE_LLM_BACKEND`, `TUTOR_GEMINI_MODEL`, `TUTOR_GEMINI_LOCATION`, `TUTOR_GEMINI_TIMEOUT_S`, `TUTOR_GEMINI_THINKING_BUDGET`, `TUTOR_PROMPTS_DIR` (see `.env.example`).
+
+## Live conversational tutor (Phase 6)
+
+Click **Start live lesson** on any lesson card (or switch to **Live lesson** in the workspace header) to learn through a live spoken conversation driven by the deterministic lesson conductor (`backend/app/domain/conductor.py`):
+
+- **Six phases owned by code:** warm-up (resume + top recurring error patterns), present (whiteboard blocks), guided practice, drill, free use, and wrap-up.
+- **Live LLM (`TUTOR_LIVE_LLM_BACKEND`):** `claude_code` by default (the `claude` CLI with `TUTOR_LLM_MODEL`, sonnet, streamed through `--output-format stream-json --include-partial-messages`: first words after about 1.1 s); `agy` works but takes about 14 s. `gemini_vertex` streams through `google-genai` against Vertex AI (`gemini-3.8-flash`, location `global`, `thinkingBudget: 0`, ADC via `TUTOR_GOOGLE_PROJECT_ID`) but needs a paid billing account (the free trial gets 403). Turns reach the browser via Server-Sent Events (`POST /api/live/sessions/{id}/turn`) and speak sentence by sentence through `POST /api/speech` and the single global audio controller with barge-in on mic start.
+- **Guards & memory:** drills/checks are evaluated in code first (`answer_check`), the LLM mistake engine runs only on other answers with strict `rule_id` validation, German output is checked against the taught vocabulary (`level_guard`) with one rewrite then scripted fallback, markdown is stripped and refused, and mistakes/patterns/mastery/session summaries persist per `learner_id` so errors return in the next session's warm-up.
+- **Eval:** `make tutor-eval` runs the 11 scripted learner scenarios in `eval/tutor/scenarios.json` offline (pass `ARGS="--live --max-scenarios 3 --show"` for the configured live LLM, printing the conversation; in live mode a turn that falls back to a scripted line fails).
 
 ## Attribution and licences
 

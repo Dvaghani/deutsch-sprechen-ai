@@ -83,6 +83,23 @@
   --focus-outline: 2px solid var(--accent);
   --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
   --transition-medium: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Live lesson editorial split tokens (Sample B light look) */
+  --live-bg-page: #f5f8fc;
+  --live-bg-wash-a: rgba(224, 240, 255, 0.55);
+  --live-bg-wash-b: rgba(236, 232, 255, 0.42);
+  --live-bar-bg: rgba(255, 255, 255, 0.76);
+  --live-rail-bg: rgba(255, 255, 255, 0.48);
+  --live-stage-bg: rgba(255, 255, 255, 0.9);
+  --live-stage-border: rgba(23, 32, 51, 0.06);
+  --live-stage-shadow: 0 24px 60px -36px rgba(23, 32, 51, 0.16);
+  --live-german-ink: #115e73;
+  --live-hl-bg: #dff5ee;
+  --live-hl-ink: #0c5443;
+  --live-learner-bg: rgba(23, 32, 51, 0.05);
+  --live-orb-core-0: #ffffff;
+  --live-orb-core-1: #e3f0ff;
+  --live-orb-core-2: #c9dcff;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -153,6 +170,22 @@
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
     --shadow-md: 0 12px 30px -6px rgba(0, 0, 0, 0.45);
     --shadow-pill: 0 14px 34px -8px rgba(0, 0, 0, 0.55);
+
+    --live-bg-page: #0c1017;
+    --live-bg-wash-a: rgba(40, 82, 148, 0.22);
+    --live-bg-wash-b: rgba(94, 68, 156, 0.16);
+    --live-bar-bg: rgba(19, 25, 36, 0.84);
+    --live-rail-bg: rgba(19, 25, 36, 0.58);
+    --live-stage-bg: rgba(21, 28, 40, 0.92);
+    --live-stage-border: rgba(226, 232, 240, 0.09);
+    --live-stage-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.58);
+    --live-german-ink: #7dd3fc;
+    --live-hl-bg: rgba(45, 212, 191, 0.18);
+    --live-hl-ink: #99f6e4;
+    --live-learner-bg: rgba(226, 232, 240, 0.08);
+    --live-orb-core-0: #eef5ff;
+    --live-orb-core-1: #adc9ff;
+    --live-orb-core-2: #5d7fd1;
   }
 }
 
@@ -225,6 +258,22 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
   --shadow-md: 0 12px 30px -6px rgba(0, 0, 0, 0.45);
   --shadow-pill: 0 14px 34px -8px rgba(0, 0, 0, 0.55);
+
+  --live-bg-page: #0c1017;
+  --live-bg-wash-a: rgba(40, 82, 148, 0.22);
+  --live-bg-wash-b: rgba(94, 68, 156, 0.16);
+  --live-bar-bg: rgba(19, 25, 36, 0.84);
+  --live-rail-bg: rgba(19, 25, 36, 0.58);
+  --live-stage-bg: rgba(21, 28, 40, 0.92);
+  --live-stage-border: rgba(226, 232, 240, 0.09);
+  --live-stage-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.58);
+  --live-german-ink: #7dd3fc;
+  --live-hl-bg: rgba(45, 212, 191, 0.18);
+  --live-hl-ink: #99f6e4;
+  --live-learner-bg: rgba(226, 232, 240, 0.08);
+  --live-orb-core-0: #eef5ff;
+  --live-orb-core-1: #adc9ff;
+  --live-orb-core-2: #5d7fd1;
 }
 
 :root[data-theme="light"] {

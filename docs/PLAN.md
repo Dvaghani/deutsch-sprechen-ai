@@ -11,9 +11,9 @@ One phase at a time. Each phase ends with the full `check` command passing, a re
 | 4. Content pipeline | done |
 | 4b. Lesson proofreading and narration scripts | done |
 | 5. Web app shell and writing drill | done |
-| 6. Mistake engine | not started |
-| 7. Speaking drill end to end | not started |
-| 8. The brain in the app | not started |
+| 6. The tutor brain teaches a lesson live | in progress |
+| 7. Voice polish and the drill checker | not started |
+| 8. The brain across the whole curriculum | not started |
 
 Update the status column at the end of each phase.
 
@@ -88,29 +88,36 @@ Chosen (on verified clips): faster-whisper `small` for open transcription, and t
 
 **Done when** I can pick a level, follow a narrated lesson, ask the tutor questions, answer its written exercises in the browser, and see my progress saved across sessions.
 
-## Phase 6: Mistake engine
+## Phase 6: The tutor brain teaches a lesson live
 
-- Takes the exercise, the learner's answer and the curated rule list; returns error records. Explanations come from the stored rule text for the `rule_id`; if no rule matches, it corrects without explaining.
-- Drill answers are first compared word by word with the expected answers in code; the LLM is only called when the answer is neither an exact match nor a known wrong form.
-- `eval/mistakes/`: 50 wrong sentences with expected errors (draft them; I review them) and `scripts/eval_mistakes.py`, which reports precision, recall and any invented rule.
-- Extending Ask the tutor (built in Phase 5) with the learner's stored error patterns and optional block attachments from the catalog (for example a `contrast_pair`).
+The original idea: the LLM holds the curriculum as guidance and teaches me in a live conversation, like a human teacher, while the brain (curriculum, learner memory, scheduler) decides what comes next. Research and design: `docs/research/live-conversational-tutor.md`. This phase replaces the old "mistake engine" Phase 6 and folds the mistake engine in.
 
-**Done when** the eval runs and its numbers are in the report.
+- [x] **Live LLM:** `claude -p` (sonnet) by default for now (`TUTOR_LIVE_LLM_BACKEND=claude_code`), streamed with `--output-format stream-json --include-partial-messages` so the first words arrive after about 1.1 s (`cli_stream.py`; the CLI schema drops pydantic's `discriminator` keyword, which its strict mode rejects). Also a `gemini_vertex` adapter (`backend/app/adapters/llm/gemini_vertex.py` + `json_stream.py`) behind the `LLMClient` port (`generate` and `generate_stream`). Uses `google-genai` against Vertex AI (`gemini-3.8-flash`, location `global`, `thinkingBudget: 0`) via ADC, chosen by `TUTOR_LIVE_LLM_BACKEND`; `agy` raises `LLMUnsupportedError` for streaming and the service falls back to `generate`.
+- [x] **Lesson conductor (pure domain, no I/O):** `backend/app/domain/conductor.py` builds the six phases (warm-up, present, guided practice, drill, free use, wrap-up) from lesson JSON + `SessionPlan`, enforces exit criteria, turn budgets and correction policies by phase/level (prompt self-correction first at A1/A2, never praise wrong answers), and owns every transition in code.
+- [x] **Tutor turn:** compact briefing + `backend/prompts/tutor_turn.md` (plus `mistake_check.md`, `tutor_rewrite.md`, `session_summary.md`), structured `TutorTurnReply` (`say` + typed `actions`), validated with Pydantic with one retry and scripted fallback.
+- [x] **Guards:**
+  - Code-first answer check (`backend/app/domain/mistake_engine.py`); LLM mistake engine runs only on other answers and strips any `rule_id` not in curated skills.
+  - Level guard (`backend/app/domain/level_guard.py`) checks German tokens against lessons up to and including the current one plus a function-word allowlist, with one rewrite then scripted fallback.
+  - Markdown stripped/refused, misleading praise rejected on wrong answers, and `narration_style_issues` enforced.
+- [x] **Memory:** attempts, `error_records`, `patterns`, `skill_states`, `live_sessions` (Alembic migration `0005`), and `session_summaries` persist per `learner_id` using Phase 3 domain rules; the next session's warm-up loads recurring patterns and resume point via `plan_session_start`.
+- [x] **UI and voice:** "Start live lesson" on lesson cards and "Live lesson" in the workspace header (`LiveLessonView.tsx`), whiteboard on the left (`BlockRenderer`), a voice-first tutor presence on the right (`TutorPresence.tsx`: an orb that listens, thinks and speaks and doubles as the talk button; hands-free turn-taking opens the mic when the tutor has finished speaking; a soft "Mhm." after a spoken turn; transcript and typing hidden behind toggles), tutor-made tables and example lists (`show_visual` action, `LiveVisual.tsx`, animated, German checked by `keep_level_safe_visuals`), SSE streaming (`POST /api/live/sessions/{id}/turn`), sentence-by-sentence TTS queue through `/api/speech` and the global `AudioController` with barge-in, thin phase progress line; slide player stays as review mode.
+- [x] **Eval:** 11 scripted learner scenarios on `A1-akk-01` in `eval/tutor/scenarios.json` (`make tutor-eval`, offline unit test passing 11/11) plus `@pytest.mark.integration` test in `backend/tests/integration/test_live_tutor_gemini.py` (needs a paid billing account: Vertex AI answers 403 for the free trial). `make tutor-eval ARGS="--live"` on streaming `claude_code` passed 11/11 scenarios with real replies (mean first words 1.1 s).
 
-## Phase 7: Speaking drill end to end
+**Done when** I can do lesson A1-akk-01 as a live spoken conversation with the tutor from warm-up to wrap-up, my mistakes are stored and come back in the next session's warm-up, and the eval passes.
 
-- Speech input (Silero VAD, `POST /api/stt`, say-it-aloud, quick checks and voice tutor questions) moved into Phase 5.
-- Phase 7 adds the phoneme CTC drill-answer checker (`wav2vec2-lv-60-espeak-cv-ft` + `espeak-ng`) and the full speaking drill loop: spoken answer → phoneme scoring + mistake engine → tutor reply → Google audio back, with soft feedback on hard-to-hear pairs and immediate learner repetition of the corrected sentence.
+## Phase 7: Voice polish and the drill checker
 
-**Done when** a spoken drill works end to end with the phoneme drill checker and mistake engine in the browser and the round-trip time on my laptop is measured.
+- Measure and cut the spoken round trip: streaming STT if needed, a faster live LLM (Gemini on Vertex or self-hosted Gemma 4), starting TTS on the first sentence, barge-in.
+- The phoneme CTC drill-answer checker (`wav2vec2-lv-60-espeak-cv-ft` + `espeak-ng`) inside live drills, with soft feedback on hard-to-hear pairs and immediate repetition of the corrected sentence.
 
-## Phase 8: The brain in the app
+**Done when** a live drill uses the phoneme checker and the round-trip time on my laptop is measured and reported.
 
-- Session flow from Phase 3 wired into the UI.
-- Session summary written at the end of each session.
-- The next session opens where the last one stopped and warms up on my real recurring mistakes.
+## Phase 8: The brain across the whole curriculum
 
-**Done when** after three sessions, the tutor opens with my actual recurring mistakes and the place I stopped.
+- The conductor runs every lesson; the brain picks the next lesson level by level from mastery and prerequisites (≥ 0.7), with spaced reviews of earlier points mixed in.
+- A tutor eval harness across levels: German errors in the tutor's output, level compliance, teaching moves, valid actions and latency (research doc, section 6).
+
+**Done when** after three sessions the tutor opens with my actual recurring mistakes and the place I stopped, and moves me on to the next lesson only when the brain says I'm ready.
 
 ## Later (not before Phase 8 is done)
 

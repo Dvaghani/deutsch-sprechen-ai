@@ -11,7 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.adapters.audio.runtime import AudioRuntime
 from app.adapters.audio.settings_file import AudioChoicesStore
 from app.adapters.db.engine import create_db_engine, create_session_factory
-from app.adapters.llm.factory import create_llm
+from app.adapters.llm.factory import create_live_llm, create_llm
 from app.adapters.stt.factory import create_stt
 from app.adapters.tts.factory import CachingSpeakerFactory
 from app.adapters.tts.usage_log import TtsUsageLog
@@ -21,6 +21,7 @@ from app.api import (
     health,
     lessons,
     lexicon,
+    live,
     narration,
     progress,
     speech,
@@ -68,6 +69,7 @@ def create_app(
     speaker_factory: SpeakerFactory | None = None,
     stt_factory: SttFactory = _default_stt_factory,
     llm_factory: LLMFactory = create_llm,
+    live_llm_factory: LLMFactory | None = None,
 ) -> FastAPI:
     settings = settings or get_settings()
     speaker_factory = speaker_factory or CachingSpeakerFactory()
@@ -95,6 +97,12 @@ def create_app(
         await run_in_threadpool(runtime.start)
         app.state.audio_runtime = runtime
         app.state.llm = _build_llm(settings, llm_factory)
+        if live_llm_factory is not None:
+            app.state.live_llm = _build_llm(settings, live_llm_factory)
+        elif settings.live_llm_backend == settings.llm_backend and app.state.llm is not None:
+            app.state.live_llm = app.state.llm
+        else:
+            app.state.live_llm = await run_in_threadpool(_build_llm, settings, create_live_llm)
         logger.info("Application started")
         yield
         engine.dispose()
@@ -118,6 +126,7 @@ def create_app(
     app.include_router(speech.say_router)
     app.include_router(stt.router)
     app.include_router(tutor.router)
+    app.include_router(live.router)
     # Last, so that the /api routes above take precedence over the catch-all static mount.
     mount_frontend(app, settings.frontend_dist_dir)
     return app

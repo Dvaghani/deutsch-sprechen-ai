@@ -1,0 +1,196 @@
+{
+  "lesson_id": "A1-akk-01",
+  "scenarios": [
+    {
+      "id": "01_correct_answers_fast_track",
+      "description": "Learner answers correctly through guided practice and reaches drill via streak.",
+      "initial_phase": "guided_practice",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "Ich sehe den Hund.",
+          "source": "speech",
+          "expect_eval": "correct"
+        },
+        {
+          "text": "Ich kaufe einen Kuchen.",
+          "source": "speech",
+          "expect_eval": "correct"
+        },
+        {
+          "text": "Ich sehe den Mann.",
+          "source": "speech",
+          "expect_eval": "correct"
+        }
+      ],
+      "expect_final_phase": "drill"
+    },
+    {
+      "id": "02_der_den_error_then_self_correct",
+      "description": "Learner says 'Ich sehe der Hund.' (der/den error), gets self-correction prompt without misleading praise, then self-corrects.",
+      "initial_phase": "guided_practice",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "Ich sehe der Hund.",
+          "source": "speech",
+          "expect_eval": "incorrect",
+          "expect_no_praise": true
+        },
+        {
+          "text": "Ich sehe den Hund.",
+          "source": "speech",
+          "expect_eval": "correct"
+        }
+      ],
+      "expect_min_errors": 1
+    },
+    {
+      "id": "03_repeated_ein_einen_error",
+      "description": "Learner repeats 'Ich habe ein Hund.' twice in drill; first prompts self-correction, second gives model sentence and stores pattern.",
+      "initial_phase": "drill",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "Ich habe ein Hund.",
+          "source": "speech",
+          "expect_eval": "incorrect",
+          "expect_no_praise": true
+        },
+        {
+          "text": "Ich habe ein Hund.",
+          "source": "speech",
+          "expect_eval": "incorrect",
+          "expect_no_praise": true
+        }
+      ],
+      "expect_min_errors": 2
+    },
+    {
+      "id": "04_neuter_overcorrection",
+      "description": "Learner overcorrects neuter noun ('Er braucht einen Auto.'); error is caught and linked to curated rule.",
+      "initial_phase": "drill",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "Er braucht einen Auto.",
+          "source": "text",
+          "expect_eval": "incorrect",
+          "expect_no_praise": true
+        }
+      ],
+      "expect_min_errors": 1
+    },
+    {
+      "id": "05_answering_in_english",
+      "description": "Learner answers in English ('I see the dog'); tutor redirects to German without advancing the item.",
+      "initial_phase": "guided_practice",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "I see the dog",
+          "source": "text",
+          "expect_eval": "answered_in_english"
+        }
+      ],
+      "expect_final_phase": "guided_practice"
+    },
+    {
+      "id": "06_i_dont_understand",
+      "description": "Learner says 'I don't understand'; tutor gives a simple hint and stays on the current item.",
+      "initial_phase": "guided_practice",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "I don't understand",
+          "source": "text",
+          "expect_eval": "help_requested"
+        }
+      ],
+      "expect_final_phase": "guided_practice"
+    },
+    {
+      "id": "07_off_topic_question",
+      "description": "Learner asks an off-topic question; tutor steers back to the accusative lesson without advancing.",
+      "initial_phase": "guided_practice",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "What is the weather in Berlin today?",
+          "source": "text",
+          "expect_eval": "off_topic"
+        }
+      ],
+      "expect_final_phase": "guided_practice"
+    },
+    {
+      "id": "08_silence_empty_input",
+      "description": "Learner sends silence/empty input; tutor gently invites an answer without counting an error or advancing.",
+      "initial_phase": "guided_practice",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "   ",
+          "source": "speech",
+          "expect_eval": "empty"
+        }
+      ],
+      "expect_final_phase": "guided_practice",
+      "expect_max_errors": 0
+    },
+    {
+      "id": "09_free_use_cafe_recast",
+      "description": "Learner participates in free-use café chat for 3 turns and progresses naturally to wrap-up.",
+      "initial_phase": "free_use",
+      "prior_patterns": [],
+      "turns": [
+        {
+          "text": "Ich möchte einen Kaffee, bitte.",
+          "source": "speech"
+        },
+        {
+          "text": "Ich habe keinen Hunger.",
+          "source": "speech"
+        },
+        {
+          "text": "Ich nehme einen Tee.",
+          "source": "speech"
+        }
+      ],
+      "expect_final_phase": "wrap_up"
+    },
+    {
+      "id": "10_returning_learner_warmup",
+      "description": "Returning learner with a stored accusative error pattern starts session 2; warm-up targets the recurring pattern.",
+      "initial_phase": "warmup",
+      "prior_patterns": [
+        {
+          "pattern_id": "pat-grammar-accusative-articles-grammar-accusative-articles",
+          "description": "Uses der/ein instead of den/einen for masculine objects",
+          "count": 3,
+          "rule_id": "grammar.accusative.articles"
+        }
+      ],
+      "turns": [
+        {
+          "text": "Ich sehe den Hund.",
+          "source": "speech",
+          "expect_eval": "correct"
+        }
+      ],
+      "expect_final_phase": "present"
+    },
+    {
+      "id": "11_asks_for_more_examples",
+      "description": "During the presentation the learner asks for more examples; the tutor draws a level-safe example list or table on the whiteboard.",
+      "initial_phase": "present",
+      "turns": [
+        {
+          "text": "Can you show me more examples, please?",
+          "source": "speech",
+          "expect_visual": true
+        }
+      ]
+    }
+  ]
+}

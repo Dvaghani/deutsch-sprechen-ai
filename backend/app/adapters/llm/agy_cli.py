@@ -22,7 +22,7 @@ import math
 import os
 import tempfile
 import time
-from collections.abc import Mapping
+from collections.abc import AsyncIterator, Mapping
 from pathlib import Path
 
 from pydantic import ValidationError
@@ -36,11 +36,14 @@ from app.adapters.llm.claude_cli import (
     format_validation_error,
     run_subprocess,
 )
+from app.adapters.llm.json_schema import cli_json_schema
 from app.adapters.llm.prompts import FilePromptLoader
 from app.ports.llm import (
     LLMCallError,
     LLMResponseValidationError,
+    LLMStreamEvent,
     LLMTimeoutError,
+    LLMUnsupportedError,
     ResponseT,
 )
 
@@ -94,7 +97,7 @@ class AgyCliLLMClient:
     ) -> ResponseT:
         template = self._loader.load(prompt_id)
         base_prompt = prompt = template.render(variables)
-        schema = json.dumps(response_model.model_json_schema(), separators=(",", ":"))
+        schema = cli_json_schema(response_model)
         started = time.perf_counter()
         attempts = 0
         outcome = "call_error"
@@ -126,6 +129,16 @@ class AgyCliLLMClient:
                 (time.perf_counter() - started) * 1000,
                 outcome,
             )
+
+    def generate_stream(
+        self,
+        prompt_id: str,
+        variables: Mapping[str, str],
+        response_model: type[ResponseT],
+        *,
+        stream_field: str | None = None,
+    ) -> AsyncIterator[LLMStreamEvent[ResponseT]]:
+        raise LLMUnsupportedError("AgyCliLLMClient does not support streaming")
 
     def _argv(self, prompt: str, schema: str) -> list[str]:
         return [

@@ -142,6 +142,7 @@ function AppContent({
                 view: "lesson",
                 lessonId,
                 startOver: options?.startOver,
+                mode: options?.mode,
               });
             }}
           />
@@ -151,6 +152,7 @@ function AppContent({
           <LessonWorkspaceView
             lessonId={route.lessonId}
             startOver={route.startOver}
+            initialMode={route.mode}
             apiClient={apiClient}
             theme={theme}
             onCycleTheme={onCycleTheme}

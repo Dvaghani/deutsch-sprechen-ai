@@ -12,7 +12,7 @@ export HF_HOME ?= $(ROOT)/.cache/huggingface
 
 .PHONY: setup check check-backend check-frontend format test test-backend test-frontend \
 	dev-backend dev-frontend models roundtrip stt-eval record-clip test-integration stt-candidates review-clips llm-latency migrate \
-	speak content-check content-load blocks-catalog pictures-manifest pictures app narration-audio lexicon-forms
+	speak content-check content-load blocks-catalog pictures-manifest pictures app narration-audio lexicon-forms tutor-eval
 
 setup:
 	cd "$(ROOT)" && uv sync
@@ -90,6 +90,11 @@ review-clips:
 # LLM delay (real calls on the plan). Example: make llm-latency ARGS="--backend agy --calls 3"
 llm-latency:
 	cd "$(ROOT)" && uv run python backend/scripts/llm_latency.py $(ARGS)
+
+# Live tutor evaluation scenarios (eval/tutor/scenarios.json). Offline fake by default; pass
+# ARGS="--live --max-scenarios 3" to run against Vertex AI Gemini (billed).
+tutor-eval:
+	cd "$(ROOT)" && uv run python backend/scripts/tutor_eval.py $(ARGS)
 
 test-integration:
 	cd "$(ROOT)" && uv run pytest -m integration

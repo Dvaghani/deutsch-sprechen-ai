@@ -768,3 +768,224 @@ export const LexiconSchema = z.strictObject({
   forms: z.record(z.string(), z.array(LexiconFormLinkSchema)),
 });
 export type Lexicon = z.infer<typeof LexiconSchema>;
+
+// --- Live Conversational Tutor (Phase 6) Schemas ---------------------------------------------
+
+export const LivePhaseSchema = z.enum([
+  "warmup",
+  "present",
+  "guided_practice",
+  "drill",
+  "free_use",
+  "wrap_up",
+]);
+export type LivePhase = z.infer<typeof LivePhaseSchema>;
+
+export const PhaseStatusViewSchema = z.strictObject({
+  phase: LivePhaseSchema,
+  label: NonEmptyTextSchema,
+  status: z.enum(["done", "active", "pending"]),
+});
+export type PhaseStatusView = z.infer<typeof PhaseStatusViewSchema>;
+
+export const TutorActionSchema = z.discriminatedUnion("type", [
+  z.strictObject({
+    type: z.literal("show_block"),
+    slide_index: z.number().int().min(0),
+    block_index: z.number().int().min(0),
+  }),
+  z.strictObject({
+    type: z.literal("show_visual"),
+    kind: z.enum(["table", "examples"]),
+    title: NonEmptyTextSchema,
+    columns: z.array(NonEmptyTextSchema).max(4).default([]),
+    rows: z
+      .array(
+        z.strictObject({
+          label: z.string().nullable().optional().default(null),
+          cells: z.array(NonEmptyTextSchema),
+        }),
+      )
+      .max(8)
+      .default([]),
+    examples: z
+      .array(
+        z.strictObject({
+          de: NonEmptyTextSchema,
+          en: NonEmptyTextSchema,
+          highlight: z.string().nullable().optional().default(null),
+        }),
+      )
+      .max(6)
+      .default([]),
+  }),
+  z.strictObject({
+    type: z.literal("ask_check"),
+    item_id: NonEmptyTextSchema,
+  }),
+  z.strictObject({
+    type: z.literal("record_attempt"),
+    item_id: NonEmptyTextSchema,
+    correct: z.boolean(),
+  }),
+  z.strictObject({
+    type: z.literal("request_advance"),
+    reason: z.string().nullable().optional().default(null),
+  }),
+  z.strictObject({
+    type: z.literal("end_session"),
+  }),
+]);
+export type TutorAction = z.infer<typeof TutorActionSchema>;
+export type ShowVisualAction = Extract<TutorAction, { type: "show_visual" }>;
+
+export const ResolvedBoardItemSchema = z.strictObject({
+  slide_index: z.number().int().min(0),
+  block_index: z.number().int().min(0),
+  slide_title: NonEmptyTextSchema,
+  block: BlockSchema,
+});
+export type ResolvedBoardItem = z.infer<typeof ResolvedBoardItemSchema>;
+
+export const ActiveCheckViewSchema = z.strictObject({
+  item_id: NonEmptyTextSchema,
+  title: NonEmptyTextSchema,
+  prompt_en: NonEmptyTextSchema,
+  prompt_de: z.string().nullable().optional().default(null),
+  choices: z.array(z.string()).default([]),
+  blocks: z.array(BlockSchema).default([]),
+});
+export type ActiveCheckView = z.infer<typeof ActiveCheckViewSchema>;
+
+export const LiveMessageSchema = z.strictObject({
+  role: z.enum(["tutor", "learner"]),
+  text: z.string(),
+  phase: LivePhaseSchema,
+  actions: z.array(TutorActionSchema).default([]),
+});
+export type LiveMessage = z.infer<typeof LiveMessageSchema>;
+
+export const PatternSchema = z.strictObject({
+  pattern_id: NonEmptyTextSchema,
+  description: NonEmptyTextSchema,
+  count: z.number().int().min(0),
+  first_seen: NonEmptyTextSchema,
+  last_seen: NonEmptyTextSchema,
+  correct_streak_sessions: z.number().int().min(0).default(0),
+  seen_in_free_talk: z.boolean().default(false),
+  status: z.enum(["active", "improving", "resolved"]),
+  rule_id: z.string().nullable().optional().default(null),
+  category: z.string().nullable().optional().default(null),
+  subtype: z.string().nullable().optional().default(null),
+  last_closed_session_id: z.string().nullable().optional().default(null),
+});
+export type Pattern = z.infer<typeof PatternSchema>;
+
+export const SessionSummarySchema = z.strictObject({
+  session_id: NonEmptyTextSchema,
+  date: NonEmptyTextSchema,
+  taught: z.array(z.string()).default([]),
+  stopped_at: z
+    .strictObject({
+      lesson_id: NonEmptyTextSchema,
+      phase: NonEmptyTextSchema,
+      exercise_id: z.string().nullable().optional().default(null),
+    })
+    .nullable()
+    .optional()
+    .default(null),
+  wins: z.array(z.string()).default([]),
+  pattern_updates: z
+    .array(
+      z.strictObject({
+        pattern_id: NonEmptyTextSchema,
+        change: z.enum(["active", "improving", "resolved"]),
+      }),
+    )
+    .default([]),
+  fluency: z
+    .strictObject({
+      words_per_min: z.number().min(0),
+      mean_pause_s: z.number().min(0),
+    })
+    .nullable()
+    .optional()
+    .default(null),
+  mood: z.string().nullable().optional().default(null),
+  next_time: z.string().nullable().optional().default(null),
+});
+export type SessionSummary = z.infer<typeof SessionSummarySchema>;
+
+export const LiveSessionSnapshotSchema = z.strictObject({
+  session_id: NonEmptyTextSchema,
+  lesson_id: IdSchema,
+  lesson_goal: NonEmptyTextSchema,
+  level: NonEmptyTextSchema,
+  phase: LivePhaseSchema,
+  phases: z.array(PhaseStatusViewSchema),
+  board: z.array(ResolvedBoardItemSchema),
+  active_check: ActiveCheckViewSchema.nullable().default(null),
+  messages: z.array(LiveMessageSchema),
+  active_patterns: z.array(PatternSchema).default([]),
+  resume_note: z.string().nullable().default(null),
+  completed: z.boolean(),
+  summary: SessionSummarySchema.nullable().default(null),
+  stats: z.record(z.string(), z.number().int()).default({}),
+});
+export type LiveSessionSnapshot = z.infer<typeof LiveSessionSnapshotSchema>;
+
+export const EndLiveSessionResponseSchema = z.strictObject({
+  session_id: NonEmptyTextSchema,
+  completed: z.boolean(),
+  summary: SessionSummarySchema,
+});
+export type EndLiveSessionResponse = z.infer<typeof EndLiveSessionResponseSchema>;
+
+export const LiveEvaluationViewSchema = z.strictObject({
+  kind: z.string(),
+  correct: z.boolean().nullable(),
+  checked_by: z.string(),
+  error_count: z.number().int().min(0),
+});
+export type LiveEvaluationView = z.infer<typeof LiveEvaluationViewSchema>;
+
+export const LiveDeltaEventSchema = z.strictObject({
+  text: z.string(),
+});
+
+export const LiveSentenceEventSchema = z.strictObject({
+  index: z.number().int().min(0),
+  markup: z.string(),
+});
+
+export const LiveReplaceEventSchema = z.strictObject({
+  say: z.string(),
+});
+
+export const LiveActionsEventSchema = z.strictObject({
+  actions: z.array(TutorActionSchema),
+  board: z.array(ResolvedBoardItemSchema),
+  active_check: ActiveCheckViewSchema.nullable().default(null),
+  phase: LivePhaseSchema,
+  phases: z.array(PhaseStatusViewSchema),
+  evaluation: LiveEvaluationViewSchema.nullable().default(null),
+});
+export type LiveActionsEvent = z.infer<typeof LiveActionsEventSchema>;
+
+export const LiveDoneEventSchema = z.strictObject({
+  session_id: NonEmptyTextSchema,
+  phase: LivePhaseSchema,
+  completed: z.boolean(),
+  say: z.string(),
+  summary: SessionSummarySchema.nullable().default(null),
+  ttft_ms: z.number().nullable().optional().default(null),
+  guard_rewrote: z.boolean().optional().default(false),
+  used_fallback: z.boolean().optional().default(false),
+});
+export type LiveDoneEvent = z.infer<typeof LiveDoneEventSchema>;
+
+export const LiveErrorEventSchema = z.strictObject({
+  detail: z.string(),
+});
+
+export const MAX_LIVE_TURN_CHARS = 1000;

@@ -9,6 +9,7 @@ from collections.abc import Mapping, Sequence
 from datetime import datetime
 from typing import Protocol
 
+from app.domain.conductor import ConductorState
 from app.domain.content import ContentSyncResult, LessonBundle, SkillItemSpec
 from app.domain.progress import ExerciseResult, LessonProgressRecord
 from app.domain.schemas import (
@@ -125,6 +126,18 @@ class ProgressRepository(Protocol):
     def save_exercise_result(self, learner_id: str, result: ExerciseResult) -> None:
         """Insert or update. Raise ``NotFoundError`` for an unknown learner."""
         ...
+
+
+class LiveSessionRepository(Protocol):
+    """Per-learner live conversational tutor session state."""
+
+    def get(self, learner_id: str, session_id: str) -> ConductorState | None: ...
+
+    def save(self, learner_id: str, state: ConductorState, now: datetime) -> None:
+        """Insert or update. Raise ``NotFoundError`` for an unknown learner."""
+        ...
+
+    def latest_for_lesson(self, learner_id: str, lesson_id: str) -> ConductorState | None: ...
 
 
 class ContentRepository(Protocol):
