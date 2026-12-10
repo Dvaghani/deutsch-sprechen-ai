@@ -1,4 +1,4 @@
-# German Tutor Brain
+# AI Powered German Teaching App
 
 A speaking-first AI German tutor. You learn German by talking: a live tutor teaches each lesson in
 a spoken conversation, listens to your answers, corrects you gently and remembers the mistakes you
