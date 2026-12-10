@@ -2807,9 +2807,16 @@
   gap: 0.3rem;
 }
 
-.audio-field label {
+.audio-field label,
+.audio-field__label {
   font-size: 0.82rem;
   color: var(--text-secondary);
+}
+
+.audio-field__pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
 }
 
 .audio-field select,

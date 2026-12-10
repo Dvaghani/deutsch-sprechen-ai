@@ -46,12 +46,11 @@ make dev-frontend   # Vite on http://localhost:5173, proxies /api to the backend
 ### Use the app (production mode)
 
 ```bash
-make migrate && make content-load   # once, and after content changes
-make app                            # builds the front end, serves it and the API on http://127.0.0.1:8000
+make app   # migrates the database, loads content/, builds the front end, serves it and the API on http://127.0.0.1:8000
 make narration-audio ARGS="--lesson A1-akk-01"   # optional: pre-generate one lesson's narration (--all for every lesson)
 ```
 
-Open http://127.0.0.1:8000, pick a level, follow a narrated lesson with the interactive side transcript, practise speaking aloud (via browser Silero VAD and `POST /api/stt`), ask the AI tutor questions by voice or text, and answer exercises. Lessons and exercises are read from the database (`make content-load` fills it); per-learner progress (`lesson_progress`, `exercise_results`) is stored under `TUTOR_LEARNER_ID` (default `"me"`).
+Open http://127.0.0.1:8000, pick a level, follow a narrated lesson with the interactive side transcript, practise speaking aloud (via browser Silero VAD and `POST /api/stt`), ask the AI tutor questions by voice or text, and answer exercises. Lessons and exercises are read from the database, which `make app` refreshes from `content/` on every start (`make migrate` and `make content-load` run first); per-learner progress (`lesson_progress`, `exercise_results`) is stored under `TUTOR_LEARNER_ID` (default `"me"`).
 Speech-to-text is selected by `TUTOR_STT_BACKEND` (default `whisper`, local `faster-whisper` small int8, loaded once at startup; `google` optional and billed). If the STT model cannot load, the app still starts and `/api/stt` returns 503 while typing stays available everywhere.
 Narration and tutor reply audio is generated on first request by Google Cloud Text-to-Speech (Chirp 3 HD,
 billed per segment) and cached in `data/audio-cache/` (`TUTOR_AUDIO_CACHE_DIR`); the cache key includes the
@@ -61,7 +60,8 @@ the app still starts: speech endpoints answer 503 with a clear message and the l
 
 The gear icon in the header opens **Audio & voice settings**: output device and a test tone, microphone
 (level meter, record-and-play-back, transcribe test), the Google voice (one Chirp 3 HD persona for both
-languages, default Charon) and the speech-recognition engine (`whisper`, `google`). Options whose
+languages, default Charon), the dialogue voices (one female and one male persona, default Kore and Orus,
+never the narrator's) and the speech-recognition engine (`whisper`, `google`). Options whose
 models or Google credentials are missing are shown disabled with the reason. A saved settings file
 that names a removed local engine loads anyway: the invalid value
 falls back to the default and a line is logged. Voice and engine choices are saved the moment you change them
@@ -138,7 +138,11 @@ Text-to-speech is Google Cloud Chirp 3 HD behind the `TextToSpeech` port; there 
 A `MultilingualSpeaker` reads text where English is the default and German parts sit inside
 `{de:...}`, joining the pieces into one clip with a short pause where the language changes. One
 persona speaks both languages (default Charon; pick another in the Audio & voice settings, or set
-`TUTOR_GOOGLE_TTS_VOICE_DE` / `_EN`). Another engine is added by a new value in `TtsBackend`
+`TUTOR_GOOGLE_TTS_VOICE_DE` / `_EN`). Dialogue lines speak in a female or male persona instead
+(each line's `voice` in the lesson JSON; `GET /api/say?voice=female|male&variant=0|1`): the chosen
+persona of that gender (defaults `TUTOR_GOOGLE_TTS_PERSONA_FEMALE` = Kore, `_MALE` = Orus) and, for a
+second speaker of the same gender, the next one of a short list. The narrator's persona is always
+skipped, and nothing is synthesised before a line is played. Another engine is added by a new value in `TtsBackend`
 (settings) and a branch in `adapters/tts/factory.py`.
 
 ### Google Cloud speech

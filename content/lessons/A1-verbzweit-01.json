@@ -454,6 +454,7 @@
             "lines": [
               {
                 "speaker": "Jana",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Was machst du am Wochenende?",
                 "en": "What are you doing at the weekend?",
@@ -461,14 +462,16 @@
               },
               {
                 "speaker": "Paul",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Am Samstag spiele ich Fußball.",
                 "en": "On Saturday I'm playing football.",
                 "highlight": ["spiele ich"]
               },
-              {"speaker": "Jana", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
               {
                 "speaker": "Paul",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Am Sonntag kommt meine Mutter. Wir kochen zusammen.",
                 "en": "On Sunday my mother is coming. We're cooking together.",
@@ -476,6 +479,7 @@
               },
               {
                 "speaker": "Jana",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Schön! Heute arbeite ich lange, aber morgen habe ich frei.",
                 "en": "Nice! Today I'm working late, but tomorrow I'm off.",
@@ -483,6 +487,7 @@
               },
               {
                 "speaker": "Paul",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Trinken wir morgen einen Kaffee?",
                 "en": "Shall we have a coffee tomorrow?",
@@ -490,6 +495,7 @@
               },
               {
                 "speaker": "Jana",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Gern! Um drei Uhr?",
                 "en": "Gladly! At three o'clock?",
@@ -853,6 +859,7 @@
           "lines": [
             {
               "speaker": "Mia",
+              "voice": "female",
               "avatar": "woman",
               "de": "Was machst du am Wochenende, Lukas?",
               "en": "What are you doing at the weekend, Lukas?",
@@ -860,14 +867,16 @@
             },
             {
               "speaker": "Lukas",
+              "voice": "male",
               "avatar": "man",
               "de": "Am Samstag arbeite ich.",
               "en": "On Saturday I'm working.",
               "highlight": ["arbeite ich"]
             },
-            {"speaker": "Mia", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
+            {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
             {
               "speaker": "Lukas",
+              "voice": "male",
               "avatar": "man",
               "de": "Am Sonntag spiele ich Tennis. Und du?",
               "en": "On Sunday I'm playing tennis. And you?",
@@ -875,6 +884,7 @@
             },
             {
               "speaker": "Mia",
+              "voice": "female",
               "avatar": "woman",
               "de": "Am Sonntag kocht meine Mutter für uns.",
               "en": "On Sunday my mother is cooking for us.",

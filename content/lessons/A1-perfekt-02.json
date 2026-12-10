@@ -338,14 +338,14 @@
             "type": "dialogue",
             "title_en": "A weekend in Hamburg",
             "lines": [
-              {"speaker": "Jonas", "avatar": "man", "de": "Hallo Mia! Wo bist du am Wochenende gewesen?", "en": "Hi Mia! Where were you at the weekend?", "highlight": ["bist", "gewesen"]},
-              {"speaker": "Mia", "avatar": "woman", "de": "Ich bin nach Hamburg gefahren.", "en": "I went to Hamburg.", "highlight": ["bin", "gefahren"]},
-              {"speaker": "Jonas", "avatar": "man", "de": "Bist du mit dem Zug gefahren?", "en": "Did you go by train?", "highlight": ["Bist", "gefahren"]},
-              {"speaker": "Mia", "avatar": "woman", "de": "Nein, mit dem Auto. Meine Schwester ist auch mitgekommen.", "en": "No, by car. My sister came along too.", "highlight": ["ist", "mitgekommen"]},
-              {"speaker": "Jonas", "avatar": "man", "de": "Was habt ihr in Hamburg gemacht?", "en": "What did you do in Hamburg?", "highlight": ["habt", "gemacht"]},
-              {"speaker": "Mia", "avatar": "woman", "de": "Wir sind viel gelaufen und haben Fisch gegessen.", "en": "We walked a lot and ate fish.", "highlight": ["sind", "gelaufen", "haben", "gegessen"]},
-              {"speaker": "Jonas", "avatar": "man", "de": "Und wann seid ihr zurückgekommen?", "en": "And when did you come back?", "highlight": ["seid", "zurückgekommen"]},
-              {"speaker": "Mia", "avatar": "woman", "de": "Gestern Abend. Heute bin ich sehr müde!", "en": "Yesterday evening. Today I'm very tired!", "highlight": []}
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Hallo Mia! Wo bist du am Wochenende gewesen?", "en": "Hi Mia! Where were you at the weekend?", "highlight": ["bist", "gewesen"]},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Ich bin nach Hamburg gefahren.", "en": "I went to Hamburg.", "highlight": ["bin", "gefahren"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Bist du mit dem Zug gefahren?", "en": "Did you go by train?", "highlight": ["Bist", "gefahren"]},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Nein, mit dem Auto. Meine Schwester ist auch mitgekommen.", "en": "No, by car. My sister came along too.", "highlight": ["ist", "mitgekommen"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Was habt ihr in Hamburg gemacht?", "en": "What did you do in Hamburg?", "highlight": ["habt", "gemacht"]},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Wir sind viel gelaufen und haben Fisch gegessen.", "en": "We walked a lot and ate fish.", "highlight": ["sind", "gelaufen", "haben", "gegessen"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Und wann seid ihr zurückgekommen?", "en": "And when did you come back?", "highlight": ["seid", "zurückgekommen"]},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Gestern Abend. Heute bin ich sehr müde!", "en": "Yesterday evening. Today I'm very tired!", "highlight": []}
             ]
           }
         ],
@@ -691,12 +691,12 @@
           "type": "dialogue",
           "title_en": "A weekend away",
           "lines": [
-            {"speaker": "Sara", "avatar": "woman", "de": "Lukas, was hast du am Wochenende gemacht?", "en": "Lukas, what did you do at the weekend?", "highlight": ["hast", "gemacht"]},
-            {"speaker": "Lukas", "avatar": "man", "de": "Ich bin nach Österreich gefahren.", "en": "I went to Austria.", "highlight": ["bin", "gefahren"]},
-            {"speaker": "Sara", "avatar": "woman", "de": "Bist du allein gefahren?", "en": "Did you go on your own?", "highlight": ["Bist", "gefahren"]},
-            {"speaker": "Lukas", "avatar": "man", "de": "Nein, mein Bruder ist mitgekommen. Wir sind viel gewandert.", "en": "No, my brother came along. We hiked a lot.", "highlight": ["ist", "mitgekommen", "sind", "gewandert"]},
-            {"speaker": "Sara", "avatar": "woman", "de": "Und wann seid ihr zurückgekommen?", "en": "And when did you come back?", "highlight": ["seid", "zurückgekommen"]},
-            {"speaker": "Lukas", "avatar": "man", "de": "Am Sonntag. Wir sind sehr spät angekommen.", "en": "On Sunday. We arrived very late.", "highlight": ["sind", "angekommen"]}
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Lukas, was hast du am Wochenende gemacht?", "en": "Lukas, what did you do at the weekend?", "highlight": ["hast", "gemacht"]},
+            {"speaker": "Lukas", "voice": "male", "avatar": "man", "de": "Ich bin nach Österreich gefahren.", "en": "I went to Austria.", "highlight": ["bin", "gefahren"]},
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Bist du allein gefahren?", "en": "Did you go on your own?", "highlight": ["Bist", "gefahren"]},
+            {"speaker": "Lukas", "voice": "male", "avatar": "man", "de": "Nein, mein Bruder ist mitgekommen. Wir sind viel gewandert.", "en": "No, my brother came along. We hiked a lot.", "highlight": ["ist", "mitgekommen", "sind", "gewandert"]},
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Und wann seid ihr zurückgekommen?", "en": "And when did you come back?", "highlight": ["seid", "zurückgekommen"]},
+            {"speaker": "Lukas", "voice": "male", "avatar": "man", "de": "Am Sonntag. Wir sind sehr spät angekommen.", "en": "On Sunday. We arrived very late.", "highlight": ["sind", "angekommen"]}
           ]
         }
       ]

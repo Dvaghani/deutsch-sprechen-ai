@@ -393,13 +393,13 @@
             "type": "dialogue",
             "title_en": "How was your weekend?",
             "lines": [
-              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Guten Morgen, Herr Klein! Wie war Ihr Wochenende?", "en": "Good morning, Mr Klein! How was your weekend?", "highlight": ["war"]},
-              {"speaker": "Herr Klein", "avatar": "man_office_worker", "de": "Leider nicht so gut. Ich war krank.", "en": "Not so good, unfortunately. I was ill.", "highlight": ["war"]},
-              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Oh nein! Was hatten Sie denn?", "en": "Oh no! What was wrong?", "highlight": ["hatten"]},
-              {"speaker": "Herr Klein", "avatar": "man_office_worker", "de": "Ich hatte Fieber und Kopfschmerzen. Und Ihr Wochenende?", "en": "I had a temperature and a headache. And your weekend?", "highlight": ["hatte"]},
-              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Es war schön. Wir waren in Köln.", "en": "It was nice. We were in Cologne.", "highlight": ["war", "waren"]},
-              {"speaker": "Herr Klein", "avatar": "man_office_worker", "de": "Wie war das Wetter?", "en": "How was the weather?", "highlight": ["war"]},
-              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Toll! Wir hatten Glück.", "en": "Great! We were lucky.", "highlight": ["hatten"]}
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_office_worker", "de": "Guten Morgen, Herr Klein! Wie war Ihr Wochenende?", "en": "Good morning, Mr Klein! How was your weekend?", "highlight": ["war"]},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man_office_worker", "de": "Leider nicht so gut. Ich war krank.", "en": "Not so good, unfortunately. I was ill.", "highlight": ["war"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_office_worker", "de": "Oh nein! Was hatten Sie denn?", "en": "Oh no! What was wrong?", "highlight": ["hatten"]},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man_office_worker", "de": "Ich hatte Fieber und Kopfschmerzen. Und Ihr Wochenende?", "en": "I had a temperature and a headache. And your weekend?", "highlight": ["hatte"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_office_worker", "de": "Es war schön. Wir waren in Köln.", "en": "It was nice. We were in Cologne.", "highlight": ["war", "waren"]},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man_office_worker", "de": "Wie war das Wetter?", "en": "How was the weather?", "highlight": ["war"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_office_worker", "de": "Toll! Wir hatten Glück.", "en": "Great! We were lucky.", "highlight": ["hatten"]}
             ]
           }
         ],
@@ -747,12 +747,12 @@
           "type": "dialogue",
           "title_en": "A weekend in Munich",
           "lines": [
-            {"speaker": "Ben", "avatar": "man", "de": "Hallo Nina! Wo warst du am Wochenende?", "en": "Hi Nina! Where were you at the weekend?", "highlight": ["warst"]},
-            {"speaker": "Nina", "avatar": "woman", "de": "Ich war in München. Meine Freundin hatte Geburtstag.", "en": "I was in Munich. It was my friend's birthday.", "highlight": ["war", "hatte"]},
-            {"speaker": "Ben", "avatar": "man", "de": "Toll! Wie war die Party?", "en": "Great! How was the party?", "highlight": ["war"]},
-            {"speaker": "Nina", "avatar": "woman", "de": "Die Party war super, aber danach war ich sehr müde.", "en": "The party was great, but afterwards I was very tired.", "highlight": ["war"]},
-            {"speaker": "Ben", "avatar": "man", "de": "Und wie war das Wetter?", "en": "And how was the weather?", "highlight": ["war"]},
-            {"speaker": "Nina", "avatar": "woman", "de": "Leider schlecht. Es war kalt und es hat geregnet.", "en": "Bad, unfortunately. It was cold and it rained.", "highlight": ["war"]}
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Hallo Nina! Wo warst du am Wochenende?", "en": "Hi Nina! Where were you at the weekend?", "highlight": ["warst"]},
+            {"speaker": "Nina", "voice": "female", "avatar": "woman", "de": "Ich war in München. Meine Freundin hatte Geburtstag.", "en": "I was in Munich. It was my friend's birthday.", "highlight": ["war", "hatte"]},
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Toll! Wie war die Party?", "en": "Great! How was the party?", "highlight": ["war"]},
+            {"speaker": "Nina", "voice": "female", "avatar": "woman", "de": "Die Party war super, aber danach war ich sehr müde.", "en": "The party was great, but afterwards I was very tired.", "highlight": ["war"]},
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Und wie war das Wetter?", "en": "And how was the weather?", "highlight": ["war"]},
+            {"speaker": "Nina", "voice": "female", "avatar": "woman", "de": "Leider schlecht. Es war kalt und es hat geregnet.", "en": "Bad, unfortunately. It was cold and it rained.", "highlight": ["war"]}
           ]
         }
       ]

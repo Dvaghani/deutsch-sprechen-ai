@@ -147,6 +147,7 @@ export const BLOCK_GALLERY_ENTRIES: readonly BlockGalleryEntry[] = [
       lines: [
         {
           speaker: "Anna",
+          voice: "female",
           avatar: "woman",
           de: "Ich hätte gern einen Kaffee.",
           en: "I would like a coffee.",
@@ -154,6 +155,7 @@ export const BLOCK_GALLERY_ENTRIES: readonly BlockGalleryEntry[] = [
         },
         {
           speaker: "Tom",
+          voice: "male",
           avatar: "man",
           de: "Und ich nehme ein Brot und einen Apfel.",
           en: "And I'll take a bread roll and an apple.",

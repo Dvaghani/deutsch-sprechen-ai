@@ -1,5 +1,7 @@
 from typing import Any
 
+import pytest
+
 from app.domain.content import LessonBundle, SkillItemSpec
 from app.domain.content_validation import (
     MIN_DIALOGUES_PER_LESSON,
@@ -547,3 +549,35 @@ def test_a_cue_or_german_breaks_a_silent_run() -> None:
         step("Six."),
     ]
     assert not any("nothing" in w for w in warnings_of(narration_issues(steps=steps)))
+
+
+def dialogue_issues(**line_overrides: Any) -> tuple[ContentIssue, ...]:
+    slides = [slide_data(n) for n in range(6)]
+    block = dialogue_block_data()
+    block["lines"][0].update(line_overrides)
+    slides[1]["blocks"] = [block]
+    return run([sk("grammar.a")], [lb(slides=slides)])
+
+
+def test_voice_contradicting_the_avatar_is_a_warning_not_an_error() -> None:
+    issues = dialogue_issues(avatar="woman_teacher", voice="male")
+    assert any("blocks.0.lines.0.voice" in w and "woman_teacher" in w for w in warnings_of(issues))
+    assert not any("voice" in e for e in errors(issues))
+
+
+@pytest.mark.parametrize(
+    ("avatar", "voice"),
+    [
+        ("woman", "female"),
+        ("girl", "female"),
+        ("old_man", "male"),
+        ("man_cook", "male"),
+        ("boy", "male"),
+    ],
+)
+def test_voice_matching_the_avatar_has_no_warning(avatar: str, voice: str) -> None:
+    assert not any("voice" in w for w in warnings_of(dialogue_issues(avatar=avatar, voice=voice)))
+
+
+def test_an_avatar_that_shows_no_gender_never_warns() -> None:
+    assert not any("voice" in w for w in warnings_of(dialogue_issues(avatar="dog", voice="male")))

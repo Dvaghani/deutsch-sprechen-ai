@@ -402,6 +402,7 @@
             "lines": [
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Entschuldigung, wie spät ist es?",
                 "en": "Excuse me, what time is it?",
@@ -409,6 +410,7 @@
               },
               {
                 "speaker": "Tom",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Es ist halb neun.",
                 "en": "It is half past eight.",
@@ -416,6 +418,7 @@
               },
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Danke! Und welcher Tag ist heute?",
                 "en": "Thanks! And what day is it today?",
@@ -423,6 +426,7 @@
               },
               {
                 "speaker": "Tom",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Heute ist Freitag.",
                 "en": "Today is Friday.",
@@ -430,6 +434,7 @@
               },
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Super! Morgen ist Samstag. Das Wochenende!",
                 "en": "Great! Tomorrow is Saturday. The weekend!",
@@ -437,6 +442,7 @@
               },
               {
                 "speaker": "Tom",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Schönes Wochenende!",
                 "en": "Have a nice weekend!",
@@ -794,6 +800,7 @@
           "lines": [
             {
               "speaker": "Anna",
+              "voice": "female",
               "avatar": "woman",
               "de": "Entschuldigung, wie viel Uhr ist es?",
               "en": "Excuse me, what time is it?",
@@ -801,6 +808,7 @@
             },
             {
               "speaker": "Mann",
+              "voice": "male",
               "avatar": "old_man",
               "de": "Es ist zehn vor acht.",
               "en": "It is ten to eight.",
@@ -808,6 +816,7 @@
             },
             {
               "speaker": "Anna",
+              "voice": "female",
               "avatar": "woman",
               "de": "Danke! Und welcher Tag ist heute?",
               "en": "Thanks! And what day is it today?",
@@ -815,6 +824,7 @@
             },
             {
               "speaker": "Mann",
+              "voice": "male",
               "avatar": "old_man",
               "de": "Heute ist Mittwoch.",
               "en": "Today is Wednesday.",

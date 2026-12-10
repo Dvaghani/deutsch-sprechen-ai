@@ -501,14 +501,14 @@
             "type": "dialogue",
             "title_en": "The flat-share interview",
             "lines": [
-              {"speaker": "Jana", "avatar": "woman", "de": "Hallo, ich bin Jana. Hast du ein Auto?", "en": "Hi, I'm Jana. Do you have a car?", "highlight": []},
-              {"speaker": "Ben", "avatar": "man", "de": "Nein, ich habe kein Auto. Ich habe ein Fahrrad.", "en": "No, I don't have a car. I have a bicycle.", "highlight": ["kein"]},
-              {"speaker": "Jana", "avatar": "woman", "de": "Hast du Haustiere?", "en": "Do you have pets?", "highlight": []},
-              {"speaker": "Ben", "avatar": "man", "de": "Nein, ich habe keine Haustiere.", "en": "No, I don't have any pets.", "highlight": ["keine"]},
-              {"speaker": "Jana", "avatar": "woman", "de": "Rauchst du?", "en": "Do you smoke?", "highlight": []},
-              {"speaker": "Ben", "avatar": "man", "de": "Nein, ich rauche nicht.", "en": "No, I don't smoke.", "highlight": ["nicht"]},
-              {"speaker": "Jana", "avatar": "woman", "de": "Super! Das Zimmer ist nicht groß, aber es ist auch nicht teuer.", "en": "Great! The room isn't big, but it isn't expensive either.", "highlight": ["nicht"]},
-              {"speaker": "Ben", "avatar": "man", "de": "Kein Problem!", "en": "No problem!", "highlight": ["Kein"]}
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Hallo, ich bin Jana. Hast du ein Auto?", "en": "Hi, I'm Jana. Do you have a car?", "highlight": []},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Nein, ich habe kein Auto. Ich habe ein Fahrrad.", "en": "No, I don't have a car. I have a bicycle.", "highlight": ["kein"]},
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Hast du Haustiere?", "en": "Do you have pets?", "highlight": []},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Nein, ich habe keine Haustiere.", "en": "No, I don't have any pets.", "highlight": ["keine"]},
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Rauchst du?", "en": "Do you smoke?", "highlight": []},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Nein, ich rauche nicht.", "en": "No, I don't smoke.", "highlight": ["nicht"]},
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Super! Das Zimmer ist nicht groß, aber es ist auch nicht teuer.", "en": "Great! The room isn't big, but it isn't expensive either.", "highlight": ["nicht"]},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Kein Problem!", "en": "No problem!", "highlight": ["Kein"]}
             ]
           }
         ],
@@ -912,12 +912,12 @@
           "type": "dialogue",
           "title_en": "Looking at a room",
           "lines": [
-            {"speaker": "Frau Lang", "avatar": "woman", "de": "Hier ist das Zimmer.", "en": "Here is the room.", "highlight": []},
-            {"speaker": "Max", "avatar": "man", "de": "Oh, das Zimmer ist nicht groß. Ist es teuer?", "en": "Oh, the room isn't big. Is it expensive?", "highlight": ["nicht"]},
-            {"speaker": "Frau Lang", "avatar": "woman", "de": "Nein, es ist nicht teuer.", "en": "No, it isn't expensive.", "highlight": ["nicht"]},
-            {"speaker": "Max", "avatar": "man", "de": "Und die Küche?", "en": "And the kitchen?", "highlight": []},
-            {"speaker": "Frau Lang", "avatar": "woman", "de": "Das Zimmer hat keine Küche, aber es hat ein Bad und ein Fenster.", "en": "The room has no kitchen, but it has a bathroom and a window.", "highlight": ["keine"]},
-            {"speaker": "Max", "avatar": "man", "de": "Kein Problem. Ich koche nicht gern.", "en": "No problem. I don't like cooking.", "highlight": ["Kein", "nicht"]}
+            {"speaker": "Frau Lang", "voice": "female", "avatar": "woman", "de": "Hier ist das Zimmer.", "en": "Here is the room.", "highlight": []},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Oh, das Zimmer ist nicht groß. Ist es teuer?", "en": "Oh, the room isn't big. Is it expensive?", "highlight": ["nicht"]},
+            {"speaker": "Frau Lang", "voice": "female", "avatar": "woman", "de": "Nein, es ist nicht teuer.", "en": "No, it isn't expensive.", "highlight": ["nicht"]},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Und die Küche?", "en": "And the kitchen?", "highlight": []},
+            {"speaker": "Frau Lang", "voice": "female", "avatar": "woman", "de": "Das Zimmer hat keine Küche, aber es hat ein Bad und ein Fenster.", "en": "The room has no kitchen, but it has a bathroom and a window.", "highlight": ["keine"]},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Kein Problem. Ich koche nicht gern.", "en": "No problem. I don't like cooking.", "highlight": ["Kein", "nicht"]}
           ]
         }
       ]

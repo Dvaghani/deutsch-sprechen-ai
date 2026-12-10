@@ -113,8 +113,20 @@ def dialogue_block_data() -> dict[str, Any]:
     return {
         "type": "dialogue",
         "lines": [
-            {"speaker": "Anna", "avatar": "woman", "de": "Hast du einen Hund?", "en": "A dog?"},
-            {"speaker": "Tom", "avatar": "man", "de": "Ja, ich habe einen Hund.", "en": "Yes."},
+            {
+                "speaker": "Anna",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Hast du einen Hund?",
+                "en": "A dog?",
+            },
+            {
+                "speaker": "Tom",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ja, ich habe einen Hund.",
+                "en": "Yes.",
+            },
         ],
     }
 

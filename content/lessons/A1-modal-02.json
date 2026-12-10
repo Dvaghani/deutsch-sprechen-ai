@@ -265,13 +265,13 @@
             "type": "dialogue",
             "title_en": "Asking for permission",
             "lines": [
-              {"speaker": "Lukas", "avatar": "boy", "de": "Mama, darf ich heute Abend ins Kino gehen?", "en": "Mum, may I go to the cinema this evening?", "highlight": ["darf", "gehen"]},
-              {"speaker": "Mama", "avatar": "woman", "de": "Musst du nicht lernen? Du hast morgen einen Test.", "en": "Don't you have to study? You have a test tomorrow.", "highlight": ["Musst", "lernen"]},
-              {"speaker": "Lukas", "avatar": "boy", "de": "Ich lerne am Nachmittag. Bitte!", "en": "I'll study in the afternoon. Please!", "highlight": []},
-              {"speaker": "Mama", "avatar": "woman", "de": "Okay, du darfst gehen. Aber du musst um zehn Uhr zu Hause sein.", "en": "Okay, you may go. But you have to be home at ten o'clock.", "highlight": ["darfst", "musst", "sein"]},
-              {"speaker": "Lukas", "avatar": "boy", "de": "Darf ich bis elf Uhr bleiben?", "en": "May I stay until eleven o'clock?", "highlight": ["Darf", "bleiben"]},
-              {"speaker": "Mama", "avatar": "woman", "de": "Nein. Morgen musst du früh aufstehen.", "en": "No. Tomorrow you have to get up early.", "highlight": ["musst", "aufstehen"]},
-              {"speaker": "Lukas", "avatar": "boy", "de": "Okay. Danke, Mama!", "en": "Okay. Thanks, Mum!", "highlight": []}
+              {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Mama, darf ich heute Abend ins Kino gehen?", "en": "Mum, may I go to the cinema this evening?", "highlight": ["darf", "gehen"]},
+              {"speaker": "Mama", "voice": "female", "avatar": "woman", "de": "Musst du nicht lernen? Du hast morgen einen Test.", "en": "Don't you have to study? You have a test tomorrow.", "highlight": ["Musst", "lernen"]},
+              {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Ich lerne am Nachmittag. Bitte!", "en": "I'll study in the afternoon. Please!", "highlight": []},
+              {"speaker": "Mama", "voice": "female", "avatar": "woman", "de": "Okay, du darfst gehen. Aber du musst um zehn Uhr zu Hause sein.", "en": "Okay, you may go. But you have to be home at ten o'clock.", "highlight": ["darfst", "musst", "sein"]},
+              {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Darf ich bis elf Uhr bleiben?", "en": "May I stay until eleven o'clock?", "highlight": ["Darf", "bleiben"]},
+              {"speaker": "Mama", "voice": "female", "avatar": "woman", "de": "Nein. Morgen musst du früh aufstehen.", "en": "No. Tomorrow you have to get up early.", "highlight": ["musst", "aufstehen"]},
+              {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Okay. Danke, Mama!", "en": "Okay. Thanks, Mum!", "highlight": []}
             ]
           }
         ],
@@ -566,10 +566,10 @@
           "type": "dialogue",
           "title_en": "Football after school",
           "lines": [
-            {"speaker": "Lukas", "avatar": "boy", "de": "Papa, darf ich heute Fußball spielen?", "en": "Dad, may I play football today?", "highlight": ["darf", "spielen"]},
-            {"speaker": "Papa", "avatar": "man", "de": "Ja, aber du musst um sieben Uhr zu Hause sein.", "en": "Yes, but you have to be home at seven o'clock.", "highlight": ["musst", "sein"]},
-            {"speaker": "Lukas", "avatar": "boy", "de": "Muss ich vorher aufräumen?", "en": "Do I have to tidy up before?", "highlight": ["Muss", "aufräumen"]},
-            {"speaker": "Papa", "avatar": "man", "de": "Nein, das musst du nicht. Aber morgen musst du aufräumen.", "en": "No, you don't have to. But tomorrow you have to tidy up.", "highlight": ["musst", "aufräumen"]}
+            {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Papa, darf ich heute Fußball spielen?", "en": "Dad, may I play football today?", "highlight": ["darf", "spielen"]},
+            {"speaker": "Papa", "voice": "male", "avatar": "man", "de": "Ja, aber du musst um sieben Uhr zu Hause sein.", "en": "Yes, but you have to be home at seven o'clock.", "highlight": ["musst", "sein"]},
+            {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Muss ich vorher aufräumen?", "en": "Do I have to tidy up before?", "highlight": ["Muss", "aufräumen"]},
+            {"speaker": "Papa", "voice": "male", "avatar": "man", "de": "Nein, das musst du nicht. Aber morgen musst du aufräumen.", "en": "No, you don't have to. But tomorrow you have to tidy up.", "highlight": ["musst", "aufräumen"]}
           ]
         }
       ]

@@ -392,6 +392,9 @@ CONTRAST_PAIR_EXAMPLE: dict[str, Any] = {
 
 class DialogueLine(DomainModel):
     speaker: Text
+    voice: Literal["female", "male"] = Field(
+        description="The speaker's voice for text-to-speech: female or male, matching the avatar."
+    )
     avatar: PictureId | None = Field(
         default=None, description="Picture shown next to the speaker, e.g. a person emoji."
     )
@@ -415,11 +418,21 @@ class DialogueBlock(DomainModel):
     in its slides. Keep to 2 to 12 short lines at the lesson's level.
 
     Rules: every ``highlight`` entry occurs as a word (or word sequence) in the line's ``de``.
+    The same ``speaker`` always has the same ``voice`` within the block. Pick ``voice`` to match
+    the speaker (a woman is ``female``, a man ``male``) and the ``avatar``.
     """
 
     type: Literal["dialogue"]
     title_en: Text | None = None
     lines: Annotated[tuple[DialogueLine, ...], Field(min_length=2, max_length=12)]
+
+    @model_validator(mode="after")
+    def _one_voice_per_speaker(self) -> Self:
+        voices: dict[str, str] = {}
+        for line in self.lines:
+            if voices.setdefault(line.speaker, line.voice) != line.voice:
+                raise ValueError(f"speaker {line.speaker!r} has more than one voice")
+        return self
 
 
 DIALOGUE_EXAMPLE: dict[str, Any] = {
@@ -428,6 +441,7 @@ DIALOGUE_EXAMPLE: dict[str, Any] = {
     "lines": [
         {
             "speaker": "Anna",
+            "voice": "female",
             "avatar": "woman",
             "de": "Hast du einen Hund?",
             "en": "Do you have a dog?",
@@ -435,6 +449,7 @@ DIALOGUE_EXAMPLE: dict[str, Any] = {
         },
         {
             "speaker": "Tom",
+            "voice": "male",
             "avatar": "man",
             "de": "Ja, ich habe einen Hund.",
             "en": "Yes, I have a dog.",

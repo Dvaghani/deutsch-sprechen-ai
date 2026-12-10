@@ -365,6 +365,7 @@
             "lines": [
               {
                 "speaker": "Kellnerin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Guten Tag! Was möchten Sie?",
                 "en": "Good afternoon! What would you like?",
@@ -372,6 +373,7 @@
               },
               {
                 "speaker": "Ben",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ich hätte gern einen Kaffee und ein Stück Kuchen.",
                 "en": "I would like a coffee and a piece of cake.",
@@ -379,14 +381,16 @@
               },
               {
                 "speaker": "Mia",
+                "voice": "female",
                 "avatar": "woman_student",
                 "de": "Ich möchte einen Tee, bitte.",
                 "en": "I would like a tea, please.",
                 "highlight": ["möchte", "einen"]
               },
-              {"speaker": "Kellnerin", "avatar": "woman", "de": "Gern.", "en": "Sure.", "highlight": []},
+              {"speaker": "Kellnerin", "voice": "female", "avatar": "woman", "de": "Gern.", "en": "Sure.", "highlight": []},
               {
                 "speaker": "Ben",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Zahlen, bitte!",
                 "en": "The bill, please!",
@@ -394,6 +398,7 @@
               },
               {
                 "speaker": "Kellnerin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Zusammen oder getrennt?",
                 "en": "Together or separately?",
@@ -401,6 +406,7 @@
               },
               {
                 "speaker": "Ben",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Zusammen, bitte.",
                 "en": "Together, please.",
@@ -408,6 +414,7 @@
               },
               {
                 "speaker": "Kellnerin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Das macht neun Euro achtzig.",
                 "en": "That comes to nine euros eighty.",
@@ -415,6 +422,7 @@
               },
               {
                 "speaker": "Ben",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Mit Karte, bitte.",
                 "en": "By card, please.",
@@ -478,6 +486,7 @@
             "lines": [
               {
                 "speaker": "Verkäufer",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Guten Morgen! Was möchten Sie?",
                 "en": "Good morning! What would you like?",
@@ -485,6 +494,7 @@
               },
               {
                 "speaker": "Kundin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Was kosten die Äpfel?",
                 "en": "How much are the apples?",
@@ -492,6 +502,7 @@
               },
               {
                 "speaker": "Verkäufer",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ein Kilo kostet zwei Euro.",
                 "en": "One kilo costs two euros.",
@@ -499,6 +510,7 @@
               },
               {
                 "speaker": "Kundin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Gut, ich nehme ein Kilo Äpfel und eine Banane.",
                 "en": "Good, I'll take a kilo of apples and a banana.",
@@ -506,6 +518,7 @@
               },
               {
                 "speaker": "Verkäufer",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Sonst noch etwas?",
                 "en": "Anything else?",
@@ -513,6 +526,7 @@
               },
               {
                 "speaker": "Kundin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Nein, danke. Das ist alles.",
                 "en": "No, thank you. That's all.",
@@ -520,6 +534,7 @@
               },
               {
                 "speaker": "Verkäufer",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Das macht zwei Euro vierzig.",
                 "en": "That comes to two euros forty.",
@@ -884,6 +899,7 @@
           "lines": [
             {
               "speaker": "Gast",
+              "voice": "male",
               "avatar": "man_student",
               "de": "Zahlen, bitte!",
               "en": "The bill, please!",
@@ -891,6 +907,7 @@
             },
             {
               "speaker": "Kellner",
+              "voice": "male",
               "avatar": "man",
               "de": "Gern. Das macht zwölf Euro vierzig.",
               "en": "Sure. That comes to twelve euros forty.",
@@ -898,6 +915,7 @@
             },
             {
               "speaker": "Gast",
+              "voice": "male",
               "avatar": "man_student",
               "de": "Mit Karte, bitte.",
               "en": "By card, please.",
@@ -905,6 +923,7 @@
             },
             {
               "speaker": "Kellner",
+              "voice": "male",
               "avatar": "man",
               "de": "Kein Problem. Vielen Dank!",
               "en": "No problem. Thank you very much!",

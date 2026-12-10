@@ -318,8 +318,12 @@ export const ContrastPairBlockSchema = z
   });
 export type ContrastPairBlock = z.infer<typeof ContrastPairBlockSchema>;
 
+export const DialogueVoiceSchema = z.enum(["female", "male"]);
+export type DialogueVoice = z.infer<typeof DialogueVoiceSchema>;
+
 export const DialogueLineSchema = z.strictObject({
   speaker: NonEmptyTextSchema,
+  voice: DialogueVoiceSchema,
   avatar: PictureIdSchema.nullable().default(null),
   de: NonEmptyTextSchema,
   en: NonEmptyTextSchema,
@@ -678,6 +682,8 @@ export const SttChoiceSchema = z.enum(["whisper", "google"]);
 export const AudioChoicesSchema = z.strictObject({
   stt: SttChoiceSchema,
   google_persona: NonEmptyTextSchema,
+  female_persona: NonEmptyTextSchema,
+  male_persona: NonEmptyTextSchema,
 });
 export type AudioChoices = z.infer<typeof AudioChoicesSchema>;
 export const AudioChoicesUpdateSchema = AudioChoicesSchema.partial();
@@ -692,14 +698,19 @@ export const AudioOptionSchema = z.strictObject({
 });
 export type AudioOption = z.infer<typeof AudioOptionSchema>;
 
+const PersonaOptionSchema = z.strictObject({
+  value: NonEmptyTextSchema,
+  label: NonEmptyTextSchema,
+});
+
 export const AudioSettingsSchema = z.strictObject({
   current: AudioChoicesSchema,
   options: z.strictObject({
     stt: z.array(AudioOptionSchema),
     tts: AudioOptionSchema,
-    google_personas: z.array(
-      z.strictObject({ value: NonEmptyTextSchema, label: NonEmptyTextSchema }),
-    ),
+    google_personas: z.array(PersonaOptionSchema),
+    female_personas: z.array(PersonaOptionSchema),
+    male_personas: z.array(PersonaOptionSchema),
   }),
   stt_switching: SttChoiceSchema.nullable(),
 });

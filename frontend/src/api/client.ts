@@ -39,6 +39,7 @@ import {
   type TutorAskRequest,
   type TutorAskResponse,
 } from "../domain/schemas";
+import type { SayVoice } from "../domain/dialogueVoices";
 import type { SpeechLanguage } from "../domain/speechMarkup";
 
 export const DEFAULT_REQUEST_TIMEOUT_MS = 10_000;
@@ -67,6 +68,16 @@ export class ApiError extends Error {
   }
 }
 
+/** GET /api/say query; no voice means the narrator, which the server also assumes. */
+function sayQuery(lang: SpeechLanguage, text: string, voice?: SayVoice): URLSearchParams {
+  const query = new URLSearchParams({ lang, text: text.trim().replace(/\s+/g, " ") });
+  if (voice !== undefined) {
+    query.set("voice", voice.role);
+    query.set("variant", String(voice.variant));
+  }
+  return query;
+}
+
 export interface ApiClient {
   listLessons(level: CefrLevel, signal?: AbortSignal): Promise<readonly LessonSummary[]>;
   getLevelProgress(level: CefrLevel, signal?: AbortSignal): Promise<LevelProgressSummary>;
@@ -89,8 +100,13 @@ export interface ApiClient {
   getAudioSettings(signal?: AbortSignal): Promise<AudioSettings>;
   updateAudioSettings(update: AudioChoicesUpdate, signal?: AbortSignal): Promise<AudioSettings>;
   getSpeechUsage(signal?: AbortSignal): Promise<TtsUsageSummary>;
-  sayAudioUrl(lang: SpeechLanguage, text: string): string;
-  fetchSayAudio(lang: SpeechLanguage, text: string, signal?: AbortSignal): Promise<Blob>;
+  sayAudioUrl(lang: SpeechLanguage, text: string, voice?: SayVoice): string;
+  fetchSayAudio(
+    lang: SpeechLanguage,
+    text: string,
+    signal?: AbortSignal,
+    voice?: SayVoice,
+  ): Promise<Blob>;
   fetchAudioUrl(url: string, signal?: AbortSignal): Promise<Blob>;
   narrationStepAudioUrl(lessonId: string, slideIndex: number, stepIndex: number): string;
   narrationCheckAudioUrl(lessonId: string, slideIndex: number, checkIndex: number): string;
@@ -417,13 +433,18 @@ export function createApiClient(options: ApiClientOptions = {}): ApiClient {
       );
     },
 
-    sayAudioUrl(lang: SpeechLanguage, text: string): string {
-      const query = new URLSearchParams({ lang, text: text.trim().replace(/\s+/g, " ") });
+    sayAudioUrl(lang: SpeechLanguage, text: string, voice?: SayVoice): string {
+      const query = sayQuery(lang, text, voice);
       return `${baseUrl}/api/say?${query.toString()}`;
     },
 
-    async fetchSayAudio(lang: SpeechLanguage, text: string, signal?: AbortSignal): Promise<Blob> {
-      const query = new URLSearchParams({ lang, text: text.trim().replace(/\s+/g, " ") });
+    async fetchSayAudio(
+      lang: SpeechLanguage,
+      text: string,
+      signal?: AbortSignal,
+      voice?: SayVoice,
+    ): Promise<Blob> {
+      const query = sayQuery(lang, text, voice);
       const response = await executeFetch(
         `/api/say?${query.toString()}`,
         { method: "GET", headers: { Accept: "audio/wav" } },

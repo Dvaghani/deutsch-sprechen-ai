@@ -15,7 +15,8 @@ from pydantic import BaseModel, ConfigDict, StringConstraints
 
 from app.adapters.tts.audio_cache import AudioCache, normalize_segment_text
 from app.adapters.tts.usage_log import TtsUsageSummary
-from app.api.deps import AudioCacheDep, SpeakerDep, TtsUsageLogDep
+from app.api.deps import AudioCacheDep, AudioRuntimeDep, SpeakerDep, TtsUsageLogDep
+from app.domain.audio_settings import DialogueRole, DialogueVariant
 from app.domain.speech_markup import (
     SpeechLanguage,
     SpeechMarkupError,
@@ -116,8 +117,13 @@ def get_speech_usage(usage_log: TtsUsageLogDep) -> TtsUsageSummary:
 def say_text(
     lang: Annotated[SpeechLanguage, Query(description="Language voice: de or en")],
     text: Annotated[str, Query(description="Plain text to speak (1 to 300 characters)")],
-    cache: AudioCacheDep,
-    speaker: SpeakerDep,
+    runtime: AudioRuntimeDep,
+    voice: Annotated[
+        DialogueRole, Query(description="narrator (default), or a female or male dialogue voice")
+    ] = "narrator",
+    variant: Annotated[
+        DialogueVariant, Query(description="Which of two voices of that gender: 0 or 1")
+    ] = 0,
 ) -> FileResponse:
     if len(text) > MAX_SAY_TEXT_CHARS:
         raise HTTPException(
@@ -128,10 +134,11 @@ def say_text(
     if not normalized:
         raise HTTPException(status_code=422, detail="Text must not be empty")
     segment = SpeechSegment(language=lang, text=normalized)
+    speaker, cache = runtime.voice(voice, variant)
     return cached_segments_response(
         [segment],
         cache,
         speaker,
-        kind=f"say_{lang}",
+        kind=f"say_{lang}_{voice}",
         cache_control=SAY_CACHE_CONTROL,
     )

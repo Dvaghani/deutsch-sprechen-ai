@@ -220,15 +220,15 @@
             "type": "dialogue",
             "title_en": "The flat viewing",
             "lines": [
-              {"speaker": "Frau Becker", "avatar": "woman", "de": "Guten Tag, Herr Yilmaz! Das ist die Wohnung.", "en": "Hello, Mr Yilmaz! This is the flat.", "highlight": ["Wohnung"]},
-              {"speaker": "Herr Yilmaz", "avatar": "man", "de": "Guten Tag! Wie viele Zimmer hat die Wohnung?", "en": "Hello! How many rooms does the flat have?", "highlight": ["Zimmer"]},
-              {"speaker": "Frau Becker", "avatar": "woman", "de": "Drei Zimmer, eine Küche und ein Bad.", "en": "Three rooms, a kitchen and a bathroom.", "highlight": ["Zimmer", "Küche", "Bad"]},
-              {"speaker": "Herr Yilmaz", "avatar": "man", "de": "Gibt es einen Balkon?", "en": "Is there a balcony?", "highlight": ["Gibt", "einen", "Balkon"]},
-              {"speaker": "Frau Becker", "avatar": "woman", "de": "Ja, es gibt einen Balkon. Aber es gibt keinen Garten.", "en": "Yes, there is a balcony. But there is no garden.", "highlight": ["einen", "keinen"]},
-              {"speaker": "Herr Yilmaz", "avatar": "man", "de": "Und die Küche? Gibt es einen Kühlschrank?", "en": "And the kitchen? Is there a fridge?", "highlight": ["Küche", "einen"]},
-              {"speaker": "Frau Becker", "avatar": "woman", "de": "Ja, die Küche ist neu. Es gibt einen Herd und einen Kühlschrank.", "en": "Yes, the kitchen is new. There is a cooker and a fridge.", "highlight": ["einen"]},
-              {"speaker": "Herr Yilmaz", "avatar": "man", "de": "Super! Was kostet die Wohnung?", "en": "Great! How much is the flat?", "highlight": []},
-              {"speaker": "Frau Becker", "avatar": "woman", "de": "Die Miete ist 850 Euro.", "en": "The rent is 850 euros.", "highlight": ["Miete"]}
+              {"speaker": "Frau Becker", "voice": "female", "avatar": "woman", "de": "Guten Tag, Herr Yilmaz! Das ist die Wohnung.", "en": "Hello, Mr Yilmaz! This is the flat.", "highlight": ["Wohnung"]},
+              {"speaker": "Herr Yilmaz", "voice": "male", "avatar": "man", "de": "Guten Tag! Wie viele Zimmer hat die Wohnung?", "en": "Hello! How many rooms does the flat have?", "highlight": ["Zimmer"]},
+              {"speaker": "Frau Becker", "voice": "female", "avatar": "woman", "de": "Drei Zimmer, eine Küche und ein Bad.", "en": "Three rooms, a kitchen and a bathroom.", "highlight": ["Zimmer", "Küche", "Bad"]},
+              {"speaker": "Herr Yilmaz", "voice": "male", "avatar": "man", "de": "Gibt es einen Balkon?", "en": "Is there a balcony?", "highlight": ["Gibt", "einen", "Balkon"]},
+              {"speaker": "Frau Becker", "voice": "female", "avatar": "woman", "de": "Ja, es gibt einen Balkon. Aber es gibt keinen Garten.", "en": "Yes, there is a balcony. But there is no garden.", "highlight": ["einen", "keinen"]},
+              {"speaker": "Herr Yilmaz", "voice": "male", "avatar": "man", "de": "Und die Küche? Gibt es einen Kühlschrank?", "en": "And the kitchen? Is there a fridge?", "highlight": ["Küche", "einen"]},
+              {"speaker": "Frau Becker", "voice": "female", "avatar": "woman", "de": "Ja, die Küche ist neu. Es gibt einen Herd und einen Kühlschrank.", "en": "Yes, the kitchen is new. There is a cooker and a fridge.", "highlight": ["einen"]},
+              {"speaker": "Herr Yilmaz", "voice": "male", "avatar": "man", "de": "Super! Was kostet die Wohnung?", "en": "Great! How much is the flat?", "highlight": []},
+              {"speaker": "Frau Becker", "voice": "female", "avatar": "woman", "de": "Die Miete ist 850 Euro.", "en": "The rent is 850 euros.", "highlight": ["Miete"]}
             ]
           }
         ],
@@ -523,10 +523,10 @@
           "type": "dialogue",
           "title_en": "The new flat",
           "lines": [
-            {"speaker": "Max", "avatar": "man", "de": "Wie ist deine neue Wohnung, Sara?", "en": "What is your new flat like, Sara?", "highlight": ["Wohnung"]},
-            {"speaker": "Sara", "avatar": "woman", "de": "Sie ist toll! Es gibt zwei Zimmer, eine Küche und ein Bad.", "en": "It's great! There are two rooms, a kitchen and a bathroom.", "highlight": ["gibt"]},
-            {"speaker": "Max", "avatar": "man", "de": "Gibt es auch einen Balkon?", "en": "Is there a balcony too?", "highlight": ["Gibt", "einen"]},
-            {"speaker": "Sara", "avatar": "woman", "de": "Nein, leider nicht. Aber es gibt einen Garten.", "en": "No, unfortunately not. But there is a garden.", "highlight": ["einen"]}
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Wie ist deine neue Wohnung, Sara?", "en": "What is your new flat like, Sara?", "highlight": ["Wohnung"]},
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Sie ist toll! Es gibt zwei Zimmer, eine Küche und ein Bad.", "en": "It's great! There are two rooms, a kitchen and a bathroom.", "highlight": ["gibt"]},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Gibt es auch einen Balkon?", "en": "Is there a balcony too?", "highlight": ["Gibt", "einen"]},
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Nein, leider nicht. Aber es gibt einen Garten.", "en": "No, unfortunately not. But there is a garden.", "highlight": ["einen"]}
           ]
         }
       ]

@@ -528,14 +528,14 @@
             "type": "dialogue",
             "title_en": "Signing up for a course",
             "lines": [
-              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Guten Tag! Wie heißen Sie?", "en": "Good afternoon! What is your name?", "highlight": []},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Ich heiße Ravi Sharma.", "en": "My name is Ravi Sharma.", "highlight": []},
-              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Wie alt sind Sie?", "en": "How old are you?", "highlight": ["Wie alt"]},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Ich bin achtundzwanzig Jahre alt.", "en": "I am twenty-eight years old.", "highlight": ["achtundzwanzig"]},
-              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Und die Telefonnummer?", "en": "And the phone number?", "highlight": []},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Null, eins, sieben, sechs, drei, fünf, acht, neun.", "en": "0 1 7 6 3 5 8 9.", "highlight": ["Null", "eins", "sieben", "sechs", "drei", "fünf", "acht", "neun"]},
-              {"speaker": "Frau Weber", "avatar": "woman_office_worker", "de": "Danke. Der Kurs kostet neunzig Euro.", "en": "Thank you. The course costs ninety euros.", "highlight": ["neunzig"]},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Neunzig Euro? Gut, danke!", "en": "Ninety euros? Good, thank you!", "highlight": ["Neunzig"]}
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_office_worker", "de": "Guten Tag! Wie heißen Sie?", "en": "Good afternoon! What is your name?", "highlight": []},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Ich heiße Ravi Sharma.", "en": "My name is Ravi Sharma.", "highlight": []},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_office_worker", "de": "Wie alt sind Sie?", "en": "How old are you?", "highlight": ["Wie alt"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Ich bin achtundzwanzig Jahre alt.", "en": "I am twenty-eight years old.", "highlight": ["achtundzwanzig"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_office_worker", "de": "Und die Telefonnummer?", "en": "And the phone number?", "highlight": []},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Null, eins, sieben, sechs, drei, fünf, acht, neun.", "en": "0 1 7 6 3 5 8 9.", "highlight": ["Null", "eins", "sieben", "sechs", "drei", "fünf", "acht", "neun"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_office_worker", "de": "Danke. Der Kurs kostet neunzig Euro.", "en": "Thank you. The course costs ninety euros.", "highlight": ["neunzig"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Neunzig Euro? Gut, danke!", "en": "Ninety euros? Good, thank you!", "highlight": ["Neunzig"]}
             ]
           }
         ],
@@ -937,11 +937,11 @@
           "type": "dialogue",
           "title_en": "At a party",
           "lines": [
-            {"speaker": "Ben", "avatar": "man", "de": "Hallo! Ich bin Ben. Wie heißt du?", "en": "Hello! I'm Ben. What's your name?", "highlight": []},
-            {"speaker": "Lena", "avatar": "woman", "de": "Ich heiße Lena.", "en": "My name is Lena.", "highlight": []},
-            {"speaker": "Ben", "avatar": "man", "de": "Wie alt bist du, Lena?", "en": "How old are you, Lena?", "highlight": ["Wie alt"]},
-            {"speaker": "Lena", "avatar": "woman", "de": "Ich bin zweiundzwanzig. Und du?", "en": "I'm twenty-two. And you?", "highlight": ["zweiundzwanzig"]},
-            {"speaker": "Ben", "avatar": "man", "de": "Ich bin fünfundzwanzig.", "en": "I'm twenty-five.", "highlight": ["fünfundzwanzig"]}
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Hallo! Ich bin Ben. Wie heißt du?", "en": "Hello! I'm Ben. What's your name?", "highlight": []},
+            {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Ich heiße Lena.", "en": "My name is Lena.", "highlight": []},
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Wie alt bist du, Lena?", "en": "How old are you, Lena?", "highlight": ["Wie alt"]},
+            {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Ich bin zweiundzwanzig. Und du?", "en": "I'm twenty-two. And you?", "highlight": ["zweiundzwanzig"]},
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Ich bin fünfundzwanzig.", "en": "I'm twenty-five.", "highlight": ["fünfundzwanzig"]}
           ]
         }
       ]

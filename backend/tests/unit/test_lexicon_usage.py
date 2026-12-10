@@ -122,8 +122,8 @@ def test_a_dialogue_block_is_read_in_slides_and_exercises() -> None:
     dialogue = {
         "type": "dialogue",
         "lines": [
-            {"speaker": "A", "de": "Guten Tag!", "en": "Hello"},
-            {"speaker": "B", "de": "Hallo!", "en": "Hi"},
+            {"speaker": "A", "voice": "female", "de": "Guten Tag!", "en": "Hello"},
+            {"speaker": "B", "voice": "male", "de": "Hallo!", "en": "Hi"},
         ],
     }
     exercises = [

@@ -262,14 +262,14 @@
             "type": "dialogue",
             "title_en": "Talking about a flat",
             "lines": [
-              {"speaker": "Jana", "avatar": "woman", "de": "Hallo Ben! Wie ist die Wohnung?", "en": "Hi Ben! What is the flat like?", "highlight": []},
-              {"speaker": "Ben", "avatar": "man", "de": "Sie ist toll! Das Wohnzimmer ist sehr groß und hell.", "en": "It's great! The living room is very big and bright.", "highlight": ["toll", "groß", "hell"]},
-              {"speaker": "Jana", "avatar": "woman", "de": "Und das Schlafzimmer?", "en": "And the bedroom?", "highlight": []},
-              {"speaker": "Ben", "avatar": "man", "de": "Das Schlafzimmer ist ziemlich klein, aber ruhig.", "en": "The bedroom is quite small but quiet.", "highlight": ["klein", "ruhig"]},
-              {"speaker": "Jana", "avatar": "woman", "de": "Ist die Wohnung teuer?", "en": "Is the flat expensive?", "highlight": ["teuer"]},
-              {"speaker": "Ben", "avatar": "man", "de": "Nein, sie ist nicht teuer. Aber die Küche ist sehr alt.", "en": "No, it isn't expensive. But the kitchen is very old.", "highlight": ["teuer", "alt"]},
-              {"speaker": "Jana", "avatar": "woman", "de": "Und wie findest du den Balkon?", "en": "And what do you think of the balcony?", "highlight": ["findest"]},
-              {"speaker": "Ben", "avatar": "man", "de": "Ich finde den Balkon super!", "en": "I think the balcony is great!", "highlight": ["finde", "super"]}
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Hallo Ben! Wie ist die Wohnung?", "en": "Hi Ben! What is the flat like?", "highlight": []},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Sie ist toll! Das Wohnzimmer ist sehr groß und hell.", "en": "It's great! The living room is very big and bright.", "highlight": ["toll", "groß", "hell"]},
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Und das Schlafzimmer?", "en": "And the bedroom?", "highlight": []},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Das Schlafzimmer ist ziemlich klein, aber ruhig.", "en": "The bedroom is quite small but quiet.", "highlight": ["klein", "ruhig"]},
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Ist die Wohnung teuer?", "en": "Is the flat expensive?", "highlight": ["teuer"]},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Nein, sie ist nicht teuer. Aber die Küche ist sehr alt.", "en": "No, it isn't expensive. But the kitchen is very old.", "highlight": ["teuer", "alt"]},
+              {"speaker": "Jana", "voice": "female", "avatar": "woman", "de": "Und wie findest du den Balkon?", "en": "And what do you think of the balcony?", "highlight": ["findest"]},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Ich finde den Balkon super!", "en": "I think the balcony is great!", "highlight": ["finde", "super"]}
             ]
           }
         ],
@@ -564,12 +564,12 @@
           "type": "dialogue",
           "title_en": "A room in a shared flat",
           "lines": [
-            {"speaker": "Tom", "avatar": "man_student", "de": "Wie ist dein Zimmer, Mia?", "en": "What is your room like, Mia?", "highlight": []},
-            {"speaker": "Mia", "avatar": "woman_student", "de": "Es ist ziemlich klein, aber sehr hell.", "en": "It is quite small, but very bright.", "highlight": ["klein", "hell"]},
-            {"speaker": "Tom", "avatar": "man_student", "de": "Ist es teuer?", "en": "Is it expensive?", "highlight": ["teuer"]},
-            {"speaker": "Mia", "avatar": "woman_student", "de": "Nein, es ist billig.", "en": "No, it is cheap.", "highlight": ["billig"]},
-            {"speaker": "Tom", "avatar": "man_student", "de": "Und wie findest du die Küche?", "en": "And what do you think of the kitchen?", "highlight": ["findest"]},
-            {"speaker": "Mia", "avatar": "woman_student", "de": "Ich finde die Küche zu dunkel.", "en": "I think the kitchen is too dark.", "highlight": ["zu", "dunkel"]}
+            {"speaker": "Tom", "voice": "male", "avatar": "man_student", "de": "Wie ist dein Zimmer, Mia?", "en": "What is your room like, Mia?", "highlight": []},
+            {"speaker": "Mia", "voice": "female", "avatar": "woman_student", "de": "Es ist ziemlich klein, aber sehr hell.", "en": "It is quite small, but very bright.", "highlight": ["klein", "hell"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man_student", "de": "Ist es teuer?", "en": "Is it expensive?", "highlight": ["teuer"]},
+            {"speaker": "Mia", "voice": "female", "avatar": "woman_student", "de": "Nein, es ist billig.", "en": "No, it is cheap.", "highlight": ["billig"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man_student", "de": "Und wie findest du die Küche?", "en": "And what do you think of the kitchen?", "highlight": ["findest"]},
+            {"speaker": "Mia", "voice": "female", "avatar": "woman_student", "de": "Ich finde die Küche zu dunkel.", "en": "I think the kitchen is too dark.", "highlight": ["zu", "dunkel"]}
           ]
         }
       ]

@@ -159,8 +159,8 @@ def exercise(**overrides: Any) -> dict[str, Any]:
 
 
 def dialogue_block() -> dict[str, Any]:
-    line = {"speaker": "A", "de": "Hallo.", "en": "Hello."}
-    return {"type": "dialogue", "lines": [line, {**line, "speaker": "B"}]}
+    line = {"speaker": "A", "voice": "female", "de": "Hallo.", "en": "Hello."}
+    return {"type": "dialogue", "lines": [line, {**line, "speaker": "B", "voice": "male"}]}
 
 
 def test_slide_blocks_and_vocab_pictures_are_parsed_as_typed_models() -> None:

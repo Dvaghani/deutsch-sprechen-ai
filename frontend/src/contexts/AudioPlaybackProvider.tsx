@@ -14,12 +14,14 @@ import {
   type AudioPlayOutcome,
   type AudioPlayRequest,
 } from "../audio/audioController";
+import type { SayVoice } from "../domain/dialogueVoices";
 import { getPreferredOutputDeviceId, setPreferredOutputDeviceId } from "../audio/devicePrefs";
 import {
   AudioPlaybackContext,
   germanAudioId,
   normalizeSayText,
   type AudioPlaybackContextValue,
+  type SequenceLine,
 } from "./audioPlayback";
 
 export interface AudioPlaybackProviderProps {
@@ -86,19 +88,43 @@ export function AudioPlaybackProvider({ apiClient, children }: AudioPlaybackProv
   );
 
   const playGerman = useCallback(
-    async (text: string): Promise<void> => {
+    async (text: string, voice?: SayVoice): Promise<void> => {
       const normalized = normalizeSayText(text);
       if (normalized.length === 0) {
         return;
       }
-      const id = germanAudioId(normalized);
+      const id = germanAudioId(normalized, voice);
       await controller.play({
         id,
         cacheKey: id,
-        fetcher: (signal) => apiClient.fetchSayAudio("de", normalized, signal),
-        fallbackDirectUrl: apiClient.sayAudioUrl("de", normalized),
+        fetcher: (signal) => apiClient.fetchSayAudio("de", normalized, signal, voice),
+        fallbackDirectUrl: apiClient.sayAudioUrl("de", normalized, voice),
         toggleIfActive: true,
       });
+    },
+    [apiClient, controller],
+  );
+
+  const playGermanSequence = useCallback(
+    async (lines: readonly SequenceLine[], ownerId: (index: number) => string): Promise<void> => {
+      // Each clip starts the next when it ends; stop() never calls onEnded, so it ends the chain.
+      const playFrom = async (index: number): Promise<void> => {
+        const line = lines[index];
+        const normalized = line === undefined ? "" : normalizeSayText(line.text);
+        if (line === undefined || normalized.length === 0) {
+          return;
+        }
+        await controller.play({
+          id: ownerId(index),
+          cacheKey: germanAudioId(normalized, line.voice),
+          fetcher: (signal) => apiClient.fetchSayAudio("de", normalized, signal, line.voice),
+          fallbackDirectUrl: apiClient.sayAudioUrl("de", normalized, line.voice),
+          onEnded: () => {
+            void playFrom(index + 1);
+          },
+        });
+      };
+      await playFrom(0);
     },
     [apiClient, controller],
   );
@@ -129,6 +155,7 @@ export function AudioPlaybackProvider({ apiClient, children }: AudioPlaybackProv
       usageVersion: snapshot.usageVersion,
       playClip,
       playGerman,
+      playGermanSequence,
       playSpeechMarkup,
       stopAll,
       supportsOutputSelection: supportsOutputDeviceSelection(),
@@ -142,6 +169,7 @@ export function AudioPlaybackProvider({ apiClient, children }: AudioPlaybackProv
       snapshot.usageVersion,
       playClip,
       playGerman,
+      playGermanSequence,
       playSpeechMarkup,
       stopAll,
       setOutputDevice,

@@ -6,7 +6,7 @@ present, Google configured) is decided by the adapters.
 
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field
 
 SttChoice = Literal["whisper", "google"]
 
@@ -25,6 +25,30 @@ GOOGLE_PERSONAS: tuple[tuple[str, str], ...] = (
 )
 
 
+# Dialogue speakers: a female or male persona that is never the narrator's. Every name is a
+# Chirp 3 HD persona of the matching gender (Google's voice list). The first entry is the default;
+# a second speaker of the same gender in one dialogue gets the next persona of the list.
+DialogueRole = Literal["narrator", "female", "male"]
+DialogueVariant = Annotated[int, Field(ge=0, le=1)]
+FEMALE_DIALOGUE_PERSONAS: tuple[str, ...] = ("Kore", "Aoede", "Leda", "Zephyr")
+MALE_DIALOGUE_PERSONAS: tuple[str, ...] = ("Orus", "Puck", "Fenrir", "Charon")
+DEFAULT_FEMALE_PERSONA = FEMALE_DIALOGUE_PERSONAS[0]
+DEFAULT_MALE_PERSONA = MALE_DIALOGUE_PERSONAS[0]
+
+
+def _one_of(allowed: tuple[str, ...]) -> AfterValidator:
+    def check(value: str) -> str:
+        if value not in allowed:
+            raise ValueError(f"must be one of {', '.join(allowed)}")
+        return value
+
+    return AfterValidator(check)
+
+
+FemalePersona = Annotated[str, _one_of(FEMALE_DIALOGUE_PERSONAS)]
+MalePersona = Annotated[str, _one_of(MALE_DIALOGUE_PERSONAS)]
+
+
 def persona_from_voice(voice_name: str) -> str | None:
     """``de-DE-Chirp3-HD-Charon`` -> ``Charon``; ``None`` for any other voice name."""
     prefix, _, persona = voice_name.partition("-Chirp3-HD-")
@@ -38,6 +62,27 @@ class AudioChoices(BaseModel):
 
     stt: SttChoice
     google_persona: Persona
+    female_persona: FemalePersona = DEFAULT_FEMALE_PERSONA
+    male_persona: MalePersona = DEFAULT_MALE_PERSONA
+
+
+def dialogue_persona(role: DialogueRole, variant: int, choices: AudioChoices) -> str:
+    """The persona that speaks ``role`` (variant 0 or 1) and is never the narrator's.
+
+    The chosen persona of a gender comes first, then the rest of its list; the narrator's persona
+    is skipped, so two speakers of one gender always sound different from each other and from
+    the narrator.
+    """
+    if role == "narrator":
+        return choices.google_persona
+    chosen, allowed = (
+        (choices.female_persona, FEMALE_DIALOGUE_PERSONAS)
+        if role == "female"
+        else (choices.male_persona, MALE_DIALOGUE_PERSONAS)
+    )
+    candidates = [p for p in (chosen, *allowed) if p != choices.google_persona]
+    unique = list(dict.fromkeys(candidates))
+    return unique[variant % len(unique)]
 
 
 class AudioChoicesUpdate(BaseModel):
@@ -47,6 +92,8 @@ class AudioChoicesUpdate(BaseModel):
 
     stt: SttChoice | None = None
     google_persona: Persona | None = None
+    female_persona: FemalePersona | None = None
+    male_persona: MalePersona | None = None
 
     def apply_to(self, current: AudioChoices) -> AudioChoices:
         changes = self.model_dump(exclude_none=True)
@@ -71,6 +118,8 @@ class AudioOptions(BaseModel):
     # The only text-to-speech engine (Google Chirp 3 HD): whether it can run, and why not.
     tts: AudioOption
     google_personas: list[PersonaOption]
+    female_personas: list[PersonaOption]
+    male_personas: list[PersonaOption]
 
 
 class AudioSettingsView(BaseModel):

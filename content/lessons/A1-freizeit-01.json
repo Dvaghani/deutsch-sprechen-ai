@@ -503,14 +503,14 @@
             "type": "dialogue",
             "title_en": "Hobbies",
             "lines": [
-              {"speaker": "Lea", "avatar": "woman", "de": "Was machst du in deiner Freizeit, Sam?", "en": "What do you do in your free time, Sam?", "highlight": ["Freizeit"]},
-              {"speaker": "Sam", "avatar": "man", "de": "Ich spiele gern Fußball. Und am Wochenende fahre ich oft Rad.", "en": "I like playing football. And at the weekend I often go cycling.", "highlight": ["gern", "oft"]},
-              {"speaker": "Lea", "avatar": "woman", "de": "Ich mache nicht so gern Sport. Ich lese lieber.", "en": "I don't really like doing sport. I prefer reading.", "highlight": ["gern", "lieber"]},
-              {"speaker": "Sam", "avatar": "man", "de": "Was liest du gern?", "en": "What do you like reading?", "highlight": ["gern"]},
-              {"speaker": "Lea", "avatar": "woman", "de": "Krimis. Aber am liebsten koche ich mit Freunden.", "en": "Crime novels. But most of all I like cooking with friends.", "highlight": ["am liebsten"]},
-              {"speaker": "Sam", "avatar": "man", "de": "Kochst du oft?", "en": "Do you cook often?", "highlight": ["oft"]},
-              {"speaker": "Lea", "avatar": "woman", "de": "Ja, fast jeden Samstag. Kommst du am Samstag auch?", "en": "Yes, almost every Saturday. Are you coming on Saturday too?", "highlight": []},
-              {"speaker": "Sam", "avatar": "man", "de": "Gern! Ich koche nie, aber ich esse sehr gern!", "en": "I'd love to! I never cook, but I really like eating!", "highlight": ["nie", "gern"]}
+              {"speaker": "Lea", "voice": "female", "avatar": "woman", "de": "Was machst du in deiner Freizeit, Sam?", "en": "What do you do in your free time, Sam?", "highlight": ["Freizeit"]},
+              {"speaker": "Sam", "voice": "male", "avatar": "man", "de": "Ich spiele gern Fußball. Und am Wochenende fahre ich oft Rad.", "en": "I like playing football. And at the weekend I often go cycling.", "highlight": ["gern", "oft"]},
+              {"speaker": "Lea", "voice": "female", "avatar": "woman", "de": "Ich mache nicht so gern Sport. Ich lese lieber.", "en": "I don't really like doing sport. I prefer reading.", "highlight": ["gern", "lieber"]},
+              {"speaker": "Sam", "voice": "male", "avatar": "man", "de": "Was liest du gern?", "en": "What do you like reading?", "highlight": ["gern"]},
+              {"speaker": "Lea", "voice": "female", "avatar": "woman", "de": "Krimis. Aber am liebsten koche ich mit Freunden.", "en": "Crime novels. But most of all I like cooking with friends.", "highlight": ["am liebsten"]},
+              {"speaker": "Sam", "voice": "male", "avatar": "man", "de": "Kochst du oft?", "en": "Do you cook often?", "highlight": ["oft"]},
+              {"speaker": "Lea", "voice": "female", "avatar": "woman", "de": "Ja, fast jeden Samstag. Kommst du am Samstag auch?", "en": "Yes, almost every Saturday. Are you coming on Saturday too?", "highlight": []},
+              {"speaker": "Sam", "voice": "male", "avatar": "man", "de": "Gern! Ich koche nie, aber ich esse sehr gern!", "en": "I'd love to! I never cook, but I really like eating!", "highlight": ["nie", "gern"]}
             ]
           }
         ],
@@ -904,12 +904,12 @@
           "type": "dialogue",
           "title_en": "Hobbies",
           "lines": [
-            {"speaker": "Eva", "avatar": "woman", "de": "Jonas, was sind deine Hobbys?", "en": "Jonas, what are your hobbies?", "highlight": ["Hobbys"]},
-            {"speaker": "Jonas", "avatar": "man", "de": "Ich spiele gern Tennis und ich lese viel.", "en": "I like playing tennis and I read a lot.", "highlight": ["gern"]},
-            {"speaker": "Eva", "avatar": "woman", "de": "Spielst du auch Fußball?", "en": "Do you play football too?", "highlight": []},
-            {"speaker": "Jonas", "avatar": "man", "de": "Nein, Fußball spiele ich nicht so gern.", "en": "No, I don't really like playing football.", "highlight": ["nicht", "gern"]},
-            {"speaker": "Eva", "avatar": "woman", "de": "Und was machst du am liebsten?", "en": "And what do you like doing most of all?", "highlight": ["am liebsten"]},
-            {"speaker": "Jonas", "avatar": "man", "de": "Am liebsten wandere ich in den Bergen.", "en": "Most of all I like hiking in the mountains.", "highlight": ["Am liebsten"]}
+            {"speaker": "Eva", "voice": "female", "avatar": "woman", "de": "Jonas, was sind deine Hobbys?", "en": "Jonas, what are your hobbies?", "highlight": ["Hobbys"]},
+            {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Ich spiele gern Tennis und ich lese viel.", "en": "I like playing tennis and I read a lot.", "highlight": ["gern"]},
+            {"speaker": "Eva", "voice": "female", "avatar": "woman", "de": "Spielst du auch Fußball?", "en": "Do you play football too?", "highlight": []},
+            {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Nein, Fußball spiele ich nicht so gern.", "en": "No, I don't really like playing football.", "highlight": ["nicht", "gern"]},
+            {"speaker": "Eva", "voice": "female", "avatar": "woman", "de": "Und was machst du am liebsten?", "en": "And what do you like doing most of all?", "highlight": ["am liebsten"]},
+            {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Am liebsten wandere ich in den Bergen.", "en": "Most of all I like hiking in the mountains.", "highlight": ["Am liebsten"]}
           ]
         }
       ]

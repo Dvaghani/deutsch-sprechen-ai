@@ -524,12 +524,12 @@
             "type": "dialogue",
             "title_en": "Ordering in a café",
             "lines": [
-              {"speaker": "Kellner", "avatar": "man", "de": "Guten Tag! Was möchten Sie?", "en": "Good afternoon! What would you like?", "highlight": []},
-              {"speaker": "Tom", "avatar": "man_student", "de": "Ich möchte einen Kaffee, bitte.", "en": "I would like a coffee, please.", "highlight": ["einen"]},
-              {"speaker": "Kellner", "avatar": "man", "de": "Möchten Sie auch einen Kuchen?", "en": "Would you also like a cake?", "highlight": ["einen"]},
-              {"speaker": "Tom", "avatar": "man_student", "de": "Nein, danke. Ich habe keinen Hunger.", "en": "No, thank you. I'm not hungry.", "highlight": ["keinen"]},
-              {"speaker": "Anna", "avatar": "woman", "de": "Ich nehme einen Tee und ein Stück Kuchen.", "en": "I'll have a tea and a piece of cake.", "highlight": ["einen", "ein"]},
-              {"speaker": "Kellner", "avatar": "man", "de": "Gern. Einen Kaffee, einen Tee und ein Stück Kuchen.", "en": "Sure. One coffee, one tea and a piece of cake.", "highlight": ["Einen", "einen", "ein"]}
+              {"speaker": "Kellner", "voice": "male", "avatar": "man", "de": "Guten Tag! Was möchten Sie?", "en": "Good afternoon! What would you like?", "highlight": []},
+              {"speaker": "Tom", "voice": "male", "avatar": "man_student", "de": "Ich möchte einen Kaffee, bitte.", "en": "I would like a coffee, please.", "highlight": ["einen"]},
+              {"speaker": "Kellner", "voice": "male", "avatar": "man", "de": "Möchten Sie auch einen Kuchen?", "en": "Would you also like a cake?", "highlight": ["einen"]},
+              {"speaker": "Tom", "voice": "male", "avatar": "man_student", "de": "Nein, danke. Ich habe keinen Hunger.", "en": "No, thank you. I'm not hungry.", "highlight": ["keinen"]},
+              {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Ich nehme einen Tee und ein Stück Kuchen.", "en": "I'll have a tea and a piece of cake.", "highlight": ["einen", "ein"]},
+              {"speaker": "Kellner", "voice": "male", "avatar": "man", "de": "Gern. Einen Kaffee, einen Tee und ein Stück Kuchen.", "en": "Sure. One coffee, one tea and a piece of cake.", "highlight": ["Einen", "einen", "ein"]}
             ]
           }
         ],
@@ -934,10 +934,10 @@
           "type": "dialogue",
           "title_en": "At the market",
           "lines": [
-            {"speaker": "Verkäuferin", "avatar": "woman", "de": "Guten Morgen! Was möchten Sie?", "en": "Good morning! What would you like?", "highlight": []},
-            {"speaker": "Kunde", "avatar": "man", "de": "Ich hätte gern einen Apfel und einen Kuchen.", "en": "I would like an apple and a cake.", "highlight": ["einen"]},
-            {"speaker": "Verkäuferin", "avatar": "woman", "de": "Sonst noch etwas?", "en": "Anything else?", "highlight": []},
-            {"speaker": "Kunde", "avatar": "man", "de": "Nein, danke. Das ist alles.", "en": "No, thank you. That's all.", "highlight": []}
+            {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Guten Morgen! Was möchten Sie?", "en": "Good morning! What would you like?", "highlight": []},
+            {"speaker": "Kunde", "voice": "male", "avatar": "man", "de": "Ich hätte gern einen Apfel und einen Kuchen.", "en": "I would like an apple and a cake.", "highlight": ["einen"]},
+            {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Sonst noch etwas?", "en": "Anything else?", "highlight": []},
+            {"speaker": "Kunde", "voice": "male", "avatar": "man", "de": "Nein, danke. Das ist alles.", "en": "No, thank you. That's all.", "highlight": []}
           ]
         }
       ]

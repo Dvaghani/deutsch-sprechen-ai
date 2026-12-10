@@ -434,13 +434,13 @@
             "type": "dialogue",
             "title_en": "Calling the doctor's practice",
             "lines": [
-              {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Praxis Dr. Weber, guten Tag!", "en": "Dr Weber's practice, good afternoon!", "highlight": []},
-              {"speaker": "Herr Klein", "avatar": "man", "de": "Guten Tag, hier ist Klein. Ich möchte einen Termin machen.", "en": "Good afternoon, this is Klein. I would like to make an appointment.", "highlight": ["einen Termin machen"]},
-              {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Können Sie am Montag um neun Uhr kommen?", "en": "Can you come on Monday at nine o'clock?", "highlight": []},
-              {"speaker": "Herr Klein", "avatar": "man", "de": "Am Montag kann ich leider nicht. Ich muss arbeiten.", "en": "Unfortunately I can't on Monday. I have to work.", "highlight": ["kann ich leider nicht", "muss arbeiten"]},
-              {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Wie wäre es mit Dienstag um vierzehn Uhr?", "en": "How about Tuesday at two p.m.?", "highlight": ["Wie wäre es mit"]},
-              {"speaker": "Herr Klein", "avatar": "man", "de": "Ja, das passt. Vielen Dank!", "en": "Yes, that works. Thank you very much!", "highlight": ["das passt"]},
-              {"speaker": "Praxis", "avatar": "woman_health_worker", "de": "Gern. Bis Dienstag, Herr Klein. Auf Wiederhören!", "en": "You're welcome. See you on Tuesday, Mr Klein. Goodbye!", "highlight": ["Auf Wiederhören"]}
+              {"speaker": "Praxis", "voice": "female", "avatar": "woman_health_worker", "de": "Praxis Dr. Weber, guten Tag!", "en": "Dr Weber's practice, good afternoon!", "highlight": []},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man", "de": "Guten Tag, hier ist Klein. Ich möchte einen Termin machen.", "en": "Good afternoon, this is Klein. I would like to make an appointment.", "highlight": ["einen Termin machen"]},
+              {"speaker": "Praxis", "voice": "female", "avatar": "woman_health_worker", "de": "Können Sie am Montag um neun Uhr kommen?", "en": "Can you come on Monday at nine o'clock?", "highlight": []},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man", "de": "Am Montag kann ich leider nicht. Ich muss arbeiten.", "en": "Unfortunately I can't on Monday. I have to work.", "highlight": ["kann ich leider nicht", "muss arbeiten"]},
+              {"speaker": "Praxis", "voice": "female", "avatar": "woman_health_worker", "de": "Wie wäre es mit Dienstag um vierzehn Uhr?", "en": "How about Tuesday at two p.m.?", "highlight": ["Wie wäre es mit"]},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man", "de": "Ja, das passt. Vielen Dank!", "en": "Yes, that works. Thank you very much!", "highlight": ["das passt"]},
+              {"speaker": "Praxis", "voice": "female", "avatar": "woman_health_worker", "de": "Gern. Bis Dienstag, Herr Klein. Auf Wiederhören!", "en": "You're welcome. See you on Tuesday, Mr Klein. Goodbye!", "highlight": ["Auf Wiederhören"]}
             ]
           }
         ],
@@ -518,14 +518,14 @@
             "type": "dialogue",
             "title_en": "Making plans with a friend",
             "lines": [
-              {"speaker": "Lisa", "avatar": "woman", "de": "Hallo Max! Hast du am Samstag Zeit?", "en": "Hi Max! Are you free on Saturday?", "highlight": ["Hast", "Zeit"]},
-              {"speaker": "Max", "avatar": "man", "de": "Leider kann ich nicht. Ich muss arbeiten.", "en": "Unfortunately I can't. I have to work.", "highlight": ["Leider kann ich nicht", "muss arbeiten"]},
-              {"speaker": "Lisa", "avatar": "woman", "de": "Schade! Und am Sonntag?", "en": "What a pity! And on Sunday?", "highlight": ["Schade"]},
-              {"speaker": "Max", "avatar": "man", "de": "Am Sonntag habe ich Zeit.", "en": "I'm free on Sunday.", "highlight": ["habe ich Zeit"]},
-              {"speaker": "Lisa", "avatar": "woman", "de": "Wollen wir ins Kino gehen?", "en": "Shall we go to the cinema?", "highlight": ["Wollen", "gehen"]},
-              {"speaker": "Max", "avatar": "man", "de": "Gute Idee! Um wie viel Uhr?", "en": "Good idea! At what time?", "highlight": ["Gute Idee", "Um wie viel Uhr"]},
-              {"speaker": "Lisa", "avatar": "woman", "de": "Wie wäre es mit acht Uhr?", "en": "How about eight o'clock?", "highlight": ["Wie wäre es mit"]},
-              {"speaker": "Max", "avatar": "man", "de": "Das passt. Bis Sonntag!", "en": "That works. See you on Sunday!", "highlight": ["Das passt"]}
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Hallo Max! Hast du am Samstag Zeit?", "en": "Hi Max! Are you free on Saturday?", "highlight": ["Hast", "Zeit"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Leider kann ich nicht. Ich muss arbeiten.", "en": "Unfortunately I can't. I have to work.", "highlight": ["Leider kann ich nicht", "muss arbeiten"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Schade! Und am Sonntag?", "en": "What a pity! And on Sunday?", "highlight": ["Schade"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Am Sonntag habe ich Zeit.", "en": "I'm free on Sunday.", "highlight": ["habe ich Zeit"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Wollen wir ins Kino gehen?", "en": "Shall we go to the cinema?", "highlight": ["Wollen", "gehen"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Gute Idee! Um wie viel Uhr?", "en": "Good idea! At what time?", "highlight": ["Gute Idee", "Um wie viel Uhr"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Wie wäre es mit acht Uhr?", "en": "How about eight o'clock?", "highlight": ["Wie wäre es mit"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Das passt. Bis Sonntag!", "en": "That works. See you on Sunday!", "highlight": ["Das passt"]}
             ]
           }
         ],
@@ -925,12 +925,12 @@
           "type": "dialogue",
           "title_en": "Calling the hairdresser's",
           "lines": [
-            {"speaker": "Friseurin", "avatar": "woman", "de": "Salon Schmidt, guten Tag!", "en": "Salon Schmidt, good afternoon!", "highlight": []},
-            {"speaker": "Kundin", "avatar": "woman_curly_hair", "de": "Guten Tag! Ich möchte einen Termin machen.", "en": "Good afternoon! I would like to make an appointment.", "highlight": ["einen Termin machen"]},
-            {"speaker": "Friseurin", "avatar": "woman", "de": "Gern. Geht es am Donnerstag um zehn Uhr?", "en": "Sure. Is Thursday at ten o'clock possible?", "highlight": ["Geht es"]},
-            {"speaker": "Kundin", "avatar": "woman_curly_hair", "de": "Um zehn Uhr kann ich leider nicht. Ich muss arbeiten.", "en": "Unfortunately I can't at ten. I have to work.", "highlight": ["kann ich leider nicht"]},
-            {"speaker": "Friseurin", "avatar": "woman", "de": "Wie wäre es mit siebzehn Uhr?", "en": "How about five p.m.?", "highlight": ["Wie wäre es mit"]},
-            {"speaker": "Kundin", "avatar": "woman_curly_hair", "de": "Ja, das passt. Danke!", "en": "Yes, that works. Thanks!", "highlight": ["das passt"]}
+            {"speaker": "Friseurin", "voice": "female", "avatar": "woman", "de": "Salon Schmidt, guten Tag!", "en": "Salon Schmidt, good afternoon!", "highlight": []},
+            {"speaker": "Kundin", "voice": "female", "avatar": "woman_curly_hair", "de": "Guten Tag! Ich möchte einen Termin machen.", "en": "Good afternoon! I would like to make an appointment.", "highlight": ["einen Termin machen"]},
+            {"speaker": "Friseurin", "voice": "female", "avatar": "woman", "de": "Gern. Geht es am Donnerstag um zehn Uhr?", "en": "Sure. Is Thursday at ten o'clock possible?", "highlight": ["Geht es"]},
+            {"speaker": "Kundin", "voice": "female", "avatar": "woman_curly_hair", "de": "Um zehn Uhr kann ich leider nicht. Ich muss arbeiten.", "en": "Unfortunately I can't at ten. I have to work.", "highlight": ["kann ich leider nicht"]},
+            {"speaker": "Friseurin", "voice": "female", "avatar": "woman", "de": "Wie wäre es mit siebzehn Uhr?", "en": "How about five p.m.?", "highlight": ["Wie wäre es mit"]},
+            {"speaker": "Kundin", "voice": "female", "avatar": "woman_curly_hair", "de": "Ja, das passt. Danke!", "en": "Yes, that works. Thanks!", "highlight": ["das passt"]}
           ]
         }
       ]

@@ -416,32 +416,35 @@
             "type": "dialogue",
             "title_en": "In the street",
             "lines": [
-              {"speaker": "Tourist", "avatar": "man", "de": "Entschuldigung, wo ist der Bahnhof?", "en": "Excuse me, where is the station?", "highlight": ["Bahnhof"]},
+              {"speaker": "Tourist", "voice": "male", "avatar": "man", "de": "Entschuldigung, wo ist der Bahnhof?", "en": "Excuse me, where is the station?", "highlight": ["Bahnhof"]},
               {
                 "speaker": "Frau Berg",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Der Bahnhof ist nicht weit. Sie gehen hier geradeaus und dann links.",
                 "en": "The station isn't far. You go straight on here and then left.",
                 "highlight": ["geradeaus", "links"]
               },
-              {"speaker": "Tourist", "avatar": "man", "de": "Kann ich auch mit dem Bus fahren?", "en": "Can I also go by bus?", "highlight": ["mit dem Bus"]},
+              {"speaker": "Tourist", "voice": "male", "avatar": "man", "de": "Kann ich auch mit dem Bus fahren?", "en": "Can I also go by bus?", "highlight": ["mit dem Bus"]},
               {
                 "speaker": "Frau Berg",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Ja, der Bus Nummer zwölf fährt zum Bahnhof.",
                 "en": "Yes, the number twelve bus goes to the station.",
                 "highlight": ["zum Bahnhof"]
               },
-              {"speaker": "Tourist", "avatar": "man", "de": "Und gibt es hier eine Apotheke?", "en": "And is there a pharmacy here?", "highlight": ["Apotheke"]},
+              {"speaker": "Tourist", "voice": "male", "avatar": "man", "de": "Und gibt es hier eine Apotheke?", "en": "And is there a pharmacy here?", "highlight": ["Apotheke"]},
               {
                 "speaker": "Frau Berg",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Ja, dort rechts ist eine Apotheke.",
                 "en": "Yes, there is a pharmacy over there on the right.",
                 "highlight": ["rechts", "Apotheke"]
               },
-              {"speaker": "Tourist", "avatar": "man", "de": "Vielen Dank!", "en": "Thank you very much!", "highlight": []},
-              {"speaker": "Frau Berg", "avatar": "woman", "de": "Bitte schön!", "en": "You're welcome!", "highlight": []}
+              {"speaker": "Tourist", "voice": "male", "avatar": "man", "de": "Vielen Dank!", "en": "Thank you very much!", "highlight": []},
+              {"speaker": "Frau Berg", "voice": "female", "avatar": "woman", "de": "Bitte schön!", "en": "You're welcome!", "highlight": []}
             ]
           }
         ],
@@ -792,17 +795,18 @@
           "type": "dialogue",
           "title_en": "In the morning",
           "lines": [
-            {"speaker": "Lena", "avatar": "woman", "de": "Fährst du heute mit dem Auto?", "en": "Are you going by car today?", "highlight": ["mit dem Auto"]},
-            {"speaker": "Max", "avatar": "man", "de": "Nein, das Auto ist kaputt.", "en": "No, the car is broken.", "highlight": []},
-            {"speaker": "Lena", "avatar": "woman", "de": "Nimmst du dann den Bus?", "en": "Are you taking the bus then?", "highlight": ["den Bus"]},
+            {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Fährst du heute mit dem Auto?", "en": "Are you going by car today?", "highlight": ["mit dem Auto"]},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Nein, das Auto ist kaputt.", "en": "No, the car is broken.", "highlight": []},
+            {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Nimmst du dann den Bus?", "en": "Are you taking the bus then?", "highlight": ["den Bus"]},
             {
               "speaker": "Max",
+              "voice": "male",
               "avatar": "man",
               "de": "Nein, ich fahre mit dem Fahrrad zum Bahnhof.",
               "en": "No, I'm cycling to the station.",
               "highlight": ["mit dem Fahrrad"]
             },
-            {"speaker": "Lena", "avatar": "woman", "de": "Gute Idee!", "en": "Good idea!", "highlight": []}
+            {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Gute Idee!", "en": "Good idea!", "highlight": []}
           ]
         }
       ]

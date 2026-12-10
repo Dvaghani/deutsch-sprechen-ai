@@ -191,6 +191,9 @@ describe("createApiClient", () => {
     expect(client.sayAudioUrl("de", "  Ich  sehe den Hund. ")).toBe(
       "/api/say?lang=de&text=Ich+sehe+den+Hund.",
     );
+    expect(client.sayAudioUrl("de", "Hallo!", { role: "male", variant: 1 })).toBe(
+      "/api/say?lang=de&text=Hallo%21&voice=male&variant=1",
+    );
     expect(client.pictureUrl("red_apple")).toBe("/pictures/red_apple.svg");
   });
 

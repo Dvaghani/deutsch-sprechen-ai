@@ -391,14 +391,14 @@
             "type": "dialogue",
             "title_en": "Looking at a family photo",
             "lines": [
-              {"speaker": "Lena", "avatar": "woman", "de": "Wer ist das?", "en": "Who is that?", "highlight": []},
-              {"speaker": "Ravi", "avatar": "man", "de": "Das ist mein Vater. Er heißt Suresh.", "en": "That is my father. He is called Suresh.", "highlight": ["mein Vater"]},
-              {"speaker": "Lena", "avatar": "woman", "de": "Und wer ist die Frau?", "en": "And who is the woman?", "highlight": []},
-              {"speaker": "Ravi", "avatar": "man", "de": "Das ist meine Mutter. Meine Eltern wohnen in Delhi.", "en": "That is my mother. My parents live in Delhi.", "highlight": ["meine Mutter", "Eltern"]},
-              {"speaker": "Lena", "avatar": "woman", "de": "Hast du Geschwister?", "en": "Do you have brothers or sisters?", "highlight": ["Geschwister"]},
-              {"speaker": "Ravi", "avatar": "man", "de": "Ja, ich habe eine Schwester und zwei Brüder.", "en": "Yes, I have a sister and two brothers.", "highlight": ["Schwester", "Brüder"]},
-              {"speaker": "Lena", "avatar": "woman", "de": "Und wer ist das Baby?", "en": "And who is the baby?", "highlight": ["Baby"]},
-              {"speaker": "Ravi", "avatar": "man", "de": "Das ist Mia, die Tochter von Priya. Sie ist ein Jahr alt.", "en": "That is Mia, Priya's daughter. She is one year old.", "highlight": ["Tochter"]}
+              {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Wer ist das?", "en": "Who is that?", "highlight": []},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man", "de": "Das ist mein Vater. Er heißt Suresh.", "en": "That is my father. He is called Suresh.", "highlight": ["mein Vater"]},
+              {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Und wer ist die Frau?", "en": "And who is the woman?", "highlight": []},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man", "de": "Das ist meine Mutter. Meine Eltern wohnen in Delhi.", "en": "That is my mother. My parents live in Delhi.", "highlight": ["meine Mutter", "Eltern"]},
+              {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Hast du Geschwister?", "en": "Do you have brothers or sisters?", "highlight": ["Geschwister"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man", "de": "Ja, ich habe eine Schwester und zwei Brüder.", "en": "Yes, I have a sister and two brothers.", "highlight": ["Schwester", "Brüder"]},
+              {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Und wer ist das Baby?", "en": "And who is the baby?", "highlight": ["Baby"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man", "de": "Das ist Mia, die Tochter von Priya. Sie ist ein Jahr alt.", "en": "That is Mia, Priya's daughter. She is one year old.", "highlight": ["Tochter"]}
             ]
           }
         ],
@@ -741,12 +741,12 @@
           "type": "dialogue",
           "title_en": "Who is who?",
           "lines": [
-            {"speaker": "Anna", "avatar": "woman", "de": "Wer ist das, Sara?", "en": "Who is that, Sara?", "highlight": []},
-            {"speaker": "Sara", "avatar": "girl", "de": "Das ist Tom. Er ist mein Bruder.", "en": "That is Tom. He is my brother.", "highlight": ["Bruder"]},
-            {"speaker": "Anna", "avatar": "woman", "de": "Und wer ist die Frau?", "en": "And who is the woman?", "highlight": []},
-            {"speaker": "Sara", "avatar": "girl", "de": "Das ist Lisa, meine Tante.", "en": "That is Lisa, my aunt.", "highlight": ["Tante"]},
-            {"speaker": "Anna", "avatar": "woman", "de": "Wie alt ist Tom?", "en": "How old is Tom?", "highlight": []},
-            {"speaker": "Sara", "avatar": "girl", "de": "Tom ist sechzehn.", "en": "Tom is sixteen.", "highlight": []}
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Wer ist das, Sara?", "en": "Who is that, Sara?", "highlight": []},
+            {"speaker": "Sara", "voice": "female", "avatar": "girl", "de": "Das ist Tom. Er ist mein Bruder.", "en": "That is Tom. He is my brother.", "highlight": ["Bruder"]},
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Und wer ist die Frau?", "en": "And who is the woman?", "highlight": []},
+            {"speaker": "Sara", "voice": "female", "avatar": "girl", "de": "Das ist Lisa, meine Tante.", "en": "That is Lisa, my aunt.", "highlight": ["Tante"]},
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Wie alt ist Tom?", "en": "How old is Tom?", "highlight": []},
+            {"speaker": "Sara", "voice": "female", "avatar": "girl", "de": "Tom ist sechzehn.", "en": "Tom is sixteen.", "highlight": []}
           ]
         }
       ]

@@ -530,6 +530,7 @@
             "lines": [
               {
                 "speaker": "Frau Weber",
+                "voice": "female",
                 "avatar": "woman_teacher",
                 "de": "Guten Morgen! Ich bin Frau Weber. Ich bin Lehrerin.",
                 "en": "Good morning! I'm Mrs Weber. I'm the teacher.",
@@ -537,6 +538,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Guten Morgen! Ich bin Ravi. Ich bin aus Indien.",
                 "en": "Good morning! I'm Ravi. I'm from India.",
@@ -544,6 +546,7 @@
               },
               {
                 "speaker": "Frau Weber",
+                "voice": "female",
                 "avatar": "woman_teacher",
                 "de": "Und wer ist das?",
                 "en": "And who is that?",
@@ -551,6 +554,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Das ist Ana. Sie ist aus Spanien. Sie ist Ärztin.",
                 "en": "That's Ana. She's from Spain. She's a doctor.",
@@ -558,6 +562,7 @@
               },
               {
                 "speaker": "Ana",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Hallo! Ravi und ich sind Freunde.",
                 "en": "Hello! Ravi and I are friends.",
@@ -565,6 +570,7 @@
               },
               {
                 "speaker": "Frau Weber",
+                "voice": "female",
                 "avatar": "woman_teacher",
                 "de": "Schön! Ihr seid sehr nett.",
                 "en": "Lovely! You are very nice.",
@@ -572,6 +578,7 @@
               },
               {
                 "speaker": "Ana",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Danke! Sie sind auch sehr nett, Frau Weber.",
                 "en": "Thank you! You are very nice too, Mrs Weber.",
@@ -968,6 +975,7 @@
           "lines": [
             {
               "speaker": "Mia",
+              "voice": "female",
               "avatar": "woman",
               "de": "Hallo! Ich bin Mia. Und du?",
               "en": "Hi! I'm Mia. And you?",
@@ -975,6 +983,7 @@
             },
             {
               "speaker": "Leon",
+              "voice": "male",
               "avatar": "man_student",
               "de": "Ich bin Leon. Ich bin Student.",
               "en": "I'm Leon. I'm a student.",
@@ -982,6 +991,7 @@
             },
             {
               "speaker": "Mia",
+              "voice": "female",
               "avatar": "woman",
               "de": "Ich bin auch Studentin. Und wer ist das?",
               "en": "I'm a student too. And who is that?",
@@ -989,6 +999,7 @@
             },
             {
               "speaker": "Leon",
+              "voice": "male",
               "avatar": "man_student",
               "de": "Das ist Paul. Er ist Koch.",
               "en": "That's Paul. He's a cook.",
@@ -996,6 +1007,7 @@
             },
             {
               "speaker": "Paul",
+              "voice": "male",
               "avatar": "man_cook",
               "de": "Hallo! Ihr seid Studenten, oder?",
               "en": "Hi! You are students, right?",

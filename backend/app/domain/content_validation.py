@@ -7,6 +7,7 @@ Level rule: a lesson's ``level`` must be at least the level of each of its skill
 revisit an A1 skill; an A1 lesson may not teach a B1 skill). It need not equal the highest one.
 """
 
+import re
 from collections import defaultdict
 from collections.abc import Callable, Iterable, Mapping, Sequence
 from collections.abc import Set as AbstractSet
@@ -244,6 +245,7 @@ def _check_bundle(
                 )
         issues.extend(check_slide_narration(source, s_index, slide, require=require_narration))
     issues.extend(_check_lesson_size(source, bundle))
+    issues.extend(_check_dialogue_voices(source, bundle))
     for index, exercise in enumerate(bundle.exercises):
         issues.extend(_check_exercise(source, index, lesson.lesson_id, lesson.skill_ids, exercise))
     return issues
@@ -413,6 +415,42 @@ def check_slide_narration(
     issues.extend(_check_narration_style(source, prefix, slide))
     issues.extend(_check_quick_checks(source, prefix, slide))
     issues.extend(_narration_warnings(source, prefix, slide))
+    return issues
+
+
+_FEMALE_AVATAR = re.compile(r"^(?:woman|girl|old_woman)(?:_|$)")
+_MALE_AVATAR = re.compile(r"^(?:man|boy|old_man)(?:_|$)")
+
+
+def _avatar_voice(avatar: str) -> str | None:
+    """The voice an avatar picture clearly shows (``woman_teacher`` -> female), else ``None``."""
+    if _FEMALE_AVATAR.match(avatar):
+        return "female"
+    if _MALE_AVATAR.match(avatar):
+        return "male"
+    return None
+
+
+def _check_dialogue_voices(source: str, bundle: LessonBundle) -> list[ContentIssue]:
+    """Warn when a dialogue line's avatar clearly shows the other gender than its voice."""
+    places = [(f"lesson.slides.{i}", slide.blocks) for i, slide in enumerate(bundle.lesson.slides)]
+    places += [(f"exercises.{i}", exercise.blocks) for i, exercise in enumerate(bundle.exercises)]
+    issues: list[ContentIssue] = []
+    for prefix, blocks in places:
+        for b_index, block in enumerate(blocks):
+            if not isinstance(block, DialogueBlock):
+                continue
+            for l_index, line in enumerate(block.lines):
+                shown = _avatar_voice(line.avatar) if line.avatar is not None else None
+                if shown is not None and shown != line.voice:
+                    issues.append(
+                        warning(
+                            source,
+                            f"{prefix}.blocks.{b_index}.lines.{l_index}.voice",
+                            f"voice {line.voice!r} contradicts avatar {line.avatar!r} "
+                            f"of {line.speaker!r}",
+                        )
+                    )
     return issues
 
 

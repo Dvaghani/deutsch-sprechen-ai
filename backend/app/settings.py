@@ -4,8 +4,15 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 
-from pydantic import Field
+from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+from app.domain.audio_settings import (
+    DEFAULT_FEMALE_PERSONA,
+    DEFAULT_MALE_PERSONA,
+    FEMALE_DIALOGUE_PERSONAS,
+    MALE_DIALOGUE_PERSONAS,
+)
 
 LogLevel = Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
 LlmBackend = Literal["claude_code", "agy"]
@@ -69,6 +76,10 @@ class Settings(BaseSettings):
     google_tts_voice_en: str = Field(
         default=DEFAULT_GOOGLE_VOICE_EN, pattern=GOOGLE_VOICE_NAME_PATTERN
     )
+    # Dialogue speakers' Chirp 3 HD personas (a gender each; never the narrator's, see the
+    # allow-lists in ``domain.audio_settings``).
+    google_tts_persona_female: str = DEFAULT_FEMALE_PERSONA
+    google_tts_persona_male: str = DEFAULT_MALE_PERSONA
     google_tts_speaking_rate: float = Field(
         default=1.0, ge=GOOGLE_TTS_MIN_RATE, le=GOOGLE_TTS_MAX_RATE
     )
@@ -81,6 +92,20 @@ class Settings(BaseSettings):
     audio_settings_path: Path = REPO_ROOT / "data" / "audio-settings.json"
     # The built front end (``npm run build``); served at "/" when the folder exists.
     frontend_dist_dir: Path = REPO_ROOT / "frontend" / "dist"
+
+    @field_validator("google_tts_persona_female")
+    @classmethod
+    def _female_persona_allowed(cls, value: str) -> str:
+        if value not in FEMALE_DIALOGUE_PERSONAS:
+            raise ValueError(f"must be one of {', '.join(FEMALE_DIALOGUE_PERSONAS)}")
+        return value
+
+    @field_validator("google_tts_persona_male")
+    @classmethod
+    def _male_persona_allowed(cls, value: str) -> str:
+        if value not in MALE_DIALOGUE_PERSONAS:
+            raise ValueError(f"must be one of {', '.join(MALE_DIALOGUE_PERSONAS)}")
+        return value
 
     @property
     def whisper_dir(self) -> Path:

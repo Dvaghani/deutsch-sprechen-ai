@@ -204,7 +204,7 @@ describe("Transcript, collapsible/resizable side panel, Say it aloud, and Voice 
       "true",
     );
     // Global Stop control is visible while audio plays.
-    expect(screen.getByTestId("global-stop-audio")).toBeInTheDocument();
+    expect(await screen.findByTestId("global-stop-audio")).toBeInTheDocument();
 
     // Keyboard resize of side panel persists width to localStorage.
     const separator = screen.getByRole("separator", { name: "Resize side panel" });

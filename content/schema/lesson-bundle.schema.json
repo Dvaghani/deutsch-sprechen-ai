@@ -359,7 +359,7 @@
     },
     "DialogueBlock": {
       "additionalProperties": false,
-      "description": "A short conversation as chat bubbles; each line can be played with text-to-speech.\n\nUse it to show the target language in a realistic situation. Every lesson needs at least one\nin its slides. Keep to 2 to 12 short lines at the lesson's level.\n\nRules: every ``highlight`` entry occurs as a word (or word sequence) in the line's ``de``.",
+      "description": "A short conversation as chat bubbles; each line can be played with text-to-speech.\n\nUse it to show the target language in a realistic situation. Every lesson needs at least one\nin its slides. Keep to 2 to 12 short lines at the lesson's level.\n\nRules: every ``highlight`` entry occurs as a word (or word sequence) in the line's ``de``.\nThe same ``speaker`` always has the same ``voice`` within the block. Pick ``voice`` to match\nthe speaker (a woman is ``female``, a man ``male``) and the ``avatar``.",
       "properties": {
         "type": {
           "const": "dialogue",
@@ -404,6 +404,15 @@
           "title": "Speaker",
           "type": "string"
         },
+        "voice": {
+          "description": "The speaker's voice for text-to-speech: female or male, matching the avatar.",
+          "enum": [
+            "female",
+            "male"
+          ],
+          "title": "Voice",
+          "type": "string"
+        },
         "avatar": {
           "anyOf": [
             {
@@ -441,6 +450,7 @@
       },
       "required": [
         "speaker",
+        "voice",
         "de",
         "en"
       ],

@@ -501,29 +501,32 @@
             "type": "dialogue",
             "title_en": "Buying a jumper",
             "lines": [
-              {"speaker": "Verkäuferin", "avatar": "woman", "de": "Guten Tag! Kann ich Ihnen helfen?", "en": "Good afternoon! Can I help you?", "highlight": []},
-              {"speaker": "Max", "avatar": "man", "de": "Ja, ich suche einen Pullover.", "en": "Yes, I'm looking for a jumper.", "highlight": ["einen Pullover"]},
-              {"speaker": "Verkäuferin", "avatar": "woman", "de": "Welche Farbe möchten Sie?", "en": "What colour would you like?", "highlight": ["Farbe"]},
-              {"speaker": "Max", "avatar": "man", "de": "Blau oder schwarz, bitte.", "en": "Blue or black, please.", "highlight": ["Blau", "schwarz"]},
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Guten Tag! Kann ich Ihnen helfen?", "en": "Good afternoon! Can I help you?", "highlight": []},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Ja, ich suche einen Pullover.", "en": "Yes, I'm looking for a jumper.", "highlight": ["einen Pullover"]},
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Welche Farbe möchten Sie?", "en": "What colour would you like?", "highlight": ["Farbe"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Blau oder schwarz, bitte.", "en": "Blue or black, please.", "highlight": ["Blau", "schwarz"]},
               {
                 "speaker": "Verkäuferin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Hier ist ein Pullover in Blau. Er kostet vierzig Euro.",
                 "en": "Here is a jumper in blue. It costs forty euros.",
                 "highlight": []
               },
-              {"speaker": "Max", "avatar": "man", "de": "Kann ich den Pullover anprobieren?", "en": "Can I try the jumper on?", "highlight": ["anprobieren"]},
-              {"speaker": "Verkäuferin", "avatar": "woman", "de": "Ja, natürlich.", "en": "Yes, of course.", "highlight": []},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Kann ich den Pullover anprobieren?", "en": "Can I try the jumper on?", "highlight": ["anprobieren"]},
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Ja, natürlich.", "en": "Yes, of course.", "highlight": []},
               {
                 "speaker": "Max",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Hm, er ist zu klein. Haben Sie auch Größe L?",
                 "en": "Hmm, it's too small. Do you also have size L?",
                 "highlight": ["zu klein"]
               },
-              {"speaker": "Verkäuferin", "avatar": "woman", "de": "Ja, hier, bitte.", "en": "Yes, here you are.", "highlight": []},
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Ja, hier, bitte.", "en": "Yes, here you are.", "highlight": []},
               {
                 "speaker": "Max",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Super, der passt. Ich nehme den Pullover.",
                 "en": "Great, this one fits. I'll take the jumper.",
@@ -927,18 +930,20 @@
           "type": "dialogue",
           "title_en": "In a shop",
           "lines": [
-            {"speaker": "Verkäufer", "avatar": "man", "de": "Guten Tag! Was suchen Sie?", "en": "Good afternoon! What are you looking for?", "highlight": []},
+            {"speaker": "Verkäufer", "voice": "male", "avatar": "man", "de": "Guten Tag! Was suchen Sie?", "en": "Good afternoon! What are you looking for?", "highlight": []},
             {
               "speaker": "Lena",
+              "voice": "female",
               "avatar": "woman",
               "de": "Ich suche eine Jacke für den Winter.",
               "en": "I'm looking for a jacket for the winter.",
               "highlight": ["eine Jacke"]
             },
-            {"speaker": "Verkäufer", "avatar": "man", "de": "Wie finden Sie die Jacke hier?", "en": "What do you think of this jacket?", "highlight": []},
-            {"speaker": "Lena", "avatar": "woman", "de": "Sie ist schön, aber zu teuer.", "en": "It's nice, but too expensive.", "highlight": ["zu teuer"]},
+            {"speaker": "Verkäufer", "voice": "male", "avatar": "man", "de": "Wie finden Sie die Jacke hier?", "en": "What do you think of this jacket?", "highlight": []},
+            {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Sie ist schön, aber zu teuer.", "en": "It's nice, but too expensive.", "highlight": ["zu teuer"]},
             {
               "speaker": "Verkäufer",
+              "voice": "male",
               "avatar": "man",
               "de": "Und der Mantel hier? Er kostet nur sechzig Euro.",
               "en": "And this coat? It only costs sixty euros.",
@@ -946,6 +951,7 @@
             },
             {
               "speaker": "Lena",
+              "voice": "female",
               "avatar": "woman",
               "de": "Der Mantel ist super. Ich nehme den Mantel.",
               "en": "The coat is great. I'll take the coat.",

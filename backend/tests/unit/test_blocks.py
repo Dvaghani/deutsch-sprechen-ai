@@ -252,7 +252,7 @@ def test_conjugation_tense_is_checked() -> None:
 
 
 def line(de: str, **extra: Any) -> dict[str, Any]:
-    return {"speaker": "A", "de": de, "en": "x", **extra}
+    return {"speaker": "A", "voice": "female", "de": de, "en": "x", **extra}
 
 
 def test_dialogue_needs_two_to_twelve_lines() -> None:
@@ -367,3 +367,15 @@ def test_callout_tones(tone: str) -> None:
 def test_callout_rejects_an_unknown_tone_and_empty_text() -> None:
     rejects("callout", "tone", tone="joke")
     rejects("callout", "text_en", text_en="")
+
+
+def test_dialogue_voice_is_required_and_one_of_female_or_male() -> None:
+    no_voice = {"speaker": "A", "de": "Hallo.", "en": "x"}
+    rejects("dialogue", "voice", lines=[no_voice, line("Hi.")])
+    rejects("dialogue", "voice", lines=[line("Hallo."), line("Hi.", voice="robot")])
+
+
+def test_a_speaker_must_keep_one_voice_within_a_dialogue() -> None:
+    rejects("dialogue", "more than one voice", lines=[line("Hallo."), line("Hi.", voice="male")])
+    two = [line("Hallo."), line("Hi.", speaker="B", voice="male"), line("Wie geht's?")]
+    assert BLOCK.validate_python(example("dialogue", lines=two))

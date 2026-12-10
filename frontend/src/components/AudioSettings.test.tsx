@@ -34,6 +34,8 @@ function settingsBody(
     current: {
       stt: "whisper",
       google_persona: "Charon",
+      female_persona: "Kore",
+      male_persona: "Orus",
       ...overrides,
     },
     options: {
@@ -42,6 +44,14 @@ function settingsBody(
       google_personas: [
         { value: "Charon", label: "Charon (male)" },
         { value: "Kore", label: "Kore (female)" },
+      ],
+      female_personas: [
+        { value: "Kore", label: "Kore" },
+        { value: "Aoede", label: "Aoede" },
+      ],
+      male_personas: [
+        { value: "Orus", label: "Orus" },
+        { value: "Puck", label: "Puck" },
       ],
     },
     stt_switching: null,
@@ -219,6 +229,26 @@ describe("Audio & voice settings dialog", () => {
     await waitFor(() => {
       const put = fetchImpl.mock.calls.find(([, init]) => init?.method === "PUT");
       expect(put?.[1]?.body).toBe(JSON.stringify({ google_persona: "Kore" }));
+    });
+  });
+
+  it("saves the dialogue voices of each gender", async () => {
+    const fetchImpl = vi.fn((_url: RequestInfo | URL, init?: RequestInit) =>
+      Promise.resolve(
+        jsonResponse(settingsBody(init?.method === "PUT" ? { male_persona: "Puck" } : {})),
+      ),
+    );
+    renderButton(fetchImpl);
+    openDialog();
+
+    const female = await screen.findByLabelText("Female speaker voice");
+    expect(female).toHaveValue("Kore");
+    expect(within(female).getByRole("option", { name: "Aoede (female)" })).toBeInTheDocument();
+    fireEvent.change(screen.getByLabelText("Male speaker voice"), { target: { value: "Puck" } });
+
+    await waitFor(() => {
+      const put = fetchImpl.mock.calls.find(([, init]) => init?.method === "PUT");
+      expect(put?.[1]?.body).toBe(JSON.stringify({ male_persona: "Puck" }));
     });
   });
 

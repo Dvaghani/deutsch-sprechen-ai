@@ -276,14 +276,14 @@
             "type": "dialogue",
             "title_en": "What does your day look like?",
             "lines": [
-              {"speaker": "Jonas", "avatar": "man", "de": "Wann stehst du auf, Sara?", "en": "When do you get up, Sara?", "highlight": ["stehst", "auf"]},
-              {"speaker": "Sara", "avatar": "woman", "de": "Ich stehe um sechs Uhr auf. Zuerst dusche ich, dann frühstücke ich.", "en": "I get up at six o'clock. First I take a shower, then I have breakfast.", "highlight": ["Zuerst", "dusche", "dann", "frühstücke"]},
-              {"speaker": "Jonas", "avatar": "man", "de": "So früh! Und wann fährst du zur Arbeit?", "en": "So early! And when do you go to work?", "highlight": ["fährst"]},
-              {"speaker": "Sara", "avatar": "woman", "de": "Um sieben Uhr. Und du?", "en": "At seven o'clock. And you?", "highlight": []},
-              {"speaker": "Jonas", "avatar": "man", "de": "Ich stehe um acht Uhr auf. Ich arbeite zu Hause.", "en": "I get up at eight o'clock. I work at home.", "highlight": ["arbeite"]},
-              {"speaker": "Sara", "avatar": "woman", "de": "Und was machst du am Abend?", "en": "And what do you do in the evening?", "highlight": []},
-              {"speaker": "Jonas", "avatar": "man", "de": "Am Abend koche ich und danach sehe ich fern.", "en": "In the evening I cook and after that I watch TV.", "highlight": ["koche", "danach", "sehe", "fern"]},
-              {"speaker": "Sara", "avatar": "woman", "de": "Ich lese am Abend. Um zehn Uhr gehe ich schlafen.", "en": "I read in the evening. At ten o'clock I go to bed.", "highlight": ["lese", "schlafen"]}
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Wann stehst du auf, Sara?", "en": "When do you get up, Sara?", "highlight": ["stehst", "auf"]},
+              {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Ich stehe um sechs Uhr auf. Zuerst dusche ich, dann frühstücke ich.", "en": "I get up at six o'clock. First I take a shower, then I have breakfast.", "highlight": ["Zuerst", "dusche", "dann", "frühstücke"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "So früh! Und wann fährst du zur Arbeit?", "en": "So early! And when do you go to work?", "highlight": ["fährst"]},
+              {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Um sieben Uhr. Und du?", "en": "At seven o'clock. And you?", "highlight": []},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Ich stehe um acht Uhr auf. Ich arbeite zu Hause.", "en": "I get up at eight o'clock. I work at home.", "highlight": ["arbeite"]},
+              {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Und was machst du am Abend?", "en": "And what do you do in the evening?", "highlight": []},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Am Abend koche ich und danach sehe ich fern.", "en": "In the evening I cook and after that I watch TV.", "highlight": ["koche", "danach", "sehe", "fern"]},
+              {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Ich lese am Abend. Um zehn Uhr gehe ich schlafen.", "en": "I read in the evening. At ten o'clock I go to bed.", "highlight": ["lese", "schlafen"]}
             ]
           }
         ],
@@ -578,10 +578,10 @@
           "type": "dialogue",
           "title_en": "Plans for the evening",
           "lines": [
-            {"speaker": "Anna", "avatar": "woman", "de": "Was machst du heute Abend, Ben?", "en": "What are you doing this evening, Ben?", "highlight": []},
-            {"speaker": "Ben", "avatar": "man", "de": "Zuerst kaufe ich ein. Dann koche ich.", "en": "First I go shopping. Then I cook.", "highlight": ["Zuerst", "Dann"]},
-            {"speaker": "Anna", "avatar": "woman", "de": "Und danach?", "en": "And after that?", "highlight": ["danach"]},
-            {"speaker": "Ben", "avatar": "man", "de": "Danach lese ich ein Buch. Um zehn Uhr gehe ich schlafen.", "en": "After that I read a book. At ten o'clock I go to bed.", "highlight": ["Danach"]}
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Was machst du heute Abend, Ben?", "en": "What are you doing this evening, Ben?", "highlight": []},
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Zuerst kaufe ich ein. Dann koche ich.", "en": "First I go shopping. Then I cook.", "highlight": ["Zuerst", "Dann"]},
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Und danach?", "en": "And after that?", "highlight": ["danach"]},
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Danach lese ich ein Buch. Um zehn Uhr gehe ich schlafen.", "en": "After that I read a book. At ten o'clock I go to bed.", "highlight": ["Danach"]}
           ]
         }
       ]

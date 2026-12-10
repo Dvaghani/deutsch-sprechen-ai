@@ -489,14 +489,14 @@
             "type": "dialogue",
             "title_en": "In the classroom",
             "lines": [
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Guten Morgen! Woher kommen Sie, Ravi?", "en": "Good morning! Where are you from, Ravi?", "highlight": ["Woher"]},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Ich komme aus Indien. Ich wohne jetzt in Köln.", "en": "I come from India. I live in Cologne now.", "highlight": ["aus", "in"]},
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Sprechen Sie Englisch?", "en": "Do you speak English?", "highlight": ["Sprechen"]},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Ja, ich spreche Englisch und Hindi. Und ein bisschen Deutsch!", "en": "Yes, I speak English and Hindi. And a little German!", "highlight": ["spreche", "ein bisschen"]},
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Sehr gut! Und Sie, Laura? Woher kommen Sie?", "en": "Very good! And you, Laura? Where are you from?", "highlight": ["Woher"]},
-              {"speaker": "Laura", "avatar": "woman_student", "de": "Ich komme aus der Schweiz, aus Zürich.", "en": "I come from Switzerland, from Zurich.", "highlight": ["aus der Schweiz"]},
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Sprechen Sie auch Französisch?", "en": "Do you speak French too?", "highlight": ["Sprechen"]},
-              {"speaker": "Laura", "avatar": "woman_student", "de": "Ja, ich spreche Deutsch, Französisch und Italienisch.", "en": "Yes, I speak German, French and Italian.", "highlight": ["spreche"]}
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Guten Morgen! Woher kommen Sie, Ravi?", "en": "Good morning! Where are you from, Ravi?", "highlight": ["Woher"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Ich komme aus Indien. Ich wohne jetzt in Köln.", "en": "I come from India. I live in Cologne now.", "highlight": ["aus", "in"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Sprechen Sie Englisch?", "en": "Do you speak English?", "highlight": ["Sprechen"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Ja, ich spreche Englisch und Hindi. Und ein bisschen Deutsch!", "en": "Yes, I speak English and Hindi. And a little German!", "highlight": ["spreche", "ein bisschen"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Sehr gut! Und Sie, Laura? Woher kommen Sie?", "en": "Very good! And you, Laura? Where are you from?", "highlight": ["Woher"]},
+              {"speaker": "Laura", "voice": "female", "avatar": "woman_student", "de": "Ich komme aus der Schweiz, aus Zürich.", "en": "I come from Switzerland, from Zurich.", "highlight": ["aus der Schweiz"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Sprechen Sie auch Französisch?", "en": "Do you speak French too?", "highlight": ["Sprechen"]},
+              {"speaker": "Laura", "voice": "female", "avatar": "woman_student", "de": "Ja, ich spreche Deutsch, Französisch und Italienisch.", "en": "Yes, I speak German, French and Italian.", "highlight": ["spreche"]}
             ]
           }
         ],
@@ -899,12 +899,12 @@
           "type": "dialogue",
           "title_en": "In the student café",
           "lines": [
-            {"speaker": "Jonas", "avatar": "man", "de": "Hallo, ich bin Jonas. Woher kommst du?", "en": "Hello, I'm Jonas. Where are you from?", "highlight": ["Woher"]},
-            {"speaker": "Priya", "avatar": "woman", "de": "Ich komme aus Indien, aus Mumbai.", "en": "I come from India, from Mumbai.", "highlight": ["aus"]},
-            {"speaker": "Jonas", "avatar": "man", "de": "Und wo wohnst du?", "en": "And where do you live?", "highlight": ["wo"]},
-            {"speaker": "Priya", "avatar": "woman", "de": "Ich wohne in Hamburg.", "en": "I live in Hamburg.", "highlight": ["in"]},
-            {"speaker": "Jonas", "avatar": "man", "de": "Sprichst du Deutsch?", "en": "Do you speak German?", "highlight": ["Sprichst"]},
-            {"speaker": "Priya", "avatar": "woman", "de": "Ja, ein bisschen. Ich spreche Hindi und Englisch.", "en": "Yes, a little. I speak Hindi and English.", "highlight": ["ein bisschen", "spreche"]}
+            {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Hallo, ich bin Jonas. Woher kommst du?", "en": "Hello, I'm Jonas. Where are you from?", "highlight": ["Woher"]},
+            {"speaker": "Priya", "voice": "female", "avatar": "woman", "de": "Ich komme aus Indien, aus Mumbai.", "en": "I come from India, from Mumbai.", "highlight": ["aus"]},
+            {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Und wo wohnst du?", "en": "And where do you live?", "highlight": ["wo"]},
+            {"speaker": "Priya", "voice": "female", "avatar": "woman", "de": "Ich wohne in Hamburg.", "en": "I live in Hamburg.", "highlight": ["in"]},
+            {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Sprichst du Deutsch?", "en": "Do you speak German?", "highlight": ["Sprichst"]},
+            {"speaker": "Priya", "voice": "female", "avatar": "woman", "de": "Ja, ein bisschen. Ich spreche Hindi und Englisch.", "en": "Yes, a little. I speak Hindi and English.", "highlight": ["ein bisschen", "spreche"]}
           ]
         }
       ]

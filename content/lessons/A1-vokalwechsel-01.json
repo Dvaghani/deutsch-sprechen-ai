@@ -444,6 +444,7 @@
             "lines": [
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Max, schläfst du noch?",
                 "en": "Max, are you still asleep?",
@@ -451,6 +452,7 @@
               },
               {
                 "speaker": "Max",
+                "voice": "male",
                 "avatar": "boy",
                 "de": "Nein, Mama. Ich lese.",
                 "en": "No, Mum. I'm reading.",
@@ -458,6 +460,7 @@
               },
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Was liest du?",
                 "en": "What are you reading?",
@@ -465,6 +468,7 @@
               },
               {
                 "speaker": "Max",
+                "voice": "male",
                 "avatar": "boy",
                 "de": "Ein Buch über Fußball. Wo ist Papa?",
                 "en": "A book about football. Where is Dad?",
@@ -472,14 +476,16 @@
               },
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Papa schläft. Er fährt heute nicht zur Arbeit.",
                 "en": "Dad is asleep. He isn't going to work today.",
                 "highlight": ["schläft", "fährt"]
               },
-              {"speaker": "Max", "avatar": "boy", "de": "Und Lena?", "en": "And Lena?", "highlight": []},
+              {"speaker": "Max", "voice": "male", "avatar": "boy", "de": "Und Lena?", "en": "And Lena?", "highlight": []},
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Lena isst ein Brötchen. Und du nimmst heute den Bus!",
                 "en": "Lena is eating a bread roll. And you're taking the bus today!",
@@ -857,6 +863,7 @@
           "lines": [
             {
               "speaker": "Oma",
+              "voice": "female",
               "avatar": "old_woman",
               "de": "Hallo Anna! Was macht ihr heute?",
               "en": "Hello Anna! What are you all doing today?",
@@ -864,22 +871,25 @@
             },
             {
               "speaker": "Anna",
+              "voice": "female",
               "avatar": "girl",
               "de": "Ich lese, und Tom sieht einen Film.",
               "en": "I'm reading, and Tom is watching a film.",
               "highlight": ["lese", "sieht"]
             },
-            {"speaker": "Oma", "avatar": "old_woman", "de": "Und Papa?", "en": "And Dad?", "highlight": []},
+            {"speaker": "Oma", "voice": "female", "avatar": "old_woman", "de": "Und Papa?", "en": "And Dad?", "highlight": []},
             {
               "speaker": "Anna",
+              "voice": "female",
               "avatar": "girl",
               "de": "Papa schläft. Er arbeitet heute nicht.",
               "en": "Dad is asleep. He isn't working today.",
               "highlight": ["schläft"]
             },
-            {"speaker": "Oma", "avatar": "old_woman", "de": "Und Mama?", "en": "And Mum?", "highlight": []},
+            {"speaker": "Oma", "voice": "female", "avatar": "old_woman", "de": "Und Mama?", "en": "And Mum?", "highlight": []},
             {
               "speaker": "Anna",
+              "voice": "female",
               "avatar": "girl",
               "de": "Mama fährt Fahrrad.",
               "en": "Mum is cycling.",

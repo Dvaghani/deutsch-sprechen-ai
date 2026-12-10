@@ -551,6 +551,8 @@ Use it to show the target language in a realistic situation. Every lesson needs 
 in its slides. Keep to 2 to 12 short lines at the lesson's level.
 
 Rules: every `highlight` entry occurs as a word (or word sequence) in the line's `de`.
+The same `speaker` always has the same `voice` within the block. Pick `voice` to match
+the speaker (a woman is `female`, a man `male`) and the `avatar`.
 
 | Prop | Type | Required | Constraints and meaning |
 | --- | --- | --- | --- |
@@ -563,6 +565,7 @@ Rules: every `highlight` entry occurs as a word (or word sequence) in the line's
 | Prop | Type | Required | Constraints and meaning |
 | --- | --- | --- | --- |
 | `speaker` | text | yes |  |
+| `voice` | "female" / "male" | yes | The speaker's voice for text-to-speech: female or male, matching the avatar. |
 | `avatar` | text or null | no | pattern `^[a-z0-9]+(?:_[a-z0-9]+)*$`; default null; Picture shown next to the speaker, e.g. a person emoji. |
 | `de` | text | yes |  |
 | `en` | text | yes |  |
@@ -577,6 +580,7 @@ Example:
   "lines": [
     {
       "speaker": "Anna",
+      "voice": "female",
       "avatar": "woman",
       "de": "Hast du einen Hund?",
       "en": "Do you have a dog?",
@@ -586,6 +590,7 @@ Example:
     },
     {
       "speaker": "Tom",
+      "voice": "male",
       "avatar": "man",
       "de": "Ja, ich habe einen Hund.",
       "en": "Yes, I have a dog.",

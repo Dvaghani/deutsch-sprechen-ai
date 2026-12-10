@@ -506,14 +506,14 @@
             "type": "dialogue",
             "title_en": "What is that?",
             "lines": [
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Hallo Ravi! Was ist das?", "en": "Hello Ravi! What is that?", "highlight": []},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Das ist ein Stift.", "en": "That is a pen.", "highlight": ["ein"]},
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Richtig. Und was ist das?", "en": "Right. And what is that?", "highlight": []},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Das ist eine Lampe.", "en": "That is a lamp.", "highlight": ["eine"]},
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Sehr gut! Und das hier?", "en": "Very good! And this here?", "highlight": []},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Das ist ein Handy. Das Handy ist neu.", "en": "That is a phone. The phone is new.", "highlight": ["ein", "Das Handy"]},
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Prima! Und wo ist die Tasche?", "en": "Great! And where is the bag?", "highlight": ["die"]},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Die Tasche ist hier.", "en": "The bag is here.", "highlight": ["Die"]}
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Hallo Ravi! Was ist das?", "en": "Hello Ravi! What is that?", "highlight": []},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Das ist ein Stift.", "en": "That is a pen.", "highlight": ["ein"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Richtig. Und was ist das?", "en": "Right. And what is that?", "highlight": []},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Das ist eine Lampe.", "en": "That is a lamp.", "highlight": ["eine"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Sehr gut! Und das hier?", "en": "Very good! And this here?", "highlight": []},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Das ist ein Handy. Das Handy ist neu.", "en": "That is a phone. The phone is new.", "highlight": ["ein", "Das Handy"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Prima! Und wo ist die Tasche?", "en": "Great! And where is the bag?", "highlight": ["die"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Die Tasche ist hier.", "en": "The bag is here.", "highlight": ["Die"]}
             ]
           }
         ],
@@ -918,10 +918,10 @@
           "type": "dialogue",
           "title_en": "Something new",
           "lines": [
-            {"speaker": "Tom", "avatar": "man", "de": "Hallo Anna! Was ist das?", "en": "Hi Anna! What is that?", "highlight": []},
-            {"speaker": "Anna", "avatar": "woman", "de": "Das ist ein Fahrrad.", "en": "That is a bicycle.", "highlight": ["ein"]},
-            {"speaker": "Tom", "avatar": "man", "de": "Das Fahrrad ist super!", "en": "The bicycle is great!", "highlight": ["Das"]},
-            {"speaker": "Anna", "avatar": "woman", "de": "Ja, das Fahrrad ist neu.", "en": "Yes, the bicycle is new.", "highlight": ["das"]}
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Hallo Anna! Was ist das?", "en": "Hi Anna! What is that?", "highlight": []},
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Das ist ein Fahrrad.", "en": "That is a bicycle.", "highlight": ["ein"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Das Fahrrad ist super!", "en": "The bicycle is great!", "highlight": ["Das"]},
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Ja, das Fahrrad ist neu.", "en": "Yes, the bicycle is new.", "highlight": ["das"]}
           ]
         }
       ]

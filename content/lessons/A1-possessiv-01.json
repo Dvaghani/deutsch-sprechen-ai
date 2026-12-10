@@ -541,13 +541,13 @@
             "type": "dialogue",
             "title_en": "Whose things are these?",
             "lines": [
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Ravi, das ist deine Tasche, oder?", "en": "Ravi, this is your bag, isn't it?", "highlight": ["deine"]},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Nein, meine Tasche ist hier. Das ist Annas Tasche.", "en": "No, my bag is here. That is Anna's bag.", "highlight": ["meine"]},
-              {"speaker": "Anna", "avatar": "woman_student", "de": "Ja, das ist meine Tasche. Danke!", "en": "Yes, that is my bag. Thank you!", "highlight": ["meine"]},
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Und das Handy? Das ist dein Handy, Ravi, oder?", "en": "And the phone? That is your phone, Ravi, isn't it?", "highlight": ["dein"]},
-              {"speaker": "Ravi", "avatar": "man_student", "de": "Ja, das ist mein Handy.", "en": "Yes, that is my phone.", "highlight": ["mein"]},
-              {"speaker": "Frau Weber", "avatar": "woman_teacher", "de": "Und der Schlüssel hier?", "en": "And the key here?", "highlight": []},
-              {"speaker": "Anna", "avatar": "woman_student", "de": "Das ist der Schlüssel von Tom. Ja, das ist sein Schlüssel.", "en": "That is Tom's key. Yes, that is his key.", "highlight": ["sein"]}
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Ravi, das ist deine Tasche, oder?", "en": "Ravi, this is your bag, isn't it?", "highlight": ["deine"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Nein, meine Tasche ist hier. Das ist Annas Tasche.", "en": "No, my bag is here. That is Anna's bag.", "highlight": ["meine"]},
+              {"speaker": "Anna", "voice": "female", "avatar": "woman_student", "de": "Ja, das ist meine Tasche. Danke!", "en": "Yes, that is my bag. Thank you!", "highlight": ["meine"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Und das Handy? Das ist dein Handy, Ravi, oder?", "en": "And the phone? That is your phone, Ravi, isn't it?", "highlight": ["dein"]},
+              {"speaker": "Ravi", "voice": "male", "avatar": "man_student", "de": "Ja, das ist mein Handy.", "en": "Yes, that is my phone.", "highlight": ["mein"]},
+              {"speaker": "Frau Weber", "voice": "female", "avatar": "woman_teacher", "de": "Und der Schlüssel hier?", "en": "And the key here?", "highlight": []},
+              {"speaker": "Anna", "voice": "female", "avatar": "woman_student", "de": "Das ist der Schlüssel von Tom. Ja, das ist sein Schlüssel.", "en": "That is Tom's key. Yes, that is his key.", "highlight": ["sein"]}
             ]
           }
         ],
@@ -952,12 +952,12 @@
           "type": "dialogue",
           "title_en": "At the reception",
           "lines": [
-            {"speaker": "Frau Weber", "avatar": "woman", "de": "Guten Tag! Wie ist Ihr Name?", "en": "Good afternoon! What is your name?", "highlight": ["Ihr"]},
-            {"speaker": "Herr Kaya", "avatar": "man", "de": "Mein Name ist Emre Kaya.", "en": "My name is Emre Kaya.", "highlight": ["Mein"]},
-            {"speaker": "Frau Weber", "avatar": "woman", "de": "Und wie ist Ihre Telefonnummer?", "en": "And what is your phone number?", "highlight": ["Ihre"]},
-            {"speaker": "Herr Kaya", "avatar": "man", "de": "Meine Nummer ist null eins sieben, zwanzig, dreißig.", "en": "My number is 017 20 30.", "highlight": ["Meine"]},
-            {"speaker": "Frau Weber", "avatar": "woman", "de": "Danke. Und Ihre Adresse?", "en": "Thank you. And your address?", "highlight": ["Ihre"]},
-            {"speaker": "Herr Kaya", "avatar": "man", "de": "Meine Adresse ist Gartenstraße zwölf.", "en": "My address is Gartenstraße 12.", "highlight": ["Meine"]}
+            {"speaker": "Frau Weber", "voice": "female", "avatar": "woman", "de": "Guten Tag! Wie ist Ihr Name?", "en": "Good afternoon! What is your name?", "highlight": ["Ihr"]},
+            {"speaker": "Herr Kaya", "voice": "male", "avatar": "man", "de": "Mein Name ist Emre Kaya.", "en": "My name is Emre Kaya.", "highlight": ["Mein"]},
+            {"speaker": "Frau Weber", "voice": "female", "avatar": "woman", "de": "Und wie ist Ihre Telefonnummer?", "en": "And what is your phone number?", "highlight": ["Ihre"]},
+            {"speaker": "Herr Kaya", "voice": "male", "avatar": "man", "de": "Meine Nummer ist null eins sieben, zwanzig, dreißig.", "en": "My number is 017 20 30.", "highlight": ["Meine"]},
+            {"speaker": "Frau Weber", "voice": "female", "avatar": "woman", "de": "Danke. Und Ihre Adresse?", "en": "Thank you. And your address?", "highlight": ["Ihre"]},
+            {"speaker": "Herr Kaya", "voice": "male", "avatar": "man", "de": "Meine Adresse ist Gartenstraße zwölf.", "en": "My address is Gartenstraße 12.", "highlight": ["Meine"]}
           ]
         }
       ]

@@ -493,14 +493,14 @@
             "type": "dialogue",
             "title_en": "Small talk about jobs",
             "lines": [
-              {"speaker": "Julia", "avatar": "woman", "de": "Hallo, ich bin Julia. Was machst du beruflich?", "en": "Hi, I'm Julia. What do you do for a living?", "highlight": ["beruflich"]},
-              {"speaker": "Ahmed", "avatar": "man", "de": "Ich bin Ingenieur. Ich arbeite bei Siemens in München.", "en": "I'm an engineer. I work at Siemens in Munich.", "highlight": ["Ingenieur", "bei"]},
-              {"speaker": "Julia", "avatar": "woman", "de": "Interessant! Arbeitest du gern dort?", "en": "Interesting! Do you like working there?", "highlight": []},
-              {"speaker": "Ahmed", "avatar": "man", "de": "Ja, meine Kollegen sind sehr nett. Und was bist du von Beruf?", "en": "Yes, my colleagues are very nice. And what do you do?", "highlight": ["Kollegen", "Beruf"]},
-              {"speaker": "Julia", "avatar": "woman_health_worker", "de": "Ich bin Ärztin. Ich arbeite in einem Krankenhaus.", "en": "I'm a doctor. I work in a hospital.", "highlight": ["Ärztin", "Krankenhaus"]},
-              {"speaker": "Ahmed", "avatar": "man", "de": "Ist die Arbeit anstrengend?", "en": "Is the work tiring?", "highlight": ["Arbeit"]},
-              {"speaker": "Julia", "avatar": "woman_health_worker", "de": "Ja, manchmal. Ich arbeite oft in der Nacht.", "en": "Yes, sometimes. I often work at night.", "highlight": []},
-              {"speaker": "Ahmed", "avatar": "man", "de": "Früher war ich Student und habe als Kellner gearbeitet. Das war auch anstrengend!", "en": "I used to be a student and worked as a waiter. That was tiring too!", "highlight": ["als", "Kellner"]}
+              {"speaker": "Julia", "voice": "female", "avatar": "woman", "de": "Hallo, ich bin Julia. Was machst du beruflich?", "en": "Hi, I'm Julia. What do you do for a living?", "highlight": ["beruflich"]},
+              {"speaker": "Ahmed", "voice": "male", "avatar": "man", "de": "Ich bin Ingenieur. Ich arbeite bei Siemens in München.", "en": "I'm an engineer. I work at Siemens in Munich.", "highlight": ["Ingenieur", "bei"]},
+              {"speaker": "Julia", "voice": "female", "avatar": "woman", "de": "Interessant! Arbeitest du gern dort?", "en": "Interesting! Do you like working there?", "highlight": []},
+              {"speaker": "Ahmed", "voice": "male", "avatar": "man", "de": "Ja, meine Kollegen sind sehr nett. Und was bist du von Beruf?", "en": "Yes, my colleagues are very nice. And what do you do?", "highlight": ["Kollegen", "Beruf"]},
+              {"speaker": "Julia", "voice": "female", "avatar": "woman_health_worker", "de": "Ich bin Ärztin. Ich arbeite in einem Krankenhaus.", "en": "I'm a doctor. I work in a hospital.", "highlight": ["Ärztin", "Krankenhaus"]},
+              {"speaker": "Ahmed", "voice": "male", "avatar": "man", "de": "Ist die Arbeit anstrengend?", "en": "Is the work tiring?", "highlight": ["Arbeit"]},
+              {"speaker": "Julia", "voice": "female", "avatar": "woman_health_worker", "de": "Ja, manchmal. Ich arbeite oft in der Nacht.", "en": "Yes, sometimes. I often work at night.", "highlight": []},
+              {"speaker": "Ahmed", "voice": "male", "avatar": "man", "de": "Früher war ich Student und habe als Kellner gearbeitet. Das war auch anstrengend!", "en": "I used to be a student and worked as a waiter. That was tiring too!", "highlight": ["als", "Kellner"]}
             ]
           }
         ],
@@ -890,12 +890,12 @@
           "type": "dialogue",
           "title_en": "At a language school",
           "lines": [
-            {"speaker": "Frau Roth", "avatar": "woman_teacher", "de": "Was sind Sie von Beruf, Herr Yilmaz?", "en": "What do you do for a living, Mr Yilmaz?", "highlight": ["Beruf"]},
-            {"speaker": "Herr Yilmaz", "avatar": "man_cook", "de": "Ich bin Koch. Ich arbeite in einem Hotel.", "en": "I'm a cook. I work in a hotel.", "highlight": ["Koch"]},
-            {"speaker": "Frau Roth", "avatar": "woman_teacher", "de": "Und früher?", "en": "And before that?", "highlight": []},
-            {"speaker": "Herr Yilmaz", "avatar": "man_cook", "de": "Früher war ich Student. Ich habe Informatik studiert.", "en": "I used to be a student. I studied computer science.", "highlight": ["Student"]},
-            {"speaker": "Frau Roth", "avatar": "woman_teacher", "de": "Und jetzt kochen Sie. Arbeiten Sie gern als Koch?", "en": "And now you cook. Do you like working as a cook?", "highlight": ["als", "Koch"]},
-            {"speaker": "Herr Yilmaz", "avatar": "man_cook", "de": "Ja, sehr gern!", "en": "Yes, very much!", "highlight": []}
+            {"speaker": "Frau Roth", "voice": "female", "avatar": "woman_teacher", "de": "Was sind Sie von Beruf, Herr Yilmaz?", "en": "What do you do for a living, Mr Yilmaz?", "highlight": ["Beruf"]},
+            {"speaker": "Herr Yilmaz", "voice": "male", "avatar": "man_cook", "de": "Ich bin Koch. Ich arbeite in einem Hotel.", "en": "I'm a cook. I work in a hotel.", "highlight": ["Koch"]},
+            {"speaker": "Frau Roth", "voice": "female", "avatar": "woman_teacher", "de": "Und früher?", "en": "And before that?", "highlight": []},
+            {"speaker": "Herr Yilmaz", "voice": "male", "avatar": "man_cook", "de": "Früher war ich Student. Ich habe Informatik studiert.", "en": "I used to be a student. I studied computer science.", "highlight": ["Student"]},
+            {"speaker": "Frau Roth", "voice": "female", "avatar": "woman_teacher", "de": "Und jetzt kochen Sie. Arbeiten Sie gern als Koch?", "en": "And now you cook. Do you like working as a cook?", "highlight": ["als", "Koch"]},
+            {"speaker": "Herr Yilmaz", "voice": "male", "avatar": "man_cook", "de": "Ja, sehr gern!", "en": "Yes, very much!", "highlight": []}
           ]
         }
       ]

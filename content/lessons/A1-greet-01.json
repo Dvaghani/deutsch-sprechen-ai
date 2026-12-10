@@ -424,6 +424,7 @@
             "lines": [
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman_student",
                 "de": "Hallo! Ich bin Lena. Wie heißt du?",
                 "en": "Hi! I'm Lena. What's your name?",
@@ -431,6 +432,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Hallo, Lena! Ich heiße Ravi.",
                 "en": "Hi, Lena! My name is Ravi.",
@@ -438,6 +440,7 @@
               },
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman_student",
                 "de": "Freut mich, Ravi! Wie geht es dir?",
                 "en": "Nice to meet you, Ravi! How are you?",
@@ -445,6 +448,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Gut, danke. Und dir?",
                 "en": "Fine, thanks. And you?",
@@ -452,6 +456,7 @@
               },
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman_student",
                 "de": "Sehr gut, danke!",
                 "en": "Very well, thanks!",
@@ -459,6 +464,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Tschüss, Lena! Bis morgen!",
                 "en": "Bye, Lena! See you tomorrow!",
@@ -472,6 +478,7 @@
             "lines": [
               {
                 "speaker": "Herr Becker",
+                "voice": "male",
                 "avatar": "man_office_worker",
                 "de": "Guten Tag! Ich heiße Jan Becker. Wie heißen Sie?",
                 "en": "Good afternoon! My name is Jan Becker. What is your name?",
@@ -479,6 +486,7 @@
               },
               {
                 "speaker": "Frau Novak",
+                "voice": "female",
                 "avatar": "woman_office_worker",
                 "de": "Guten Tag! Ich bin Maria Novak.",
                 "en": "Good afternoon! I'm Maria Novak.",
@@ -486,6 +494,7 @@
               },
               {
                 "speaker": "Herr Becker",
+                "voice": "male",
                 "avatar": "man_office_worker",
                 "de": "Freut mich, Frau Novak. Wie geht es Ihnen?",
                 "en": "Nice to meet you, Ms Novak. How are you?",
@@ -493,6 +502,7 @@
               },
               {
                 "speaker": "Frau Novak",
+                "voice": "female",
                 "avatar": "woman_office_worker",
                 "de": "Gut, danke. Und Ihnen?",
                 "en": "Fine, thank you. And you?",
@@ -500,6 +510,7 @@
               },
               {
                 "speaker": "Herr Becker",
+                "voice": "male",
                 "avatar": "man_office_worker",
                 "de": "Auch gut, danke.",
                 "en": "Fine too, thank you.",
@@ -507,6 +518,7 @@
               },
               {
                 "speaker": "Frau Novak",
+                "voice": "female",
                 "avatar": "woman_office_worker",
                 "de": "Auf Wiedersehen, Herr Becker!",
                 "en": "Goodbye, Mr Becker!",
@@ -863,6 +875,7 @@
           "lines": [
             {
               "speaker": "Frau Roth",
+              "voice": "female",
               "avatar": "woman_office_worker",
               "de": "Guten Morgen! Ich bin Sabine Roth.",
               "en": "Good morning! I'm Sabine Roth.",
@@ -870,6 +883,7 @@
             },
             {
               "speaker": "Herr Klein",
+              "voice": "male",
               "avatar": "man_office_worker",
               "de": "Guten Morgen! Ich heiße Peter Klein.",
               "en": "Good morning! My name is Peter Klein.",
@@ -877,6 +891,7 @@
             },
             {
               "speaker": "Frau Roth",
+              "voice": "female",
               "avatar": "woman_office_worker",
               "de": "Freut mich, Herr Klein. Wie geht es Ihnen?",
               "en": "Nice to meet you, Mr Klein. How are you?",
@@ -884,6 +899,7 @@
             },
             {
               "speaker": "Herr Klein",
+              "voice": "male",
               "avatar": "man_office_worker",
               "de": "Gut, danke. Und Ihnen?",
               "en": "Fine, thank you. And you?",
@@ -891,6 +907,7 @@
             },
             {
               "speaker": "Frau Roth",
+              "voice": "female",
               "avatar": "woman_office_worker",
               "de": "Sehr gut, danke!",
               "en": "Very well, thank you!",

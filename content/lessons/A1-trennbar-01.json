@@ -412,12 +412,12 @@
             "type": "dialogue",
             "title_en": "What are you doing on Saturday?",
             "lines": [
-              {"speaker": "Lena", "avatar": "woman", "de": "Hallo Max! Was machst du am Samstag?", "en": "Hi Max! What are you doing on Saturday?", "highlight": []},
-              {"speaker": "Max", "avatar": "man", "de": "Am Morgen kaufe ich ein. Am Nachmittag räume ich auf.", "en": "In the morning I go shopping. In the afternoon I tidy up.", "highlight": ["kaufe", "ein", "räume", "auf"]},
-              {"speaker": "Lena", "avatar": "woman", "de": "Und am Abend? Ich gehe ins Kino. Kommst du mit?", "en": "And in the evening? I'm going to the cinema. Are you coming along?", "highlight": ["Kommst", "mit"]},
-              {"speaker": "Max", "avatar": "man", "de": "Ja, gern! Wann fängt der Film an?", "en": "Yes, I'd love to! When does the film start?", "highlight": ["fängt", "an"]},
-              {"speaker": "Lena", "avatar": "woman", "de": "Er fängt um acht Uhr an und hört um zehn Uhr auf.", "en": "It starts at eight o'clock and ends at ten o'clock.", "highlight": ["fängt", "an", "hört", "auf"]},
-              {"speaker": "Max", "avatar": "man", "de": "Super, ich komme mit!", "en": "Great, I'm coming along!", "highlight": ["komme", "mit"]}
+              {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Hallo Max! Was machst du am Samstag?", "en": "Hi Max! What are you doing on Saturday?", "highlight": []},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Am Morgen kaufe ich ein. Am Nachmittag räume ich auf.", "en": "In the morning I go shopping. In the afternoon I tidy up.", "highlight": ["kaufe", "ein", "räume", "auf"]},
+              {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Und am Abend? Ich gehe ins Kino. Kommst du mit?", "en": "And in the evening? I'm going to the cinema. Are you coming along?", "highlight": ["Kommst", "mit"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Ja, gern! Wann fängt der Film an?", "en": "Yes, I'd love to! When does the film start?", "highlight": ["fängt", "an"]},
+              {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Er fängt um acht Uhr an und hört um zehn Uhr auf.", "en": "It starts at eight o'clock and ends at ten o'clock.", "highlight": ["fängt", "an", "hört", "auf"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Super, ich komme mit!", "en": "Great, I'm coming along!", "highlight": ["komme", "mit"]}
             ]
           }
         ],
@@ -760,10 +760,10 @@
           "type": "dialogue",
           "title_en": "Coming home",
           "lines": [
-            {"speaker": "Mia", "avatar": "girl", "de": "Hallo Papa! Ich komme heute nach Hause.", "en": "Hi Dad! I'm coming home today.", "highlight": []},
-            {"speaker": "Papa", "avatar": "man", "de": "Super! Wann kommst du an?", "en": "Great! When do you arrive?", "highlight": ["kommst", "an"]},
-            {"speaker": "Mia", "avatar": "girl", "de": "Der Zug kommt um fünf Uhr an.", "en": "The train arrives at five o'clock.", "highlight": ["kommt", "an"]},
-            {"speaker": "Papa", "avatar": "man", "de": "Gut. Dann kaufe ich ein und wir kochen zusammen.", "en": "Good. Then I'll go shopping and we'll cook together.", "highlight": ["kaufe", "ein"]}
+            {"speaker": "Mia", "voice": "female", "avatar": "girl", "de": "Hallo Papa! Ich komme heute nach Hause.", "en": "Hi Dad! I'm coming home today.", "highlight": []},
+            {"speaker": "Papa", "voice": "male", "avatar": "man", "de": "Super! Wann kommst du an?", "en": "Great! When do you arrive?", "highlight": ["kommst", "an"]},
+            {"speaker": "Mia", "voice": "female", "avatar": "girl", "de": "Der Zug kommt um fünf Uhr an.", "en": "The train arrives at five o'clock.", "highlight": ["kommt", "an"]},
+            {"speaker": "Papa", "voice": "male", "avatar": "man", "de": "Gut. Dann kaufe ich ein und wir kochen zusammen.", "en": "Good. Then I'll go shopping and we'll cook together.", "highlight": ["kaufe", "ein"]}
           ]
         }
       ]

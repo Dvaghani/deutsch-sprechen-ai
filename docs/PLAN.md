@@ -10,7 +10,7 @@ One phase at a time. Each phase ends with the full `check` command passing, a re
 | 3. Domain core and database | done |
 | 4. Content pipeline | done |
 | 4b. Lesson proofreading and narration scripts | done |
-| 5. Web app shell and writing drill | not started |
+| 5. Web app shell and writing drill | done |
 | 6. Mistake engine | not started |
 | 7. Speaking drill end to end | not started |
 | 8. The brain in the app | not started |
@@ -84,6 +84,7 @@ Chosen (on verified clips): faster-whisper `small` for open transcription, and t
 - **Ask the tutor** (moved from Phase 6): persistent collapsible & resizable right-hand panel with **Transcript** (clickable lines with live cue sync and "Your turn" quick checks) and **Tutor** tabs (`POST /api/tutor/ask` via `LLMClient` and versioned `backend/prompts/tutor_ask.md`, spoken via `POST /api/speech` through the cached speaker). Shows current slide/exercise context, stops narration while asking, renders German like captions, gives hints during active exercises, and handles errors with retry.
 - **Speech input (moved from Phase 7):** browser microphone capture with Silero VAD (`@ricky0123/vad-web` + `onnxruntime-web`, local static assets, ~1.2 s end-of-turn silence, push-to-talk and 15 s cap) posting 16 kHz mono WAV to `POST /api/stt` (backed by `TUTOR_STT_BACKEND`, default local `whisper` loaded once at startup). Powers "Say it aloud" ("Your turn" card with soft "I heard: …" word-diff feedback), quick checks, exercises, and voice tutor questions (auto-send with cancel). Typing stays available beside every microphone button.
 - **Audio & voice settings:** gear icon in both headers opens a dialog for output device (browser test tone), microphone (level meter, record-and-play-back, transcribe test), the Google Chirp 3 HD persona (one voice for both languages) and STT engine (`whisper` or `google`), backed by `GET`/`PUT /api/audio-settings` (persisted to `data/audio-settings.json`, one STT model in memory, unavailable options shown with the reason).
+- **Dialogue voices:** each dialogue line carries `voice: female|male`; lines play in a female or male Chirp 3 HD persona that is never the narrator's (two per gender, chosen in the Audio & voice settings), with a "Play conversation" button that plays the whole dialogue through the single audio controller.
 
 **Done when** I can pick a level, follow a narrated lesson, ask the tutor questions, answer its written exercises in the browser, and see my progress saved across sessions.
 

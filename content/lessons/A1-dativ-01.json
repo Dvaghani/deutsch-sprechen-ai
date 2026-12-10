@@ -400,10 +400,11 @@
             "type": "dialogue",
             "title_en": "A phone call",
             "lines": [
-              {"speaker": "Mia", "avatar": "woman", "de": "Hallo Jonas! Wo bist du gerade?", "en": "Hi Jonas! Where are you right now?", "highlight": []},
-              {"speaker": "Jonas", "avatar": "man", "de": "Ich bin im Supermarkt. Und du?", "en": "I'm at the supermarket. And you?", "highlight": ["im"]},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Hallo Jonas! Wo bist du gerade?", "en": "Hi Jonas! Where are you right now?", "highlight": []},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Ich bin im Supermarkt. Und du?", "en": "I'm at the supermarket. And you?", "highlight": ["im"]},
               {
                 "speaker": "Mia",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Ich bin bei meiner Oma. Ich fahre gleich mit dem Bus nach Hause.",
                 "en": "I'm at my grandma's. I'm taking the bus home soon.",
@@ -411,20 +412,22 @@
               },
               {
                 "speaker": "Jonas",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ich fahre heute Abend mit dem Fahrrad zum Kino. Kommst du mit?",
                 "en": "I'm cycling to the cinema this evening. Are you coming along?",
                 "highlight": ["mit dem", "zum"]
               },
-              {"speaker": "Mia", "avatar": "woman", "de": "Gern! Wo ist das Kino?", "en": "Gladly! Where is the cinema?", "highlight": []},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Gern! Wo ist das Kino?", "en": "Gladly! Where is the cinema?", "highlight": []},
               {
                 "speaker": "Jonas",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Am Bahnhof. Ich komme mit meinen Freunden.",
                 "en": "At the station. I'm coming with my friends.",
                 "highlight": ["Am", "mit meinen Freunden"]
               },
-              {"speaker": "Mia", "avatar": "woman", "de": "Super! Bis später!", "en": "Great! See you later!", "highlight": []}
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Super! Bis später!", "en": "Great! See you later!", "highlight": []}
             ]
           }
         ],
@@ -778,17 +781,18 @@
           "type": "dialogue",
           "title_en": "In the street",
           "lines": [
-            {"speaker": "Ben", "avatar": "man", "de": "Hallo Sara! Wohin gehst du?", "en": "Hi Sara! Where are you going?", "highlight": []},
-            {"speaker": "Sara", "avatar": "woman", "de": "Ich gehe zum Arzt. Ich bin krank.", "en": "I'm going to the doctor. I'm ill.", "highlight": ["zum"]},
-            {"speaker": "Ben", "avatar": "man", "de": "Oh nein! Fährst du mit dem Bus?", "en": "Oh no! Are you going by bus?", "highlight": ["mit dem"]},
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Hallo Sara! Wohin gehst du?", "en": "Hi Sara! Where are you going?", "highlight": []},
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Ich gehe zum Arzt. Ich bin krank.", "en": "I'm going to the doctor. I'm ill.", "highlight": ["zum"]},
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Oh nein! Fährst du mit dem Bus?", "en": "Oh no! Are you going by bus?", "highlight": ["mit dem"]},
             {
               "speaker": "Sara",
+              "voice": "female",
               "avatar": "woman",
               "de": "Nein, der Arzt ist nicht weit. Ich gehe zu Fuß.",
               "en": "No, the doctor isn't far. I'm walking.",
               "highlight": []
             },
-            {"speaker": "Ben", "avatar": "man", "de": "Gute Besserung!", "en": "Get well soon!", "highlight": []}
+            {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Gute Besserung!", "en": "Get well soon!", "highlight": []}
           ]
         }
       ]

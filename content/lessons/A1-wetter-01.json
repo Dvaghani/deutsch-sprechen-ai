@@ -472,6 +472,7 @@
             "lines": [
               {
                 "speaker": "Lisa",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Hallo Mama! Wie ist das Wetter in Hamburg?",
                 "en": "Hi Mum! What's the weather like in Hamburg?",
@@ -479,6 +480,7 @@
               },
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "old_woman",
                 "de": "Nicht so gut. Es regnet und es ist windig. Und in München?",
                 "en": "Not so good. It's raining and it's windy. And in Munich?",
@@ -486,6 +488,7 @@
               },
               {
                 "speaker": "Lisa",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Hier scheint die Sonne. Es ist warm, fast zwanzig Grad.",
                 "en": "The sun is shining here. It's warm, almost twenty degrees.",
@@ -493,6 +496,7 @@
               },
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "old_woman",
                 "de": "Schön! Hier sind es nur zwölf Grad.",
                 "en": "Nice! It's only twelve degrees here.",
@@ -500,6 +504,7 @@
               },
               {
                 "speaker": "Lisa",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Im Frühling ist das Wetter in Hamburg oft schlecht, oder?",
                 "en": "In spring the weather in Hamburg is often bad, isn't it?",
@@ -507,6 +512,7 @@
               },
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "old_woman",
                 "de": "Ja, aber morgen ist es sonnig. Dann gehe ich im Park spazieren.",
                 "en": "Yes, but tomorrow it'll be sunny. Then I'll go for a walk in the park.",
@@ -906,17 +912,18 @@
           "type": "dialogue",
           "title_en": "Before work",
           "lines": [
-            {"speaker": "Paul", "avatar": "man", "de": "Wie ist das Wetter heute?", "en": "What's the weather like today?", "highlight": ["Wetter"]},
+            {"speaker": "Paul", "voice": "male", "avatar": "man", "de": "Wie ist das Wetter heute?", "en": "What's the weather like today?", "highlight": ["Wetter"]},
             {
               "speaker": "Sara",
+              "voice": "female",
               "avatar": "woman",
               "de": "Es ist bewölkt, und am Nachmittag regnet es.",
               "en": "It's cloudy, and in the afternoon it's going to rain.",
               "highlight": ["bewölkt", "regnet"]
             },
-            {"speaker": "Paul", "avatar": "man", "de": "Oh nein! Ich gehe heute zu Fuß zur Arbeit.", "en": "Oh no! I'm walking to work today.", "highlight": []},
-            {"speaker": "Sara", "avatar": "woman", "de": "Dann nimm den Regenschirm mit!", "en": "Then take the umbrella with you!", "highlight": ["Regenschirm"]},
-            {"speaker": "Paul", "avatar": "man", "de": "Gute Idee. Danke!", "en": "Good idea. Thanks!", "highlight": []}
+            {"speaker": "Paul", "voice": "male", "avatar": "man", "de": "Oh nein! Ich gehe heute zu Fuß zur Arbeit.", "en": "Oh no! I'm walking to work today.", "highlight": []},
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Dann nimm den Regenschirm mit!", "en": "Then take the umbrella with you!", "highlight": ["Regenschirm"]},
+            {"speaker": "Paul", "voice": "male", "avatar": "man", "de": "Gute Idee. Danke!", "en": "Good idea. Thanks!", "highlight": []}
           ]
         }
       ]

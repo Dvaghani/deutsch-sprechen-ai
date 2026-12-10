@@ -442,6 +442,7 @@
             "lines": [
               {
                 "speaker": "Verkäuferin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Guten Tag! Was möchten Sie?",
                 "en": "Hello! What would you like?",
@@ -449,6 +450,7 @@
               },
               {
                 "speaker": "Kunde",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ich hätte gern drei Äpfel und zwei Bananen.",
                 "en": "I would like three apples and two bananas.",
@@ -456,6 +458,7 @@
               },
               {
                 "speaker": "Verkäuferin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Gern. Sonst noch etwas?",
                 "en": "Sure. Anything else?",
@@ -463,6 +466,7 @@
               },
               {
                 "speaker": "Kunde",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ja, sechs Eier, bitte.",
                 "en": "Yes, six eggs, please.",
@@ -470,6 +474,7 @@
               },
               {
                 "speaker": "Verkäuferin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Die Tomaten sind heute sehr gut.",
                 "en": "The tomatoes are very good today.",
@@ -477,6 +482,7 @@
               },
               {
                 "speaker": "Kunde",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Gut, ich nehme auch fünf Tomaten.",
                 "en": "Good, I'll take five tomatoes too.",
@@ -484,6 +490,7 @@
               },
               {
                 "speaker": "Verkäuferin",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Das macht sechs Euro zwanzig.",
                 "en": "That comes to six euros twenty.",
@@ -860,6 +867,7 @@
           "lines": [
             {
               "speaker": "Verkäufer",
+              "voice": "male",
               "avatar": "man",
               "de": "Guten Morgen! Was möchten Sie?",
               "en": "Good morning! What would you like?",
@@ -867,6 +875,7 @@
             },
             {
               "speaker": "Kundin",
+              "voice": "female",
               "avatar": "woman",
               "de": "Ich hätte gern vier Tomaten.",
               "en": "I would like four tomatoes.",
@@ -874,6 +883,7 @@
             },
             {
               "speaker": "Verkäufer",
+              "voice": "male",
               "avatar": "man",
               "de": "Gern. Sonst noch etwas?",
               "en": "Sure. Anything else?",
@@ -881,6 +891,7 @@
             },
             {
               "speaker": "Kundin",
+              "voice": "female",
               "avatar": "woman",
               "de": "Ja, sechs Eier, bitte. Die Äpfel sind heute sehr schön.",
               "en": "Yes, six eggs, please. The apples look very nice today.",
@@ -888,6 +899,7 @@
             },
             {
               "speaker": "Verkäufer",
+              "voice": "male",
               "avatar": "man",
               "de": "Möchten Sie auch Äpfel?",
               "en": "Would you like apples too?",
@@ -895,6 +907,7 @@
             },
             {
               "speaker": "Kundin",
+              "voice": "female",
               "avatar": "woman",
               "de": "Nein, danke. Das ist alles.",
               "en": "No, thank you. That's all.",

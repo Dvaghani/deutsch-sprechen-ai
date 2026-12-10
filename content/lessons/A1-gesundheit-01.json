@@ -517,6 +517,7 @@
             "lines": [
               {
                 "speaker": "Ärztin",
+                "voice": "female",
                 "avatar": "woman_health_worker",
                 "de": "Guten Tag, Herr Weber. Was kann ich für Sie tun?",
                 "en": "Good afternoon, Mr Weber. What can I do for you?",
@@ -524,24 +525,26 @@
               },
               {
                 "speaker": "Herr Weber",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ich bin krank. Mein Kopf tut weh und ich habe Husten.",
                 "en": "I'm ill. My head hurts and I have a cough.",
                 "highlight": ["krank", "tut weh", "Husten"]
               },
-              {"speaker": "Ärztin", "avatar": "woman_health_worker", "de": "Haben Sie auch Fieber?", "en": "Do you have a fever too?", "highlight": ["Fieber"]},
-              {"speaker": "Herr Weber", "avatar": "man", "de": "Ja, achtunddreißig Grad.", "en": "Yes, thirty-eight degrees.", "highlight": []},
-              {"speaker": "Ärztin", "avatar": "woman_health_worker", "de": "Tut der Hals auch weh?", "en": "Does your throat hurt too?", "highlight": ["Tut", "weh"]},
-              {"speaker": "Herr Weber", "avatar": "man", "de": "Ja, ein bisschen.", "en": "Yes, a little.", "highlight": []},
+              {"speaker": "Ärztin", "voice": "female", "avatar": "woman_health_worker", "de": "Haben Sie auch Fieber?", "en": "Do you have a fever too?", "highlight": ["Fieber"]},
+              {"speaker": "Herr Weber", "voice": "male", "avatar": "man", "de": "Ja, achtunddreißig Grad.", "en": "Yes, thirty-eight degrees.", "highlight": []},
+              {"speaker": "Ärztin", "voice": "female", "avatar": "woman_health_worker", "de": "Tut der Hals auch weh?", "en": "Does your throat hurt too?", "highlight": ["Tut", "weh"]},
+              {"speaker": "Herr Weber", "voice": "male", "avatar": "man", "de": "Ja, ein bisschen.", "en": "Yes, a little.", "highlight": []},
               {
                 "speaker": "Ärztin",
+                "voice": "female",
                 "avatar": "woman_health_worker",
                 "de": "Sie haben eine Erkältung. Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.",
                 "en": "You have a cold. Stay in bed for three days and drink a lot of tea.",
                 "highlight": ["Bleiben Sie", "trinken Sie"]
               },
-              {"speaker": "Herr Weber", "avatar": "man", "de": "Danke, Frau Doktor.", "en": "Thank you, doctor.", "highlight": []},
-              {"speaker": "Ärztin", "avatar": "woman_health_worker", "de": "Gute Besserung!", "en": "Get well soon!", "highlight": []}
+              {"speaker": "Herr Weber", "voice": "male", "avatar": "man", "de": "Danke, Frau Doktor.", "en": "Thank you, doctor.", "highlight": []},
+              {"speaker": "Ärztin", "voice": "female", "avatar": "woman_health_worker", "de": "Gute Besserung!", "en": "Get well soon!", "highlight": []}
             ]
           }
         ],
@@ -936,6 +939,7 @@
           "lines": [
             {
               "speaker": "Mama",
+              "voice": "female",
               "avatar": "woman",
               "de": "Jonas, steh auf! Es ist schon sieben Uhr.",
               "en": "Jonas, get up! It's already seven o'clock.",
@@ -943,15 +947,17 @@
             },
             {
               "speaker": "Jonas",
+              "voice": "male",
               "avatar": "boy",
               "de": "Mama, ich bin krank. Mein Bauch tut weh.",
               "en": "Mum, I'm ill. My stomach hurts.",
               "highlight": ["krank", "tut weh"]
             },
-            {"speaker": "Mama", "avatar": "woman", "de": "Oh nein! Hast du auch Fieber?", "en": "Oh no! Do you have a fever too?", "highlight": ["Fieber"]},
-            {"speaker": "Jonas", "avatar": "boy", "de": "Nein, aber ich bin sehr müde.", "en": "No, but I'm very tired.", "highlight": ["müde"]},
+            {"speaker": "Mama", "voice": "female", "avatar": "woman", "de": "Oh nein! Hast du auch Fieber?", "en": "Oh no! Do you have a fever too?", "highlight": ["Fieber"]},
+            {"speaker": "Jonas", "voice": "male", "avatar": "boy", "de": "Nein, aber ich bin sehr müde.", "en": "No, but I'm very tired.", "highlight": ["müde"]},
             {
               "speaker": "Mama",
+              "voice": "female",
               "avatar": "woman",
               "de": "Dann bleib heute im Bett. Ich rufe die Ärztin an.",
               "en": "Then stay in bed today. I'll call the doctor.",

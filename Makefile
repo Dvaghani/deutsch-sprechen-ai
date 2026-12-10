@@ -52,7 +52,7 @@ dev-frontend:
 	cd "$(ROOT)/frontend" && npm run dev
 
 # Production mode: build the front end, then serve it and the API from one process.
-app:
+app: migrate content-load
 	cd "$(ROOT)/frontend" && npm run build
 	cd "$(ROOT)" && uv run uvicorn app.main:app --host 127.0.0.1 --port 8000
 

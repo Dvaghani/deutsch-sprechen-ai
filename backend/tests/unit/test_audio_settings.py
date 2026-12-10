@@ -8,13 +8,21 @@ from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
+from pydantic import ValidationError
 from sqlalchemy import Engine
 
 from app.adapters.audio.runtime import AudioRuntime, SwitchInProgressError
 from app.adapters.audio.settings_file import AudioChoicesStore
 from app.adapters.tts import factory as tts_factory
+from app.adapters.tts.audio_cache import segment_cache_key, voice_configuration
 from app.adapters.tts.factory import CachingSpeakerFactory
-from app.domain.audio_settings import AudioChoices, AudioChoicesUpdate, persona_from_voice
+from app.domain.audio_settings import (
+    AudioChoices,
+    AudioChoicesUpdate,
+    DialogueRole,
+    dialogue_persona,
+    persona_from_voice,
+)
 from app.main import create_app
 from app.ports.speech import MultilingualSpeaker, SpeechCredentialsError, SpeechToText
 from app.settings import Settings
@@ -65,6 +73,14 @@ def settings(db_url: str, tmp_path: Path, models_dir: Path) -> Settings:
 def configured(settings: Settings, key_file: Path) -> Settings:
     """The same settings with a Google key file present (no Google call is ever made)."""
     return settings.model_copy(update={"google_credentials_file": key_file})
+
+
+DEFAULT_CURRENT = {
+    "stt": "whisper",
+    "google_persona": "Charon",
+    "female_persona": "Kore",
+    "male_persona": "Orus",
+}
 
 
 class Recorder:
@@ -118,7 +134,7 @@ def _option(options: list[dict[str, object]], value: str) -> dict[str, object]:
 def test_get_reports_defaults_and_why_google_is_unavailable(client: TestClient) -> None:
     body = client.get("/api/audio-settings").json()
 
-    assert body["current"] == {"stt": "whisper", "google_persona": "Charon"}
+    assert body["current"] == DEFAULT_CURRENT
     stt = body["options"]["stt"]
     assert [option["value"] for option in stt] == ["whisper", "google"]
     assert _option(stt, "whisper")["available"] is True
@@ -129,6 +145,18 @@ def test_get_reports_defaults_and_why_google_is_unavailable(client: TestClient) 
     assert tts["available"] is False and tts["billed"] is True
     assert "not found" in str(tts["reason"])
     assert "Charon" in [p["value"] for p in body["options"]["google_personas"]]
+    assert [p["value"] for p in body["options"]["female_personas"]] == [
+        "Kore",
+        "Aoede",
+        "Leda",
+        "Zephyr",
+    ]
+    assert [p["value"] for p in body["options"]["male_personas"]] == [
+        "Orus",
+        "Puck",
+        "Fenrir",
+        "Charon",
+    ]
     assert body["stt_switching"] is None
 
 
@@ -162,6 +190,9 @@ def test_missing_whisper_files_make_the_option_unavailable(
         {"tts_en": "google"},
         {"google_persona": "charon"},
         {"google_persona": "Zzzz"},
+        {"female_persona": "Orus"},
+        {"male_persona": "Kore"},
+        {"female_persona": "kore"},
         {"unknown_field": 1},
     ],
 )
@@ -180,7 +211,7 @@ def test_put_unavailable_google_gives_409_with_reason(client: TestClient) -> Non
     assert voice.status_code == 409
     assert "Google" in voice.json()["detail"]
     current = client.get("/api/audio-settings").json()["current"]
-    assert current == {"stt": "whisper", "google_persona": "Charon"}
+    assert current == DEFAULT_CURRENT
 
 
 def test_switching_stt_swaps_the_model_used_by_the_endpoint(
@@ -261,7 +292,7 @@ def test_choices_persist_across_restarts(migrated_engine: Engine, configured: Se
     for client in _client(configured, first, migrated_engine):
         assert client.put("/api/audio-settings", json={"stt": "google"}).status_code == 200
     saved = json.loads(configured.audio_settings_path.read_text(encoding="utf-8"))
-    assert saved == {"stt": "google", "google_persona": "Charon"}
+    assert saved == {**DEFAULT_CURRENT, "stt": "google"}
 
     second = Recorder()
     for client in _client(configured, second, migrated_engine):
@@ -284,7 +315,7 @@ def test_invalid_saved_file_falls_back_to_the_defaults(
 
     for client in _client(settings, Recorder(), migrated_engine):
         body = client.get("/api/audio-settings").json()
-        assert body["current"] == {"stt": "whisper", "google_persona": "Charon"}
+        assert body["current"] == DEFAULT_CURRENT
 
 
 def test_legacy_file_keeps_its_valid_fields_and_logs_the_rest(
@@ -402,3 +433,184 @@ def test_without_google_the_app_starts_and_speech_answers_503(
 def test_persona_is_read_from_a_voice_name() -> None:
     assert persona_from_voice("de-DE-Chirp3-HD-Charon") == "Charon"
     assert persona_from_voice("de-DE-Standard-A") is None
+
+
+# --- dialogue voices ---------------------------------------------------------------------------
+
+
+def _choices(**changes: str) -> AudioChoices:
+    return AudioChoices(stt="whisper", google_persona="Charon").model_copy(update=changes)
+
+
+@pytest.mark.parametrize(
+    ("role", "variant", "narrator", "expected"),
+    [
+        ("narrator", 0, "Charon", "Charon"),
+        ("female", 0, "Charon", "Kore"),
+        ("female", 1, "Charon", "Aoede"),
+        ("male", 0, "Charon", "Orus"),
+        ("male", 1, "Charon", "Puck"),
+        ("male", 0, "Orus", "Puck"),  # the narrator's persona is skipped
+        ("male", 1, "Orus", "Fenrir"),
+        ("male", 1, "Fenrir", "Puck"),
+        ("female", 0, "Kore", "Aoede"),
+        ("female", 1, "Kore", "Leda"),
+    ],
+)
+def test_dialogue_persona_is_never_the_narrators(
+    role: DialogueRole, variant: int, narrator: str, expected: str
+) -> None:
+    assert dialogue_persona(role, variant, _choices(google_persona=narrator)) == expected
+
+
+@pytest.mark.parametrize("narrator", ["Charon", "Fenrir", "Orus", "Kore", "Aoede"])
+def test_no_dialogue_voice_ever_equals_the_narrator_and_variants_differ(narrator: str) -> None:
+    choices = _choices(google_persona=narrator)
+    for role in ("female", "male"):
+        voices = [dialogue_persona(role, variant, choices) for variant in (0, 1)]
+        assert narrator not in voices
+        assert voices[0] != voices[1]
+
+
+def test_the_chosen_dialogue_persona_comes_first() -> None:
+    choices = _choices(female_persona="Aoede", male_persona="Fenrir")
+    assert dialogue_persona("female", 0, choices) == "Aoede"
+    assert dialogue_persona("female", 1, choices) == "Kore"
+    assert dialogue_persona("male", 0, choices) == "Fenrir"
+    assert dialogue_persona("male", 1, choices) == "Orus"
+
+
+def _say(client: TestClient, **params: str | int) -> int:
+    return client.get("/api/say", params={"lang": "de", "text": "Guten Tag!", **params}).status_code
+
+
+def test_say_uses_a_female_or_male_dialogue_voice(
+    configured_client: TestClient, recorder: Recorder
+) -> None:
+    for params in ({}, {"voice": "female"}, {"voice": "female", "variant": 1}):
+        assert _say(configured_client, **params) == 200
+    assert _say(configured_client, voice="male") == 200
+    assert _say(configured_client, voice="male", variant=1) == 200
+
+    voices = {s.google_tts_voice_de: len(sp.calls) for s, sp in recorder.speakers}
+    assert voices == {
+        "de-DE-Chirp3-HD-Charon": 1,
+        "de-DE-Chirp3-HD-Kore": 1,
+        "de-DE-Chirp3-HD-Aoede": 1,
+        "de-DE-Chirp3-HD-Orus": 1,
+        "de-DE-Chirp3-HD-Puck": 1,
+    }
+    english = {s.google_tts_voice_en for s, _ in recorder.speakers}
+    assert "en-US-Chirp3-HD-Kore" in english
+
+
+def test_each_voice_has_its_own_cached_clip_and_a_replay_is_free(
+    configured_client: TestClient, recorder: Recorder
+) -> None:
+    for _ in range(3):
+        assert _say(configured_client, voice="female") == 200
+        assert _say(configured_client, voice="male") == 200
+
+    calls = {s.google_tts_voice_de: len(sp.calls) for s, sp in recorder.speakers}
+    assert calls == {
+        "de-DE-Chirp3-HD-Charon": 0,  # the narrator, never asked
+        "de-DE-Chirp3-HD-Kore": 1,
+        "de-DE-Chirp3-HD-Orus": 1,
+    }
+
+
+def test_dialogue_speakers_are_built_once_per_persona(configured: Settings, tmp_path: Path) -> None:
+    recorder = Recorder()
+    runtime = AudioRuntime(
+        configured,
+        speaker_factory=recorder.speaker,
+        stt_factory=recorder.stt,
+        store=AudioChoicesStore(tmp_path / "s.json"),
+    )
+    runtime.start()
+
+    first = runtime.voice("female", 0)
+    again = runtime.voice("female", 0)
+    runtime.voice("female", 1)
+
+    assert first[0] is again[0] and first[1] is again[1]
+    assert len(recorder.speakers) == 3  # narrator, Kore, Aoede
+
+
+def test_dialogue_voice_keeps_the_narrators_persona_free_when_it_is_changed(
+    configured_client: TestClient, recorder: Recorder
+) -> None:
+    assert (
+        configured_client.put("/api/audio-settings", json={"google_persona": "Orus"}).status_code
+        == 200
+    )
+    assert _say(configured_client, voice="male") == 200
+
+    assert recorder.speakers[-1][0].google_tts_voice_de == "de-DE-Chirp3-HD-Puck"
+
+
+def test_dialogue_personas_are_saved_and_old_files_load_with_the_defaults(
+    migrated_engine: Engine, configured: Settings
+) -> None:
+    for client in _client(configured, Recorder(), migrated_engine):
+        response = client.put(
+            "/api/audio-settings", json={"female_persona": "Aoede", "male_persona": "Fenrir"}
+        )
+        assert response.status_code == 200
+    saved = json.loads(configured.audio_settings_path.read_text(encoding="utf-8"))
+    assert saved["female_persona"] == "Aoede" and saved["male_persona"] == "Fenrir"
+
+    for client in _client(configured, Recorder(), migrated_engine):
+        current = client.get("/api/audio-settings").json()["current"]
+        assert (current["female_persona"], current["male_persona"]) == ("Aoede", "Fenrir")
+
+    configured.audio_settings_path.write_text(
+        '{"stt": "whisper", "google_persona": "Charon"}', encoding="utf-8"
+    )
+    for client in _client(configured, Recorder(), migrated_engine):
+        assert client.get("/api/audio-settings").json()["current"] == DEFAULT_CURRENT
+
+
+def test_dialogue_personas_can_be_changed_without_google(client: TestClient) -> None:
+    response = client.put("/api/audio-settings", json={"male_persona": "Puck"})
+    assert response.status_code == 200
+    assert response.json()["current"]["male_persona"] == "Puck"
+
+
+@pytest.mark.parametrize(
+    "params", [{"voice": "robot"}, {"voice": "male", "variant": 2}, {"variant": -1}]
+)
+def test_say_rejects_an_unknown_voice_or_variant(
+    configured_client: TestClient, recorder: Recorder, params: dict[str, str | int]
+) -> None:
+    assert _say(configured_client, **params) == 422
+    assert all(not sp.calls for _, sp in recorder.speakers)
+
+
+def test_dialogue_voice_without_google_answers_503(
+    migrated_engine: Engine, settings: Settings
+) -> None:
+    def no_credentials(_: Settings) -> MultilingualSpeaker:
+        raise SpeechCredentialsError("no Google credentials")
+
+    app = create_app(settings, speaker_factory=no_credentials, stt_factory=Recorder().stt)
+    with TestClient(app) as client:
+        assert _say(client, voice="female") == 503
+
+
+def test_the_segment_cache_key_depends_on_the_voice(settings: Settings) -> None:
+    def key(persona: str) -> str:
+        changed = settings.model_copy(update={"google_tts_voice_de": f"de-DE-Chirp3-HD-{persona}"})
+        return segment_cache_key("de", "Guten Tag!", voice_configuration(changed)["de"])
+
+    assert len({key(p) for p in ("Charon", "Kore", "Orus", "Puck", "Aoede")}) == 5
+
+
+def test_settings_reject_a_dialogue_persona_of_the_wrong_gender() -> None:
+    with pytest.raises(ValidationError):
+        Settings(_env_file=None, google_tts_persona_female="Orus")
+    with pytest.raises(ValidationError):
+        Settings(_env_file=None, google_tts_persona_male="Kore")
+    assert (
+        Settings(_env_file=None, google_tts_persona_male="Puck").google_tts_persona_male == "Puck"
+    )

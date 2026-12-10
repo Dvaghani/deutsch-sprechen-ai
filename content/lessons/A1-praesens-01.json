@@ -508,6 +508,7 @@
             "lines": [
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman_student",
                 "de": "Hallo, ich bin Lena. Ich komme aus Hamburg.",
                 "en": "Hi, I'm Lena. I come from Hamburg.",
@@ -515,6 +516,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Hallo, Lena! Ich heiße Ravi. Ich komme aus Indien.",
                 "en": "Hi, Lena! My name is Ravi. I come from India.",
@@ -522,6 +524,7 @@
               },
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman_student",
                 "de": "Ich wohne jetzt in Berlin. Und du?",
                 "en": "I live in Berlin now. And you?",
@@ -529,6 +532,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Ich wohne auch in Berlin. Ich arbeite hier.",
                 "en": "I live in Berlin too. I work here.",
@@ -536,6 +540,7 @@
               },
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman_student",
                 "de": "Du lernst sehr schnell!",
                 "en": "You learn very fast!",
@@ -543,6 +548,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Danke! Ich lerne viel.",
                 "en": "Thanks! I study a lot.",
@@ -550,6 +556,7 @@
               },
               {
                 "speaker": "Lena",
+                "voice": "female",
                 "avatar": "woman_student",
                 "de": "Tim und ich spielen heute Fußball.",
                 "en": "Tim and I are playing football today.",
@@ -557,6 +564,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man_student",
                 "de": "Super! Ich komme auch.",
                 "en": "Great! I'll come too.",
@@ -951,6 +959,7 @@
           "lines": [
             {
               "speaker": "Mia",
+              "voice": "female",
               "avatar": "woman",
               "de": "Hallo, Jonas! Ich koche heute.",
               "en": "Hi, Jonas! I'm cooking today.",
@@ -958,6 +967,7 @@
             },
             {
               "speaker": "Jonas",
+              "voice": "male",
               "avatar": "man",
               "de": "Super! Ich komme gern.",
               "en": "Great! I'd love to come.",
@@ -965,6 +975,7 @@
             },
             {
               "speaker": "Mia",
+              "voice": "female",
               "avatar": "woman",
               "de": "Paul und Sara kommen auch.",
               "en": "Paul and Sara are coming too.",
@@ -972,6 +983,7 @@
             },
             {
               "speaker": "Jonas",
+              "voice": "male",
               "avatar": "man",
               "de": "Toll! Ich kaufe Brot und Käse.",
               "en": "Great! I'll buy bread and cheese.",

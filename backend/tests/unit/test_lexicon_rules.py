@@ -182,8 +182,8 @@ def test_a_noun_card_is_checked_for_article_and_plural() -> None:
         {
             "type": "dialogue",
             "lines": [
-                {"speaker": "A", "de": "Hallo.", "en": "x"},
-                {"speaker": "B", "de": "Hallo.", "en": "x"},
+                {"speaker": "A", "voice": "female", "de": "Hallo.", "en": "x"},
+                {"speaker": "B", "voice": "male", "de": "Hallo.", "en": "x"},
             ],
         },
         card,
@@ -207,8 +207,8 @@ def test_a_vocab_grid_item_is_checked() -> None:
         {
             "type": "dialogue",
             "lines": [
-                {"speaker": "A", "de": "Hallo.", "en": "x"},
-                {"speaker": "B", "de": "Hallo.", "en": "x"},
+                {"speaker": "A", "voice": "female", "de": "Hallo.", "en": "x"},
+                {"speaker": "B", "voice": "male", "de": "Hallo.", "en": "x"},
             ],
         },
         grid,

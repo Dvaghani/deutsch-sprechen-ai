@@ -1,6 +1,7 @@
 import { Loader2, Square, Volume2 } from "lucide-react";
 import type { ReactNode } from "react";
 
+import type { SayVoice } from "../domain/dialogueVoices";
 import { germanAudioId, normalizeSayText, useAudioPlayback } from "../contexts/audioPlayback";
 
 export interface SpeakButtonProps {
@@ -9,6 +10,8 @@ export interface SpeakButtonProps {
   /** Override accessible label (defaults to "Play: <text>"). */
   readonly label?: string;
   readonly className?: string;
+  /** A dialogue speaker's voice; omitted for the narrator's. */
+  readonly voice?: SayVoice;
   readonly size?: "xs" | "sm" | "md";
   readonly children?: ReactNode;
 }
@@ -27,12 +30,13 @@ export function SpeakButton({
   text,
   label,
   className = "",
+  voice,
   size = "sm",
   children,
 }: SpeakButtonProps) {
   const audio = useAudioPlayback();
   const normalized = normalizeSayText(text);
-  const id = germanAudioId(normalized);
+  const id = germanAudioId(normalized, voice);
   const isPlaying = audio.activeId === id;
   const isLoading = audio.loadingId === id;
   const accessibleLabel = label ?? `Play: ${normalized}`;
@@ -49,7 +53,7 @@ export function SpeakButton({
       title={isPlaying ? "Stop audio" : accessibleLabel}
       onClick={(event) => {
         event.stopPropagation();
-        void audio.playGerman(normalized);
+        void audio.playGerman(normalized, voice);
       }}
     >
       <span className="speak-btn__icon" aria-hidden="true">

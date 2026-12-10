@@ -258,13 +258,13 @@
             "type": "dialogue",
             "title_en": "What shall we do?",
             "lines": [
-              {"speaker": "Lea", "avatar": "woman", "de": "Was willst du am Samstag machen, Ben?", "en": "What do you want to do on Saturday, Ben?", "highlight": ["willst", "machen"]},
-              {"speaker": "Ben", "avatar": "man", "de": "Ich möchte ins Kino gehen. Kommst du mit?", "en": "I would like to go to the cinema. Are you coming along?", "highlight": ["möchte", "gehen"]},
-              {"speaker": "Lea", "avatar": "woman", "de": "Am Samstag kann ich nicht. Ich will meine Oma besuchen.", "en": "I can't on Saturday. I want to visit my grandma.", "highlight": ["kann", "will", "besuchen"]},
-              {"speaker": "Ben", "avatar": "man", "de": "Schade! Kannst du am Sonntag?", "en": "Too bad! Can you on Sunday?", "highlight": ["Kannst"]},
-              {"speaker": "Lea", "avatar": "woman", "de": "Ja, am Sonntag kann ich. Wir können um acht Uhr gehen.", "en": "Yes, on Sunday I can. We can go at eight o'clock.", "highlight": ["kann", "können", "gehen"]},
-              {"speaker": "Ben", "avatar": "man", "de": "Super! Möchtest du vorher eine Pizza essen?", "en": "Great! Would you like to eat a pizza before?", "highlight": ["Möchtest", "essen"]},
-              {"speaker": "Lea", "avatar": "woman", "de": "Ja, gern!", "en": "Yes, I'd love to!", "highlight": []}
+              {"speaker": "Lea", "voice": "female", "avatar": "woman", "de": "Was willst du am Samstag machen, Ben?", "en": "What do you want to do on Saturday, Ben?", "highlight": ["willst", "machen"]},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Ich möchte ins Kino gehen. Kommst du mit?", "en": "I would like to go to the cinema. Are you coming along?", "highlight": ["möchte", "gehen"]},
+              {"speaker": "Lea", "voice": "female", "avatar": "woman", "de": "Am Samstag kann ich nicht. Ich will meine Oma besuchen.", "en": "I can't on Saturday. I want to visit my grandma.", "highlight": ["kann", "will", "besuchen"]},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Schade! Kannst du am Sonntag?", "en": "Too bad! Can you on Sunday?", "highlight": ["Kannst"]},
+              {"speaker": "Lea", "voice": "female", "avatar": "woman", "de": "Ja, am Sonntag kann ich. Wir können um acht Uhr gehen.", "en": "Yes, on Sunday I can. We can go at eight o'clock.", "highlight": ["kann", "können", "gehen"]},
+              {"speaker": "Ben", "voice": "male", "avatar": "man", "de": "Super! Möchtest du vorher eine Pizza essen?", "en": "Great! Would you like to eat a pizza before?", "highlight": ["Möchtest", "essen"]},
+              {"speaker": "Lea", "voice": "female", "avatar": "woman", "de": "Ja, gern!", "en": "Yes, I'd love to!", "highlight": []}
             ]
           }
         ],
@@ -557,10 +557,10 @@
           "type": "dialogue",
           "title_en": "In the café",
           "lines": [
-            {"speaker": "Kellnerin", "avatar": "woman", "de": "Guten Tag! Was möchten Sie trinken?", "en": "Good afternoon! What would you like to drink?", "highlight": ["möchten", "trinken"]},
-            {"speaker": "Max", "avatar": "man", "de": "Ich möchte einen Kaffee trinken, bitte.", "en": "I would like to drink a coffee, please.", "highlight": ["möchte", "trinken"]},
-            {"speaker": "Kellnerin", "avatar": "woman", "de": "Möchten Sie auch etwas essen?", "en": "Would you also like to eat something?", "highlight": ["Möchten", "essen"]},
-            {"speaker": "Max", "avatar": "man", "de": "Ja, ich möchte einen Kuchen essen.", "en": "Yes, I would like to eat a cake.", "highlight": ["möchte", "essen"]}
+            {"speaker": "Kellnerin", "voice": "female", "avatar": "woman", "de": "Guten Tag! Was möchten Sie trinken?", "en": "Good afternoon! What would you like to drink?", "highlight": ["möchten", "trinken"]},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Ich möchte einen Kaffee trinken, bitte.", "en": "I would like to drink a coffee, please.", "highlight": ["möchte", "trinken"]},
+            {"speaker": "Kellnerin", "voice": "female", "avatar": "woman", "de": "Möchten Sie auch etwas essen?", "en": "Would you also like to eat something?", "highlight": ["Möchten", "essen"]},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Ja, ich möchte einen Kuchen essen.", "en": "Yes, I would like to eat a cake.", "highlight": ["möchte", "essen"]}
           ]
         }
       ]

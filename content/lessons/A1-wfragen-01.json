@@ -485,6 +485,7 @@
             "lines": [
               {
                 "speaker": "Sekretärin",
+                "voice": "female",
                 "avatar": "woman_office_worker",
                 "de": "Guten Tag! Wie heißen Sie?",
                 "en": "Good afternoon! What is your name?",
@@ -492,6 +493,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ich heiße Ravi Kumar.",
                 "en": "My name is Ravi Kumar.",
@@ -499,6 +501,7 @@
               },
               {
                 "speaker": "Sekretärin",
+                "voice": "female",
                 "avatar": "woman_office_worker",
                 "de": "Woher kommen Sie, Herr Kumar?",
                 "en": "Where are you from, Mr Kumar?",
@@ -506,6 +509,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ich komme aus Indien.",
                 "en": "I come from India.",
@@ -513,6 +517,7 @@
               },
               {
                 "speaker": "Sekretärin",
+                "voice": "female",
                 "avatar": "woman_office_worker",
                 "de": "Und wo wohnen Sie?",
                 "en": "And where do you live?",
@@ -520,6 +525,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ich wohne in Berlin.",
                 "en": "I live in Berlin.",
@@ -527,6 +533,7 @@
               },
               {
                 "speaker": "Sekretärin",
+                "voice": "female",
                 "avatar": "woman_office_worker",
                 "de": "Was machen Sie in Berlin?",
                 "en": "What do you do in Berlin?",
@@ -534,6 +541,7 @@
               },
               {
                 "speaker": "Ravi",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ich bin Ingenieur. Wann beginnt der Kurs?",
                 "en": "I'm an engineer. When does the course start?",
@@ -541,6 +549,7 @@
               },
               {
                 "speaker": "Sekretärin",
+                "voice": "female",
                 "avatar": "woman_office_worker",
                 "de": "Der Kurs beginnt morgen.",
                 "en": "The course starts tomorrow.",
@@ -930,6 +939,7 @@
           "lines": [
             {
               "speaker": "Tom",
+              "voice": "male",
               "avatar": "man",
               "de": "Hallo! Wie heißt du?",
               "en": "Hi! What's your name?",
@@ -937,6 +947,7 @@
             },
             {
               "speaker": "Sara",
+              "voice": "female",
               "avatar": "woman",
               "de": "Ich heiße Sara. Und du?",
               "en": "My name is Sara. And you?",
@@ -944,6 +955,7 @@
             },
             {
               "speaker": "Tom",
+              "voice": "male",
               "avatar": "man",
               "de": "Ich bin Tom. Woher kommst du, Sara?",
               "en": "I'm Tom. Where are you from, Sara?",
@@ -951,6 +963,7 @@
             },
             {
               "speaker": "Sara",
+              "voice": "female",
               "avatar": "woman",
               "de": "Ich komme aus Italien.",
               "en": "I come from Italy.",
@@ -958,6 +971,7 @@
             },
             {
               "speaker": "Tom",
+              "voice": "male",
               "avatar": "man",
               "de": "Und wo wohnst du jetzt?",
               "en": "And where do you live now?",
@@ -965,6 +979,7 @@
             },
             {
               "speaker": "Sara",
+              "voice": "female",
               "avatar": "woman",
               "de": "Ich wohne jetzt in Wien.",
               "en": "I live in Vienna now.",

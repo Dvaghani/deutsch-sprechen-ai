@@ -405,14 +405,14 @@
             "type": "dialogue",
             "title_en": "What did you do at the weekend?",
             "lines": [
-              {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Hallo Max! Was hast du am Wochenende gemacht?", "en": "Hi Max! What did you do at the weekend?", "highlight": ["hast", "gemacht"]},
-              {"speaker": "Max", "avatar": "man_office_worker", "de": "Am Samstag habe ich lange geschlafen.", "en": "On Saturday I slept in.", "highlight": ["habe", "geschlafen"]},
-              {"speaker": "Max", "avatar": "man_office_worker", "de": "Dann habe ich eingekauft und gekocht.", "en": "Then I went shopping and cooked.", "highlight": ["habe", "eingekauft", "gekocht"]},
-              {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Was hast du gekocht?", "en": "What did you cook?", "highlight": ["hast", "gekocht"]},
-              {"speaker": "Max", "avatar": "man_office_worker", "de": "Spaghetti. Und am Abend habe ich einen Film gesehen. Und du?", "en": "Spaghetti. And in the evening I watched a film. And you?", "highlight": ["habe", "gesehen"]},
-              {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Ich habe Deutsch gelernt und mit meiner Mutter telefoniert.", "en": "I studied German and talked to my mother on the phone.", "highlight": ["habe", "gelernt", "telefoniert"]},
-              {"speaker": "Max", "avatar": "man_office_worker", "de": "Hast du auch Sport gemacht?", "en": "Did you do any sport too?", "highlight": ["Hast", "gemacht"]},
-              {"speaker": "Lena", "avatar": "woman_office_worker", "de": "Nein, am Sonntag habe ich nur ferngesehen.", "en": "No, on Sunday I only watched TV.", "highlight": ["habe", "ferngesehen"]}
+              {"speaker": "Lena", "voice": "female", "avatar": "woman_office_worker", "de": "Hallo Max! Was hast du am Wochenende gemacht?", "en": "Hi Max! What did you do at the weekend?", "highlight": ["hast", "gemacht"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man_office_worker", "de": "Am Samstag habe ich lange geschlafen.", "en": "On Saturday I slept in.", "highlight": ["habe", "geschlafen"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man_office_worker", "de": "Dann habe ich eingekauft und gekocht.", "en": "Then I went shopping and cooked.", "highlight": ["habe", "eingekauft", "gekocht"]},
+              {"speaker": "Lena", "voice": "female", "avatar": "woman_office_worker", "de": "Was hast du gekocht?", "en": "What did you cook?", "highlight": ["hast", "gekocht"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man_office_worker", "de": "Spaghetti. Und am Abend habe ich einen Film gesehen. Und du?", "en": "Spaghetti. And in the evening I watched a film. And you?", "highlight": ["habe", "gesehen"]},
+              {"speaker": "Lena", "voice": "female", "avatar": "woman_office_worker", "de": "Ich habe Deutsch gelernt und mit meiner Mutter telefoniert.", "en": "I studied German and talked to my mother on the phone.", "highlight": ["habe", "gelernt", "telefoniert"]},
+              {"speaker": "Max", "voice": "male", "avatar": "man_office_worker", "de": "Hast du auch Sport gemacht?", "en": "Did you do any sport too?", "highlight": ["Hast", "gemacht"]},
+              {"speaker": "Lena", "voice": "female", "avatar": "woman_office_worker", "de": "Nein, am Sonntag habe ich nur ferngesehen.", "en": "No, on Sunday I only watched TV.", "highlight": ["habe", "ferngesehen"]}
             ]
           }
         ],
@@ -758,12 +758,12 @@
           "type": "dialogue",
           "title_en": "After the weekend",
           "lines": [
-            {"speaker": "Anna", "avatar": "woman", "de": "Hallo Tom! Was hast du am Wochenende gemacht?", "en": "Hi Tom! What did you do at the weekend?", "highlight": ["hast", "gemacht"]},
-            {"speaker": "Tom", "avatar": "man", "de": "Am Samstag habe ich Pasta gekocht.", "en": "On Saturday I cooked pasta.", "highlight": ["habe", "gekocht"]},
-            {"speaker": "Anna", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
-            {"speaker": "Tom", "avatar": "man", "de": "Am Sonntag habe ich nur ferngesehen.", "en": "On Sunday I only watched TV.", "highlight": ["habe", "ferngesehen"]},
-            {"speaker": "Anna", "avatar": "woman", "de": "Hast du auch Deutsch gelernt?", "en": "Did you study German too?", "highlight": ["Hast", "gelernt"]},
-            {"speaker": "Tom", "avatar": "man", "de": "Nein, leider nicht.", "en": "No, unfortunately not.", "highlight": []}
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Hallo Tom! Was hast du am Wochenende gemacht?", "en": "Hi Tom! What did you do at the weekend?", "highlight": ["hast", "gemacht"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Am Samstag habe ich Pasta gekocht.", "en": "On Saturday I cooked pasta.", "highlight": ["habe", "gekocht"]},
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Und am Sonntag?", "en": "And on Sunday?", "highlight": []},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Am Sonntag habe ich nur ferngesehen.", "en": "On Sunday I only watched TV.", "highlight": ["habe", "ferngesehen"]},
+            {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Hast du auch Deutsch gelernt?", "en": "Did you study German too?", "highlight": ["Hast", "gelernt"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Nein, leider nicht.", "en": "No, unfortunately not.", "highlight": []}
           ]
         }
       ]

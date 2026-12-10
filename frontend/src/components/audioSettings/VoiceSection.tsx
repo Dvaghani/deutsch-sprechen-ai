@@ -17,6 +17,9 @@ export function VoiceSection({ settings, busy, onChange }: VoiceSectionProps) {
   const audio = useAudioPlayback();
   const textId = useId();
   const personaId = useId();
+  const femaleId = useId();
+  const maleId = useId();
+  const dialogueLabelId = useId();
   const [text, setText] = useState(DEFAULT_VOICE_TEST_TEXT);
   const [failed, setFailed] = useState(false);
   const { current, options } = settings;
@@ -73,6 +76,46 @@ export function VoiceSection({ settings, busy, onChange }: VoiceSectionProps) {
             Spoken lessons are off: {tts.reason}. Lessons are shown as text.
           </p>
         ) : null}
+      </div>
+      <div className="audio-field">
+        <span className="audio-field__label" id={dialogueLabelId}>
+          Dialogue voices
+        </span>
+        <div className="audio-field__pair" role="group" aria-labelledby={dialogueLabelId}>
+          <select
+            id={femaleId}
+            aria-label="Female speaker voice"
+            value={current.female_persona}
+            disabled={busy}
+            onChange={(event) => {
+              onChange({ female_persona: event.target.value });
+            }}
+          >
+            {options.female_personas.map((persona) => (
+              <option key={persona.value} value={persona.value}>
+                {persona.label} (female)
+              </option>
+            ))}
+          </select>
+          <select
+            id={maleId}
+            aria-label="Male speaker voice"
+            value={current.male_persona}
+            disabled={busy}
+            onChange={(event) => {
+              onChange({ male_persona: event.target.value });
+            }}
+          >
+            {options.male_personas.map((persona) => (
+              <option key={persona.value} value={persona.value}>
+                {persona.label} (male)
+              </option>
+            ))}
+          </select>
+        </div>
+        <p className="audio-section__note">
+          Women and men in a dialogue speak with these, never the voice above.
+        </p>
       </div>
       <div className="audio-field">
         <label htmlFor={textId}>Test sentence</label>

@@ -482,13 +482,13 @@
             "type": "dialogue",
             "title_en": "At a language course party",
             "lines": [
-              {"speaker": "Lisa", "avatar": "woman", "de": "Hallo! Bist du neu hier?", "en": "Hi! Are you new here?", "highlight": ["Bist"]},
-              {"speaker": "Arjun", "avatar": "man", "de": "Ja, ich bin neu. Ich heiße Arjun.", "en": "Yes, I'm new. My name is Arjun.", "highlight": []},
-              {"speaker": "Lisa", "avatar": "woman", "de": "Kommst du aus Indien?", "en": "Do you come from India?", "highlight": ["Kommst"]},
-              {"speaker": "Arjun", "avatar": "man", "de": "Ja, ich komme aus Mumbai. Sprichst du Englisch?", "en": "Yes, I come from Mumbai. Do you speak English?", "highlight": ["Sprichst"]},
-              {"speaker": "Lisa", "avatar": "woman", "de": "Ja, ein bisschen. Wohnst du in Berlin?", "en": "Yes, a little. Do you live in Berlin?", "highlight": ["Wohnst"]},
-              {"speaker": "Arjun", "avatar": "man", "de": "Nein, ich wohne in Potsdam. Und du? Lernst du auch Deutsch?", "en": "No, I live in Potsdam. And you? Are you learning German too?", "highlight": ["Lernst"]},
-              {"speaker": "Lisa", "avatar": "woman", "de": "Nein, ich bin Lehrerin hier!", "en": "No, I'm a teacher here!", "highlight": []}
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Hallo! Bist du neu hier?", "en": "Hi! Are you new here?", "highlight": ["Bist"]},
+              {"speaker": "Arjun", "voice": "male", "avatar": "man", "de": "Ja, ich bin neu. Ich heiße Arjun.", "en": "Yes, I'm new. My name is Arjun.", "highlight": []},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Kommst du aus Indien?", "en": "Do you come from India?", "highlight": ["Kommst"]},
+              {"speaker": "Arjun", "voice": "male", "avatar": "man", "de": "Ja, ich komme aus Mumbai. Sprichst du Englisch?", "en": "Yes, I come from Mumbai. Do you speak English?", "highlight": ["Sprichst"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Ja, ein bisschen. Wohnst du in Berlin?", "en": "Yes, a little. Do you live in Berlin?", "highlight": ["Wohnst"]},
+              {"speaker": "Arjun", "voice": "male", "avatar": "man", "de": "Nein, ich wohne in Potsdam. Und du? Lernst du auch Deutsch?", "en": "No, I live in Potsdam. And you? Are you learning German too?", "highlight": ["Lernst"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Nein, ich bin Lehrerin hier!", "en": "No, I'm a teacher here!", "highlight": []}
             ]
           }
         ],
@@ -876,11 +876,11 @@
           "type": "dialogue",
           "title_en": "Meeting at the station",
           "lines": [
-            {"speaker": "Tom", "avatar": "man", "de": "Hallo! Bist du Lena?", "en": "Hi! Are you Lena?", "highlight": ["Bist"]},
-            {"speaker": "Lena", "avatar": "woman", "de": "Ja! Und du bist Tom, oder?", "en": "Yes! And you are Tom, right?", "highlight": []},
-            {"speaker": "Tom", "avatar": "man", "de": "Ja. Wohnst du auch hier in Köln?", "en": "Yes. Do you live here in Cologne too?", "highlight": ["Wohnst"]},
-            {"speaker": "Lena", "avatar": "woman", "de": "Nein, ich wohne in Bonn. Arbeitest du in Köln?", "en": "No, I live in Bonn. Do you work in Cologne?", "highlight": ["Arbeitest"]},
-            {"speaker": "Tom", "avatar": "man", "de": "Ja, ich arbeite hier.", "en": "Yes, I work here.", "highlight": []}
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Hallo! Bist du Lena?", "en": "Hi! Are you Lena?", "highlight": ["Bist"]},
+            {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Ja! Und du bist Tom, oder?", "en": "Yes! And you are Tom, right?", "highlight": []},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Ja. Wohnst du auch hier in Köln?", "en": "Yes. Do you live here in Cologne too?", "highlight": ["Wohnst"]},
+            {"speaker": "Lena", "voice": "female", "avatar": "woman", "de": "Nein, ich wohne in Bonn. Arbeitest du in Köln?", "en": "No, I live in Bonn. Do you work in Cologne?", "highlight": ["Arbeitest"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Ja, ich arbeite hier.", "en": "Yes, I work here.", "highlight": []}
           ]
         }
       ]

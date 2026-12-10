@@ -20,14 +20,18 @@ from app.adapters.tts.audio_cache import AudioCache, voice_configuration
 from app.adapters.tts.usage_log import TtsUsageLog
 from app.domain.audio_settings import (
     DEFAULT_PERSONA,
+    FEMALE_DIALOGUE_PERSONAS,
     GOOGLE_PERSONAS,
+    MALE_DIALOGUE_PERSONAS,
     AudioChoices,
     AudioChoicesUpdate,
     AudioOption,
     AudioOptions,
     AudioSettingsView,
+    DialogueRole,
     PersonaOption,
     SttChoice,
+    dialogue_persona,
     persona_from_voice,
 )
 from app.ports.speech import MultilingualSpeaker, SpeechToText
@@ -73,7 +77,13 @@ def default_choices(settings: Settings) -> AudioChoices:
     return AudioChoices(
         stt=settings.stt_backend,
         google_persona=persona,
+        female_persona=settings.google_tts_persona_female,
+        male_persona=settings.google_tts_persona_male,
     )
+
+
+def _persona_options(names: tuple[str, ...]) -> list[PersonaOption]:
+    return [PersonaOption(value=name, label=name) for name in names]
 
 
 class AudioRuntime:
@@ -95,6 +105,8 @@ class AudioRuntime:
         self._switch_lock = threading.Lock()
         self._stt_switching: SttChoice | None = None
         self._state: AudioState | None = None
+        self._persona_voices: dict[str, tuple[MultilingualSpeaker, AudioCache]] = {}
+        self._persona_lock = threading.Lock()
 
     @property
     def state(self) -> AudioState:
@@ -123,6 +135,33 @@ class AudioRuntime:
         except Exception:  # startup boundary: log it, keep the rest of the app available
             logger.exception("Could not build the %s; the feature is disabled", what)
             return None
+
+    # -- voices ------------------------------------------------------------------------------
+
+    def voice(
+        self, role: DialogueRole, variant: int
+    ) -> tuple[MultilingualSpeaker | None, AudioCache]:
+        """The speaker and cache for a narrator or dialogue voice; the speaker is ``None`` when
+        it cannot be built (no credentials). Blocking the first time a persona is used."""
+        state = self.state
+        if role == "narrator":
+            return state.speaker, state.cache
+        if state.speaker is None:
+            return None, state.cache
+        persona = dialogue_persona(role, variant, state.choices)
+        with self._persona_lock:
+            if persona not in self._persona_voices:
+                settings = self._base.model_copy(
+                    update={
+                        "google_tts_voice_de": f"de-DE-Chirp3-HD-{persona}",
+                        "google_tts_voice_en": f"en-US-Chirp3-HD-{persona}",
+                    }
+                )
+                speaker = self._try_build(f"{persona} speaker", self._speaker_factory, settings)
+                if speaker is None:
+                    return None, state.cache
+                self._persona_voices[persona] = (speaker, self._make_cache(settings))
+            return self._persona_voices[persona]
 
     # -- settings ----------------------------------------------------------------------------
 
@@ -177,6 +216,8 @@ class AudioRuntime:
                 stt=stt_options,
                 tts=self._tts_option(),
                 google_personas=self._personas(),
+                female_personas=_persona_options(FEMALE_DIALOGUE_PERSONAS),
+                male_personas=_persona_options(MALE_DIALOGUE_PERSONAS),
             ),
             stt_switching=self._stt_switching,
         )

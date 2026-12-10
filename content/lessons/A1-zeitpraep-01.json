@@ -436,6 +436,7 @@
             "lines": [
               {
                 "speaker": "Anna",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Hast du am Samstag Zeit?",
                 "en": "Do you have time on Saturday?",
@@ -443,6 +444,7 @@
               },
               {
                 "speaker": "Ben",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Nein, ich arbeite am Samstag. Aber am Sonntag habe ich Zeit.",
                 "en": "No, I work on Saturday. But I have time on Sunday.",
@@ -450,6 +452,7 @@
               },
               {
                 "speaker": "Anna",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Super! Spielen wir am Sonntag Tennis?",
                 "en": "Great! Shall we play tennis on Sunday?",
@@ -457,6 +460,7 @@
               },
               {
                 "speaker": "Ben",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Ja, gern! Um wie viel Uhr?",
                 "en": "Yes, I'd love to! What time?",
@@ -464,6 +468,7 @@
               },
               {
                 "speaker": "Anna",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Um zehn Uhr. Am Nachmittag ist es zu warm.",
                 "en": "At ten o'clock. In the afternoon it's too warm.",
@@ -471,6 +476,7 @@
               },
               {
                 "speaker": "Ben",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Gut. Bis Sonntag!",
                 "en": "Good. See you on Sunday!",
@@ -850,6 +856,7 @@
           "lines": [
             {
               "speaker": "Lisa",
+              "voice": "female",
               "avatar": "woman",
               "de": "Hast du am Donnerstag Zeit?",
               "en": "Do you have time on Thursday?",
@@ -857,6 +864,7 @@
             },
             {
               "speaker": "Max",
+              "voice": "male",
               "avatar": "man",
               "de": "Am Donnerstag nicht, aber am Freitag.",
               "en": "Not on Thursday, but on Friday.",
@@ -864,6 +872,7 @@
             },
             {
               "speaker": "Lisa",
+              "voice": "female",
               "avatar": "woman",
               "de": "Gut. Um wie viel Uhr?",
               "en": "Good. What time?",
@@ -871,6 +880,7 @@
             },
             {
               "speaker": "Max",
+              "voice": "male",
               "avatar": "man",
               "de": "Um halb sieben.",
               "en": "At half past six.",
@@ -878,6 +888,7 @@
             },
             {
               "speaker": "Lisa",
+              "voice": "female",
               "avatar": "woman",
               "de": "Super, bis Freitag!",
               "en": "Great, see you on Friday!",

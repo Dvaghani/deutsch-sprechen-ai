@@ -218,22 +218,25 @@
             "lines": [
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Lukas, steh bitte auf! Es ist schon sieben Uhr.",
                 "en": "Lukas, get up, please! It's already seven o'clock.",
                 "highlight": ["steh", "auf"]
               },
-              {"speaker": "Lukas", "avatar": "boy", "de": "Ich bin so müde ...", "en": "I'm so tired ...", "highlight": []},
+              {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Ich bin so müde ...", "en": "I'm so tired ...", "highlight": []},
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Komm, trink einen Kakao und iss ein Brot.",
                 "en": "Come on, drink a hot chocolate and eat a sandwich.",
                 "highlight": ["Komm", "trink", "iss"]
               },
-              {"speaker": "Lukas", "avatar": "boy", "de": "Wo ist mein Buch?", "en": "Where is my book?", "highlight": []},
+              {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Wo ist mein Buch?", "en": "Where is my book?", "highlight": []},
               {
                 "speaker": "Mama",
+                "voice": "female",
                 "avatar": "woman",
                 "de": "Hier. Und nimm auch deinen Schlüssel mit!",
                 "en": "Here. And take your key with you too!",
@@ -241,13 +244,14 @@
               },
               {
                 "speaker": "Papa",
+                "voice": "male",
                 "avatar": "man",
                 "de": "Lukas, Lena, seid bitte leise! Das Baby schläft.",
                 "en": "Lukas, Lena, please be quiet! The baby is sleeping.",
                 "highlight": ["seid"]
               },
-              {"speaker": "Lukas", "avatar": "boy", "de": "Okay. Tschüss!", "en": "Okay. Bye!", "highlight": []},
-              {"speaker": "Mama", "avatar": "woman", "de": "Tschüss! Fahr vorsichtig mit dem Fahrrad!", "en": "Bye! Ride your bike carefully!", "highlight": ["Fahr"]}
+              {"speaker": "Lukas", "voice": "male", "avatar": "boy", "de": "Okay. Tschüss!", "en": "Okay. Bye!", "highlight": []},
+              {"speaker": "Mama", "voice": "female", "avatar": "woman", "de": "Tschüss! Fahr vorsichtig mit dem Fahrrad!", "en": "Bye! Ride your bike carefully!", "highlight": ["Fahr"]}
             ]
           }
         ],
@@ -555,22 +559,25 @@
           "lines": [
             {
               "speaker": "Frau Klein",
+              "voice": "female",
               "avatar": "woman_teacher",
               "de": "Guten Morgen! Macht bitte die Bücher auf!",
               "en": "Good morning! Please open your books!",
               "highlight": ["Macht", "auf"]
             },
-            {"speaker": "Max", "avatar": "boy", "de": "Frau Klein, ich habe kein Buch.", "en": "Mrs Klein, I don't have a book.", "highlight": []},
+            {"speaker": "Max", "voice": "male", "avatar": "boy", "de": "Frau Klein, ich habe kein Buch.", "en": "Mrs Klein, I don't have a book.", "highlight": []},
             {
               "speaker": "Frau Klein",
+              "voice": "female",
               "avatar": "woman_teacher",
               "de": "Kein Problem. Lies mit Lena zusammen!",
               "en": "No problem. Read together with Lena!",
               "highlight": ["Lies"]
             },
-            {"speaker": "Lena", "avatar": "girl", "de": "Hier, Max. Seite zwanzig.", "en": "Here, Max. Page twenty.", "highlight": []},
+            {"speaker": "Lena", "voice": "female", "avatar": "girl", "de": "Hier, Max. Seite zwanzig.", "en": "Here, Max. Page twenty.", "highlight": []},
             {
               "speaker": "Frau Klein",
+              "voice": "female",
               "avatar": "woman_teacher",
               "de": "Gut. Lest bitte den Text und schreibt drei Fragen!",
               "en": "Good. Please read the text and write three questions!",

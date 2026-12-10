@@ -1,6 +1,7 @@
 import { createContext, useContext } from "react";
 
 import type { AudioPlayOutcome, AudioPlayRequest } from "../audio/audioController";
+import { sayVoiceKey, type SayVoice } from "../domain/dialogueVoices";
 
 export interface AudioPlaybackContextValue {
   /** True when mounted inside AudioPlaybackProvider (enables shared global controller). */
@@ -16,7 +17,16 @@ export interface AudioPlaybackContextValue {
   /** Play any audio clip exclusively through the single global controller. */
   readonly playClip: (request: AudioPlayRequest) => Promise<AudioPlayOutcome>;
   /** Play a German sentence/word via GET /api/say?lang=de&text=... (replaces current sound, toggles off if same). */
-  readonly playGerman: (text: string) => Promise<void>;
+  readonly playGerman: (text: string, voice?: SayVoice) => Promise<void>;
+  /**
+   * Play German lines one after the other, each in its own voice, through the same controller
+   * (so Stop, Escape and any other clip stop it). ``ownerId(index)`` is the id the controller
+   * reports while line ``index`` is loading or playing.
+   */
+  readonly playGermanSequence: (
+    lines: readonly SequenceLine[],
+    ownerId: (index: number) => string,
+  ) => Promise<void>;
   /**
    * Play mixed-language speech markup via POST /api/speech (e.g. tutor reply).
    * Returns true if playback started or was intentionally stopped/superseded, false on error.
@@ -32,12 +42,17 @@ export interface AudioPlaybackContextValue {
   readonly clearAudioCache: () => void;
 }
 
+export interface SequenceLine {
+  readonly text: string;
+  readonly voice?: SayVoice;
+}
+
 export function normalizeSayText(text: string): string {
   return text.trim().replace(/\s+/g, " ");
 }
 
-export function germanAudioId(text: string): string {
-  return `say:de:${normalizeSayText(text)}`;
+export function germanAudioId(text: string, voice?: SayVoice): string {
+  return `say:de:${sayVoiceKey(voice)}${normalizeSayText(text)}`;
 }
 
 const NOOP_CONTEXT: AudioPlaybackContextValue = {
@@ -48,6 +63,7 @@ const NOOP_CONTEXT: AudioPlaybackContextValue = {
   usageVersion: 0,
   playClip: () => Promise.resolve("aborted"),
   playGerman: () => Promise.resolve(),
+  playGermanSequence: () => Promise.resolve(),
   playSpeechMarkup: () => Promise.resolve(false),
   stopAll: () => undefined,
   supportsOutputSelection: false,
