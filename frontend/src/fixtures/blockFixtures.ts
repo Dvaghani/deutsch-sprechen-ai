@@ -1,18 +1,17 @@
 /**
- * Typed realistic fixture data for every block type in content/BLOCKS.md,
- * used by the #/gallery preview page and block tests.
+ * Typed realistic fixture data for every block type in content/BLOCKS.md, used by block tests.
  */
 
 import type { Block } from "../domain/schemas";
 
-export interface BlockGalleryEntry {
+export interface BlockFixture {
   readonly id: string;
   readonly title: string;
   readonly description: string;
   readonly block: Block;
 }
 
-export const BLOCK_GALLERY_ENTRIES: readonly BlockGalleryEntry[] = [
+export const BLOCK_FIXTURES: readonly BlockFixture[] = [
   {
     id: "noun_card",
     title: "noun_card",

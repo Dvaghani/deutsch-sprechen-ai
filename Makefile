@@ -1,5 +1,5 @@
 # Environment defaults: the drive holding the repo is exFAT (no symlinks), so the venv
-# and the uv cache (which also uses symlinks) live on the internal disk. See docs/adr/0001-venv-on-internal-disk.md.
+# and the uv cache (which also uses symlinks) live on the internal disk.
 # Run make from the repo root (or `make -C <repo>`). $(CURDIR) is used because make cannot
 # split paths that contain spaces.
 ROOT := $(CURDIR)
@@ -61,7 +61,7 @@ app: migrate content-load
 narration-audio:
 	cd "$(ROOT)" && uv run python backend/scripts/narration_audio.py $(ARGS)
 
-# Speech test (Phase 1). Extra arguments: make roundtrip ARGS="--stt whisper --once"
+# Speech test. Extra arguments: make roundtrip ARGS="--stt whisper --once"
 # make models downloads only faster-whisper small and the phoneme CTC model.
 # roundtrip and speak call Google text-to-speech: they are billed.
 models:
@@ -105,11 +105,11 @@ live-roundtrip:
 test-integration:
 	cd "$(ROOT)" && uv run pytest -m integration
 
-# Create or update the database (Phase 3). URL: TUTOR_DATABASE_URL, default <repo>/data/tutor.db.
+# Create or update the database. URL: TUTOR_DATABASE_URL, default <repo>/data/tutor.db.
 migrate:
 	cd "$(ROOT)" && uv run alembic -c backend/alembic.ini upgrade head
 
-# Content pipeline (Phase 4): validate content/ and mirror it into the database.
+# Content pipeline: validate content/ and mirror it into the database.
 content-check:
 	cd "$(ROOT)" && uv run python backend/scripts/content_check.py $(ARGS)
 

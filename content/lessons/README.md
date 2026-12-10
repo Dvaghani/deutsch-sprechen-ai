@@ -2,7 +2,7 @@
 
 One file per lesson: `content/lessons/<lesson_id>.json`, shaped as
 `{"lesson": <Lesson>, "exercises": [<Exercise>, ...]}`, where `Lesson` and `Exercise` are the
-schemas in `docs/SPEC.md` ("JSON schemas") and `backend/app/domain/schemas.py`. These files are
+schemas in `backend/app/domain/schemas.py`. These files are
 generated in a Claude Code session, reviewed, and checked with `make content-check`.
 
 **Read `content/BLOCKS.md` first.** It lists the lesson size rules, a short guide to composing a

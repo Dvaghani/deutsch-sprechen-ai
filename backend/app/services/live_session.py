@@ -1396,7 +1396,7 @@ class LiveSessionService:
                     updated_pat = record_error(existing_pat, err, today)
                     pat_repo.save(learner_id, updated_pat)
 
-            # 2. Update skill mastery with Phase 3 domain logic.
+            # 2. Update skill mastery.
             if practice_outcome is not None:
                 existing_skill = skill_repo.get(
                     learner_id, practice_outcome.skill_id
@@ -1404,7 +1404,7 @@ class LiveSessionService:
                 updated_skill = apply_outcome(existing_skill, practice_outcome, today)
                 skill_repo.save(learner_id, updated_skill)
 
-            # 3. Also record drill exercise result in Phase 5 progress tables when scored.
+            # 3. Also record the drill exercise result in the progress tables when scored.
             if (
                 item is not None
                 and item.exercise_id is not None

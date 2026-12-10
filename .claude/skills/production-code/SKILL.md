@@ -47,6 +47,7 @@ The goal is code a senior engineer would approve in review without changes: corr
 - Unit tests are fast, deterministic and offline. Use fakes that implement the ports; don't mock private internals.
 - Integration tests that need real models, network or hardware get a marker and are skipped by default.
 - Test names describe behaviour, e.g. `test_pattern_resolves_after_three_correct_sessions`.
+- Tests pass the same way on every machine and in CI: never depend on directory listing order, timezone, locale, the current date or machine speed. Sort listings, inject the clock, and give long UI flows an explicit timeout.
 - Cover the edges: empty input, Unicode (umlauts, ß, emoji), boundaries, invalid input, timeouts, duplicate calls.
 - Anything that depends on an LLM or ML model also gets an **eval set**: fixed inputs with expected properties, run as a script that reports a score. Re-run it after changing a prompt or model.
 
@@ -89,20 +90,18 @@ The goal is code a senior engineer would approve in review without changes: corr
 - Small components and local state first. Every data view handles loading, error and empty states.
 - Vitest and Testing Library. Accessible by default: labels, keyboard use, visible focus.
 
-**Rust**
-- `cargo fmt`, `cargo clippy -- -D warnings`, `thiserror` in libraries and `anyhow` in binaries, no `unwrap()` or `expect()` outside tests and provably safe cases.
-
 ## Project hygiene
 
 - One `check` command (Makefile, justfile or script) runs format check, lint, type check and tests for the whole repo.
 - README covers what the project is, setup, run and test commands, and is kept working.
 - `CLAUDE.md` records commands, layout and conventions; update it when they change.
 - When committing (only when asked): small logical commits with Conventional Commit messages.
-- Record a real choice between alternatives as a short ADR in `docs/adr/`.
+- Record a real choice between alternatives as one row in the "Fixed decisions" table of `CLAUDE.md`, with the reason in a few words. No separate design documents.
 
 ## Never do
 
 - Claim tests or checks pass without running them.
+- Push to a branch that deploys (here `main`) without a passing `make check`.
 - Weaken or delete a test to make it pass, or skip a type error with an ignore comment without a reason.
 - Catch-and-ignore exceptions, or return fake success.
 - Hard-code secrets, file paths from one machine, or magic numbers without a named constant.

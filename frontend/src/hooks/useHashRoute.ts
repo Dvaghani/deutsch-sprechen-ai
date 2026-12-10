@@ -11,8 +11,7 @@ export type AppRoute =
       readonly lessonId: string;
       readonly startOver?: boolean;
       readonly mode?: LessonEntryMode;
-    }
-  | { readonly view: "gallery" };
+    };
 
 const DEFAULT_LEVEL: CefrLevel = "A1";
 
@@ -20,9 +19,6 @@ export function parseHashRoute(hash: string): AppRoute {
   const cleaned = hash.replace(/^#\/?/, "").trim();
   if (cleaned === "" || cleaned === "/") {
     return { view: "catalog", level: DEFAULT_LEVEL };
-  }
-  if (cleaned === "gallery") {
-    return { view: "gallery" };
   }
   if (cleaned.startsWith("level/")) {
     const rawLevel = decodeURIComponent(cleaned.slice("level/".length));
@@ -64,8 +60,6 @@ export function formatHashRoute(route: AppRoute): string {
       const query = params.toString();
       return query.length > 0 ? `${base}?${query}` : base;
     }
-    case "gallery":
-      return "#/gallery";
   }
 }
 

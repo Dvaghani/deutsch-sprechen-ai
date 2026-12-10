@@ -57,7 +57,7 @@ describe("App shell", () => {
     window.location.hash = "";
   });
 
-  it("renders level picker, progress bars, slides-then-exercises workspace, tutor panel, and block gallery", async () => {
+  it("renders level picker, progress bars, slides-then-exercises workspace and tutor panel", async () => {
     const fetchMock = vi.fn<typeof fetch>((input) => {
       const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
       if (url === "/api/lessons?level=A1") {
@@ -169,12 +169,9 @@ describe("App shell", () => {
     fireEvent.click(screen.getByRole("button", { name: "Start exercises" }));
     expect(await screen.findByText("Translate: I see the dog.")).toBeInTheDocument();
 
-    // Return to catalog, then navigate to Block Gallery to render all 12 blocks.
+    // Back to the catalog.
     fireEvent.click(screen.getByRole("button", { name: "Lessons" }));
-    fireEvent.click(await screen.findByRole("link", { name: "Block Gallery" }));
-    expect(
-      await screen.findByRole("heading", { name: "Lesson Block Gallery" }),
-    ).toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: /Start live lesson/ })).toBeInTheDocument();
   });
 
   it("displays an error alert when the lesson list fails Zod validation", async () => {

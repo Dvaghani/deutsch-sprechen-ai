@@ -1,5 +1,5 @@
 /**
- * Typed HTTP API client for the Phase 5 backend contract.
+ * Typed HTTP API client for the backend.
  *
  * Every JSON response is validated at the boundary with Zod.
  * Network calls enforce a bounded timeout and support caller cancellation.

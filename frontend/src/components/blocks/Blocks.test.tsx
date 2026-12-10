@@ -1,12 +1,11 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
-import { BLOCK_GALLERY_ENTRIES } from "../../fixtures/blockGalleryFixture";
-import { BlockGallery } from "../BlockGallery";
+import { BLOCK_FIXTURES } from "../../fixtures/blockFixtures";
 import { BlockRenderer } from "./BlockRenderer";
 
 function getFixtureBlock(id: string) {
-  const entry = BLOCK_GALLERY_ENTRIES.find((item) => item.id === id);
+  const entry = BLOCK_FIXTURES.find((item) => item.id === id);
   if (entry === undefined) {
     throw new Error(`Missing fixture for ${id}`);
   }
@@ -131,15 +130,5 @@ describe("Block component library (all 12 types)", () => {
     expect(
       screen.getByText("Only masculine changes in the accusative: der, ein and kein gain an -en."),
     ).toBeInTheDocument();
-  });
-
-  it("renders all 12 blocks in BlockGallery and toggles active cue states", () => {
-    const { container } = render(<BlockGallery />);
-    expect(screen.getByRole("heading", { name: "Lesson Block Gallery" })).toBeInTheDocument();
-    expect(container.querySelectorAll("[data-block-type]")).toHaveLength(12);
-
-    const toggleAll = screen.getByRole("button", { name: "Highlight all cues" });
-    fireEvent.click(toggleAll);
-    expect(container.querySelectorAll('[data-active="true"]')).toHaveLength(12);
   });
 });

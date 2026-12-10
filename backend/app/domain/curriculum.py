@@ -1,4 +1,4 @@
-"""Curriculum item model. Content files arrive in Phase 4; the planner takes a sequence of these."""
+"""Curriculum item model; the planner takes a sequence of these (from ``content/skills/``)."""
 
 from typing import Annotated
 

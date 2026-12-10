@@ -1,4 +1,4 @@
-# Backend image for the public deployment (see docs/adr/0007-public-beta-hosting.md).
+# Backend image for the public deployment.
 # The front end is built and hosted by Vercel; this image serves only the API.
 # Speech models are not baked in: deploy/entrypoint.sh downloads them once into the /app/models
 # volume, so image pulls stay small.

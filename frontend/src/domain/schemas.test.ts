@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { BLOCK_GALLERY_ENTRIES } from "../fixtures/blockGalleryFixture";
+import { BLOCK_FIXTURES } from "../fixtures/blockFixtures";
 import {
   BlockSchema,
   ExerciseCheckResponseSchema,
@@ -33,7 +33,7 @@ function validLessonBundle() {
             },
           ],
           say_it: "Ich habe einen Hund.",
-          blocks: BLOCK_GALLERY_ENTRIES.map((entry) => entry.block),
+          blocks: BLOCK_FIXTURES.map((entry) => entry.block),
           narration: {
             steps: [
               { say: "Look at this sentence.", cue: { target: "title" } },

@@ -1,6 +1,6 @@
 /**
  * Zod schemas and TypeScript types mirroring content/schema/lesson-bundle.schema.json
- * and the Phase 5 REST API contract.
+ * and the backend REST API.
  */
 
 import { z } from "zod";
@@ -771,7 +771,7 @@ export const LexiconSchema = z.strictObject({
 });
 export type Lexicon = z.infer<typeof LexiconSchema>;
 
-// --- Live Conversational Tutor (Phase 6) Schemas ---------------------------------------------
+// --- Live Conversational Tutor Schemas -------------------------------------------------------
 
 export const LivePhaseSchema = z.enum([
   "warmup",

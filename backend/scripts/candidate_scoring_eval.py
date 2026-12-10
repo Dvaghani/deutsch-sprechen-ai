@@ -1,7 +1,7 @@
 """Pick what the learner said from [spoken, corrected] by scoring both against the audio.
 
 The scorer is the wav2vec2 espeak-phoneme CTC model (no language model), the drill-answer
-verifier chosen in docs/adr/0002-stt-and-drill-verification.md. Sets:
+verifier. Sets:
 
 Set A: the learner's real clips (spoken sentence expected).
 Set B: the learner's real ``NN-correct.wav`` clips (corrected sentence expected): the control

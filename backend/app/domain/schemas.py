@@ -168,7 +168,7 @@ class Exercise(DomainModel):
     prompt_de: Text | None = None
     expected: tuple[Text, ...] = ()
     # Answers learners typically give that are wrong; the drill checker scores them against
-    # ``expected`` (see docs/adr/0003).
+    # ``expected``.
     wrong_answers: tuple[Text, ...] = ()
     accept_rule: Text | None = None
     hint_en: Text | None = None

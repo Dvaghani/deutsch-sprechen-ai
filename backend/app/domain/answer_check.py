@@ -1,7 +1,7 @@
 """Rule for checking a typed exercise answer against the expected answers. Pure logic.
 
-Phase 6 adds an LLM mistake engine for open answers; it plugs in after this exact-match check, so
-this function stays small and only answers "is it one of the accepted answers?".
+The LLM mistake engine for open answers runs after this exact-match check, so this function stays
+small and only answers "is it one of the accepted answers?".
 """
 
 from collections.abc import Sequence

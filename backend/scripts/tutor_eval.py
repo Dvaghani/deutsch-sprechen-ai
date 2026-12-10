@@ -1,4 +1,4 @@
-"""Run the Phase 6 live-tutor evaluation scenarios (``eval/tutor/scenarios.json``).
+"""Run the live-tutor evaluation scenarios (``eval/tutor/scenarios.json``).
 
 Defaults to a deterministic offline fake LLM so it can run in CI or without GCP billing.
 Pass ``--live`` to run against the configured live LLM (``TUTOR_LIVE_LLM_BACKEND``; the CLIs use

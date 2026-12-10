@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 
 import { defaultApiClient, type ApiClient } from "./api/client";
 import { AudioSettingsButton } from "./components/AudioSettingsButton";
-import { BlockGallery } from "./components/BlockGallery";
 import { SourceCodeLink } from "./components/SourceCodeLink";
 import { LessonCatalogView } from "./components/LessonCatalogView";
 import { LessonWorkspaceView, type ThemeMode } from "./components/LessonWorkspaceView";
@@ -48,13 +47,8 @@ function AppContent({
   const audio = useAudioPlayback();
   const { stopAll: stopAllAudio } = audio;
 
-  // Stop all audio whenever the top-level route changes (e.g. leaving a lesson or gallery).
-  const routeKey =
-    route.view === "lesson"
-      ? `lesson:${route.lessonId}`
-      : route.view === "catalog"
-        ? `catalog:${route.level}`
-        : "gallery";
+  // Stop all audio whenever the top-level route changes (e.g. leaving a lesson).
+  const routeKey = route.view === "lesson" ? `lesson:${route.lessonId}` : `catalog:${route.level}`;
   useEffect(() => {
     stopAllAudio();
   }, [routeKey, stopAllAudio]);
@@ -84,28 +78,14 @@ function AppContent({
               <GlobalAudioStopButton />
               <a
                 href="#/level/A1"
-                className={`app-nav__link${route.view !== "gallery" ? " app-nav__link--active" : ""}`}
-                aria-current={route.view !== "gallery" ? "page" : undefined}
+                className="app-nav__link app-nav__link--active"
+                aria-current="page"
                 onClick={(event) => {
                   event.preventDefault();
-                  navigate({
-                    view: "catalog",
-                    level: route.view === "catalog" ? route.level : "A1",
-                  });
+                  navigate({ view: "catalog", level: route.level });
                 }}
               >
                 Lessons
-              </a>
-              <a
-                href="#/gallery"
-                className={`app-nav__link${route.view === "gallery" ? " app-nav__link--active" : ""}`}
-                aria-current={route.view === "gallery" ? "page" : undefined}
-                onClick={(event) => {
-                  event.preventDefault();
-                  navigate({ view: "gallery" });
-                }}
-              >
-                Block Gallery
               </a>
               <AudioSettingsButton apiClient={apiClient} />
               <SourceCodeLink />
@@ -166,8 +146,6 @@ function AppContent({
             }}
           />
         ) : null}
-
-        {route.view === "gallery" ? <BlockGallery /> : null}
       </main>
     </div>
   );

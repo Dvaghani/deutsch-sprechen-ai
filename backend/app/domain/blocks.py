@@ -2,9 +2,9 @@
 
 A block is one interactive or visual element of a slide or exercise (a noun card, a case table, an
 animated word-order sentence, a dialogue, ...). Lessons only name a block and give its props; the
-React components that draw them come in Phase 5. Whatever the front end needs to compute (table
-cells, the diff of a ``transform``) is derived from the props there, so the props stay small and
-cannot contradict built-in grammar data.
+React components in `frontend/src/components/blocks/` draw them. Whatever the front end needs to
+compute (table cells, the diff of a ``transform``) is derived from the props there, so the props
+stay small and cannot contradict built-in grammar data.
 
 The class docstrings and the ``*_EXAMPLE`` constants feed ``content/BLOCKS.md`` (see
 ``domain.blocks_catalog``), the reference the lesson-generating AI works from. Every example is

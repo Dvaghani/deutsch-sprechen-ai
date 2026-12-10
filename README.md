@@ -4,6 +4,9 @@ A speaking-first AI German tutor. You learn German by talking: a live tutor teac
 a spoken conversation, listens to your answers, corrects you gently and remembers the mistakes you
 keep making so they come back in the next session.
 
+**Try it:** [deutsch-sprechen-ai.vercel.app](https://deutsch-sprechen-ai.vercel.app/), free while
+the beta lasts, with daily limits per visitor. You need a microphone.
+
 > **Status:** early and under active development. The curriculum covers **A1** (37 lessons) and the
 > tutor explains in English. Expect rough edges and breaking changes.
 
@@ -74,10 +77,12 @@ when the browser asks. For development with hot reload, run `make dev-backend` a
 | Setting | Use | Notes |
 | --- | --- | --- |
 | `TUTOR_LLM_BACKEND=claude_code` (default) | local use | Calls the `claude` CLI, signed in with your own plan. Streams, first words after about 1 s |
-| `TUTOR_LLM_BACKEND=groq` | servers, or no Claude plan | Set `GROQ_API_KEY`. Each reply arrives whole in under a second. The free tier (about 1000 requests a day, 8000 tokens a minute) is enough for one learner |
+| `TUTOR_LLM_BACKEND=groq` | servers, or no Claude plan | Set `GROQ_API_KEY`. Each reply arrives whole in under a second. The free tier allows about 200,000 tokens a day, roughly 60 tutor turns |
 
-Set `TUTOR_LIVE_LLM_BACKEND` the same way for the live tutor. Other backends (`agy`,
-`gemini_vertex`) are described in the [developer guide](docs/DEVELOPMENT.md#llm-adapter).
+Set `TUTOR_LIVE_LLM_BACKEND` the same way for the live tutor. Two more backends exist: `agy`
+(the Google Antigravity CLI, slow for live use) and `gemini_vertex` (Gemini on Vertex AI, needs a
+paid Google Cloud billing account). Every setting is listed with its default in
+[.env.example](.env.example).
 
 ### Google credentials (voice)
 
@@ -85,7 +90,14 @@ The tutor speaks through Google Cloud Text-to-Speech, which is billed to your ow
 project. Enable the Text-to-Speech API, create a service account key, keep it outside the
 repository and set `GOOGLE_APPLICATION_CREDENTIALS` (or `TUTOR_GOOGLE_CREDENTIALS_FILE`) to its
 path. Audio is generated only when needed and cached in `data/audio-cache/`, so a lesson is
-billed once. Step by step: [Google Cloud speech](docs/DEVELOPMENT.md#google-cloud-speech).
+billed once.
+
+1. In the Google Cloud console, pick a project with billing on and enable the "Cloud
+   Text-to-Speech API" (and "Cloud Speech-to-Text API" if you want Google speech recognition).
+2. Create a service account, create a JSON key for it and save the key outside the repository.
+3. Point `GOOGLE_APPLICATION_CREDENTIALS` at the key file. Set `TUTOR_GOOGLE_PROJECT_ID` if the
+   key has no project id.
+4. Try it: `make speak ARGS='"Listen. {de:Guten Tag.}"'` (billed).
 
 Without credentials the app still runs: the tutor's replies are shown as text, and speech
 recognition stays local.
@@ -100,26 +112,12 @@ drills are then graded from the transcript.
 
 The public beta runs on one Google Compute Engine VM (backend container, SQLite, Caddy with
 HTTPS), with the front end on Vercel and the LLM on Groq. `TUTOR_PUBLIC_MODE=true` gives every
-browser its own anonymous learner and enforces daily limits. Every push to `main` that passes
-`make check` deploys automatically. Setup and costs:
-[docs/adr/0007-public-beta-hosting.md](docs/adr/0007-public-beta-hosting.md); files in
-[deploy/](deploy/), [Dockerfile](Dockerfile) and
-[.github/workflows/ci-deploy.yml](.github/workflows/ci-deploy.yml).
-
-## Documentation
-
-| Document | What is in it |
-| --- | --- |
-| [docs/SPEC.md](docs/SPEC.md) | What the product does and the five data shapes |
-| [docs/PLAN.md](docs/PLAN.md) | Build phases and what each one delivered |
-| [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | Every `make` target and setting: database, content pipeline, speech, LLM, live tutor, evals |
-| [docs/adr/](docs/adr/) | Architecture decisions (speech-to-text, drill verification, voices) |
-| [docs/research/](docs/research/) | Research behind the live tutor |
-| [content/BLOCKS.md](content/BLOCKS.md) | Lesson block catalog for writing new lessons |
+browser its own anonymous learner and enforces daily limits.
 
 ## Contributing
 
-Issues and pull requests are welcome. Before you open a pull request:
+Issues and pull requests are welcome. The engineering rules and every `make` command are in
+[CLAUDE.md](CLAUDE.md). Before you open a pull request:
 
 - run `make check` (formatting, lint, types and tests for backend and front end) and make sure it
   passes;
