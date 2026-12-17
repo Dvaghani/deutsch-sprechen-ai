@@ -1,0 +1,1769 @@
+{
+  "lesson": {
+    "lesson_id": "A2-reflexiv-01",
+    "skill_ids": [
+      "grammar.reflexive_verbs"
+    ],
+    "level": "A2",
+    "goal": "Talk about your routine, feelings and interests with reflexive verbs",
+    "slides": [
+      {
+        "title": "Myself, yourself: the reflexive pronoun",
+        "explanation_en": "A reflexive pronoun refers back to the subject. Ich wasche das Auto: the car gets washed. Ich wasche mich: I wash myself, so the object is the subject itself. Some verbs need this pronoun in German even when English has none.",
+        "examples": [
+          {
+            "de": "Ich wasche das Auto.",
+            "en": "I wash the car.",
+            "highlight": [
+              "das Auto"
+            ]
+          },
+          {
+            "de": "Ich wasche mich.",
+            "en": "I wash myself.",
+            "highlight": [
+              "mich"
+            ]
+          },
+          {
+            "de": "Er wäscht sich.",
+            "en": "He washes himself.",
+            "highlight": [
+              "sich"
+            ]
+          }
+        ],
+        "say_it": "Ich wasche mich.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich wasche das Auto.",
+            "after": "Ich wasche mich.",
+            "label_en": "The object is the subject itself: a reflexive pronoun"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some actions come back to the person who does them. Look at this pair.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here someone washes the car. {de:Ich wasche das Auto.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And here the same person washes themselves. {de:Ich wasche mich.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The pronoun points back to the subject. For he, she and it, that pronoun is always the same short word. {de:Er wäscht sich.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it aloud. {de:Ich wasche mich.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I wash myself?",
+              "expected": [
+                "Ich wasche mich."
+              ],
+              "hint_en": "The pronoun for I as an object."
+            },
+            {
+              "question": "How do you say: He washes himself?",
+              "expected": [
+                "Er wäscht sich."
+              ],
+              "hint_en": "For he, the reflexive pronoun is the short word with s."
+            }
+          ]
+        }
+      },
+      {
+        "title": "mich, dich, sich, uns, euch, sich",
+        "explanation_en": "The reflexive pronouns are mich, dich, sich, uns, euch, sich. They look like the accusative pronouns you know, except in the third person and with polite Sie: er, sie, es, sie (they) and Sie all use sich.",
+        "examples": [
+          {
+            "de": "Er rasiert sich jeden Morgen.",
+            "en": "He shaves every morning.",
+            "highlight": [
+              "sich"
+            ]
+          },
+          {
+            "de": "Wir treffen uns um acht Uhr.",
+            "en": "We're meeting at eight o'clock.",
+            "highlight": [
+              "uns"
+            ]
+          },
+          {
+            "de": "Setzen Sie sich bitte!",
+            "en": "Please sit down!",
+            "highlight": [
+              "sich"
+            ]
+          }
+        ],
+        "say_it": "Wir treffen uns um acht Uhr.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "sich waschen",
+            "en": "to wash (oneself)",
+            "tense": "present",
+            "forms": {
+              "ich": "wasche mich",
+              "du": "wäschst dich",
+              "er_sie_es": "wäscht sich",
+              "wir": "waschen uns",
+              "ihr": "wascht euch",
+              "sie_Sie": "waschen sich"
+            },
+            "highlight": [
+              "er_sie_es",
+              "sie_Sie"
+            ],
+            "irregular_note_en": "er, sie, es, sie (they) and Sie all take sich. waschen also changes its vowel: du wäschst, er wäscht."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Only the third person and polite Sie are special: always sich, never ihn, sie or Sie."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are all six reflexive pronouns. Most of them are the object pronouns you already know.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich wasche mich. Du wäschst dich. Wir waschen uns.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Only the highlighted rows are new. He, she, it, they and polite you all use the same word. {de:Er rasiert sich jeden Morgen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here the pronoun means each other. {de:Wir treffen uns um acht Uhr.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And with polite you. {de:Setzen Sie sich bitte!}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Remember the trick: third person and polite you, always the short word with s.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Repeat after me. {de:Wir treffen uns um acht Uhr.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We're meeting at eight o'clock?",
+              "expected": [
+                "Wir treffen uns um acht Uhr.",
+                "Um acht Uhr treffen wir uns."
+              ],
+              "hint_en": "The pronoun for we."
+            },
+            {
+              "question": "How do you politely say: Please sit down?",
+              "expected": [
+                "Setzen Sie sich bitte!",
+                "Bitte setzen Sie sich!",
+                "Setzen Sie sich bitte."
+              ],
+              "hint_en": "Polite you takes the same pronoun as he."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Your morning routine",
+        "explanation_en": "Many daily routine verbs are reflexive: sich duschen, sich anziehen, sich ausziehen, sich umziehen, sich kämmen, sich rasieren, sich schminken, sich beeilen, sich ausruhen. The pronoun comes right after the conjugated verb, or after the subject pronoun when the verb comes first. A separable prefix still goes to the end.",
+        "examples": [
+          {
+            "de": "Ich dusche mich jeden Morgen.",
+            "en": "I have a shower every morning.",
+            "highlight": [
+              "mich"
+            ]
+          },
+          {
+            "de": "Am Morgen ziehe ich mich schnell an.",
+            "en": "In the morning I get dressed quickly.",
+            "highlight": [
+              "mich",
+              "an"
+            ]
+          },
+          {
+            "de": "Wir müssen uns beeilen.",
+            "en": "We have to hurry.",
+            "highlight": [
+              "uns",
+              "beeilen"
+            ]
+          }
+        ],
+        "say_it": "Am Morgen ziehe ich mich schnell an.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Reflexive verbs for the morning",
+            "items": [
+              {
+                "de": "sich duschen",
+                "en": "to have a shower",
+                "picture": "shower"
+              },
+              {
+                "de": "sich anziehen",
+                "en": "to get dressed",
+                "picture": "t_shirt"
+              },
+              {
+                "de": "sich ausziehen",
+                "en": "to get undressed",
+                "picture": null
+              },
+              {
+                "de": "sich umziehen",
+                "en": "to change clothes",
+                "picture": "dress"
+              },
+              {
+                "de": "sich kämmen",
+                "en": "to comb one's hair",
+                "picture": null
+              },
+              {
+                "de": "sich rasieren",
+                "en": "to shave",
+                "picture": "razor"
+              },
+              {
+                "de": "sich schminken",
+                "en": "to put on make-up",
+                "picture": "lipstick"
+              },
+              {
+                "de": "sich beeilen",
+                "en": "to hurry",
+                "picture": "person_running"
+              },
+              {
+                "de": "sich ausruhen",
+                "en": "to rest",
+                "picture": "couch_and_lamp"
+              }
+            ]
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Am Morgen",
+                "role": "time"
+              },
+              {
+                "text": "ziehe",
+                "role": "verb"
+              },
+              {
+                "text": "ich",
+                "role": "subject"
+              },
+              {
+                "text": "mich",
+                "role": "object"
+              },
+              {
+                "text": "schnell",
+                "role": "manner"
+              },
+              {
+                "text": "an",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 4,
+            "caption_en": "Verb in position 2, then the subject, then the pronoun; the prefix an goes to the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Your morning is full of reflexive verbs. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the first one. {de:Ich dusche mich jeden Morgen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "When a time word comes first, the subject follows the verb, and the pronoun comes right after the subject. The separable prefix still goes last. {de:Am Morgen ziehe ich mich schnell an.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the slots: verb, subject, pronoun, and the prefix at the end.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "With a modal verb, the pronoun stays early and the infinitive goes last. {de:Wir müssen uns beeilen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it aloud. {de:Am Morgen ziehe ich mich schnell an.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We have to hurry?",
+              "expected": [
+                "Wir müssen uns beeilen."
+              ],
+              "hint_en": "Modal verb second, the pronoun next, the infinitive last."
+            },
+            {
+              "question": "How do you say: I get dressed?",
+              "expected": [
+                "Ich ziehe mich an."
+              ],
+              "hint_en": "The prefix goes to the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "mir and dir: with a body part or clothes",
+        "explanation_en": "When the sentence has a second object, such as a body part or a piece of clothing, that object is accusative and the reflexive pronoun becomes dative: mir, dir. Only ich and du change; sich, uns and euch stay the same.",
+        "examples": [
+          {
+            "de": "Ich wasche mir die Hände.",
+            "en": "I wash my hands.",
+            "highlight": [
+              "mir"
+            ]
+          },
+          {
+            "de": "Putzt du dir die Zähne?",
+            "en": "Are you brushing your teeth?",
+            "highlight": [
+              "dir"
+            ]
+          },
+          {
+            "de": "Er kämmt sich die Haare.",
+            "en": "He combs his hair.",
+            "highlight": [
+              "sich"
+            ]
+          }
+        ],
+        "say_it": "Ich wasche mir die Hände.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich wasche mich.",
+            "after": "Ich wasche mir die Hände.",
+            "label_en": "A second object (die Hände): mich becomes mir"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "German says wash to me the hands, not wash my hands. Dative reflexive: mir, dir, sich, uns, euch, sich. Only mir and dir look different."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now the sentence gets a second object, a body part. Watch the pronoun change. {de:Ich wasche mich. Ich wasche mir die Hände.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The hands are the accusative object, so the pronoun moves to the dative. {de:Ich wasche mir die Hände.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "German doesn't say my hands here. It says the hands, and the pronoun shows whose they are.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The same with you, talking to a friend. {de:Putzt du dir die Zähne?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "For he, nothing changes. {de:Er kämmt sich die Haare.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Repeat. {de:Ich wasche mir die Hände.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I wash my hands?",
+              "expected": [
+                "Ich wasche mir die Hände."
+              ],
+              "hint_en": "A second object, so use the dative pronoun."
+            },
+            {
+              "question": "How do you ask a friend: Are you brushing your teeth?",
+              "expected": [
+                "Putzt du dir die Zähne?"
+              ],
+              "hint_en": "The dative pronoun for du."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Feelings and interests: verb + preposition",
+        "explanation_en": "Some verbs are reflexive in German but not in English. Learn them with their preposition: sich interessieren für + accusative; sich freuen auf + accusative (something coming) and sich freuen über + accusative (something here now or already happened); sich erinnern an + accusative; sich bedanken bei + dative, für + accusative; and sich fühlen: Ich fühle mich gut.",
+        "examples": [
+          {
+            "de": "Sie interessiert sich für Musik.",
+            "en": "She is interested in music.",
+            "highlight": [
+              "sich",
+              "für"
+            ]
+          },
+          {
+            "de": "Ich freue mich auf das Wochenende.",
+            "en": "I'm looking forward to the weekend.",
+            "highlight": [
+              "mich",
+              "auf"
+            ]
+          },
+          {
+            "de": "Wir freuen uns über das Geschenk.",
+            "en": "We're happy about the present.",
+            "highlight": [
+              "uns",
+              "über"
+            ]
+          },
+          {
+            "de": "Erinnerst du dich an mich?",
+            "en": "Do you remember me?",
+            "highlight": [
+              "dich",
+              "an"
+            ]
+          }
+        ],
+        "say_it": "Ich freue mich auf das Wochenende.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Learn the whole pattern",
+            "items": [
+              {
+                "de": "sich interessieren für",
+                "en": "to be interested in",
+                "picture": "books"
+              },
+              {
+                "de": "sich freuen auf",
+                "en": "to look forward to",
+                "picture": "party_popper"
+              },
+              {
+                "de": "sich freuen über",
+                "en": "to be happy about",
+                "picture": "wrapped_gift"
+              },
+              {
+                "de": "sich erinnern an",
+                "en": "to remember",
+                "picture": "thinking_face"
+              },
+              {
+                "de": "sich bedanken bei … für",
+                "en": "to thank someone for",
+                "picture": "folded_hands"
+              },
+              {
+                "de": "sich fühlen",
+                "en": "to feel",
+                "picture": "smiling_face"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "freuen auf looks ahead to something coming. freuen über is about something you already have."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These verbs need a pronoun in German, though English has none. Learn each one with its preposition.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Being interested. {de:Sie interessiert sich für Musik.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Looking forward to something that's still coming. {de:Ich freue mich auf das Wochenende.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Being happy about something that's already here. {de:Wir freuen uns über das Geschenk.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Keep those two apart: one looks ahead, one is about now.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "And remembering someone. {de:Erinnerst du dich an mich?}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "Say it aloud. {de:Ich freue mich auf das Wochenende.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'm looking forward to the weekend?",
+              "expected": [
+                "Ich freue mich auf das Wochenende.",
+                "Ich freue mich aufs Wochenende."
+              ],
+              "hint_en": "Looking ahead takes auf."
+            },
+            {
+              "question": "How do you say: She is interested in music?",
+              "expected": [
+                "Sie interessiert sich für Musik."
+              ],
+              "hint_en": "Interested takes für."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Reflexive verbs in the Perfekt",
+        "explanation_en": "Reflexive verbs form the Perfekt with haben, and the pronoun stays early in the sentence: Ich habe mich umgezogen. Careful: umziehen without a pronoun means to move house and takes sein: Ich bin umgezogen.",
+        "examples": [
+          {
+            "de": "Ich habe mich umgezogen.",
+            "en": "I changed my clothes.",
+            "highlight": [
+              "habe",
+              "mich"
+            ]
+          },
+          {
+            "de": "Ich bin umgezogen.",
+            "en": "I moved house.",
+            "highlight": [
+              "bin"
+            ]
+          },
+          {
+            "de": "Wir haben uns gestern getroffen.",
+            "en": "We met yesterday.",
+            "highlight": [
+              "haben",
+              "uns"
+            ]
+          }
+        ],
+        "say_it": "Ich habe mich umgezogen.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich bin mich umgezogen.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich habe mich umgezogen.",
+              "en": "I changed my clothes."
+            },
+            "note_en": "Reflexive verbs take haben in the Perfekt."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "sich umziehen = to change clothes (haben). umziehen = to move house (sein). Same participle, different meaning."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In the past, reflexive verbs always use the helper for to have. The pronoun stays right after the helper. {de:Ich habe mich umgezogen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "That means: I changed my clothes. Now listen without the pronoun. {de:Ich bin umgezogen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "That's a different verb. It means I moved house, and it takes the helper for to be.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "So never mix the two helpers. The reflexive version always takes the helper for to have.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's another one. {de:Wir haben uns gestern getroffen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it aloud. {de:Ich habe mich umgezogen.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I changed my clothes?",
+              "expected": [
+                "Ich habe mich umgezogen."
+              ],
+              "hint_en": "Reflexive verbs take haben."
+            },
+            {
+              "question": "How do you say: We met yesterday?",
+              "expected": [
+                "Wir haben uns gestern getroffen.",
+                "Gestern haben wir uns getroffen."
+              ],
+              "hint_en": "The pronoun stays right after the helper."
+            }
+          ]
+        }
+      },
+      {
+        "title": "A busy morning",
+        "explanation_en": "Paul is going on a school trip to the zoo today, and his mother wants him to hurry. Listen for the reflexive pronouns: accusative mich and dich, and dative dir with an object.",
+        "examples": [
+          {
+            "de": "Ich freue mich so auf den Ausflug!",
+            "en": "I'm so looking forward to the trip!",
+            "highlight": [
+              "freue",
+              "mich"
+            ]
+          }
+        ],
+        "say_it": "Ich freue mich so auf den Ausflug!",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Hurry up, Paul!",
+            "lines": [
+              {
+                "speaker": "Mama",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Paul, beeil dich! Der Bus kommt um halb acht.",
+                "en": "Paul, hurry up! The bus comes at half past seven.",
+                "highlight": [
+                  "beeil dich"
+                ]
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Ich dusche mich noch schnell.",
+                "en": "I'm just having a quick shower.",
+                "highlight": [
+                  "dusche mich"
+                ]
+              },
+              {
+                "speaker": "Mama",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Hast du dir die Zähne geputzt?",
+                "en": "Have you brushed your teeth?",
+                "highlight": [
+                  "dir"
+                ]
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Ja, und jetzt ziehe ich mich an.",
+                "en": "Yes, and now I'm getting dressed.",
+                "highlight": [
+                  "ziehe ich mich an"
+                ]
+              },
+              {
+                "speaker": "Mama",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Zieh dir eine Jacke an. Es ist kalt.",
+                "en": "Put a jacket on. It's cold.",
+                "highlight": [
+                  "Zieh dir"
+                ]
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Okay. Ich freue mich so auf den Ausflug!",
+                "en": "Okay. I'm so looking forward to the trip!",
+                "highlight": [
+                  "freue mich"
+                ]
+              },
+              {
+                "speaker": "Mama",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Wohin fahrt ihr?",
+                "en": "Where are you going?",
+                "highlight": []
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "In den Zoo. Ich interessiere mich sehr für Tiere.",
+                "en": "To the zoo. I'm very interested in animals.",
+                "highlight": [
+                  "interessiere mich"
+                ]
+              },
+              {
+                "speaker": "Mama",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Schön! Und bedank dich bei Frau Weber für den Ausflug.",
+                "en": "Lovely! And thank Mrs Weber for the trip.",
+                "highlight": [
+                  "bedank dich"
+                ]
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Ja, mache ich. Tschüss, Mama!",
+                "en": "Yes, I will. Bye, Mum!",
+                "highlight": []
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "It's a school day, and Paul is late. Listen to his mother.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "She tells him to hurry. {de:Paul, beeil dich! Der Bus kommt um halb acht.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "She asks about his teeth with the dative pronoun, because the teeth are the object. {de:Hast du dir die Zähne geputzt?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Paul is excited. {de:Ich freue mich so auf den Ausflug!}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Find the other reflexive verbs in the chat: interested in animals, and thanking the teacher.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say Paul's line. {de:Ich freue mich so auf den Ausflug!}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you tell a friend: Hurry up!",
+              "expected": [
+                "Beeil dich!"
+              ],
+              "hint_en": "The imperative plus the pronoun for du."
+            },
+            {
+              "question": "How do you say: I'm interested in animals?",
+              "expected": [
+                "Ich interessiere mich für Tiere."
+              ],
+              "hint_en": "Pronoun for I, and the preposition für."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "Use the right preposition with each verb, dative mir and dir when there is a second object, and sich for er, sie, es, sie (they) and Sie.",
+        "examples": [
+          {
+            "de": "Ich freue mich auf das Wochenende.",
+            "en": "I'm looking forward to the weekend.",
+            "highlight": [
+              "auf"
+            ]
+          },
+          {
+            "de": "Ich wasche mir die Hände.",
+            "en": "I wash my hands.",
+            "highlight": [
+              "mir"
+            ]
+          },
+          {
+            "de": "Er interessiert sich für Fußball.",
+            "en": "He is interested in football.",
+            "highlight": [
+              "sich"
+            ]
+          }
+        ],
+        "say_it": "Er interessiert sich für Fußball.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich freue mich für das Wochenende.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich freue mich auf das Wochenende.",
+              "en": "I'm looking forward to the weekend."
+            },
+            "note_en": "Looking forward to something: sich freuen auf."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich wasche mich die Hände.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich wasche mir die Hände.",
+              "en": "I wash my hands."
+            },
+            "note_en": "With a second object (die Hände) the pronoun is dative: mir."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Er interessiert ihn für Fußball.",
+              "en": null
+            },
+            "right": {
+              "de": "Er interessiert sich für Fußball.",
+              "en": "He is interested in football."
+            },
+            "note_en": "For er, sie, es, sie (they) and Sie the reflexive pronoun is always sich."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Three traps. First, the English preposition for doesn't fit here. Looking forward takes a different one.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich freue mich auf das Wochenende.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, with a body part, the pronoun is dative.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Ich wasche mir die Hände.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, for he, the reflexive pronoun is not the normal object pronoun.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen. {de:Er interessiert sich für Fußball.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it correctly. {de:Er interessiert sich für Fußball.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He is interested in football?",
+              "expected": [
+                "Er interessiert sich für Fußball."
+              ],
+              "hint_en": "Always sich for he."
+            },
+            {
+              "question": "How do you say: I'm looking forward to the weekend?",
+              "expected": [
+                "Ich freue mich auf das Wochenende.",
+                "Ich freue mich aufs Wochenende."
+              ],
+              "hint_en": "Looking forward takes auf."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "Reflexive pronouns: mich, dich, sich, uns, euch, sich (polite Sie: sich)",
+      "With a second object (body part, clothes) use dative mir, dir: Ich wasche mir die Hände.",
+      "Learn whole patterns: sich interessieren für, sich freuen auf/über, sich erinnern an, sich bedanken bei ... für",
+      "Reflexive verbs take haben in the Perfekt: Ich habe mich umgezogen.",
+      "umziehen without a pronoun = move house (sein): Ich bin umgezogen."
+    ],
+    "vocab": [
+      {
+        "de": "sich waschen",
+        "en": "to wash (oneself)",
+        "audio": true,
+        "picture": "soap"
+      },
+      {
+        "de": "sich duschen",
+        "en": "to have a shower",
+        "audio": true,
+        "picture": "shower"
+      },
+      {
+        "de": "sich anziehen",
+        "en": "to get dressed",
+        "audio": true,
+        "picture": "t_shirt"
+      },
+      {
+        "de": "sich ausziehen",
+        "en": "to get undressed",
+        "audio": true
+      },
+      {
+        "de": "sich umziehen",
+        "en": "to change clothes",
+        "audio": true,
+        "picture": "dress"
+      },
+      {
+        "de": "umziehen, ist umgezogen",
+        "en": "to move house",
+        "audio": true,
+        "picture": "delivery_truck"
+      },
+      {
+        "de": "sich kämmen",
+        "en": "to comb one's hair",
+        "audio": true
+      },
+      {
+        "de": "sich rasieren",
+        "en": "to shave",
+        "audio": true,
+        "picture": "razor"
+      },
+      {
+        "de": "sich schminken",
+        "en": "to put on make-up",
+        "audio": true,
+        "picture": "lipstick"
+      },
+      {
+        "de": "sich beeilen",
+        "en": "to hurry",
+        "audio": true,
+        "picture": "person_running"
+      },
+      {
+        "de": "sich ausruhen",
+        "en": "to rest",
+        "audio": true,
+        "picture": "couch_and_lamp"
+      },
+      {
+        "de": "sich setzen",
+        "en": "to sit down",
+        "audio": true
+      },
+      {
+        "de": "sich treffen",
+        "en": "to meet",
+        "audio": true,
+        "picture": "handshake"
+      },
+      {
+        "de": "sich fühlen",
+        "en": "to feel",
+        "audio": true,
+        "picture": "smiling_face"
+      },
+      {
+        "de": "sich interessieren für",
+        "en": "to be interested in",
+        "audio": true,
+        "picture": "books"
+      },
+      {
+        "de": "sich freuen auf",
+        "en": "to look forward to",
+        "audio": true,
+        "picture": "party_popper"
+      },
+      {
+        "de": "sich freuen über",
+        "en": "to be happy about",
+        "audio": true,
+        "picture": "wrapped_gift"
+      },
+      {
+        "de": "sich erinnern an",
+        "en": "to remember",
+        "audio": true,
+        "picture": "thinking_face"
+      },
+      {
+        "de": "sich bedanken bei",
+        "en": "to thank (someone)",
+        "audio": true,
+        "picture": "folded_hands"
+      },
+      {
+        "de": "putzen, hat geputzt",
+        "en": "to clean; to brush (teeth)",
+        "audio": true,
+        "picture": "toothbrush"
+      },
+      {
+        "de": "die Hand, die Hände",
+        "en": "hand",
+        "audio": true,
+        "picture": "raised_hand"
+      },
+      {
+        "de": "der Zahn, die Zähne",
+        "en": "tooth",
+        "audio": true,
+        "picture": "tooth"
+      },
+      {
+        "de": "das Haar, die Haare",
+        "en": "hair",
+        "audio": true,
+        "picture": "woman_getting_haircut"
+      },
+      {
+        "de": "die Jacke, die Jacken",
+        "en": "jacket",
+        "audio": true,
+        "picture": "coat"
+      },
+      {
+        "de": "der Ausflug, die Ausflüge",
+        "en": "trip, outing",
+        "audio": true,
+        "picture": "bus"
+      },
+      {
+        "de": "das Geschenk, die Geschenke",
+        "en": "present, gift",
+        "audio": true,
+        "picture": "wrapped_gift"
+      },
+      {
+        "de": "das Tier, die Tiere",
+        "en": "animal",
+        "audio": true
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-reflexiv-01-01",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the reflexive pronoun.",
+      "prompt_de": "Ich wasche ___.",
+      "expected": [
+        "Ich wasche mich."
+      ],
+      "wrong_answers": [
+        "Ich wasche mir.",
+        "Ich wasche sich."
+      ],
+      "hint_en": "ich, no other object: mich.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-02",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the reflexive pronoun.",
+      "prompt_de": "Er rasiert ___ jeden Morgen.",
+      "expected": [
+        "Er rasiert sich jeden Morgen."
+      ],
+      "wrong_answers": [
+        "Er rasiert ihn jeden Morgen."
+      ],
+      "hint_en": "er: always sich.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-03",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the reflexive pronoun.",
+      "prompt_de": "Wir treffen ___ um acht Uhr.",
+      "expected": [
+        "Wir treffen uns um acht Uhr."
+      ],
+      "wrong_answers": [
+        "Wir treffen sich um acht Uhr."
+      ],
+      "hint_en": "wir: uns.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-04",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the reflexive pronoun.",
+      "prompt_de": "Ich putze ___ die Zähne.",
+      "expected": [
+        "Ich putze mir die Zähne."
+      ],
+      "wrong_answers": [
+        "Ich putze mich die Zähne."
+      ],
+      "hint_en": "die Zähne is a second object, so use the dative.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-05",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the preposition: you are looking forward to your holiday.",
+      "prompt_de": "Ich freue mich ___ den Urlaub.",
+      "expected": [
+        "Ich freue mich auf den Urlaub."
+      ],
+      "wrong_answers": [
+        "Ich freue mich für den Urlaub."
+      ],
+      "hint_en": "Looking forward: auf.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-06",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right pronoun.",
+      "prompt_de": "Interessierst du ___ für Sport?",
+      "choices": [
+        "dich",
+        "dir",
+        "sich"
+      ],
+      "expected": [
+        "dich"
+      ],
+      "wrong_answers": [
+        "dir"
+      ],
+      "hint_en": "No second object: accusative.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-07",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich habe mich umgezogen.",
+        "Ich bin mich umgezogen.",
+        "Ich habe mir umgezogen."
+      ],
+      "expected": [
+        "Ich habe mich umgezogen."
+      ],
+      "wrong_answers": [
+        "Ich bin mich umgezogen."
+      ],
+      "hint_en": "Reflexive verbs take haben.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-08",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right preposition.",
+      "prompt_de": "Erinnerst du dich ___ den Urlaub?",
+      "choices": [
+        "an",
+        "für",
+        "auf"
+      ],
+      "expected": [
+        "an"
+      ],
+      "wrong_answers": [
+        "für"
+      ],
+      "hint_en": "sich erinnern an.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-09",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She is interested in music.",
+      "expected": [
+        "Sie interessiert sich für Musik."
+      ],
+      "wrong_answers": [
+        "Sie interessiert sie für Musik.",
+        "Sie interessiert sich in Musik."
+      ],
+      "hint_en": "sich interessieren für.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-10",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We are looking forward to the weekend.",
+      "expected": [
+        "Wir freuen uns auf das Wochenende.",
+        "Wir freuen uns aufs Wochenende."
+      ],
+      "wrong_answers": [
+        "Wir freuen uns für das Wochenende.",
+        "Wir freuen sich auf das Wochenende."
+      ],
+      "hint_en": "sich freuen auf; wir takes uns.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-11",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, talking to a friend: Wash your hands!",
+      "expected": [
+        "Wasch dir die Hände!",
+        "Wasche dir die Hände!"
+      ],
+      "wrong_answers": [
+        "Wasch dich die Hände!"
+      ],
+      "hint_en": "A second object, so dative dir.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-12",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does the speaker do after getting up?",
+      "audio_de": "Ich stehe um sechs Uhr auf, dusche mich und ziehe mich an.",
+      "choices": [
+        "duscht sich und zieht sich an",
+        "rasiert sich und geht zur Arbeit",
+        "ruht sich aus"
+      ],
+      "expected": [
+        "duscht sich und zieht sich an"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-13",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Lisa interested in?",
+      "audio_de": "Lisa interessiert sich für Bücher und Musik.",
+      "choices": [
+        "für Bücher und Musik",
+        "für Sport und Musik",
+        "für Bücher und Filme"
+      ],
+      "expected": [
+        "für Bücher und Musik"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-14",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Where did the two people meet?",
+      "choices": [
+        "im Deutschkurs",
+        "im Büro",
+        "im Park"
+      ],
+      "expected": [
+        "im Deutschkurs"
+      ],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "An old friend",
+          "lines": [
+            {
+              "speaker": "Eva",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Hallo! Erinnerst du dich an mich?",
+              "en": "Hello! Do you remember me?",
+              "highlight": [
+                "Erinnerst du dich"
+              ]
+            },
+            {
+              "speaker": "Jan",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Ja, natürlich! Wir haben uns im Deutschkurs getroffen.",
+              "en": "Yes, of course! We met in the German course.",
+              "highlight": [
+                "haben uns"
+              ]
+            },
+            {
+              "speaker": "Eva",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Genau! Wie geht es dir?",
+              "en": "Exactly! How are you?",
+              "highlight": []
+            },
+            {
+              "speaker": "Jan",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Gut, danke. Komm, setzen wir uns!",
+              "en": "Fine, thanks. Come on, let's sit down!",
+              "highlight": [
+                "setzen wir uns"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-15",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich freue mich auf das Wochenende.",
+      "expected": [
+        "Ich freue mich auf das Wochenende."
+      ],
+      "wrong_answers": [
+        "Ich freue mich für das Wochenende."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-16",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er interessiert sich für Fußball.",
+      "expected": [
+        "Er interessiert sich für Fußball."
+      ],
+      "wrong_answers": [
+        "Er interessiert ihn für Fußball."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-17",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich wasche mir die Hände.",
+      "expected": [
+        "Ich wasche mir die Hände."
+      ],
+      "wrong_answers": [
+        "Ich wasche mich die Hände."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-18",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir haben uns gestern getroffen.",
+      "expected": [
+        "Wir haben uns gestern getroffen."
+      ],
+      "wrong_answers": [
+        "Wir sind uns gestern getroffen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-19",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question: say what you are interested in.",
+      "prompt_de": "Wofür interessierst du dich?",
+      "expected": [
+        "Ich interessiere mich für Musik.",
+        "Ich interessiere mich für Sport.",
+        "Ich interessiere mich für Bücher.",
+        "Ich interessiere mich für Fußball."
+      ],
+      "wrong_answers": [
+        "Ich interessiere mich in Musik.",
+        "Ich interessiere für Musik."
+      ],
+      "accept_rule": "Ich interessiere mich für + any accusative noun.",
+      "hint_en": "Ich interessiere mich für ...",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-20",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question: say what you are looking forward to.",
+      "prompt_de": "Worauf freust du dich?",
+      "expected": [
+        "Ich freue mich auf das Wochenende.",
+        "Ich freue mich aufs Wochenende.",
+        "Ich freue mich auf den Urlaub.",
+        "Ich freue mich auf die Party."
+      ],
+      "wrong_answers": [
+        "Ich freue mich für das Wochenende.",
+        "Ich freue auf das Wochenende."
+      ],
+      "accept_rule": "Ich freue mich auf + any accusative noun.",
+      "hint_en": "Ich freue mich auf ...",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-21",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German, politely: Please sit down!",
+      "expected": [
+        "Setzen Sie sich bitte!",
+        "Bitte setzen Sie sich!"
+      ],
+      "wrong_answers": [
+        "Setzen Sie bitte!",
+        "Setzen Sie Sie bitte!"
+      ],
+      "hint_en": "Polite Sie takes sich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-22",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Paul does in the morning. Start with \"Paul duscht sich ...\".",
+      "expected": [
+        "Paul duscht sich, putzt sich die Zähne und zieht sich an."
+      ],
+      "wrong_answers": [
+        "Paul duscht ihn, putzt ihm die Zähne und zieht ihn an.",
+        "Paul duscht sich, putzt sich die Zähne und anzieht sich."
+      ],
+      "accept_rule": "Three actions with sich: duscht sich, putzt sich die Zähne, zieht sich ... an (prefix at the end).",
+      "hint_en": "For Paul always sich; anziehen splits.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "shower",
+              "label_de": null
+            },
+            {
+              "picture": "toothbrush",
+              "label_de": null
+            },
+            {
+              "picture": "t_shirt",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Paul's morning"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-23",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A colleague asks how you feel. Say that you don't feel well and that you are resting at home today.",
+      "prompt_de": "Wie fühlst du dich?",
+      "expected": [
+        "Ich fühle mich nicht gut. Ich ruhe mich heute zu Hause aus.",
+        "Ich fühle mich nicht gut. Heute ruhe ich mich zu Hause aus."
+      ],
+      "wrong_answers": [
+        "Ich fühle nicht gut. Ich ruhe heute zu Hause aus.",
+        "Ich fühle mich nicht gut. Ich ausruhe mich heute zu Hause."
+      ],
+      "accept_rule": "sich fühlen with mich, and sich ausruhen with mich and the prefix aus at the end.",
+      "hint_en": "Ich fühle mich ... Ich ruhe mich ... aus.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-24",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: mich / ich / an / ziehe / schnell",
+      "expected": [
+        "Ich ziehe mich schnell an."
+      ],
+      "wrong_answers": [
+        "Ich ziehe schnell mich an.",
+        "Ich anziehe mich schnell."
+      ],
+      "hint_en": "Pronoun right after the verb, prefix at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-reflexiv-01-25",
+      "lesson_id": "A2-reflexiv-01",
+      "skill_id": "grammar.reflexive_verbs",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: uns / wir / beeilen / müssen",
+      "expected": [
+        "Wir müssen uns beeilen."
+      ],
+      "wrong_answers": [
+        "Wir müssen beeilen uns."
+      ],
+      "hint_en": "The infinitive goes to the end.",
+      "difficulty": 1
+    }
+  ]
+}

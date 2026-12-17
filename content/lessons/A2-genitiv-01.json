@@ -1,0 +1,1646 @@
+{
+  "lesson": {
+    "lesson_id": "A2-genitiv-01",
+    "skill_ids": [
+      "grammar.genitive"
+    ],
+    "level": "A2",
+    "goal": "Say whose something is with the genitive: des, der, meines, meiner",
+    "slides": [
+      {
+        "title": "Whose is it? The genitive",
+        "explanation_en": "The genitive answers the question \"Wessen?\" (whose?). It links an owner to a thing. In German the owner usually comes after the thing: first the car, then whose car it is.",
+        "examples": [
+          {
+            "de": "Wessen Auto ist das?",
+            "en": "Whose car is that?",
+            "highlight": [
+              "Wessen"
+            ]
+          },
+          {
+            "de": "Das ist das Auto meines Vaters.",
+            "en": "That is my father's car.",
+            "highlight": [
+              "meines",
+              "Vaters"
+            ]
+          }
+        ],
+        "say_it": "Das ist das Auto meines Vaters.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Das",
+                "role": "subject"
+              },
+              {
+                "text": "ist",
+                "role": "verb"
+              },
+              {
+                "text": "das Auto",
+                "role": "other"
+              },
+              {
+                "text": "meines Vaters",
+                "role": "other"
+              }
+            ],
+            "highlight_position": 4,
+            "caption_en": "The owner comes after the thing: das Auto meines Vaters."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "English puts the owner first (my father's car). German usually puts the owner after the noun, in the genitive."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The genitive answers the question whose. It links an owner to a thing.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Here is the question. {de:Wessen Auto ist das?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And here is the answer. {de:Das ist das Auto meines Vaters.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the order. First comes the car, then the owner. English says my father's car, but German says the car of my father.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now you say it. {de:Das ist das Auto meines Vaters.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is my father's car?",
+              "expected": [
+                "Das ist das Auto meines Vaters."
+              ],
+              "hint_en": "Vater is masculine."
+            },
+            {
+              "question": "Ask: Whose car is that?",
+              "expected": [
+                "Wessen Auto ist das?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "The articles: des, der, des, der",
+        "explanation_en": "In the genitive the definite article is des for masculine and neuter nouns and der for feminine and plural nouns. Masculine and neuter nouns also add -s or -es; feminine and plural nouns add nothing.",
+        "examples": [
+          {
+            "de": "Das ist das Auto des Mannes.",
+            "en": "That is the man's car.",
+            "highlight": [
+              "des",
+              "Mannes"
+            ]
+          },
+          {
+            "de": "Das ist das Fahrrad der Frau.",
+            "en": "That is the woman's bike.",
+            "highlight": [
+              "der"
+            ]
+          },
+          {
+            "de": "Das Zimmer des Kindes ist klein.",
+            "en": "The child's room is small.",
+            "highlight": [
+              "des",
+              "Kindes"
+            ]
+          },
+          {
+            "de": "Das Zimmer der Kinder ist groß.",
+            "en": "The children's room is big.",
+            "highlight": [
+              "der"
+            ]
+          }
+        ],
+        "say_it": "Das ist das Fahrrad der Frau.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Der Mann hat ein Auto.",
+            "after": "Das ist das Auto des Mannes.",
+            "label_en": "Masculine owner: des, and the noun adds -es"
+          },
+          {
+            "type": "transform",
+            "before": "Die Frau hat ein Fahrrad.",
+            "after": "Das ist das Fahrrad der Frau.",
+            "label_en": "Feminine owner: der, and the noun stays the same"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Masculine and neuter: des + noun with -s. Feminine and plural: der + noun with no ending."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Masculine and neuter nouns take one article, and the noun gets an extra s. Feminine and plural nouns take another article, and the noun stays the same.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the man and his car.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist das Auto des Mannes.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now the woman and her bike. {de:Das ist das Fahrrad der Frau.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das Zimmer des Kindes ist klein.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Das Zimmer der Kinder ist groß.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "Remember the pattern. {de:Des Mannes. Der Frau. Des Kindes. Der Kinder.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is the woman's bike?",
+              "expected": [
+                "Das ist das Fahrrad der Frau."
+              ]
+            },
+            {
+              "question": "How do you say: That is the man's car?",
+              "expected": [
+                "Das ist das Auto des Mannes."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "ein and mein: -es or -er",
+        "explanation_en": "ein, kein and the possessive articles (mein, dein, sein, ihr, unser) follow the same pattern: -es for masculine and neuter (eines, meines) and -er for feminine and plural (einer, meiner).",
+        "examples": [
+          {
+            "de": "Das ist das Handy meines Bruders.",
+            "en": "That is my brother's mobile phone.",
+            "highlight": [
+              "meines",
+              "Bruders"
+            ]
+          },
+          {
+            "de": "Das ist das Fahrrad eines Freundes.",
+            "en": "That is a friend's bike.",
+            "highlight": [
+              "eines",
+              "Freundes"
+            ]
+          },
+          {
+            "de": "Das ist die Tasche meiner Mutter.",
+            "en": "That is my mother's bag.",
+            "highlight": [
+              "meiner"
+            ]
+          },
+          {
+            "de": "Der Garten unserer Eltern ist groß.",
+            "en": "Our parents' garden is big.",
+            "highlight": [
+              "unserer"
+            ]
+          }
+        ],
+        "say_it": "Das ist die Tasche meiner Mutter.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Das ist die Tasche meines Mutter.",
+              "en": null
+            },
+            "right": {
+              "de": "Das ist die Tasche meiner Mutter.",
+              "en": "That is my mother's bag."
+            },
+            "note_en": "Mutter is feminine, so the possessive takes -er and the noun adds no ending."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Masculine and neuter: meines Vaters, meines Kindes. Feminine and plural: meiner Mutter, meiner Eltern."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The words for a and my follow the same pattern. Masculine and neuter get one ending, feminine and plural get another.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Das ist das Handy meines Bruders.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist das Fahrrad eines Freundes.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Feminine and plural sound different. {de:Das ist die Tasche meiner Mutter.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Der Garten unserer Eltern ist groß.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "A common mistake is the masculine ending with a feminine noun. Look at the correction. {de:Das ist die Tasche meiner Mutter.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is my brother's mobile phone?",
+              "expected": [
+                "Das ist das Handy meines Bruders."
+              ]
+            },
+            {
+              "question": "How do you say: That is my mother's bag?",
+              "expected": [
+                "Das ist die Tasche meiner Mutter."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "The noun ending: -s, -es, -n or nothing",
+        "explanation_en": "Most masculine and neuter nouns add -s (des Vaters, des Autos). Short nouns often take -es (des Mannes, des Kindes, des Hundes), but syllable count is not an absolute rule. Feminine and plural nouns add nothing. Weak masculine nouns such as der Junge take -n instead: des Jungen.",
+        "examples": [
+          {
+            "de": "Die Farbe des Autos ist rot.",
+            "en": "The colour of the car is red.",
+            "highlight": [
+              "des",
+              "Autos"
+            ]
+          },
+          {
+            "de": "Das ist das Bett des Hundes.",
+            "en": "That is the dog's bed.",
+            "highlight": [
+              "des",
+              "Hundes"
+            ]
+          },
+          {
+            "de": "Das ist das Fahrrad des Jungen.",
+            "en": "That is the boy's bike.",
+            "highlight": [
+              "des",
+              "Jungen"
+            ]
+          }
+        ],
+        "say_it": "Das ist das Fahrrad des Jungen.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Das ist das Fahrrad des Junges.",
+              "en": null
+            },
+            "right": {
+              "de": "Das ist das Fahrrad des Jungen.",
+              "en": "That is the boy's bike."
+            },
+            "note_en": "Junge is a weak masculine noun: it takes -n in the genitive, not -s."
+          },
+          {
+            "type": "noun_card",
+            "noun": "Junge",
+            "article": "der",
+            "plural": "Jungen",
+            "en": "boy",
+            "picture": "boy"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Masculine and neuter nouns add an s sound. Short nouns often add a little more. Feminine and plural nouns add nothing.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Die Farbe des Autos ist rot.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist das Bett des Hundes.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Some masculine nouns are weak. They end in n in every case except the subject form. The word for boy is one of them.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das ist das Fahrrad des Jungen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "So there is no s here. Look at the correction. {de:Das ist das Fahrrad des Jungen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That is the boy's bike?",
+              "expected": [
+                "Das ist das Fahrrad des Jungen."
+              ],
+              "hint_en": "Junge is a weak noun."
+            },
+            {
+              "question": "How do you say: The colour of the car is red?",
+              "expected": [
+                "Die Farbe des Autos ist rot."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Names: Annas Buch",
+        "explanation_en": "With a name, add -s to the name and leave out the article: Annas Buch, Peters Fahrrad. German uses no apostrophe here. Only a name that ends in an s-sound (s, ß, x, z) takes an apostrophe instead of the -s: Max' Schwester.",
+        "examples": [
+          {
+            "de": "Annas Buch ist hier.",
+            "en": "Anna's book is here.",
+            "highlight": [
+              "Annas"
+            ]
+          },
+          {
+            "de": "Das ist Peters Fahrrad.",
+            "en": "That is Peter's bike.",
+            "highlight": [
+              "Peters"
+            ]
+          },
+          {
+            "de": "Max' Schwester wohnt in Berlin.",
+            "en": "Max's sister lives in Berlin.",
+            "highlight": [
+              "Max"
+            ]
+          }
+        ],
+        "say_it": "Annas Buch ist hier.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Anna's Buch ist hier.",
+              "en": null
+            },
+            "right": {
+              "de": "Annas Buch ist hier.",
+              "en": "Anna's book is here."
+            },
+            "note_en": "A German name takes -s with no apostrophe."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "A name that ends in an s-sound gets only an apostrophe in writing, and you hear no extra sound: Max' Schwester."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "With a name, add an s to the name and leave out the article. In writing there is no apostrophe.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Annas Buch ist hier.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Das ist Peters Fahrrad.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the correction. The English apostrophe is a mistake in German.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "A name that already ends in an s sound only gets an apostrophe in writing. You hear no extra sound. {de:Max' Schwester wohnt in Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Anna's book is here?",
+              "expected": [
+                "Annas Buch ist hier."
+              ]
+            },
+            {
+              "question": "How do you say: That is Peter's bike?",
+              "expected": [
+                "Das ist Peters Fahrrad."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "In everyday speech: von + dative",
+        "explanation_en": "In everyday speech Germans often replace the genitive with von + dative: das Auto von meinem Vater. Both are correct. The genitive sounds more careful and is normal in writing, so learn it first and recognise von when you hear it.",
+        "examples": [
+          {
+            "de": "Das ist das Auto von meinem Vater.",
+            "en": "That is my father's car.",
+            "highlight": [
+              "von",
+              "meinem"
+            ]
+          },
+          {
+            "de": "Das ist das Auto meines Vaters.",
+            "en": "That is my father's car.",
+            "highlight": [
+              "meines",
+              "Vaters"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Das ist das Auto von meinem Vater.",
+            "after": "Das ist das Auto meines Vaters.",
+            "label_en": "Everyday von + dative becomes the standard genitive"
+          },
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "With names, everyday German also uses von: das Buch von Anna. In writing: Annas Buch."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In everyday speech many Germans avoid the genitive. They use the word for of with the dative instead. Both are correct.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Here is the everyday version. {de:Das ist das Auto von meinem Vater.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And here is the genitive. {de:Das ist das Auto meines Vaters.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look how one turns into the other. The genitive sounds more careful, and you need it in writing.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Names work the same way. {de:Das ist das Buch von Anna. Das ist Annas Buch.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say it with the genitive: That is my father's car.",
+              "expected": [
+                "Das ist das Auto meines Vaters."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "wegen, trotz, während, statt",
+        "explanation_en": "Some prepositions take the genitive in standard German: wegen (because of), trotz (despite), während (during) and statt (instead of). In casual speech you will also hear wegen with the dative, but learn the genitive first.",
+        "examples": [
+          {
+            "de": "Wegen des Regens bleibe ich zu Hause.",
+            "en": "Because of the rain I am staying at home.",
+            "highlight": [
+              "Wegen",
+              "des",
+              "Regens"
+            ]
+          },
+          {
+            "de": "Trotz des Regens gehen wir spazieren.",
+            "en": "Despite the rain we are going for a walk.",
+            "highlight": [
+              "Trotz",
+              "des",
+              "Regens"
+            ]
+          },
+          {
+            "de": "Während des Essens spricht er nicht.",
+            "en": "He doesn't talk during the meal.",
+            "highlight": [
+              "Während",
+              "des",
+              "Essens"
+            ]
+          },
+          {
+            "de": "Statt eines Autos kauft sie ein Fahrrad.",
+            "en": "Instead of a car she is buying a bike.",
+            "highlight": [
+              "Statt",
+              "eines",
+              "Autos"
+            ]
+          }
+        ],
+        "say_it": "Wegen des Regens bleibe ich zu Hause.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Prepositions with the genitive",
+            "items": [
+              {
+                "de": "wegen",
+                "en": "because of",
+                "picture": "cloud_with_rain"
+              },
+              {
+                "de": "trotz",
+                "en": "despite",
+                "picture": "umbrella"
+              },
+              {
+                "de": "während",
+                "en": "during",
+                "picture": "hourglass_not_done"
+              },
+              {
+                "de": "statt",
+                "en": "instead of",
+                "picture": "bicycle"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "When the sentence starts with the whole phrase, the verb still comes second: Wegen des Regens bleibe ich zu Hause."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some prepositions take the genitive: because of, despite, during and instead of.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the four words.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Wegen des Regens bleibe ich zu Hause.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Trotz des Regens gehen wir spazieren.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Während des Essens spricht er nicht.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Statt eines Autos kauft sie ein Fahrrad.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "Notice the verb. It still comes second, right after the whole phrase.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you say it. {de:Wegen des Regens bleibe ich zu Hause.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Because of the rain I'm staying at home?",
+              "expected": [
+                "Wegen des Regens bleibe ich zu Hause.",
+                "Ich bleibe wegen des Regens zu Hause."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "A family photo",
+        "explanation_en": "Lena shows Jonas a photo of her family. Listen for the genitive: whose dog, whose house, whose car.",
+        "examples": [
+          {
+            "de": "Das ist das Haus meiner Großeltern.",
+            "en": "That is my grandparents' house.",
+            "highlight": [
+              "meiner",
+              "Großeltern"
+            ]
+          }
+        ],
+        "say_it": "Das ist das Haus meiner Großeltern.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Looking at a family photo",
+            "lines": [
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Schau mal, das ist ein Foto meiner Familie.",
+                "en": "Look, this is a photo of my family.",
+                "highlight": [
+                  "meiner Familie"
+                ]
+              },
+              {
+                "speaker": "Jonas",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Schön! Wer ist der Mann hier?",
+                "en": "Nice! Who is the man here?",
+                "highlight": []
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Das ist der Bruder meiner Mutter, mein Onkel Paul.",
+                "en": "That is my mother's brother, my uncle Paul.",
+                "highlight": [
+                  "meiner Mutter"
+                ]
+              },
+              {
+                "speaker": "Jonas",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Und wessen Hund ist das?",
+                "en": "And whose dog is that?",
+                "highlight": [
+                  "wessen"
+                ]
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Das ist der Hund meines Onkels.",
+                "en": "That is my uncle's dog.",
+                "highlight": [
+                  "meines Onkels"
+                ]
+              },
+              {
+                "speaker": "Jonas",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Und das Haus? Ist das euer Haus?",
+                "en": "And the house? Is that your house?",
+                "highlight": []
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Nein, das ist das Haus meiner Großeltern.",
+                "en": "No, that is my grandparents' house.",
+                "highlight": [
+                  "meiner Großeltern"
+                ]
+              },
+              {
+                "speaker": "Jonas",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Und wessen Auto ist das?",
+                "en": "And whose car is that?",
+                "highlight": [
+                  "wessen"
+                ]
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Das ist das Auto meines Vaters.",
+                "en": "That is my father's car.",
+                "highlight": [
+                  "meines Vaters"
+                ]
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Lena shows Jonas a photo of her family. Listen for the owners.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Schau mal, das ist ein Foto meiner Familie.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Jonas asks about the dog. {de:Und wessen Hund ist das? Das ist der Hund meines Onkels.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The house belongs to her grandparents. That's plural, so the ending is the same as for feminine. {de:Das ist das Haus meiner Großeltern.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now you say it. {de:Das ist das Haus meiner Großeltern.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask: Whose dog is that?",
+              "expected": [
+                "Wessen Hund ist das?"
+              ]
+            },
+            {
+              "question": "How do you say: That is my uncle's dog?",
+              "expected": [
+                "Das ist der Hund meines Onkels."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "The genitive answers \"Wessen?\" (whose?); the owner comes after the thing: das Auto meines Vaters",
+      "Articles: des (masculine, neuter), der (feminine, plural); ein and mein: eines, meines or einer, meiner",
+      "Masculine and neuter nouns add -s or -es (des Vaters, des Kindes); feminine and plural nouns add nothing",
+      "Weak masculine nouns take -n: des Jungen, not des Junges",
+      "Names take -s without an apostrophe: Annas Buch; an s-sound takes only an apostrophe: Max' Schwester",
+      "wegen, trotz, während and statt take the genitive; everyday speech often uses von + dative instead"
+    ],
+    "vocab": [
+      {
+        "de": "wessen",
+        "en": "whose",
+        "audio": true
+      },
+      {
+        "de": "der Vater",
+        "en": "father",
+        "audio": true,
+        "picture": "man"
+      },
+      {
+        "de": "die Mutter",
+        "en": "mother",
+        "audio": true,
+        "picture": "woman"
+      },
+      {
+        "de": "die Eltern",
+        "en": "parents",
+        "audio": true
+      },
+      {
+        "de": "der Bruder",
+        "en": "brother",
+        "audio": true,
+        "picture": "boy"
+      },
+      {
+        "de": "die Schwester",
+        "en": "sister",
+        "audio": true,
+        "picture": "girl"
+      },
+      {
+        "de": "der Onkel",
+        "en": "uncle",
+        "audio": true,
+        "picture": "man"
+      },
+      {
+        "de": "die Großeltern",
+        "en": "grandparents",
+        "audio": true,
+        "picture": "old_woman"
+      },
+      {
+        "de": "der Junge",
+        "en": "boy",
+        "audio": true,
+        "picture": "boy"
+      },
+      {
+        "de": "das Kind",
+        "en": "child",
+        "audio": true,
+        "picture": "child"
+      },
+      {
+        "de": "der Mann",
+        "en": "man",
+        "audio": true,
+        "picture": "man"
+      },
+      {
+        "de": "die Frau",
+        "en": "woman",
+        "audio": true,
+        "picture": "woman"
+      },
+      {
+        "de": "die Nachbarin",
+        "en": "neighbour (female)",
+        "audio": true,
+        "picture": "woman"
+      },
+      {
+        "de": "der Freund",
+        "en": "friend",
+        "audio": true
+      },
+      {
+        "de": "der Hund",
+        "en": "dog",
+        "audio": true,
+        "picture": "dog"
+      },
+      {
+        "de": "das Auto",
+        "en": "car",
+        "audio": true,
+        "picture": "automobile"
+      },
+      {
+        "de": "das Fahrrad",
+        "en": "bicycle",
+        "audio": true,
+        "picture": "bicycle"
+      },
+      {
+        "de": "die Tasche",
+        "en": "bag",
+        "audio": true,
+        "picture": "handbag"
+      },
+      {
+        "de": "das Handy",
+        "en": "mobile phone",
+        "audio": true,
+        "picture": "mobile_phone"
+      },
+      {
+        "de": "das Zimmer",
+        "en": "room",
+        "audio": true,
+        "picture": "bed"
+      },
+      {
+        "de": "das Haus",
+        "en": "house",
+        "audio": true,
+        "picture": "house"
+      },
+      {
+        "de": "der Garten",
+        "en": "garden",
+        "audio": true,
+        "picture": "house_with_garden"
+      },
+      {
+        "de": "die Farbe",
+        "en": "colour",
+        "audio": true
+      },
+      {
+        "de": "der Regen",
+        "en": "rain",
+        "audio": true,
+        "picture": "cloud_with_rain"
+      },
+      {
+        "de": "das Wetter",
+        "en": "weather",
+        "audio": true,
+        "picture": "sun_behind_rain_cloud"
+      },
+      {
+        "de": "wegen",
+        "en": "because of",
+        "audio": true
+      },
+      {
+        "de": "trotz",
+        "en": "despite",
+        "audio": true
+      },
+      {
+        "de": "während",
+        "en": "during",
+        "audio": true
+      },
+      {
+        "de": "statt",
+        "en": "instead of",
+        "audio": true
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-genitiv-01-01",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the genitive of mein.",
+      "prompt_de": "Das ist das Auto ___ Vaters.",
+      "expected": [
+        "Das ist das Auto meines Vaters."
+      ],
+      "wrong_answers": [
+        "Das ist das Auto meiner Vaters.",
+        "Das ist das Auto mein Vaters."
+      ],
+      "hint_en": "Vater is masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-02",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the genitive of mein.",
+      "prompt_de": "Das ist die Tasche ___ Mutter.",
+      "expected": [
+        "Das ist die Tasche meiner Mutter."
+      ],
+      "wrong_answers": [
+        "Das ist die Tasche meines Mutter."
+      ],
+      "hint_en": "Mutter is feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-03",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the genitive of das Kind.",
+      "prompt_de": "Das Zimmer des ___ ist klein.",
+      "expected": [
+        "Das Zimmer des Kindes ist klein."
+      ],
+      "wrong_answers": [
+        "Das Zimmer des Kind ist klein."
+      ],
+      "hint_en": "A short neuter noun often adds -es.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-04",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the genitive of der Junge.",
+      "prompt_de": "Das ist das Fahrrad des ___.",
+      "expected": [
+        "Das ist das Fahrrad des Jungen."
+      ],
+      "wrong_answers": [
+        "Das ist das Fahrrad des Junges."
+      ],
+      "hint_en": "Junge is a weak masculine noun.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-05",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right article.",
+      "prompt_de": "Wegen ___ Regens bleiben wir zu Hause.",
+      "expected": [
+        "Wegen des Regens bleiben wir zu Hause."
+      ],
+      "wrong_answers": [
+        "Wegen der Regens bleiben wir zu Hause."
+      ],
+      "hint_en": "Regen is masculine, and wegen takes the genitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-06",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form.",
+      "prompt_de": "Das ist der Garten ___ Eltern.",
+      "choices": [
+        "meiner",
+        "meines",
+        "meinen"
+      ],
+      "expected": [
+        "meiner"
+      ],
+      "wrong_answers": [
+        "meines"
+      ],
+      "hint_en": "Eltern is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-07",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Annas Buch ist hier.",
+        "Anna's Buch ist hier.",
+        "Das Annas Buch ist hier."
+      ],
+      "expected": [
+        "Annas Buch ist hier."
+      ],
+      "wrong_answers": [
+        "Anna's Buch ist hier."
+      ],
+      "hint_en": "German names take -s without an apostrophe.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-08",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Das Haus der Frau ist groß.",
+        "Das Haus der Fraus ist groß.",
+        "Das Haus des Frau ist groß."
+      ],
+      "expected": [
+        "Das Haus der Frau ist groß."
+      ],
+      "wrong_answers": [
+        "Das Haus der Fraus ist groß."
+      ],
+      "hint_en": "Feminine nouns add no ending in the genitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-09",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate with the genitive: That is my father's car.",
+      "expected": [
+        "Das ist das Auto meines Vaters."
+      ],
+      "wrong_answers": [
+        "Das ist das Auto mein Vater."
+      ],
+      "hint_en": "The owner comes after the thing.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-10",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate with the genitive: My sister's flat is big.",
+      "expected": [
+        "Die Wohnung meiner Schwester ist groß."
+      ],
+      "wrong_answers": [
+        "Die Wohnung meines Schwester ist groß."
+      ],
+      "hint_en": "Schwester is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-11",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Because of the rain I am staying at home.",
+      "expected": [
+        "Wegen des Regens bleibe ich zu Hause.",
+        "Ich bleibe wegen des Regens zu Hause."
+      ],
+      "wrong_answers": [
+        "Wegen des Regens ich bleibe zu Hause."
+      ],
+      "hint_en": "After the phrase with wegen, the verb comes next.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-12",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Das ist das Haus meiner Großeltern.",
+      "expected": [
+        "Das ist das Haus meiner Großeltern."
+      ],
+      "wrong_answers": [
+        "Das ist das Haus meines Großeltern."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-13",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Whose bike is it?",
+      "audio_de": "Das ist das Fahrrad meines Bruders.",
+      "choices": [
+        "meines Bruders",
+        "meiner Schwester",
+        "meines Vaters"
+      ],
+      "expected": [
+        "meines Bruders"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-14",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why are they staying at home today?",
+      "audio_de": "Wegen des Regens bleiben wir heute zu Hause.",
+      "choices": [
+        "wegen des Regens",
+        "wegen des Hundes",
+        "wegen der Arbeit"
+      ],
+      "expected": [
+        "wegen des Regens"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-15",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Whose cat is it?",
+      "choices": [
+        "die Katze meines Onkels",
+        "die Katze meiner Nachbarin",
+        "die Katze meiner Tante"
+      ],
+      "expected": [
+        "die Katze meines Onkels"
+      ],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In the garden",
+          "lines": [
+            {
+              "speaker": "Tom",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Wessen Hund ist das?",
+              "en": "Whose dog is that?",
+              "highlight": [
+                "Wessen"
+              ]
+            },
+            {
+              "speaker": "Sara",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Das ist der Hund meiner Nachbarin.",
+              "en": "That is my neighbour's dog.",
+              "highlight": [
+                "meiner Nachbarin"
+              ]
+            },
+            {
+              "speaker": "Tom",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Und wessen Katze ist das?",
+              "en": "And whose cat is that?",
+              "highlight": [
+                "wessen"
+              ]
+            },
+            {
+              "speaker": "Sara",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Das ist die Katze meines Onkels.",
+              "en": "That is my uncle's cat.",
+              "highlight": [
+                "meines Onkels"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-16",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das ist das Auto meines Vaters.",
+      "expected": [
+        "Das ist das Auto meines Vaters."
+      ],
+      "wrong_answers": [
+        "Das ist das Auto mein Vater."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-17",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das ist das Fahrrad des Jungen.",
+      "expected": [
+        "Das ist das Fahrrad des Jungen."
+      ],
+      "wrong_answers": [
+        "Das ist das Fahrrad des Junges."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-18",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Trotz des Regens gehen wir spazieren.",
+      "expected": [
+        "Trotz des Regens gehen wir spazieren."
+      ],
+      "wrong_answers": [
+        "Trotz des Regen gehen wir spazieren."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-19",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say that the phone belongs to someone in your family.",
+      "prompt_de": "Wessen Handy ist das?",
+      "expected": [
+        "Das ist das Handy meines Bruders.",
+        "Das ist das Handy meiner Schwester.",
+        "Das ist das Handy meines Vaters.",
+        "Das ist das Handy meiner Mutter."
+      ],
+      "wrong_answers": [
+        "Das ist das Handy mein Bruder.",
+        "Das ist das Handy meines Schwester."
+      ],
+      "accept_rule": "Das ist das Handy + a family member in the genitive: meines + masculine noun with -s, or meiner + feminine noun.",
+      "hint_en": "meines for masculine, meiner for feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-20",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer with wegen: because of the rain or because of the weather.",
+      "prompt_de": "Warum bleibst du heute zu Hause?",
+      "expected": [
+        "Wegen des Regens bleibe ich zu Hause.",
+        "Wegen des Wetters bleibe ich zu Hause.",
+        "Ich bleibe wegen des Regens zu Hause.",
+        "Ich bleibe wegen des Wetters zu Hause.",
+        "Wegen des Regens.",
+        "Wegen des Wetters."
+      ],
+      "wrong_answers": [
+        "Wegen des Regens ich bleibe zu Hause.",
+        "Wegen der Wetter bleibe ich zu Hause."
+      ],
+      "accept_rule": "An answer with wegen + des Regens or des Wetters; in a full sentence the verb comes right after the wegen phrase.",
+      "hint_en": "Regen is masculine, Wetter is neuter: both take des and -s.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-21",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German with the genitive: That is my mother's bag.",
+      "expected": [
+        "Das ist die Tasche meiner Mutter."
+      ],
+      "wrong_answers": [
+        "Das ist die Tasche meines Mutter."
+      ],
+      "hint_en": "Mutter is feminine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-22",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "The car belongs to the man and the bike belongs to the woman. Say whose things they are, with the genitive.",
+      "expected": [
+        "Das ist das Auto des Mannes. Das ist das Fahrrad der Frau."
+      ],
+      "wrong_answers": [
+        "Das ist das Auto der Mann. Das ist das Fahrrad die Frau."
+      ],
+      "accept_rule": "Two sentences: das Auto des Mannes and das Fahrrad der Frau.",
+      "hint_en": "Mann is masculine (des ... -es), Frau is feminine (der).",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "man",
+              "label_de": null
+            },
+            {
+              "picture": "automobile",
+              "label_de": null
+            },
+            {
+              "picture": "woman",
+              "label_de": null
+            },
+            {
+              "picture": "bicycle",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Whose car is it? Whose bike is it?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-23",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are showing a friend a photo. Your friend asks about a house. Say it is your grandparents' house.",
+      "prompt_de": "Wessen Haus ist das?",
+      "expected": [
+        "Das ist das Haus meiner Großeltern."
+      ],
+      "wrong_answers": [
+        "Das ist das Haus meines Großeltern.",
+        "Das ist das Haus meinen Großeltern."
+      ],
+      "accept_rule": "Das ist das Haus meiner Großeltern, with meiner for the plural.",
+      "hint_en": "Großeltern is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-24",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Auto / das / meines / ist / Vaters / das",
+      "expected": [
+        "Das ist das Auto meines Vaters."
+      ],
+      "wrong_answers": [
+        "Das ist meines Vaters das Auto."
+      ],
+      "hint_en": "The owner comes after the thing.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-genitiv-01-25",
+      "lesson_id": "A2-genitiv-01",
+      "skill_id": "grammar.genitive",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Start with wegen. Put the words in order: des / bleibe / wegen / Regens / ich / zu Hause",
+      "expected": [
+        "Wegen des Regens bleibe ich zu Hause."
+      ],
+      "wrong_answers": [
+        "Wegen des Regens ich bleibe zu Hause."
+      ],
+      "hint_en": "The verb comes second, right after the wegen phrase.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+skill_id: grammar.um_zu_damit
+kind: grammar
+level: A2
+order: 560
+topic: Arbeit und Beruf
+title: 'Purpose: um ... zu and damit'
+rule_en: 'A purpose answers Wozu? (what for?, with what aim?). It is different from a reason, which
+  answers Warum? and uses weil: weil gives the cause, um ... zu gives the aim. Use um ... zu when the
+  understood subject of the purpose is the same as the subject of the main clause: Ich lerne Deutsch,
+  um hier zu arbeiten. The um group has no subject and no conjugated verb of its own; um comes first
+  and zu + infinitive goes to the end (separable verbs take zu inside: um meine Mutter abzuholen; nicht
+  goes right before zu: um den Zug nicht zu verpassen). Use damit + subject + verb at the end when the
+  purpose needs an explicit subject, especially a different one: Ich spreche langsam, damit du mich
+  verstehst. Damit is also possible with the same subject (Ich lerne viel, damit ich die Prüfung
+  bestehe), but um ... zu can never have its own subject and conjugated verb. Put a comma before both
+  purpose constructions. In conversation the um group can answer Wozu? on its own: Um ein Fahrrad zu
+  kaufen. Do not add um to every ordinary zu-infinitive: after versuchen, vergessen, Zeit haben or Lust
+  haben use a plain zu group (Ich versuche, Deutsch zu lernen).'
+examples:
+- de: Ich lerne Deutsch, um hier zu arbeiten.
+  en: I am learning German in order to work here.
+  highlight:
+  - um
+  - zu
+  - arbeiten
+- de: Ich spreche langsam, damit du mich verstehst.
+  en: I speak slowly so that you understand me.
+  highlight:
+  - damit
+  - verstehst
+- de: Ich spare Geld, um ein Auto zu kaufen.
+  en: I am saving money to buy a car.
+  highlight:
+  - um
+  - zu
+  - kaufen
+- de: Ich fahre zum Bahnhof, um meine Mutter abzuholen.
+  en: I am going to the station to pick up my mother.
+  highlight:
+  - um
+  - abzuholen
+prerequisites:
+- grammar.infinitive_zu
+- grammar.weil_dass
+common_errors:
+- wrong: Ich lerne viel, um ich die Prüfung bestehe.
+  right: Ich lerne viel, um die Prüfung zu bestehen.
+  note_en: Um ... zu has no subject and no conjugated verb; use zu + infinitive at the end (or damit ich ... bestehe).
+- wrong: Ich spreche langsam, um du mich verstehst.
+  right: Ich spreche langsam, damit du mich verstehst.
+  note_en: The purpose has a different subject (du), so it needs damit + subject + verb at the end.
+- wrong: Ich spare Geld, für ein Auto zu kaufen.
+  right: Ich spare Geld, um ein Auto zu kaufen.
+  note_en: English "for" or "to" in the sense of "in order to" is um ... zu, never für ... zu.
+- wrong: Ich versuche, um Deutsch zu lernen.
+  right: Ich versuche, Deutsch zu lernen.
+  note_en: Versuchen takes a plain zu-infinitive; um ... zu is only for a purpose.

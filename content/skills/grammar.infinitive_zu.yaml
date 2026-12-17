@@ -1,0 +1,61 @@
+skill_id: grammar.infinitive_zu
+kind: grammar
+level: A2
+order: 550
+topic: Freizeit
+title: 'Infinitive with zu'
+rule_en: 'Some verbs, nouns and expressions introduce a second action with zu + infinitive. The first
+  verb is conjugated as usual; the zu-infinitive goes to the end of its group: Ich versuche, Deutsch
+  zu lernen. Learn which first expression needs this pattern. Common verbs: versuchen, vergessen,
+  anfangen, aufhören, vorhaben, hoffen. Common nouns: Zeit haben, Lust haben (Hast du Lust, ins Kino
+  zu gehen?). Common expressions: Es ist wichtig / schwer / leicht / schön / verboten, ... zu ... .
+  Zu stands directly before an ordinary infinitive. With a separable verb, zu goes between the prefix
+  and the stem and the whole verb is written as one word: anzurufen, aufzustehen, aufzuräumen. Modal
+  verbs (können, müssen, wollen, dürfen, sollen, möchten) take a bare infinitive without zu: Ich kann
+  kommen. Not every pair of verbs needs zu: Ich gehe einkaufen. A comma is required when the zu group
+  depends on a noun (Zeit, Lust), is linked to a reference word such as es (Es ist wichtig, ...), or
+  is introduced by um, ohne or statt; after verbs such as versuchen it is optional but often helps
+  clarity. Zu is not a general translation of English "to": a purpose uses um ... zu or damit, and
+  movement to a place uses the matching preposition (nach Berlin, ins Kino).'
+examples:
+- de: Ich versuche, Deutsch zu lernen.
+  en: I am trying to learn German.
+  highlight:
+  - zu
+  - lernen
+- de: Ich habe Zeit, dich anzurufen.
+  en: I have time to call you.
+  highlight:
+  - anzurufen
+- de: Es ist wichtig, jeden Tag zu üben.
+  en: It is important to practise every day.
+  highlight:
+  - zu
+  - üben
+- de: Hast du Lust, ins Kino zu gehen?
+  en: Do you feel like going to the cinema?
+  highlight:
+  - Lust
+  - zu
+  - gehen
+- de: Ich kann heute nicht kommen.
+  en: I can't come today.
+  highlight:
+  - kann
+  - kommen
+prerequisites:
+- grammar.separable_verbs
+- grammar.modal_verbs_1
+common_errors:
+- wrong: Ich kann zu kommen.
+  right: Ich kann kommen.
+  note_en: Modal verbs take a bare infinitive without zu.
+- wrong: Ich habe Zeit, dich zu anrufen.
+  right: Ich habe Zeit, dich anzurufen.
+  note_en: With a separable verb, zu goes between the prefix and the stem, written as one word.
+- wrong: Ich versuche, zu Deutsch lernen.
+  right: Ich versuche, Deutsch zu lernen.
+  note_en: Zu stands directly before the infinitive, and both go to the end of the group.
+- wrong: Ich versuche, um Deutsch zu lernen.
+  right: Ich versuche, Deutsch zu lernen.
+  note_en: Um ... zu expresses a purpose (in order to); after versuchen use a plain zu-infinitive.

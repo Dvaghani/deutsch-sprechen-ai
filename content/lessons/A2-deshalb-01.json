@@ -1,0 +1,813 @@
+{
+  "lesson": {
+    "lesson_id": "A2-deshalb-01",
+    "skill_ids": ["grammar.deshalb_trotzdem"],
+    "level": "A2",
+    "goal": "Say what follows from a fact with deshalb, and what happens anyway with trotzdem",
+    "slides": [
+      {
+        "title": "deshalb: that's why",
+        "explanation_en": "deshalb means so or that's why. It gives the expected consequence of a fact. deshalb is not like weil: it is one element in a normal main clause. When it comes first, it fills position 1, so the verb comes right after it, then the subject.",
+        "examples": [
+          {"de": "Ich bin krank. Deshalb bleibe ich zu Hause.", "en": "I am ill. That's why I am staying at home.", "highlight": ["Deshalb", "bleibe"]},
+          {"de": "Ich habe morgen eine Prüfung. Deshalb lerne ich heute.", "en": "I have an exam tomorrow. So I am studying today.", "highlight": ["Deshalb", "lerne"]}
+        ],
+        "say_it": "Ich bin krank. Deshalb bleibe ich zu Hause.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Deshalb", "role": "conjunction"},
+              {"text": "bleibe", "role": "verb"},
+              {"text": "ich", "role": "subject"},
+              {"text": "zu Hause", "role": "place"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Deshalb is position 1, the verb bleibe is position 2, then the subject."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In this lesson you'll connect a fact with its result. The first word means that's why.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. First the fact, then the result. {de:Ich bin krank. Deshalb bleibe ich zu Hause.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the order. The word for that's why takes position one, so the verb comes second, and the subject has to step behind it.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here's another one. {de:Ich habe morgen eine Prüfung. Deshalb lerne ich heute.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "It's the same rule you know from time words at the start. Say this aloud. {de:Ich bin krank. Deshalb bleibe ich zu Hause.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "You are ill. Say: That's why I am staying at home.",
+              "expected": ["Deshalb bleibe ich zu Hause.", "Ich bleibe deshalb zu Hause."],
+              "hint_en": "After the first word comes the verb, then the subject."
+            },
+            {
+              "question": "You have an exam tomorrow. Say: So I am studying today.",
+              "expected": ["Deshalb lerne ich heute.", "Ich lerne deshalb heute."],
+              "hint_en": "Verb in position two."
+            }
+          ]
+        }
+      },
+      {
+        "title": "trotzdem: anyway",
+        "explanation_en": "trotzdem means nevertheless, anyway or still. The result is not what you would expect. The word order is the same as with deshalb: trotzdem in position 1, the verb next, then the subject.",
+        "examples": [
+          {"de": "Es regnet. Trotzdem gehe ich spazieren.", "en": "It is raining. I am going for a walk anyway.", "highlight": ["Trotzdem", "gehe"]},
+          {"de": "Ich bin müde. Trotzdem arbeite ich.", "en": "I am tired. Nevertheless I am working.", "highlight": ["Trotzdem", "arbeite"]}
+        ],
+        "say_it": "Es regnet. Trotzdem gehe ich spazieren.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Trotzdem", "role": "conjunction"},
+              {"text": "gehe", "role": "verb"},
+              {"text": "ich", "role": "subject"},
+              {"text": "spazieren", "role": "verb_part"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "Trotzdem is position 1, gehe is position 2."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "deshalb: the result you expect. trotzdem: the result you do not expect."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The second word means anyway or nevertheless. You do something even though the fact speaks against it. Listen. {de:Es regnet. Trotzdem gehe ich spazieren.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The order is the same as before. This word takes position one, the verb comes second, the subject third.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here's another one. Being tired is no reason to work, but this person works anyway. {de:Ich bin müde. Trotzdem arbeite ich.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "So ask yourself: is the result expected or surprising? Expected takes the first word, surprising takes this one.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this aloud. {de:Es regnet. Trotzdem gehe ich spazieren.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "It is raining. Say: I am going for a walk anyway.",
+              "expected": ["Trotzdem gehe ich spazieren.", "Ich gehe trotzdem spazieren."],
+              "hint_en": "Start with the word for anyway, then the verb."
+            },
+            {
+              "question": "You are tired. Say: Nevertheless I am working.",
+              "expected": ["Trotzdem arbeite ich.", "Ich arbeite trotzdem."],
+              "hint_en": "The verb comes right after the first word."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Expected or surprising?",
+        "explanation_en": "The first sentence is the same kind of fact; the second decides between deshalb and trotzdem. If the result follows logically, use deshalb. If it happens against the fact, use trotzdem.",
+        "examples": [
+          {"de": "Das Wetter ist schön. Deshalb gehen wir in den Park.", "en": "The weather is nice. So we are going to the park.", "highlight": ["Deshalb", "gehen"]},
+          {"de": "Das Wetter ist schlecht. Trotzdem gehen wir in den Park.", "en": "The weather is bad. We are going to the park anyway.", "highlight": ["Trotzdem", "gehen"]},
+          {"de": "Ich habe Hunger. Deshalb koche ich jetzt.", "en": "I am hungry. So I am cooking now.", "highlight": ["Deshalb", "koche"]}
+        ],
+        "say_it": "Das Wetter ist schlecht. Trotzdem gehen wir in den Park.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Das Wetter ist schön. Deshalb gehen wir in den Park.",
+            "after": "Das Wetter ist schlecht. Trotzdem gehen wir in den Park.",
+            "label_en": "expected result becomes a surprising result"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Weather and plans",
+            "items": [
+              {"de": "der Regen", "en": "rain", "picture": "cloud_with_rain"},
+              {"de": "der Regenschirm", "en": "umbrella", "picture": "closed_umbrella"},
+              {"de": "die Sonne", "en": "sun", "picture": "sun"},
+              {"de": "der Schnee", "en": "snow", "picture": "cloud_with_snow"},
+              {"de": "spazieren gehen", "en": "to go for a walk", "picture": "person_walking"},
+              {"de": "der Park", "en": "park", "picture": "national_park"}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's compare the two words directly. Listen to an expected result. {de:Das Wetter ist schön. Deshalb gehen wir in den Park.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Now the weather changes, but the plan stays the same. That is surprising. {de:Das Wetter ist schlecht. Trotzdem gehen wir in den Park.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Watch how only two words change, the weather word and the connector. The order stays the same.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "One more expected result. {de:Ich habe Hunger. Deshalb koche ich jetzt.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here are some words for weather and plans. Listen to two of them. {de:Der Regen. Der Regenschirm.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this sentence aloud. {de:Das Wetter ist schlecht. Trotzdem gehen wir in den Park.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "The weather is nice. Say: So we are going to the park.",
+              "expected": ["Deshalb gehen wir in den Park.", "Wir gehen deshalb in den Park."],
+              "hint_en": "An expected result."
+            },
+            {
+              "question": "The weather is bad. Say: We are going to the park anyway.",
+              "expected": ["Trotzdem gehen wir in den Park.", "Wir gehen trotzdem in den Park."],
+              "hint_en": "A surprising result."
+            }
+          ]
+        }
+      },
+      {
+        "title": "weil or deshalb?",
+        "explanation_en": "weil and deshalb can describe the same situation. weil stands before the reason and sends its verb to the end. deshalb stands before the consequence and keeps the verb in position 2. You can start a new sentence or join with a comma: Ich bin krank, deshalb bleibe ich zu Hause. darum and deswegen mean the same as deshalb.",
+        "examples": [
+          {"de": "Ich bleibe zu Hause, weil ich krank bin.", "en": "I am staying at home because I am ill.", "highlight": ["weil", "bin"]},
+          {"de": "Ich bin krank, deshalb bleibe ich zu Hause.", "en": "I am ill, so I am staying at home.", "highlight": ["deshalb", "bleibe"]},
+          {"de": "Es regnet, darum nehme ich den Bus.", "en": "It is raining, so I am taking the bus.", "highlight": ["darum", "nehme"]}
+        ],
+        "say_it": "Ich bin krank, deshalb bleibe ich zu Hause.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich bleibe zu Hause, weil ich krank bin.",
+            "after": "Ich bin krank, deshalb bleibe ich zu Hause.",
+            "label_en": "weil before the reason, deshalb before the result"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "weil pushes the verb to the end. deshalb, darum and deswegen pull the verb right behind them."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You already know the word for because. It gives the same information in a different order. Listen. {de:Ich bleibe zu Hause, weil ich krank bin.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Now the fact comes first and the result second. {de:Ich bin krank, deshalb bleibe ich zu Hause.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Watch the change. With the word for because, the verb goes to the end. With the word for that's why, the verb comes right after it.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Two other words mean exactly the same. You'll hear them often. {de:Es regnet, darum nehme ich den Bus.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here's a trick. One word pushes the verb away to the end, the others pull it right behind them.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this aloud. {de:Ich bin krank, deshalb bleibe ich zu Hause.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say it with because: I am staying at home because I am ill.",
+              "expected": ["Ich bleibe zu Hause, weil ich krank bin."],
+              "hint_en": "The verb for to be goes last."
+            },
+            {
+              "question": "Now the other way round: I am ill, so I am staying at home.",
+              "expected": ["Ich bin krank. Deshalb bleibe ich zu Hause.", "Ich bin krank, darum bleibe ich zu Hause."],
+              "hint_en": "The verb comes right after the connector."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Later in the sentence, and two verbs",
+        "explanation_en": "deshalb and trotzdem can also stand after the verb: Ich bleibe deshalb zu Hause. Ich gehe trotzdem spazieren. With a modal verb or the Perfekt, the conjugated verb comes right after the connector and the second verb still goes to the end.",
+        "examples": [
+          {"de": "Ich gehe trotzdem spazieren.", "en": "I am going for a walk anyway.", "highlight": ["trotzdem"]},
+          {"de": "Deshalb muss ich heute lange arbeiten.", "en": "That's why I have to work late today.", "highlight": ["Deshalb", "muss", "arbeiten"]},
+          {"de": "Es hat geregnet. Trotzdem sind wir spazieren gegangen.", "en": "It rained. We went for a walk anyway.", "highlight": ["Trotzdem", "sind", "gegangen"]}
+        ],
+        "say_it": "Deshalb muss ich heute lange arbeiten.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Deshalb", "role": "conjunction"},
+              {"text": "muss", "role": "verb"},
+              {"text": "ich", "role": "subject"},
+              {"text": "heute", "role": "time"},
+              {"text": "lange", "role": "manner"},
+              {"text": "arbeiten", "role": "verb_part"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "muss in position 2, the infinitive arbeiten at the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These two words don't have to come first. They can also follow the verb. {de:Ich gehe trotzdem spazieren.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "With two verbs, the conjugated verb comes right after the connector, and the second verb goes to the end, as usual.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Deshalb muss ich heute lange arbeiten.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The past tense works the same way. The helper verb is second, the participle last. {de:Es hat geregnet. Trotzdem sind wir spazieren gegangen.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Say this aloud. {de:Deshalb muss ich heute lange arbeiten.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: That's why I have to work late today?",
+              "expected": ["Deshalb muss ich heute lange arbeiten.", "Ich muss deshalb heute lange arbeiten."],
+              "hint_en": "Modal verb second, infinitive last."
+            },
+            {
+              "question": "It rained. Say: We went for a walk anyway.",
+              "expected": ["Trotzdem sind wir spazieren gegangen.", "Wir sind trotzdem spazieren gegangen."],
+              "hint_en": "The helper verb for going is a form of to be."
+            }
+          ]
+        }
+      },
+      {
+        "title": "A weekend by the lake",
+        "explanation_en": "Mia and Jonas talk about their weekend. Listen for deshalb and trotzdem and for the verb right after them.",
+        "examples": [
+          {"de": "Danach hat es geregnet. Deshalb sind wir früh zurückgefahren.", "en": "Afterwards it rained. So we went back early.", "highlight": ["Deshalb", "sind"]}
+        ],
+        "say_it": "Danach hat es geregnet. Deshalb sind wir früh zurückgefahren.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "How was your weekend?",
+            "lines": [
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Hallo Jonas! Wie war dein Wochenende?", "en": "Hi Jonas! How was your weekend?", "highlight": []},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Gut! Ich bin mit dem Zug an den See gefahren.", "en": "Good! I took the train to the lake.", "highlight": []},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Schön! Hast du dort Freunde getroffen?", "en": "Nice! Did you meet friends there?", "highlight": []},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Ja, wir haben zusammen gekocht. Danach hat es geregnet. Deshalb sind wir früh zurückgefahren.", "en": "Yes, we cooked together. Afterwards it rained. So we went back early.", "highlight": ["Deshalb", "sind"]},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Bei uns hat es auch geregnet. Trotzdem sind wir spazieren gegangen.", "en": "It rained here too. We went for a walk anyway.", "highlight": ["Trotzdem", "sind"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Im Regen? Ohne Regenschirm?", "en": "In the rain? Without an umbrella?", "highlight": []},
+              {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Ja. Und jetzt bin ich erkältet. Deshalb trinke ich viel Tee.", "en": "Yes. And now I have a cold. That's why I'm drinking lots of tea.", "highlight": ["Deshalb", "trinke"]}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now let's hear both words in a conversation. Two friends talk about their weekend.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Jonas went to a lake, but the weather changed. Listen to the result. {de:Danach hat es geregnet. Deshalb sind wir früh zurückgefahren.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Mia had the same rain, but she did something unexpected. {de:Bei uns hat es auch geregnet. Trotzdem sind wir spazieren gegangen.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "And at the end, an expected result of that walk. {de:Und jetzt bin ich erkältet. Deshalb trinke ich viel Tee.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Say Jonas's sentence aloud. {de:Danach hat es geregnet. Deshalb sind wir früh zurückgefahren.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "You have a cold. Say: That's why I am drinking lots of tea.",
+              "expected": ["Deshalb trinke ich viel Tee.", "Ich trinke deshalb viel Tee."],
+              "hint_en": "Verb right after the connector."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "The most common mistakes: the subject straight after deshalb or trotzdem, and treating deshalb like weil by sending the verb to the end.",
+        "examples": [
+          {"de": "Es regnet. Trotzdem gehe ich spazieren.", "en": "It is raining. I am going for a walk anyway.", "highlight": ["Trotzdem", "gehe"]}
+        ],
+        "say_it": "Ich bin krank. Deshalb bleibe ich zu Hause.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich bin krank. Deshalb ich bleibe zu Hause.", "en": null},
+            "right": {"de": "Ich bin krank. Deshalb bleibe ich zu Hause.", "en": "I am ill. That's why I am staying at home."},
+            "note_en": "deshalb is position 1, so the verb comes second."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Es regnet. Trotzdem ich gehe spazieren.", "en": null},
+            "right": {"de": "Es regnet. Trotzdem gehe ich spazieren.", "en": "It is raining. I am going for a walk anyway."},
+            "note_en": "The verb comes right after trotzdem."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich bin krank, deshalb ich zu Hause bleibe.", "en": null},
+            "right": {"de": "Ich bin krank, deshalb bleibe ich zu Hause.", "en": "I am ill, so I am staying at home."},
+            "note_en": "deshalb is not weil: the verb does not go to the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Watch out for these traps. In English the subject comes right after the word so. In German the verb must come first.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The same is true for the word for anyway. Listen to the right order. {de:Es regnet. Trotzdem gehe ich spazieren.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "And don't treat the word for that's why like the word for because. It never sends the verb to the end.",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Say the correct sentence aloud. {de:Ich bin krank. Deshalb bleibe ich zu Hause.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "It is raining. Say: I am going for a walk anyway.",
+              "expected": ["Trotzdem gehe ich spazieren.", "Ich gehe trotzdem spazieren."],
+              "hint_en": "Verb before subject."
+            },
+            {
+              "question": "I am ill. Say: So I am staying at home.",
+              "expected": ["Deshalb bleibe ich zu Hause.", "Ich bleibe deshalb zu Hause.", "Darum bleibe ich zu Hause."],
+              "hint_en": "Verb before subject."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "deshalb (that's why) gives an expected result; trotzdem (anyway) a surprising one",
+      "Both fill position 1: the verb comes next, then the subject: Deshalb bleibe ich zu Hause",
+      "They can also follow the verb: Ich gehe trotzdem spazieren",
+      "They do not send the verb to the end, unlike weil",
+      "darum and deswegen mean the same as deshalb"
+    ],
+    "vocab": [
+      {"de": "deshalb", "en": "so, that's why", "audio": true},
+      {"de": "trotzdem", "en": "nevertheless, anyway", "audio": true},
+      {"de": "darum", "en": "so, that's why", "audio": true},
+      {"de": "deswegen", "en": "so, that's why", "audio": true},
+      {"de": "das Wetter", "en": "weather", "audio": true, "picture": "sun_behind_cloud"},
+      {"de": "der Regen", "en": "rain", "audio": true, "picture": "cloud_with_rain"},
+      {"de": "regnen, hat geregnet", "en": "to rain", "audio": true, "picture": "umbrella_with_rain_drops"},
+      {"de": "der Regenschirm", "en": "umbrella", "audio": true, "picture": "closed_umbrella"},
+      {"de": "die Sonne", "en": "sun", "audio": true, "picture": "sun"},
+      {"de": "der Schnee", "en": "snow", "audio": true, "picture": "cloud_with_snow"},
+      {"de": "schön", "en": "nice, beautiful", "audio": true},
+      {"de": "schlecht", "en": "bad", "audio": true},
+      {"de": "spazieren gehen, ist spazieren gegangen", "en": "to go for a walk", "audio": true, "picture": "person_walking"},
+      {"de": "der Park", "en": "park", "audio": true, "picture": "national_park"},
+      {"de": "der See", "en": "lake", "audio": true},
+      {"de": "zurückfahren, ist zurückgefahren", "en": "to go back, to drive back", "audio": true},
+      {"de": "treffen, hat getroffen", "en": "to meet", "audio": true},
+      {"de": "zusammen", "en": "together", "audio": true},
+      {"de": "danach", "en": "afterwards", "audio": true},
+      {"de": "früh", "en": "early", "audio": true, "picture": "sunrise"},
+      {"de": "die Prüfung", "en": "exam", "audio": true, "picture": "memo"},
+      {"de": "erkältet", "en": "having a cold", "audio": true, "picture": "sneezing_face"},
+      {"de": "krank", "en": "ill, sick", "audio": true, "picture": "face_with_thermometer"},
+      {"de": "der Tee", "en": "tea", "audio": true, "picture": "teacup_without_handle"},
+      {"de": "der Hunger", "en": "hunger", "audio": true},
+      {"de": "Schade!", "en": "What a pity!", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-deshalb-01-01",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with deshalb or trotzdem.",
+      "prompt_de": "Ich habe Hunger. ___ koche ich jetzt.",
+      "expected": ["Ich habe Hunger. Deshalb koche ich jetzt."],
+      "wrong_answers": ["Ich habe Hunger. Trotzdem koche ich jetzt."],
+      "hint_en": "Cooking is the expected result of hunger.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-02",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with deshalb or trotzdem.",
+      "prompt_de": "Es ist sehr kalt. ___ gehen wir spazieren.",
+      "expected": ["Es ist sehr kalt. Trotzdem gehen wir spazieren."],
+      "wrong_answers": ["Es ist sehr kalt. Deshalb gehen wir spazieren."],
+      "hint_en": "A walk in the cold is not what you expect.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-03",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of bleiben.",
+      "prompt_de": "Ich bin krank. Deshalb ___ ich zu Hause.",
+      "expected": ["Ich bin krank. Deshalb bleibe ich zu Hause."],
+      "wrong_answers": ["Ich bin krank. Deshalb ich bleibe zu Hause."],
+      "hint_en": "The verb comes right after deshalb.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-04",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of müssen.",
+      "prompt_de": "Ich habe morgen eine Prüfung. Deshalb ___ ich heute lernen.",
+      "expected": ["Ich habe morgen eine Prüfung. Deshalb muss ich heute lernen."],
+      "wrong_answers": ["Ich habe morgen eine Prüfung. Deshalb ich muss heute lernen."],
+      "hint_en": "The modal verb comes right after deshalb; lernen stays at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-05",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Gestern war es kalt. Trotzdem ___ wir spazieren gegangen.",
+      "expected": ["Gestern war es kalt. Trotzdem sind wir spazieren gegangen."],
+      "wrong_answers": ["Gestern war es kalt. Trotzdem haben wir spazieren gegangen."],
+      "hint_en": "gehen takes sein in the Perfekt.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-06",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Deshalb ich bleibe zu Hause.", "Deshalb bleibe ich zu Hause.", "Deshalb ich zu Hause bleibe."],
+      "expected": ["Deshalb bleibe ich zu Hause."],
+      "wrong_answers": ["Deshalb ich bleibe zu Hause."],
+      "hint_en": "The verb is in position 2.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-07",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Ich bin müde. ___ arbeite ich noch zwei Stunden.",
+      "choices": ["Trotzdem", "Deshalb", "Weil"],
+      "expected": ["Trotzdem"],
+      "wrong_answers": ["Deshalb"],
+      "hint_en": "Working more is not what you expect when you are tired.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-08",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence means the same as: Ich nehme den Bus, weil es regnet.",
+      "choices": ["Es regnet, deshalb nehme ich den Bus.", "Es regnet, trotzdem nehme ich den Bus.", "Es regnet, deshalb ich nehme den Bus."],
+      "expected": ["Es regnet, deshalb nehme ich den Bus."],
+      "wrong_answers": ["Es regnet, deshalb ich nehme den Bus."],
+      "hint_en": "Expected result, and the verb right after the connector.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-09",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I am ill. That's why I am staying at home.",
+      "expected": ["Ich bin krank. Deshalb bleibe ich zu Hause.", "Ich bin krank. Darum bleibe ich zu Hause.", "Ich bin krank. Deswegen bleibe ich zu Hause."],
+      "wrong_answers": ["Ich bin krank. Deshalb ich bleibe zu Hause."],
+      "hint_en": "Verb before subject after deshalb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-10",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: It is raining. I am going for a walk anyway.",
+      "expected": ["Es regnet. Trotzdem gehe ich spazieren.", "Es regnet. Ich gehe trotzdem spazieren."],
+      "wrong_answers": ["Es regnet. Trotzdem ich gehe spazieren."],
+      "hint_en": "trotzdem, then the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-11",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The weather is bad. Nevertheless we are going to the park.",
+      "expected": ["Das Wetter ist schlecht. Trotzdem gehen wir in den Park.", "Das Wetter ist schlecht. Wir gehen trotzdem in den Park."],
+      "wrong_answers": ["Das Wetter ist schlecht. Trotzdem wir gehen in den Park.", "Das Wetter ist schlecht. Deshalb gehen wir in den Park."],
+      "hint_en": "A surprising result.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-12",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Complete the sentence Ich habe keine Zeit. ... with these words in order: ich / deshalb / nicht / komme",
+      "expected": ["Ich habe keine Zeit. Deshalb komme ich nicht.", "Ich habe keine Zeit. Ich komme deshalb nicht."],
+      "wrong_answers": ["Ich habe keine Zeit. Deshalb ich komme nicht."],
+      "hint_en": "deshalb first, then the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-13",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Complete the sentence Es ist kalt. ... with these words in order: wir / trotzdem / schwimmen / gehen",
+      "expected": ["Es ist kalt. Trotzdem gehen wir schwimmen.", "Es ist kalt. Wir gehen trotzdem schwimmen."],
+      "wrong_answers": ["Es ist kalt. Trotzdem wir gehen schwimmen."],
+      "hint_en": "trotzdem first, then the verb gehen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-14",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Es regnet. Trotzdem gehe ich spazieren.",
+      "expected": ["Es regnet. Trotzdem gehe ich spazieren."],
+      "wrong_answers": ["Es regnet. Trotzdem ich gehe spazieren."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-15",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Paul doing today?",
+      "audio_de": "Paul ist erkältet. Deshalb bleibt er heute im Bett.",
+      "choices": ["Er bleibt im Bett.", "Er geht zur Arbeit.", "Er geht spazieren."],
+      "expected": ["Er bleibt im Bett."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-16",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Is the result expected or surprising?",
+      "audio_de": "Die Sonne scheint. Trotzdem nehme ich einen Regenschirm mit.",
+      "choices": ["surprising", "expected"],
+      "expected": ["surprising"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-17",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Why did Jonas go back early?",
+      "choices": ["Es hat geregnet.", "Er war krank.", "Der Zug war voll."],
+      "expected": ["Es hat geregnet."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At the lake",
+          "lines": [
+            {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Wie war es am See?", "en": "How was it at the lake?", "highlight": []},
+            {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Zuerst schön. Danach hat es geregnet. Deshalb sind wir früh zurückgefahren.", "en": "Nice at first. Afterwards it rained. So we went back early.", "highlight": ["Deshalb", "sind"]},
+            {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Schade! Und am Sonntag?", "en": "What a pity! And on Sunday?", "highlight": []},
+            {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Am Sonntag war das Wetter auch schlecht. Trotzdem haben wir Fußball gespielt.", "en": "On Sunday the weather was bad too. We played football anyway.", "highlight": ["Trotzdem", "haben"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-18",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentences aloud.",
+      "prompt_de": "Ich bin krank. Deshalb bleibe ich zu Hause.",
+      "expected": ["Ich bin krank. Deshalb bleibe ich zu Hause."],
+      "wrong_answers": ["Ich bin krank. Deshalb ich bleibe zu Hause."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-19",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentences aloud.",
+      "prompt_de": "Das Wetter ist schlecht. Trotzdem gehen wir in den Park.",
+      "expected": ["Das Wetter ist schlecht. Trotzdem gehen wir in den Park."],
+      "wrong_answers": ["Das Wetter ist schlecht. Trotzdem wir gehen in den Park."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-20",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich habe morgen eine Prüfung, deshalb muss ich heute lernen.",
+      "expected": ["Ich habe morgen eine Prüfung, deshalb muss ich heute lernen."],
+      "wrong_answers": ["Ich habe morgen eine Prüfung, deshalb ich muss heute lernen."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-21",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I am tired. Nevertheless I am working.",
+      "expected": ["Ich bin müde. Trotzdem arbeite ich.", "Ich bin müde. Ich arbeite trotzdem."],
+      "wrong_answers": ["Ich bin müde. Trotzdem ich arbeite."],
+      "hint_en": "The verb comes right after trotzdem.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-22",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "It is raining. Say what you do because of the rain. Start with Deshalb.",
+      "prompt_de": "Es regnet. Was machst du?",
+      "expected": ["Deshalb nehme ich einen Regenschirm mit.", "Deshalb bleibe ich zu Hause.", "Deshalb nehme ich den Bus.", "Deshalb lese ich ein Buch."],
+      "wrong_answers": ["Deshalb ich bleibe zu Hause.", "Deshalb ich nehme den Bus."],
+      "accept_rule": "Any expected result that starts with Deshalb, then the conjugated verb, then the subject.",
+      "hint_en": "Deshalb + verb + ich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-23",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "You are very tired. Say something you do anyway. Start with Trotzdem.",
+      "prompt_de": "Du bist sehr müde. Was machst du trotzdem?",
+      "expected": ["Trotzdem gehe ich zur Arbeit.", "Trotzdem lerne ich Deutsch.", "Trotzdem mache ich Sport.", "Trotzdem koche ich."],
+      "wrong_answers": ["Trotzdem ich gehe zur Arbeit.", "Trotzdem ich lerne Deutsch."],
+      "accept_rule": "Any surprising result that starts with Trotzdem, then the conjugated verb, then the subject.",
+      "hint_en": "Trotzdem + verb + ich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-24",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Look at the pictures. Say: It is raining. Nevertheless Anna is going for a walk. Start with \"Es regnet.\"",
+      "expected": ["Es regnet. Trotzdem geht Anna spazieren.", "Es regnet. Anna geht trotzdem spazieren."],
+      "wrong_answers": ["Es regnet. Trotzdem Anna geht spazieren.", "Es regnet. Deshalb geht Anna spazieren."],
+      "accept_rule": "Rain as the fact, then a trotzdem clause with geht before Anna.",
+      "hint_en": "Trotzdem geht Anna ...",
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "cloud_with_rain", "label_de": null},
+            {"picture": "woman_walking", "label_de": null}
+          ],
+          "caption_en": "What is Anna doing, and is it expected?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-deshalb-01-25",
+      "lesson_id": "A2-deshalb-01",
+      "skill_id": "grammar.deshalb_trotzdem",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend asks about your weekend. Say that it rained on Saturday, so you stayed at home.",
+      "prompt_de": "Wie war dein Wochenende?",
+      "expected": ["Am Samstag hat es geregnet. Deshalb bin ich zu Hause geblieben.", "Es hat am Samstag geregnet. Deshalb bin ich zu Hause geblieben."],
+      "wrong_answers": ["Am Samstag hat es geregnet. Deshalb ich bin zu Hause geblieben.", "Am Samstag hat es geregnet. Deshalb habe ich zu Hause geblieben."],
+      "accept_rule": "The rain in the Perfekt, then a deshalb clause with bin right after deshalb and geblieben at the end.",
+      "hint_en": "bleiben takes sein: ich bin geblieben.",
+      "difficulty": 3
+    }
+  ]
+}

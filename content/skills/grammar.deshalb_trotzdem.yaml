@@ -1,0 +1,50 @@
+skill_id: grammar.deshalb_trotzdem
+kind: grammar
+level: A2
+order: 510
+topic: Freizeit
+title: 'Consequences with deshalb and trotzdem'
+rule_en: 'deshalb (so, that is why) gives the expected consequence of a fact: Ich bin krank. Deshalb
+  bleibe ich zu Hause. trotzdem (nevertheless, anyway, still) gives a result that goes against what you
+  would expect: Ich bin krank. Trotzdem arbeite ich. Both are adverbs in a main clause, not
+  subordinate conjunctions. When they come first they fill position 1, so the conjugated verb follows
+  immediately and the subject comes after it: Deshalb bleibe ich, Trotzdem gehe ich. They do not send
+  the verb to the end. They can also stand later in the main clause, after the verb: Ich bleibe deshalb
+  zu Hause. Ich gehe trotzdem spazieren. A second verb (infinitive or participle) still goes to the end:
+  Deshalb muss ich heute arbeiten. Trotzdem sind wir spazieren gegangen. The clause can follow a full
+  stop or a comma (Es regnet, deshalb nehme ich den Bus). darum and deswegen mean the same as
+  deshalb. Compare weil, which sends the verb to the end of the reason: Ich bleibe zu Hause, weil ich
+  krank bin. Pitfall: Deshalb ich bleibe is wrong; the connector is position 1 and the verb must be
+  second.'
+examples:
+- de: Ich bin krank. Deshalb bleibe ich zu Hause.
+  en: I am ill. That's why I am staying at home.
+  highlight:
+  - Deshalb
+  - bleibe
+- de: Es regnet. Trotzdem gehe ich spazieren.
+  en: It is raining. Nevertheless I am going for a walk.
+  highlight:
+  - Trotzdem
+  - gehe
+- de: Deshalb lerne ich jeden Tag.
+  en: That is why I study every day.
+  highlight:
+  - Deshalb
+  - lerne
+- de: Ich bleibe deshalb zu Hause.
+  en: So I am staying at home.
+  highlight:
+  - deshalb
+prerequisites:
+- grammar.weil_dass
+common_errors:
+- wrong: Ich bin krank. Deshalb ich bleibe zu Hause.
+  right: Ich bin krank. Deshalb bleibe ich zu Hause.
+  note_en: deshalb is position 1, so the verb comes second and the subject after it.
+- wrong: Es regnet. Trotzdem ich gehe spazieren.
+  right: Es regnet. Trotzdem gehe ich spazieren.
+  note_en: trotzdem is position 1, so the verb comes right after it.
+- wrong: Ich bin krank, deshalb ich zu Hause bleibe.
+  right: Ich bin krank, deshalb bleibe ich zu Hause.
+  note_en: deshalb is not like weil; it does not send the verb to the end.

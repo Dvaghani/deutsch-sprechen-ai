@@ -1,0 +1,54 @@
+skill_id: grammar.determiners_dieser_welcher
+kind: grammar
+level: A2
+order: 460
+topic: Einkaufen
+title: 'dieser, welcher, jeder, manche and wie viel / wie viele'
+rule_en: 'dieser (this), welcher (which) and jeder (every, each) take the same endings as the definite
+  article der: dieser Mann, diesen Mann, diesem Mann; diese Frau, dieser Frau; dieses Kind, diesem Kind;
+  plural diese Leute, mit diesen Leuten. Find the gender, number and case of the noun first, then copy
+  the ending of the article: den becomes diesen, dem becomes diesem. jeder normally goes with a singular
+  noun (jeder Tag, jede Woche, jedes Kind); as a time expression it is often masculine accusative: jeden
+  Tag, jeden Samstag. manche means some and usually goes with a plural noun (manche Leute). wie viel asks
+  about an amount you cannot count and about a price (Wie viel Wasser trinkst du? Wie viel kostet das?);
+  wie viele asks about countable things in the plural (Wie viele Bücher hast du?). welcher asks which
+  one out of a known set of things; was für ein asks what kind of thing. Do not translate both as welcher.
+  In was für ein the verb decides the case of ein, not für (Was für einen Computer brauchst du?), and in
+  the plural there is no ein (Was für Schuhe suchst du?).'
+examples:
+- de: Welchen Computer kaufen Sie?
+  en: Which computer are you buying?
+  highlight:
+  - Welchen
+- de: Dieses Auto ist neu.
+  en: This car is new.
+  highlight:
+  - Dieses
+- de: Wie viele Bücher hast du?
+  en: How many books do you have?
+  highlight:
+  - viele
+- de: Ich gehe jeden Samstag einkaufen.
+  en: I go shopping every Saturday.
+  highlight:
+  - jeden
+- de: Was für eine Tasche suchen Sie?
+  en: What kind of bag are you looking for?
+  highlight:
+  - Was für eine
+prerequisites:
+- grammar.accusative.articles
+common_errors:
+- wrong: Ich nehme dieser Pullover.
+  right: Ich nehme diesen Pullover.
+  note_en: Pullover is masculine and the object of nehmen, so dieser becomes diesen, just as der becomes
+    den.
+- wrong: Welcher Computer kaufen Sie?
+  right: Welchen Computer kaufen Sie?
+  note_en: Computer is the object of kaufen, so the masculine accusative form welchen is needed.
+- wrong: Ich gehe jede Tage einkaufen.
+  right: Ich gehe jeden Tag einkaufen.
+  note_en: jeder goes with a singular noun; Tag is masculine and a time in the accusative, so jeden Tag.
+- wrong: Wie viele Wasser trinkst du?
+  right: Wie viel Wasser trinkst du?
+  note_en: Water cannot be counted, so ask with wie viel; wie viele is for countable plurals.

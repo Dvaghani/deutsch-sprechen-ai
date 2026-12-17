@@ -1,0 +1,685 @@
+{
+  "lesson": {
+    "lesson_id": "A2-adjektiv-01",
+    "skill_ids": ["grammar.adjective_endings_definite"],
+    "level": "A2",
+    "goal": "Describe and choose furniture with an adjective before the noun after der, die, das and dieser",
+    "slides": [
+      {
+        "title": "Before a noun, the adjective needs an ending",
+        "explanation_en": "After sein an adjective has no ending: Der Tisch ist neu. But when the adjective stands between the article and the noun, it needs an ending: der neue Tisch. To choose it, first find the gender, number and case of the noun, then the article, and only then the ending. Don't guess from the meaning of the adjective.",
+        "examples": [
+          {"de": "Der Tisch ist neu.", "en": "The table is new.", "highlight": ["neu"]},
+          {"de": "Der neue Tisch ist hier.", "en": "The new table is here.", "highlight": ["neue"]},
+          {"de": "Die alte Lampe ist kaputt.", "en": "The old lamp is broken.", "highlight": ["alte"]}
+        ],
+        "say_it": "Der neue Tisch ist hier.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Der Tisch ist neu.",
+            "after": "Der neue Tisch ist hier.",
+            "label_en": "Before the noun, the adjective takes an ending"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Three steps: first gender, number and case of the noun; then the article; then the ending."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "You know this already. After the verb to be, an adjective has no ending. {de:Der Tisch ist neu.}", "cue": {"target": "example", "index": 0}},
+            {"say": "But when the adjective comes before the noun, it needs an ending. {de:Der neue Tisch ist hier.}", "cue": {"target": "example", "index": 1}},
+            {"say": "Watch the adjective move in front of the noun and pick up an ending.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Die alte Lampe ist kaputt.}", "cue": {"target": "example", "index": 2}},
+            {"say": "To choose the ending, go in three steps. First the gender, number and case of the noun. Then the article. Then the ending.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: The new table is here?", "expected": ["Der neue Tisch ist hier."]}
+          ]
+        }
+      },
+      {
+        "title": "The subject: -e in the singular",
+        "explanation_en": "When the noun is the subject (nominative), the adjective after der, die and das ends in -e in the singular, for all three genders. In the plural it ends in -en: die neuen Stühle.",
+        "examples": [
+          {"de": "Der braune Schrank ist schwer.", "en": "The brown wardrobe is heavy.", "highlight": ["braune"]},
+          {"de": "Die kleine Lampe ist schön.", "en": "The small lamp is nice.", "highlight": ["kleine"]},
+          {"de": "Das große Sofa ist bequem.", "en": "The big sofa is comfortable.", "highlight": ["große"]},
+          {"de": "Die neuen Stühle sind bequem.", "en": "The new chairs are comfortable.", "highlight": ["neuen"]}
+        ],
+        "say_it": "Das große Sofa ist bequem.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Subject: -e in the singular, -en in the plural",
+            "items": [
+              {"de": "der braune Schrank", "en": "the brown wardrobe", "picture": null},
+              {"de": "die kleine Lampe", "en": "the small lamp", "picture": "light_bulb"},
+              {"de": "das große Sofa", "en": "the big sofa", "picture": "couch_and_lamp"},
+              {"de": "die neuen Stühle", "en": "the new chairs", "picture": "chair"}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "When the noun is the subject, the singular ending is always the same short e, whatever the gender.", "cue": {"target": "explanation"}},
+            {"say": "{de:Der braune Schrank ist schwer.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Die kleine Lampe ist schön.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Das große Sofa ist bequem.}", "cue": {"target": "example", "index": 2}},
+            {"say": "In the plural, the ending gets an n. Listen. {de:Die neuen Stühle sind bequem.}", "cue": {"target": "example", "index": 3}},
+            {"say": "Tap the cards and listen to the endings.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you say: The big sofa is comfortable?", "expected": ["Das große Sofa ist bequem."]},
+            {"question": "How do you say: The new chairs are comfortable?", "expected": ["Die neuen Stühle sind bequem."], "hint_en": "Plural: -en."}
+          ]
+        }
+      },
+      {
+        "title": "The object: only masculine changes",
+        "explanation_en": "In the accusative der becomes den, and the adjective after den ends in -en: den neuen Tisch. Feminine and neuter stay as in the nominative: die kleine Lampe, das große Sofa. The plural is -en again.",
+        "examples": [
+          {"de": "Ich kaufe den neuen Tisch.", "en": "I am buying the new table.", "highlight": ["den", "neuen"]},
+          {"de": "Wir nehmen die kleine Lampe.", "en": "We'll take the small lamp.", "highlight": ["kleine"]},
+          {"de": "Ich mag das große Sofa.", "en": "I like the big sofa.", "highlight": ["große"]}
+        ],
+        "say_it": "Ich kaufe den neuen Tisch.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "columns": ["masculine", "feminine", "neuter", "plural"],
+            "rows": ["definite"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Der neue Tisch ist schön.",
+            "after": "Ich kaufe den neuen Tisch.",
+            "label_en": "Masculine object: den neuen"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Now the object. Only the masculine article changes, and the adjective changes with it.", "cue": {"target": "explanation"}},
+            {"say": "Look at the table. Only the masculine column is different.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Ich kaufe den neuen Tisch.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Watch both words change together.", "cue": {"target": "block", "index": 1}},
+            {"say": "Feminine stays the same as the subject form. {de:Wir nehmen die kleine Lampe.}", "cue": {"target": "example", "index": 1}},
+            {"say": "So does neuter. {de:Ich mag das große Sofa.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: I am buying the new table?", "expected": ["Ich kaufe den neuen Tisch."], "hint_en": "Tisch is masculine."}
+          ]
+        }
+      },
+      {
+        "title": "The dative: always -en",
+        "explanation_en": "In the dative the adjective after dem, der, dem and den always ends in -en. This is the easiest case: mit dem neuen Auto, mit der netten Nachbarin, mit den frischen Tomaten.",
+        "examples": [
+          {"de": "Ich fahre mit dem neuen Auto.", "en": "I travel in the new car.", "highlight": ["dem", "neuen"]},
+          {"de": "Ich spreche mit der netten Nachbarin.", "en": "I'm talking to the nice neighbour.", "highlight": ["der", "netten"]},
+          {"de": "Ich koche mit den frischen Tomaten.", "en": "I'm cooking with the fresh tomatoes.", "highlight": ["den", "frischen"]}
+        ],
+        "say_it": "Ich fahre mit dem neuen Auto.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "dative",
+            "columns": ["masculine", "feminine", "neuter", "plural"],
+            "rows": ["definite"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Dative after dem, der, dem, den: the adjective always ends in -en."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The dative is the easy one. After the article, the adjective always gets the same long ending.", "cue": {"target": "explanation"}},
+            {"say": "{de:Ich fahre mit dem neuen Auto.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Ich spreche mit der netten Nachbarin.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Ich koche mit den frischen Tomaten.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Here are the dative articles. Whatever the article, the adjective ending stays the same.", "cue": {"target": "block", "index": 0}},
+            {"say": "Remember the trick.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: I'm talking to the nice neighbour? The neighbour is a woman.", "expected": ["Ich spreche mit der netten Nachbarin."]}
+          ]
+        }
+      },
+      {
+        "title": "Only two endings: -e or -en",
+        "explanation_en": "After der-type words there are only two endings. -e in five places: the nominative singular of all genders, and the accusative singular of feminine and neuter. Everywhere else -en: masculine accusative, the whole dative and every plural.",
+        "examples": [
+          {"de": "Der alte Teppich ist grau.", "en": "The old carpet is grey.", "highlight": ["alte"]},
+          {"de": "Ich verkaufe den alten Teppich.", "en": "I'm selling the old carpet.", "highlight": ["alten"]},
+          {"de": "Wir nehmen die grüne Pflanze.", "en": "We'll take the green plant.", "highlight": ["grüne"]}
+        ],
+        "say_it": "Ich verkaufe den alten Teppich.",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Five cells take -e: der, die and das in the nominative, die and das in the accusative. Every other cell takes -en."
+          },
+          {
+            "type": "transform",
+            "before": "Der alte Teppich ist grau.",
+            "after": "Ich verkaufe den alten Teppich.",
+            "label_en": "Subject -e, masculine object -en"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "After these articles there are only two endings. The short one appears in five places. Everywhere else, the ending is longer.", "cue": {"target": "explanation"}},
+            {"say": "Here are the five places with the short ending.", "cue": {"target": "block", "index": 0}},
+            {"say": "The carpet is the subject, so the short ending. {de:Der alte Teppich ist grau.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Now it's a masculine object, so the long ending. {de:Ich verkaufe den alten Teppich.}", "cue": {"target": "example", "index": 1}},
+            {"say": "Watch the change.", "cue": {"target": "block", "index": 1}},
+            {"say": "A feminine object keeps the short ending. {de:Wir nehmen die grüne Pflanze.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: I'm selling the old carpet?", "expected": ["Ich verkaufe den alten Teppich."]}
+          ]
+        }
+      },
+      {
+        "title": "dieser, welcher, jeder: the same endings",
+        "explanation_en": "dieser, welcher and jeder work exactly like der, so the adjective after them takes the same endings: dieser alte Schrank, welchen runden Tisch, dieses kleine Regal.",
+        "examples": [
+          {"de": "Dieser alte Schrank ist zu schwer.", "en": "This old wardrobe is too heavy.", "highlight": ["alte"]},
+          {"de": "Welchen runden Tisch meinst du?", "en": "Which round table do you mean?", "highlight": ["runden"]},
+          {"de": "Ich nehme dieses kleine Regal.", "en": "I'll take this small shelf.", "highlight": ["kleine"]}
+        ],
+        "say_it": "Welchen runden Tisch meinst du?",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich nehme das kleine Regal.",
+            "after": "Ich nehme dieses kleine Regal.",
+            "label_en": "dieser works like der: the ending stays"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The words for this, which and every work like the article. So the adjective after them takes the same endings.", "cue": {"target": "explanation"}},
+            {"say": "{de:Dieser alte Schrank ist zu schwer.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Here the table is a masculine object. {de:Welchen runden Tisch meinst du?}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Ich nehme dieses kleine Regal.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Swap the article for the word for this. The adjective ending doesn't change.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you ask a friend: Which round table do you mean?", "expected": ["Welchen runden Tisch meinst du?"], "hint_en": "Masculine object."}
+          ]
+        }
+      },
+      {
+        "title": "In the furniture shop",
+        "explanation_en": "Lisa and Paul are moving and need furniture. Listen to how they talk about the things they see: the adjective before the noun always has an ending, the adjective after sein has none.",
+        "examples": [
+          {"de": "Dann nehmen wir das kleine Sofa.", "en": "Then we'll take the small sofa.", "highlight": ["kleine"]}
+        ],
+        "say_it": "Wie findest du den grünen Sessel?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "New furniture",
+            "lines": [
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Schau mal! Wie findest du den grünen Sessel?", "en": "Look! What do you think of the green armchair?", "highlight": ["grünen"]},
+              {"speaker": "Paul", "voice": "male", "avatar": "man", "de": "Der grüne Sessel ist schön, aber zu groß.", "en": "The green armchair is nice, but too big.", "highlight": ["grüne"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Und das kleine Sofa hier?", "en": "And the small sofa here?", "highlight": ["kleine"]},
+              {"speaker": "Paul", "voice": "male", "avatar": "man", "de": "Das kleine Sofa ist sehr bequem. Was kostet es?", "en": "The small sofa is very comfortable. What does it cost?", "highlight": ["kleine"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Dreihundert Euro. Das geht.", "en": "Three hundred euros. That's okay.", "highlight": []},
+              {"speaker": "Paul", "voice": "male", "avatar": "man", "de": "Gut, dann nehmen wir das kleine Sofa.", "en": "Good, then we'll take the small sofa.", "highlight": ["kleine"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Wir brauchen auch eine Lampe. Welche Lampe gefällt dir?", "en": "We also need a lamp. Which lamp do you like?", "highlight": []},
+              {"speaker": "Paul", "voice": "male", "avatar": "man", "de": "Die weiße Lampe dort.", "en": "The white lamp over there.", "highlight": ["weiße"]},
+              {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Die weiße Lampe ist toll! Und den runden Tisch nehmen wir auch, oder?", "en": "The white lamp is great! And we'll take the round table too, won't we?", "highlight": ["weiße", "runden"]},
+              {"speaker": "Paul", "voice": "male", "avatar": "man", "de": "Ja, der runde Tisch ist perfekt.", "en": "Yes, the round table is perfect.", "highlight": ["runde"]}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Lisa and Paul are in a furniture shop. Listen to how they talk about the things they see.", "cue": {"target": "block", "index": 0}},
+            {"say": "They decide on a sofa. {de:Dann nehmen wir das kleine Sofa.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Lisa asks about an armchair. The armchair is a masculine object, so you hear the long ending. Say it with me. {de:Wie findest du den grünen Sessel?}", "cue": {"target": "say_it"}},
+            {"say": "Notice that the adjectives after the verb to be have no ending at all.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "Ask a friend: What do you think of the green armchair?", "expected": ["Wie findest du den grünen Sessel?"]}
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: -e instead of -en after den or in the dative, -en instead of -e in the nominative, and an ending after sein.",
+        "examples": [
+          {"de": "Ich fahre mit dem alten Auto.", "en": "I travel in the old car.", "highlight": ["alten"]}
+        ],
+        "say_it": "Ich kaufe den neuen Tisch.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich kaufe den neue Tisch.", "en": null},
+            "right": {"de": "Ich kaufe den neuen Tisch.", "en": "I am buying the new table."},
+            "note_en": "After den the adjective ends in -en."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Der neuen Tisch ist hier.", "en": null},
+            "right": {"de": "Der neue Tisch ist hier.", "en": "The new table is here."},
+            "note_en": "Nominative singular after der: -e."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Die Tasche ist neue.", "en": null},
+            "right": {"de": "Die Tasche ist neu.", "en": "The bag is new."},
+            "note_en": "After sein there is no ending; only an adjective before a noun gets one."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are the typical mistakes. After the masculine object article, use the long ending. {de:Ich kaufe den neuen Tisch.}", "cue": {"target": "block", "index": 0}},
+            {"say": "For the subject in the singular, use the short ending. {de:Der neue Tisch ist hier.}", "cue": {"target": "block", "index": 1}},
+            {"say": "And after the verb to be, no ending at all. {de:Die Tasche ist neu.}", "cue": {"target": "block", "index": 2}},
+            {"say": "In the dative, it's always the long ending. {de:Ich fahre mit dem alten Auto.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Say it with me. {de:Ich kaufe den neuen Tisch.}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "How do you say: I travel in the old car?", "expected": ["Ich fahre mit dem alten Auto."], "hint_en": "Dative: -en."}
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "Before a noun an adjective needs an ending; after sein it has none: der neue Tisch, but Der Tisch ist neu",
+      "After der, die, das: -e in the nominative singular and in the feminine and neuter accusative",
+      "Everywhere else -en: den neuen Tisch, mit dem neuen Auto, die neuen Stühle",
+      "dieser, welcher and jeder take the same endings as der"
+    ],
+    "vocab": [
+      {"de": "die Möbel", "en": "furniture (plural)", "audio": true, "picture": "couch_and_lamp"},
+      {"de": "der Tisch", "en": "table", "audio": true},
+      {"de": "der Stuhl", "en": "chair", "audio": true, "picture": "chair"},
+      {"de": "das Sofa", "en": "sofa", "audio": true, "picture": "couch_and_lamp"},
+      {"de": "der Sessel", "en": "armchair", "audio": true},
+      {"de": "der Schrank", "en": "wardrobe, cupboard", "audio": true},
+      {"de": "das Regal", "en": "shelf", "audio": true, "picture": "books"},
+      {"de": "die Lampe", "en": "lamp", "audio": true, "picture": "light_bulb"},
+      {"de": "der Teppich", "en": "carpet, rug", "audio": true},
+      {"de": "der Spiegel", "en": "mirror", "audio": true, "picture": "mirror"},
+      {"de": "das Bett", "en": "bed", "audio": true, "picture": "bed"},
+      {"de": "die Pflanze", "en": "plant", "audio": true, "picture": "potted_plant"},
+      {"de": "das Bild", "en": "picture", "audio": true, "picture": "framed_picture"},
+      {"de": "die Nachbarin", "en": "neighbour (woman)", "audio": true, "picture": "woman"},
+      {"de": "das Auto", "en": "car", "audio": true, "picture": "automobile"},
+      {"de": "bequem", "en": "comfortable", "audio": true, "picture": "couch_and_lamp"},
+      {"de": "schwer", "en": "heavy", "audio": true},
+      {"de": "rund", "en": "round", "audio": true},
+      {"de": "kaputt", "en": "broken", "audio": true},
+      {"de": "braun", "en": "brown", "audio": true, "picture": "brown_circle"},
+      {"de": "grün", "en": "green", "audio": true, "picture": "green_circle"},
+      {"de": "grau", "en": "grey", "audio": true},
+      {"de": "weiß", "en": "white", "audio": true, "picture": "white_circle"},
+      {"de": "perfekt", "en": "perfect", "audio": true},
+      {"de": "kaufen", "en": "to buy", "audio": true, "picture": "shopping_cart"},
+      {"de": "verkaufen", "en": "to sell", "audio": true},
+      {"de": "meinen", "en": "to mean", "audio": true},
+      {"de": "Das geht.", "en": "That's okay.", "audio": true},
+      {"de": "Schau mal!", "en": "Look!", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-adjektiv-01-01",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of neu.",
+      "prompt_de": "Ich kaufe den ___ Tisch.",
+      "expected": ["Ich kaufe den neuen Tisch."],
+      "wrong_answers": ["Ich kaufe den neue Tisch."],
+      "hint_en": "Masculine object after den.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-02",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of klein.",
+      "prompt_de": "Die ___ Lampe ist schön.",
+      "expected": ["Die kleine Lampe ist schön."],
+      "wrong_answers": ["Die kleinen Lampe ist schön."],
+      "hint_en": "Subject, singular.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-03",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of groß.",
+      "prompt_de": "Wir nehmen das ___ Sofa.",
+      "expected": ["Wir nehmen das große Sofa."],
+      "wrong_answers": ["Wir nehmen das großen Sofa."],
+      "hint_en": "Neuter object: like the nominative.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-04",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of alt.",
+      "prompt_de": "Ich fahre mit dem ___ Auto.",
+      "expected": ["Ich fahre mit dem alten Auto."],
+      "wrong_answers": ["Ich fahre mit dem alte Auto."],
+      "hint_en": "mit takes the dative.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-05",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of neu.",
+      "prompt_de": "Die ___ Stühle sind bequem.",
+      "expected": ["Die neuen Stühle sind bequem."],
+      "wrong_answers": ["Die neue Stühle sind bequem."],
+      "hint_en": "Stühle is plural.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-06",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Der braune Schrank ist schwer.", "Der braunen Schrank ist schwer.", "Der brauner Schrank ist schwer."],
+      "expected": ["Der braune Schrank ist schwer."],
+      "wrong_answers": ["Der braunen Schrank ist schwer."],
+      "hint_en": "Subject, singular: -e.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-07",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Das Sofa ist bequem.", "Das Sofa ist bequeme.", "Das Sofa ist bequemes."],
+      "expected": ["Das Sofa ist bequem."],
+      "wrong_answers": ["Das Sofa ist bequeme."],
+      "hint_en": "After sein there is no ending.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-08",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of nett.",
+      "prompt_de": "Ich spreche mit der ___ Nachbarin.",
+      "choices": ["netten", "nette", "netter"],
+      "expected": ["netten"],
+      "wrong_answers": ["nette"],
+      "hint_en": "mit + dative: always -en.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-09",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: kaufen / den / wir / Teppich / grauen",
+      "expected": ["Wir kaufen den grauen Teppich.", "Den grauen Teppich kaufen wir."],
+      "wrong_answers": ["Wir kaufen den Teppich grauen.", "Wir den grauen Teppich kaufen."],
+      "hint_en": "The adjective stands between the article and the noun.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-10",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: meinst / Tisch / welchen / du / runden",
+      "expected": ["Welchen runden Tisch meinst du?"],
+      "wrong_answers": ["Welchen Tisch runden meinst du?", "Welchen runden Tisch du meinst?"],
+      "hint_en": "The question word, the adjective and the noun stay together.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-11",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: The old lamp is broken.",
+      "expected": ["Die alte Lampe ist kaputt."],
+      "wrong_answers": ["Die alten Lampe ist kaputt."],
+      "hint_en": "die Lampe, subject.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-12",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I'm buying the big mirror.",
+      "expected": ["Ich kaufe den großen Spiegel."],
+      "wrong_answers": ["Ich kaufe den große Spiegel.", "Ich kaufe der große Spiegel."],
+      "hint_en": "der Spiegel, as an object.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-13",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: This green plant is nice.",
+      "expected": ["Diese grüne Pflanze ist schön."],
+      "wrong_answers": ["Diese grünen Pflanze ist schön."],
+      "hint_en": "dieser works like der.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-14",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wir nehmen den runden Tisch.",
+      "expected": ["Wir nehmen den runden Tisch."],
+      "wrong_answers": ["Wir nehmen den runde Tisch."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-15",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does the man buy?",
+      "audio_de": "Ich kaufe den kleinen Schrank, nicht den großen Schrank.",
+      "choices": ["den kleinen Schrank", "den großen Schrank", "das kleine Regal"],
+      "expected": ["den kleinen Schrank"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-16",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the problem with the red sofa?",
+      "audio_de": "Das rote Sofa ist schön, aber zu teuer.",
+      "choices": ["Es ist zu teuer.", "Es ist zu groß.", "Es ist kaputt."],
+      "expected": ["Es ist zu teuer."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-17",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Which lamp do they take?",
+      "choices": ["die graue Lampe", "die weiße Lampe", "die schwarze Lampe"],
+      "expected": ["die graue Lampe"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Which lamp?",
+          "lines": [
+            {"speaker": "Tim", "voice": "male", "avatar": "man", "de": "Welche Lampe nehmen wir?", "en": "Which lamp shall we take?", "highlight": []},
+            {"speaker": "Eva", "voice": "female", "avatar": "woman", "de": "Die weiße Lampe ist schön, aber sehr teuer.", "en": "The white lamp is nice, but very expensive.", "highlight": ["weiße"]},
+            {"speaker": "Tim", "voice": "male", "avatar": "man", "de": "Und die graue Lampe?", "en": "And the grey lamp?", "highlight": ["graue"]},
+            {"speaker": "Eva", "voice": "female", "avatar": "woman", "de": "Die graue Lampe ist billig und modern. Die nehmen wir!", "en": "The grey lamp is cheap and modern. We'll take that one!", "highlight": ["graue"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-18",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich kaufe den neuen Tisch.",
+      "expected": ["Ich kaufe den neuen Tisch."],
+      "wrong_answers": ["Ich kaufe den neue Tisch."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-19",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das große Sofa ist sehr bequem.",
+      "expected": ["Das große Sofa ist sehr bequem."],
+      "wrong_answers": ["Das großen Sofa ist sehr bequem."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-20",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich fahre mit dem neuen Auto.",
+      "expected": ["Ich fahre mit dem neuen Auto."],
+      "wrong_answers": ["Ich fahre mit dem neue Auto."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-21",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say which chair you like. Put a colour before the noun.",
+      "prompt_de": "Welcher Stuhl gefällt dir?",
+      "expected": ["Der rote Stuhl gefällt mir.", "Der braune Stuhl gefällt mir.", "Mir gefällt der rote Stuhl.", "Der grüne Stuhl."],
+      "wrong_answers": ["Der roten Stuhl gefällt mir.", "Den roten Stuhl gefällt mir."],
+      "accept_rule": "der + a colour ending in -e + Stuhl as the subject of gefallen (Der rote Stuhl gefällt mir), any colour, with or without gefällt mir.",
+      "hint_en": "The chair is the subject: der ...e Stuhl.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-22",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say which sofa you are buying, with an adjective before the noun.",
+      "prompt_de": "Welches Sofa kaufst du?",
+      "expected": ["Ich kaufe das große Sofa.", "Ich kaufe das kleine Sofa.", "Ich kaufe das rote Sofa.", "Das kleine Sofa."],
+      "wrong_answers": ["Ich kaufe das großen Sofa.", "Ich kaufe den großen Sofa."],
+      "accept_rule": "das + an adjective ending in -e + Sofa (neuter accusative), any fitting adjective.",
+      "hint_en": "das Sofa: the object keeps -e.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-23",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German (to a friend): Which old wardrobe do you mean?",
+      "expected": ["Welchen alten Schrank meinst du?"],
+      "wrong_answers": ["Welchen alte Schrank meinst du?", "Welcher alte Schrank meinst du?"],
+      "hint_en": "der Schrank, as an object.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-24",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "You are furnishing your new flat. Say what you are buying: Ich kaufe den, die or das + an adjective (neu, groß, klein, bequem ...) + the noun.",
+      "expected": [
+        "Ich kaufe den neuen Stuhl, das große Bett, das kleine Sofa und den runden Spiegel.",
+        "Ich kaufe den bequemen Stuhl, das neue Bett, das große Sofa und den kleinen Spiegel."
+      ],
+      "wrong_answers": ["Ich kaufe den neue Stuhl, das großen Bett, das kleine Sofa und den runde Spiegel."],
+      "accept_rule": "Ich kaufe + each object with an adjective before the noun: den ...en Stuhl, das ...e Bett, das ...e Sofa, den ...en Spiegel; any fitting adjectives.",
+      "hint_en": "der Stuhl and der Spiegel change; das Bett and das Sofa keep -e.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "chair", "label_de": "der Stuhl"},
+            {"picture": "bed", "label_de": "das Bett"},
+            {"picture": "couch_and_lamp", "label_de": "das Sofa"},
+            {"picture": "mirror", "label_de": "der Spiegel"}
+          ],
+          "caption_en": "What are you buying?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-01-25",
+      "lesson_id": "A2-adjektiv-01",
+      "skill_id": "grammar.adjective_endings_definite",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are in a furniture shop with a friend. Say the green armchair is too big, and that you'll take the small sofa.",
+      "prompt_de": "Wie findest du den grünen Sessel?",
+      "expected": [
+        "Der grüne Sessel ist zu groß. Ich nehme das kleine Sofa.",
+        "Ich finde den grünen Sessel zu groß. Ich nehme das kleine Sofa.",
+        "Er ist zu groß. Ich nehme das kleine Sofa."
+      ],
+      "wrong_answers": ["Der grünen Sessel ist zu groß. Ich nehme das kleinen Sofa.", "Der grüne Sessel ist zu große. Ich nehme das kleine Sofa."],
+      "accept_rule": "Says the armchair is too big (zu groß with no ending, der grüne Sessel or er) and takes das kleine Sofa with the right endings.",
+      "hint_en": "After sein no ending; das Sofa keeps -e as an object.",
+      "difficulty": 3
+    }
+  ]
+}

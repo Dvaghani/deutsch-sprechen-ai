@@ -1,0 +1,1591 @@
+{
+  "lesson": {
+    "lesson_id": "A2-praet-01",
+    "skill_ids": [
+      "grammar.praeteritum_modals"
+    ],
+    "level": "A2",
+    "goal": "Say what you could, had to and wanted to do with the Präteritum of modal verbs, and tell wurde from würde and konnte from könnte",
+    "slides": [
+      {
+        "title": "The one-word past",
+        "explanation_en": "The Präteritum is a past tense in one word. In conversation it is the normal past of sein (war), haben (hatte) and the modal verbs: Ich konnte nicht kommen sounds more natural than Ich habe nicht kommen können. Most other verbs use the Perfekt when you speak.",
+        "examples": [
+          {
+            "de": "Gestern war ich krank.",
+            "en": "Yesterday I was ill.",
+            "highlight": [
+              "war"
+            ]
+          },
+          {
+            "de": "Wir hatten keine Zeit.",
+            "en": "We had no time.",
+            "highlight": [
+              "hatten"
+            ]
+          },
+          {
+            "de": "Ich konnte gestern nicht kommen.",
+            "en": "I couldn't come yesterday.",
+            "highlight": [
+              "konnte"
+            ]
+          }
+        ],
+        "say_it": "Ich konnte gestern nicht kommen.",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Perfekt or Präteritum is not about whether something still has an effect. Context, register, region and the verb decide: in speech sein, haben and the modal verbs usually take the Präteritum, written stories use it more, and the north uses it more than the south."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You already know two one-word past forms. Listen. {de:Gestern war ich krank.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And the past of to have. {de:Wir hatten keine Zeit.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Modal verbs, like can and must, work the same way. In speech, Germans use this short past for them too. {de:Ich konnte gestern nicht kommen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "One warning. You may read that one tense is for things that still matter now. That's not true. Context, style, region and the verb decide.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say this. {de:Ich konnte gestern nicht kommen.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We had no time?",
+              "expected": [
+                "Wir hatten keine Zeit."
+              ],
+              "hint_en": "The plural past of to have."
+            },
+            {
+              "question": "How do you say: Yesterday I was ill?",
+              "expected": [
+                "Gestern war ich krank.",
+                "Ich war gestern krank."
+              ],
+              "hint_en": "The short past of to be."
+            }
+          ]
+        }
+      },
+      {
+        "title": "können becomes konnte",
+        "explanation_en": "Modal verbs drop the umlaut and add -te: können – konnte. The endings are ich -te, du -test, er/sie/es -te, wir -ten, ihr -tet, sie/Sie -ten. ich and er/sie/es have the same form.",
+        "examples": [
+          {
+            "de": "Konntest du gut schlafen?",
+            "en": "Were you able to sleep well?",
+            "highlight": [
+              "Konntest"
+            ]
+          },
+          {
+            "de": "Sie konnte sehr gut schwimmen.",
+            "en": "She could swim very well.",
+            "highlight": [
+              "konnte"
+            ]
+          },
+          {
+            "de": "Wir konnten den Arzt nicht anrufen.",
+            "en": "We couldn't call the doctor.",
+            "highlight": [
+              "konnten"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "können",
+            "en": "can, to be able to",
+            "tense": "praeteritum",
+            "forms": {
+              "ich": "konnte",
+              "du": "konntest",
+              "er_sie_es": "konnte",
+              "wir": "konnten",
+              "ihr": "konntet",
+              "sie_Sie": "konnten"
+            },
+            "highlight": [
+              "ich",
+              "er_sie_es"
+            ],
+            "irregular_note_en": "No umlaut: konnte. ich and er/sie/es are the same, with no extra ending."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To build the short past of a modal verb, drop the dots on the vowel and add t e. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Notice that the first and third person singular are the same. Listen. {de:Ich konnte. Er konnte.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's a question to a friend. {de:Konntest du gut schlafen?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now about a woman. {de:Sie konnte sehr gut schwimmen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And with we. {de:Wir konnten den Arzt nicht anrufen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: Were you able to sleep well?",
+              "expected": [
+                "Konntest du gut schlafen?"
+              ],
+              "hint_en": "The informal you form ends in t e s t."
+            },
+            {
+              "question": "How do you say: She could swim very well?",
+              "expected": [
+                "Sie konnte sehr gut schwimmen."
+              ],
+              "hint_en": "No umlaut, and the infinitive goes to the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "müssen and dürfen: musste, durfte",
+        "explanation_en": "müssen and dürfen follow the same pattern: no umlaut, then -te. müssen: ich musste, du musstest, wir mussten. dürfen: ich durfte, du durftest, wir durften.",
+        "examples": [
+          {
+            "de": "Ich musste lange arbeiten.",
+            "en": "I had to work late.",
+            "highlight": [
+              "musste",
+              "arbeiten"
+            ]
+          },
+          {
+            "de": "Wir mussten eine Stunde warten.",
+            "en": "We had to wait an hour.",
+            "highlight": [
+              "mussten"
+            ]
+          },
+          {
+            "de": "Früher durfte man hier rauchen.",
+            "en": "You used to be allowed to smoke here.",
+            "highlight": [
+              "durfte"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "müssen",
+            "en": "must, to have to",
+            "tense": "praeteritum",
+            "forms": {
+              "ich": "musste",
+              "du": "musstest",
+              "er_sie_es": "musste",
+              "wir": "mussten",
+              "ihr": "musstet",
+              "sie_Sie": "mussten"
+            },
+            "highlight": [
+              "ich",
+              "wir"
+            ],
+            "irregular_note_en": "No umlaut: muss- + -te = musste."
+          },
+          {
+            "type": "transform",
+            "before": "Ich muss heute arbeiten.",
+            "after": "Ich musste gestern arbeiten.",
+            "label_en": "muss becomes musste"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The modal verb for must changes in the same way. Watch the sentence move into the past. {de:Ich muss heute arbeiten. Ich musste gestern arbeiten.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Here's the full pattern in the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich musste lange arbeiten.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And with we. {de:Wir mussten eine Stunde warten.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The verb for to be allowed works the same way. {de:Früher durfte man hier rauchen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We had to wait an hour?",
+              "expected": [
+                "Wir mussten eine Stunde warten."
+              ],
+              "hint_en": "The we form ends in t e n."
+            },
+            {
+              "question": "How do you say: I had to work late?",
+              "expected": [
+                "Ich musste lange arbeiten."
+              ],
+              "hint_en": "Modal in position two, the infinitive at the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "wollen, sollen, mögen",
+        "explanation_en": "wollen – wollte, sollen – sollte, mögen – mochte (with ch). möchte has no past of its own: to say you wanted something in the past, use wollte.",
+        "examples": [
+          {
+            "de": "Er wollte ins Kino gehen.",
+            "en": "He wanted to go to the cinema.",
+            "highlight": [
+              "wollte"
+            ]
+          },
+          {
+            "de": "Ich sollte den Arzt anrufen.",
+            "en": "I was supposed to call the doctor.",
+            "highlight": [
+              "sollte"
+            ]
+          },
+          {
+            "de": "Früher mochte ich keinen Fisch.",
+            "en": "I didn't use to like fish.",
+            "highlight": [
+              "mochte"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Modal verbs in the past",
+            "items": [
+              {
+                "de": "können – konnte",
+                "en": "could, was able to",
+                "picture": null
+              },
+              {
+                "de": "müssen – musste",
+                "en": "had to",
+                "picture": null
+              },
+              {
+                "de": "dürfen – durfte",
+                "en": "was allowed to",
+                "picture": null
+              },
+              {
+                "de": "wollen – wollte",
+                "en": "wanted to",
+                "picture": null
+              },
+              {
+                "de": "sollen – sollte",
+                "en": "was supposed to",
+                "picture": null
+              },
+              {
+                "de": "mögen – mochte",
+                "en": "liked",
+                "picture": null
+              }
+            ]
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich möchte gestern ins Kino gehen.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich wollte gestern ins Kino gehen.",
+              "en": "I wanted to go to the cinema yesterday."
+            },
+            "note_en": "möchte is present only; the past is wollte."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here are all six modal verbs in the past. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The verb for to want. {de:Er wollte ins Kino gehen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The verb for should, or to be supposed to. {de:Ich sollte den Arzt anrufen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The verb for to like changes its vowel and gets a c h. {de:Früher mochte ich keinen Fisch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Careful with the polite form for would like. It has no past form. For the past, use the verb for to want. {de:Ich wollte gestern ins Kino gehen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He wanted to go to the cinema?",
+              "expected": [
+                "Er wollte ins Kino gehen."
+              ],
+              "hint_en": "Use the past of the verb for to want."
+            },
+            {
+              "question": "How do you say: I was supposed to call the doctor?",
+              "expected": [
+                "Ich sollte den Arzt anrufen."
+              ],
+              "hint_en": "The second verb stays together at the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Word order: the modal in position 2",
+        "explanation_en": "The past form of the modal stands in position 2 (first in a yes/no question). The second verb stays an infinitive at the very end; a separable verb stays in one piece: Ich musste früh aufstehen.",
+        "examples": [
+          {
+            "de": "Ich musste gestern früh aufstehen.",
+            "en": "I had to get up early yesterday.",
+            "highlight": [
+              "musste",
+              "aufstehen"
+            ]
+          },
+          {
+            "de": "Gestern konnte ich nicht kommen.",
+            "en": "Yesterday I couldn't come.",
+            "highlight": [
+              "konnte",
+              "kommen"
+            ]
+          },
+          {
+            "de": "Musstest du lange warten?",
+            "en": "Did you have to wait long?",
+            "highlight": [
+              "Musstest",
+              "warten"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Ich",
+                "role": "subject"
+              },
+              {
+                "text": "musste",
+                "role": "verb"
+              },
+              {
+                "text": "gestern",
+                "role": "time"
+              },
+              {
+                "text": "früh",
+                "role": "manner"
+              },
+              {
+                "text": "aufstehen",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 2,
+            "caption_en": "musste in position 2, the infinitive aufstehen at the end, in one piece."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The frame is the same as in the present. The modal verb is in position two, and the second verb waits at the end. {de:Ich musste gestern früh aufstehen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the slots. A separable verb stays in one piece at the end.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "If you start with a time word, the modal still comes second. {de:Gestern konnte ich nicht kommen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "In a yes or no question, the modal comes first. {de:Musstest du lange warten?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Yesterday I couldn't come?",
+              "expected": [
+                "Gestern konnte ich nicht kommen.",
+                "Ich konnte gestern nicht kommen."
+              ],
+              "hint_en": "Time word first, then the modal."
+            },
+            {
+              "question": "How do you ask a friend: Did you have to wait long?",
+              "expected": [
+                "Musstest du lange warten?"
+              ],
+              "hint_en": "The modal comes first in a yes or no question."
+            }
+          ]
+        }
+      },
+      {
+        "title": "wurde or würde? konnte or könnte?",
+        "explanation_en": "wurde (no umlaut) is the past of werden: it means became (Er wurde Arzt; es wurde dunkel), and later you will see it in the passive. würde with an umlaut means would. In the same way, konnte is the real past (I was able to), while könnte is hypothetical or polite: Könnten Sie morgen kommen?",
+        "examples": [
+          {
+            "de": "Es wurde schnell dunkel.",
+            "en": "It quickly got dark.",
+            "highlight": [
+              "wurde"
+            ]
+          },
+          {
+            "de": "Ich würde gern kommen.",
+            "en": "I would like to come.",
+            "highlight": [
+              "würde"
+            ]
+          },
+          {
+            "de": "Könnten Sie morgen kommen?",
+            "en": "Could you come tomorrow?",
+            "highlight": [
+              "Könnten"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "No dots, real past: wurde (became), konnte (was able to). Dots, not real: würde (would), könnte (could, polite)."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Es würde schnell dunkel.",
+              "en": null
+            },
+            "right": {
+              "de": "Es wurde schnell dunkel.",
+              "en": "It quickly got dark."
+            },
+            "note_en": "Something really happened, so: wurde, without an umlaut."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Two pairs of words look almost the same, but they mean different things. Here's the past of to become. It really happened. {de:Es wurde schnell dunkel.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "With the dots on the vowel, it's not real. It means would. {de:Ich würde gern kommen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The same goes for the modal verb for can. With the dots, it's a polite request. {de:Könnten Sie morgen kommen?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "So remember the trick on screen. No dots, real past. Dots, not real.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's the right sentence once more. {de:Es wurde schnell dunkel.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It quickly got dark?",
+              "expected": [
+                "Es wurde schnell dunkel."
+              ],
+              "hint_en": "Real past, no dots."
+            },
+            {
+              "question": "How do you ask politely: Could you come tomorrow?",
+              "expected": [
+                "Könnten Sie morgen kommen?"
+              ],
+              "hint_en": "Polite request, with the dots."
+            }
+          ]
+        }
+      },
+      {
+        "title": "A missed appointment",
+        "explanation_en": "Herr Klein missed his appointment and calls the practice. He uses the past of haben and the modal verbs to explain, and the receptionist uses Könnten Sie ...? to suggest a new time.",
+        "examples": [
+          {
+            "de": "Ich hatte gestern einen Termin, aber ich konnte leider nicht kommen.",
+            "en": "I had an appointment yesterday, but unfortunately I couldn't come.",
+            "highlight": [
+              "hatte",
+              "konnte"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Calling the doctor's practice",
+            "lines": [
+              {
+                "speaker": "Frau Weber",
+                "voice": "female",
+                "avatar": "woman_health_worker",
+                "de": "Praxis Weber, guten Morgen.",
+                "en": "Weber practice, good morning.",
+                "highlight": []
+              },
+              {
+                "speaker": "Herr Klein",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Guten Morgen. Ich hatte gestern einen Termin, aber ich konnte leider nicht kommen.",
+                "en": "Good morning. I had an appointment yesterday, but unfortunately I couldn't come.",
+                "highlight": [
+                  "hatte",
+                  "konnte"
+                ]
+              },
+              {
+                "speaker": "Frau Weber",
+                "voice": "female",
+                "avatar": "woman_health_worker",
+                "de": "Kein Problem. Was war denn los?",
+                "en": "No problem. What happened?",
+                "highlight": [
+                  "war"
+                ]
+              },
+              {
+                "speaker": "Herr Klein",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ich musste lange arbeiten. Ich wollte anrufen, aber ich hatte keine Zeit.",
+                "en": "I had to work late. I wanted to call, but I had no time.",
+                "highlight": [
+                  "musste",
+                  "wollte",
+                  "hatte"
+                ]
+              },
+              {
+                "speaker": "Frau Weber",
+                "voice": "female",
+                "avatar": "woman_health_worker",
+                "de": "Könnten Sie am Donnerstag um vierzehn Uhr kommen?",
+                "en": "Could you come on Thursday at two p.m.?",
+                "highlight": [
+                  "Könnten"
+                ]
+              },
+              {
+                "speaker": "Herr Klein",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Am Donnerstag habe ich bis fünfzehn Uhr Dienst. Geht es später?",
+                "en": "On Thursday I'm on duty until three. Is later possible?",
+                "highlight": []
+              },
+              {
+                "speaker": "Frau Weber",
+                "voice": "female",
+                "avatar": "woman_health_worker",
+                "de": "Dann am Freitag um neun Uhr?",
+                "en": "Then Friday at nine?",
+                "highlight": []
+              },
+              {
+                "speaker": "Herr Klein",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Das passt. Vielen Dank für Ihre Hilfe.",
+                "en": "That works. Thank you very much for your help.",
+                "highlight": []
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Herr Klein calls his doctor's practice. He explains what happened. {de:Ich hatte gestern einen Termin, aber ich konnte leider nicht kommen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the whole call.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's his reason, with two modal verbs in the past. {de:Ich musste lange arbeiten. Ich wollte anrufen, aber ich hatte keine Zeit.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The receptionist suggests a new time politely, with the dots. {de:Könnten Sie am Donnerstag um vierzehn Uhr kommen?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How does Herr Klein say: I had to work late?",
+              "expected": [
+                "Ich musste lange arbeiten."
+              ],
+              "hint_en": "The past of the modal for must."
+            },
+            {
+              "question": "How do you say: I wanted to call?",
+              "expected": [
+                "Ich wollte anrufen."
+              ],
+              "hint_en": "The past of the verb for to want, and the infinitive at the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "The most common mistakes: könnte instead of konnte for the real past, möchte instead of wollte, and the wrong ending with wir.",
+        "examples": [
+          {
+            "de": "Ich konnte gestern nicht kommen.",
+            "en": "I couldn't come yesterday.",
+            "highlight": [
+              "konnte"
+            ]
+          }
+        ],
+        "say_it": "Ich konnte gestern nicht kommen.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich könnte gestern nicht kommen.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich konnte gestern nicht kommen.",
+              "en": "I couldn't come yesterday."
+            },
+            "note_en": "Real past: konnte, no umlaut."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich möchte gestern ins Kino gehen.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich wollte gestern ins Kino gehen.",
+              "en": "I wanted to go to the cinema yesterday."
+            },
+            "note_en": "möchte has no past; use wollte."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Wir musste lange warten.",
+              "en": null
+            },
+            "right": {
+              "de": "Wir mussten lange warten.",
+              "en": "We had to wait a long time."
+            },
+            "note_en": "wir takes -ten."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Three traps. First, for something that really happened, no dots on the vowel. {de:Ich konnte gestern nicht kommen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, the polite form for would like has no past. Use the verb for to want. {de:Ich wollte gestern ins Kino gehen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, the we form needs the full ending. {de:Wir mussten lange warten.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say this one more time. {de:Ich konnte gestern nicht kommen.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I couldn't come yesterday?",
+              "expected": [
+                "Ich konnte gestern nicht kommen.",
+                "Gestern konnte ich nicht kommen."
+              ],
+              "hint_en": "Real past, no dots."
+            },
+            {
+              "question": "How do you say: I wanted to go to the cinema yesterday?",
+              "expected": [
+                "Ich wollte gestern ins Kino gehen.",
+                "Gestern wollte ich ins Kino gehen."
+              ],
+              "hint_en": "The past of the verb for to want."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "In speech sein, haben and the modal verbs usually take the Präteritum: war, hatte, konnte, musste",
+      "Modal verbs drop the umlaut and add -te: konnte, musste, durfte, wollte, sollte, mochte",
+      "Endings: ich -te, du -test, er/sie/es -te, wir -ten, ihr -tet, sie/Sie -ten",
+      "Modal in position 2, infinitive at the end; möchte has no past: use wollte",
+      "wurde = became, würde = would; konnte = was able to, könnte = could (polite, hypothetical)"
+    ],
+    "vocab": [
+      {
+        "de": "können – konnte",
+        "en": "could, was able to",
+        "audio": true,
+        "picture": "check_mark_button"
+      },
+      {
+        "de": "müssen – musste",
+        "en": "had to",
+        "audio": true,
+        "picture": "red_exclamation_mark"
+      },
+      {
+        "de": "dürfen – durfte",
+        "en": "was allowed to",
+        "audio": true,
+        "picture": "ok_hand"
+      },
+      {
+        "de": "wollen – wollte",
+        "en": "wanted to",
+        "audio": true,
+        "picture": "thought_balloon"
+      },
+      {
+        "de": "sollen – sollte",
+        "en": "was supposed to",
+        "audio": true,
+        "picture": "memo"
+      },
+      {
+        "de": "mögen – mochte",
+        "en": "liked",
+        "audio": true,
+        "picture": "red_heart"
+      },
+      {
+        "de": "werden – wurde",
+        "en": "became, got",
+        "audio": true
+      },
+      {
+        "de": "ich würde",
+        "en": "I would",
+        "audio": true
+      },
+      {
+        "de": "ich könnte",
+        "en": "I could (polite, hypothetical)",
+        "audio": true
+      },
+      {
+        "de": "der Termin",
+        "en": "appointment",
+        "audio": true,
+        "picture": "spiral_calendar"
+      },
+      {
+        "de": "die Praxis",
+        "en": "(doctor's) practice",
+        "audio": true,
+        "picture": "stethoscope"
+      },
+      {
+        "de": "der Dienst",
+        "en": "duty, shift",
+        "audio": true,
+        "picture": "office_worker"
+      },
+      {
+        "de": "die Hilfe",
+        "en": "help",
+        "audio": true,
+        "picture": "handshake"
+      },
+      {
+        "de": "die Prüfung",
+        "en": "exam",
+        "audio": true,
+        "picture": "memo"
+      },
+      {
+        "de": "die Erkältung",
+        "en": "cold (illness)",
+        "audio": true,
+        "picture": "sneezing_face"
+      },
+      {
+        "de": "der Fisch",
+        "en": "fish",
+        "audio": true,
+        "picture": "fish"
+      },
+      {
+        "de": "früher",
+        "en": "in the past, earlier",
+        "audio": true
+      },
+      {
+        "de": "damals",
+        "en": "back then",
+        "audio": true
+      },
+      {
+        "de": "leider",
+        "en": "unfortunately",
+        "audio": true
+      },
+      {
+        "de": "endlich",
+        "en": "finally",
+        "audio": true
+      },
+      {
+        "de": "dunkel",
+        "en": "dark",
+        "audio": true,
+        "picture": "crescent_moon"
+      },
+      {
+        "de": "krank",
+        "en": "ill, sick",
+        "audio": true,
+        "picture": "face_with_thermometer"
+      },
+      {
+        "de": "verschieben, hat verschoben",
+        "en": "to postpone, to move (an appointment)",
+        "audio": true,
+        "picture": "spiral_calendar"
+      },
+      {
+        "de": "absagen, hat abgesagt",
+        "en": "to cancel",
+        "audio": true,
+        "picture": "cross_mark"
+      },
+      {
+        "de": "Was war los?",
+        "en": "What happened? What was the matter?",
+        "audio": true
+      },
+      {
+        "de": "rauchen",
+        "en": "to smoke",
+        "audio": true
+      },
+      {
+        "de": "schlafen",
+        "en": "to sleep",
+        "audio": true,
+        "picture": "sleeping_face"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-praet-01-01",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past of können.",
+      "prompt_de": "Ich ___ gestern nicht kommen.",
+      "expected": [
+        "Ich konnte gestern nicht kommen."
+      ],
+      "wrong_answers": [
+        "Ich könnte gestern nicht kommen.",
+        "Ich konntest gestern nicht kommen."
+      ],
+      "hint_en": "Real past: no umlaut.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-02",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past of müssen.",
+      "prompt_de": "Wir ___ lange warten.",
+      "expected": [
+        "Wir mussten lange warten."
+      ],
+      "wrong_answers": [
+        "Wir musste lange warten.",
+        "Wir müssten lange warten."
+      ],
+      "hint_en": "wir takes -ten.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-03",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past of dürfen.",
+      "prompt_de": "Früher ___ man hier rauchen.",
+      "expected": [
+        "Früher durfte man hier rauchen."
+      ],
+      "wrong_answers": [
+        "Früher dürfte man hier rauchen.",
+        "Früher durften man hier rauchen."
+      ],
+      "hint_en": "man takes the er/sie/es form; no umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-04",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap: he wanted to go to the cinema.",
+      "prompt_de": "Er ___ ins Kino gehen.",
+      "expected": [
+        "Er wollte ins Kino gehen."
+      ],
+      "wrong_answers": [
+        "Er möchte ins Kino gehen.",
+        "Er wollt ins Kino gehen."
+      ],
+      "hint_en": "The past of möchte is wollte.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-05",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the past of werden.",
+      "prompt_de": "Es ___ schnell dunkel.",
+      "expected": [
+        "Es wurde schnell dunkel."
+      ],
+      "wrong_answers": [
+        "Es würde schnell dunkel."
+      ],
+      "hint_en": "became: no umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-06",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "You ask a friend whether they were able to sleep well last night. Choose the right form.",
+      "prompt_de": "___ du gestern gut schlafen?",
+      "choices": [
+        "Konntest",
+        "Könntest",
+        "Konnte"
+      ],
+      "expected": [
+        "Konntest"
+      ],
+      "wrong_answers": [
+        "Könntest"
+      ],
+      "hint_en": "Real past, du form.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-07",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence means: It got cold?",
+      "choices": [
+        "Es würde kalt.",
+        "Es wurde kalt.",
+        "Es wird kalt."
+      ],
+      "expected": [
+        "Es wurde kalt."
+      ],
+      "wrong_answers": [
+        "Es würde kalt."
+      ],
+      "hint_en": "became = wurde.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-08",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is a polite request for help now?",
+      "choices": [
+        "Konnten Sie mir bitte helfen?",
+        "Könnten Sie mir bitte helfen?",
+        "Mussten Sie mir bitte helfen?"
+      ],
+      "expected": [
+        "Könnten Sie mir bitte helfen?"
+      ],
+      "wrong_answers": [
+        "Konnten Sie mir bitte helfen?"
+      ],
+      "hint_en": "Polite and hypothetical: with an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-09",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We had to wait a long time.",
+      "expected": [
+        "Wir mussten lange warten."
+      ],
+      "wrong_answers": [
+        "Wir musste lange warten.",
+        "Wir mussten warten lange."
+      ],
+      "hint_en": "wir mussten, the infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-10",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I wanted to call you.",
+      "expected": [
+        "Ich wollte dich anrufen."
+      ],
+      "wrong_answers": [
+        "Ich möchte dich anrufen.",
+        "Ich wollte dich anruft."
+      ],
+      "hint_en": "The past of wollen; anrufen stays in one piece at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-11",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She became a doctor.",
+      "expected": [
+        "Sie wurde Ärztin.",
+        "Sie ist Ärztin geworden."
+      ],
+      "wrong_answers": [
+        "Sie würde Ärztin."
+      ],
+      "hint_en": "became: wurde, or the Perfekt ist geworden.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-12",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why didn't the speaker come yesterday?",
+      "audio_de": "Ich konnte gestern nicht kommen. Ich war krank.",
+      "choices": [
+        "He was ill.",
+        "He had to work.",
+        "He had no time."
+      ],
+      "expected": [
+        "He was ill."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-13",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did they have to do?",
+      "audio_de": "Wir wollten ins Kino gehen, aber wir mussten lange arbeiten.",
+      "choices": [
+        "work late",
+        "go to the cinema",
+        "wait for the bus"
+      ],
+      "expected": [
+        "work late"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-14",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the call. When is the new appointment?",
+      "choices": [
+        "Friday at nine",
+        "Thursday at two",
+        "Thursday at three"
+      ],
+      "expected": [
+        "Friday at nine"
+      ],
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "A new appointment",
+          "lines": [
+            {
+              "speaker": "Frau Weber",
+              "voice": "female",
+              "avatar": "woman_health_worker",
+              "de": "Herr Klein, Sie hatten gestern einen Termin.",
+              "en": "Mr Klein, you had an appointment yesterday.",
+              "highlight": [
+                "hatten"
+              ]
+            },
+            {
+              "speaker": "Herr Klein",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Ja, leider konnte ich nicht kommen.",
+              "en": "Yes, unfortunately I couldn't come.",
+              "highlight": [
+                "konnte"
+              ]
+            },
+            {
+              "speaker": "Frau Weber",
+              "voice": "female",
+              "avatar": "woman_health_worker",
+              "de": "Könnten Sie am Freitag um neun Uhr kommen?",
+              "en": "Could you come on Friday at nine?",
+              "highlight": [
+                "Könnten"
+              ]
+            },
+            {
+              "speaker": "Herr Klein",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Ja, das passt. Danke!",
+              "en": "Yes, that works. Thank you!",
+              "highlight": []
+            }
+          ]
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-15",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich musste gestern lange arbeiten.",
+      "expected": [
+        "Ich musste gestern lange arbeiten."
+      ],
+      "wrong_answers": [
+        "Ich muste gestern lange arbeiten."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-16",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich konnte gestern nicht kommen.",
+      "expected": [
+        "Ich konnte gestern nicht kommen."
+      ],
+      "wrong_answers": [
+        "Ich könnte gestern nicht kommen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-17",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Früher durfte man hier rauchen.",
+      "expected": [
+        "Früher durfte man hier rauchen."
+      ],
+      "wrong_answers": [
+        "Früher dürfte man hier rauchen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-18",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Es wurde schnell dunkel.",
+      "expected": [
+        "Es wurde schnell dunkel."
+      ],
+      "wrong_answers": [
+        "Es würde schnell dunkel."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-19",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say one thing you had to do yesterday.",
+      "prompt_de": "Was musstest du gestern machen?",
+      "expected": [
+        "Ich musste arbeiten.",
+        "Ich musste lernen.",
+        "Ich musste einkaufen.",
+        "Ich musste lange arbeiten.",
+        "Ich musste früh aufstehen."
+      ],
+      "wrong_answers": [
+        "Ich muss gestern arbeiten.",
+        "Ich musste gearbeitet.",
+        "Ich müsste arbeiten."
+      ],
+      "accept_rule": "Ich musste + an infinitive at the end (any activity).",
+      "hint_en": "Ich musste ... and the infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-20",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question: were you able to sleep well last night?",
+      "prompt_de": "Konntest du gestern gut schlafen?",
+      "expected": [
+        "Ja, ich konnte gut schlafen.",
+        "Nein, ich konnte nicht gut schlafen.",
+        "Ja, ich konnte gestern gut schlafen.",
+        "Nein, ich konnte gestern nicht gut schlafen."
+      ],
+      "wrong_answers": [
+        "Ja, ich könnte gut schlafen.",
+        "Nein, ich konntest nicht gut schlafen."
+      ],
+      "accept_rule": "Yes or no with ich konnte ... schlafen.",
+      "hint_en": "ich konnte, no umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-21",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I couldn't come yesterday.",
+      "expected": [
+        "Ich konnte gestern nicht kommen.",
+        "Gestern konnte ich nicht kommen."
+      ],
+      "wrong_answers": [
+        "Ich könnte gestern nicht kommen.",
+        "Ich konnte gestern nicht gekommen."
+      ],
+      "hint_en": "konnte, and the infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-22",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what happened to Tom yesterday. Use war and musste.",
+      "expected": [
+        "Tom war gestern krank. Er musste im Bett bleiben und Tabletten nehmen.",
+        "Tom war gestern krank und musste im Bett bleiben und Tabletten nehmen."
+      ],
+      "wrong_answers": [
+        "Tom war gestern krank. Er müsste im Bett bleiben und Tabletten nehmen.",
+        "Tom war gestern krank. Er musste im Bett geblieben."
+      ],
+      "accept_rule": "Tom war krank, plus musste with two infinitives at the end (stay in bed, take tablets).",
+      "hint_en": "war krank; musste ... bleiben, musste ... nehmen.",
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "face_with_thermometer",
+              "label_de": null
+            },
+            {
+              "picture": "bed",
+              "label_de": null
+            },
+            {
+              "picture": "pill",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Tom yesterday."
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-23",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You call the doctor's practice. Say that you couldn't come yesterday because you had to work (two sentences), and ask politely whether you could come on Friday.",
+      "prompt_de": "Praxis Weber, guten Morgen.",
+      "expected": [
+        "Ich konnte gestern nicht kommen. Ich musste arbeiten. Könnte ich am Freitag kommen?",
+        "Guten Morgen. Ich konnte gestern leider nicht kommen. Ich musste arbeiten. Könnte ich am Freitag kommen?"
+      ],
+      "wrong_answers": [
+        "Ich könnte gestern nicht kommen. Ich musste arbeiten. Konnte ich am Freitag kommen?"
+      ],
+      "accept_rule": "konnte for the past, musste + arbeiten, and a polite question with könnte (or Kann ich ...?) about Friday.",
+      "hint_en": "Past: konnte, musste. Polite: Könnte ich ...?",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-24",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: musste / ich / früh / aufstehen / gestern",
+      "expected": [
+        "Ich musste gestern früh aufstehen.",
+        "Gestern musste ich früh aufstehen."
+      ],
+      "wrong_answers": [
+        "Ich musste aufstehen gestern früh.",
+        "Gestern ich musste früh aufstehen."
+      ],
+      "hint_en": "musste in position 2, the infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-01-25",
+      "lesson_id": "A2-praet-01",
+      "skill_id": "grammar.praeteritum_modals",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: konnten / wir / nicht / kommen / leider",
+      "expected": [
+        "Wir konnten leider nicht kommen.",
+        "Leider konnten wir nicht kommen."
+      ],
+      "wrong_answers": [
+        "Wir konnten leider kommen nicht.",
+        "Leider wir konnten nicht kommen."
+      ],
+      "hint_en": "The modal in position 2, kommen at the end.",
+      "difficulty": 1
+    }
+  ]
+}

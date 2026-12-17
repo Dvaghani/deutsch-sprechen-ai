@@ -1,0 +1,1549 @@
+{
+  "lesson": {
+    "lesson_id": "A2-zu-01",
+    "skill_ids": [
+      "grammar.infinitive_zu"
+    ],
+    "level": "A2",
+    "goal": "Add a second action with zu + infinitive after verbs, nouns and es ist expressions",
+    "slides": [
+      {
+        "title": "A second action with zu",
+        "explanation_en": "Some verbs bring in a second action. The first verb is conjugated as usual and stays in position 2. The second verb stays in the infinitive, goes to the very end, and has zu directly in front of it: Ich versuche, Deutsch zu lernen.",
+        "examples": [
+          {
+            "de": "Ich versuche, Deutsch zu lernen.",
+            "en": "I am trying to learn German.",
+            "highlight": [
+              "versuche",
+              "zu",
+              "lernen"
+            ]
+          },
+          {
+            "de": "Ich vergesse oft, Wasser zu trinken.",
+            "en": "I often forget to drink water.",
+            "highlight": [
+              "vergesse",
+              "zu",
+              "trinken"
+            ]
+          }
+        ],
+        "say_it": "Ich versuche, Deutsch zu lernen.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Ich",
+                "role": "subject"
+              },
+              {
+                "text": "versuche,",
+                "role": "verb"
+              },
+              {
+                "text": "Deutsch",
+                "role": "object"
+              },
+              {
+                "text": "zu lernen",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 4,
+            "caption_en": "versuche stays in position 2; zu + infinitive closes the sentence."
+          },
+          {
+            "type": "transform",
+            "before": "Ich lerne Deutsch.",
+            "after": "Ich versuche, Deutsch zu lernen.",
+            "label_en": "lernen moves to the end, with zu in front"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some verbs bring in a second action. The first verb works as usual and stays in position two. The second verb stays in its basic form and moves to the very end.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Ich versuche, Deutsch zu lernen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the end of the sentence. A small word stands right in front of the infinitive. Listen to it. {de:Zu lernen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Watch the plain sentence change. {de:Ich lerne Deutsch. Ich versuche, Deutsch zu lernen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Here's one more. {de:Ich vergesse oft, Wasser zu trinken.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am trying to learn German?",
+              "expected": [
+                "Ich versuche, Deutsch zu lernen."
+              ],
+              "hint_en": "The infinitive goes to the end, with zu in front of it."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Verbs that take zu",
+        "explanation_en": "Learn these verbs together with the zu pattern: versuchen (to try), vergessen (to forget), anfangen (to start), aufhören (to stop), vorhaben (to plan) and hoffen (to hope). After them, the comma before the zu group is optional, but it is usual when the group has more than zu + infinitive.",
+        "examples": [
+          {
+            "de": "Ich habe vor, am Samstag zu wandern.",
+            "en": "I am planning to go hiking on Saturday.",
+            "highlight": [
+              "habe",
+              "vor",
+              "zu",
+              "wandern"
+            ]
+          },
+          {
+            "de": "Er hört auf zu rauchen.",
+            "en": "He is giving up smoking.",
+            "highlight": [
+              "hört",
+              "auf",
+              "zu",
+              "rauchen"
+            ]
+          },
+          {
+            "de": "Wir hoffen, dich bald zu sehen.",
+            "en": "We hope to see you soon.",
+            "highlight": [
+              "hoffen",
+              "zu",
+              "sehen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Verbs with zu",
+            "items": [
+              {
+                "de": "versuchen",
+                "en": "to try",
+                "picture": "flexed_biceps"
+              },
+              {
+                "de": "vergessen",
+                "en": "to forget",
+                "picture": "thought_balloon"
+              },
+              {
+                "de": "anfangen",
+                "en": "to start",
+                "picture": "check_mark_button"
+              },
+              {
+                "de": "aufhören",
+                "en": "to stop",
+                "picture": "cross_mark"
+              },
+              {
+                "de": "vorhaben",
+                "en": "to plan",
+                "picture": "spiral_calendar"
+              },
+              {
+                "de": "hoffen",
+                "en": "to hope",
+                "picture": "crossed_fingers"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "vorhaben and aufhören are separable: Ich habe vor, ... zu ... / Er hört auf zu ..."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These six verbs often bring in a second action with the infinitive at the end. Learn them as a group.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to them. {de:Versuchen. Vergessen. Anfangen. Aufhören. Vorhaben. Hoffen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "To talk about a plan, use the fifth verb. Its prefix goes to the end of the first part. {de:Ich habe vor, am Samstag zu wandern.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To stop doing something: {de:Er hört auf zu rauchen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And to hope: {de:Wir hoffen, dich bald zu sehen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Both separable verbs split as usual. Only the second verb waits at the end.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am giving up smoking?",
+              "expected": [
+                "Ich höre auf zu rauchen."
+              ],
+              "hint_en": "aufhören splits: höre ... auf, then zu rauchen."
+            },
+            {
+              "question": "How do you say to a friend: We hope to see you soon?",
+              "expected": [
+                "Wir hoffen, dich bald zu sehen."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Zeit and Lust: nouns with zu",
+        "explanation_en": "Some nouns are followed by a zu group: Zeit haben (to have time) and Lust haben (to feel like doing something). After a noun the comma before the zu group is required in writing.",
+        "examples": [
+          {
+            "de": "Hast du Lust, ins Kino zu gehen?",
+            "en": "Do you feel like going to the cinema?",
+            "highlight": [
+              "Lust",
+              "zu",
+              "gehen"
+            ]
+          },
+          {
+            "de": "Ich habe heute keine Zeit, Sport zu machen.",
+            "en": "I have no time to do sport today.",
+            "highlight": [
+              "Zeit",
+              "zu",
+              "machen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Hast",
+                "role": "verb"
+              },
+              {
+                "text": "du",
+                "role": "subject"
+              },
+              {
+                "text": "Lust,",
+                "role": "object"
+              },
+              {
+                "text": "ins Kino",
+                "role": "place"
+              },
+              {
+                "text": "zu gehen",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 5,
+            "caption_en": "The noun Lust brings in the zu group; zu gehen closes the question."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Answer an invitation with Ja, gern! or Leider habe ich keine Zeit."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Two nouns often bring in a second action: time, and the wish to do something. After them, write a comma.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "This is how you invite a friend. {de:Hast du Lust, ins Kino zu gehen?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The infinitive with its little partner closes the question.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "And this is a friendly no. {de:Ich habe heute keine Zeit, Sport zu machen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Want to say yes instead? {de:Ja, gern!}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Invite a friend: Do you feel like going to the cinema?",
+              "expected": [
+                "Hast du Lust, ins Kino zu gehen?"
+              ]
+            },
+            {
+              "question": "How do you say: I have no time to do sport today?",
+              "expected": [
+                "Ich habe heute keine Zeit, Sport zu machen.",
+                "Heute habe ich keine Zeit, Sport zu machen."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Es ist wichtig, ... zu ...",
+        "explanation_en": "Expressions with es ist + adjective introduce a zu group: Es ist wichtig (important), schwer (hard), leicht (easy), schön (nice), verboten (forbidden). The comma is required, because es points ahead to the zu group.",
+        "examples": [
+          {
+            "de": "Es ist wichtig, jeden Tag zu üben.",
+            "en": "It is important to practise every day.",
+            "highlight": [
+              "wichtig",
+              "zu",
+              "üben"
+            ]
+          },
+          {
+            "de": "Es ist schön, dich zu sehen.",
+            "en": "It is nice to see you.",
+            "highlight": [
+              "schön",
+              "zu",
+              "sehen"
+            ]
+          },
+          {
+            "de": "Es ist verboten, hier zu rauchen.",
+            "en": "Smoking is not allowed here.",
+            "highlight": [
+              "verboten",
+              "zu",
+              "rauchen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich übe jeden Tag.",
+            "after": "Es ist wichtig, jeden Tag zu üben.",
+            "label_en": "the action becomes a zu group after Es ist wichtig"
+          },
+          {
+            "type": "picture_scene",
+            "pictures": [
+              {
+                "picture": "no_smoking",
+                "label_de": "Es ist verboten, hier zu rauchen."
+              }
+            ],
+            "caption_en": "A sign at the station."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Many useful expressions start with it is and an adjective. Then the action follows, with the infinitive at the end.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Es ist wichtig, jeden Tag zu üben.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Watch the plain sentence become part of the expression. {de:Ich übe jeden Tag. Es ist wichtig, jeden Tag zu üben.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "When you meet a friend: {de:Es ist schön, dich zu sehen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And on a sign at the station: {de:Es ist verboten, hier zu rauchen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is important to practise every day?",
+              "expected": [
+                "Es ist wichtig, jeden Tag zu üben."
+              ]
+            },
+            {
+              "question": "Greet a friend: It is nice to see you.",
+              "expected": [
+                "Es ist schön, dich zu sehen."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Separable verbs: zu goes inside",
+        "explanation_en": "With a separable verb, zu goes between the prefix and the stem, and everything is written as one word: anrufen becomes anzurufen, aufstehen becomes aufzustehen, einkaufen becomes einzukaufen, aufräumen becomes aufzuräumen.",
+        "examples": [
+          {
+            "de": "Ich habe Zeit, dich anzurufen.",
+            "en": "I have time to call you.",
+            "highlight": [
+              "anzurufen"
+            ]
+          },
+          {
+            "de": "Es ist schwer, früh aufzustehen.",
+            "en": "It is hard to get up early.",
+            "highlight": [
+              "aufzustehen"
+            ]
+          },
+          {
+            "de": "Ich habe vor, meine Wohnung aufzuräumen.",
+            "en": "I am planning to tidy my flat.",
+            "highlight": [
+              "aufzuräumen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich rufe dich an.",
+            "after": "Ich habe Zeit, dich anzurufen.",
+            "label_en": "an + zu + rufen, written as one word"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Prefix + zu + stem, one word: an-zu-rufen, auf-zu-stehen, ein-zu-kaufen."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Separable verbs do something special. The small word goes right between the prefix and the stem, and it's all one word.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Anrufen. Anzurufen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here it is in a sentence. {de:Ich habe Zeit, dich anzurufen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's one many people find hard. {de:Es ist schwer, früh aufzustehen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And a plan for the weekend. {de:Ich habe vor, meine Wohnung aufzuräumen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Remember the order in the tip: prefix first, then the small word, then the stem.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is hard to get up early?",
+              "expected": [
+                "Es ist schwer, früh aufzustehen."
+              ],
+              "hint_en": "aufstehen: auf + zu + stehen."
+            },
+            {
+              "question": "How do you say to a friend: I have time to call you?",
+              "expected": [
+                "Ich habe Zeit, dich anzurufen."
+              ],
+              "hint_en": "anrufen: an + zu + rufen."
+            }
+          ]
+        }
+      },
+      {
+        "title": "No zu after modal verbs",
+        "explanation_en": "Modal verbs (können, müssen, wollen, dürfen, sollen, möchten) take a bare infinitive without zu: Ich kann kommen. Not every pair of verbs needs zu: gehen + infinitive has none either (Ich gehe einkaufen).",
+        "examples": [
+          {
+            "de": "Ich kann heute nicht kommen.",
+            "en": "I can't come today.",
+            "highlight": [
+              "kann",
+              "kommen"
+            ]
+          },
+          {
+            "de": "Ich möchte Deutsch lernen.",
+            "en": "I would like to learn German.",
+            "highlight": [
+              "möchte",
+              "lernen"
+            ]
+          },
+          {
+            "de": "Ich gehe einkaufen.",
+            "en": "I am going shopping.",
+            "highlight": [
+              "gehe",
+              "einkaufen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich kann zu kommen.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich kann kommen.",
+              "en": "I can come."
+            },
+            "note_en": "Modal verbs never take zu."
+          },
+          {
+            "type": "transform",
+            "before": "Ich möchte Deutsch lernen.",
+            "after": "Ich versuche, Deutsch zu lernen.",
+            "label_en": "möchte: no zu; versuchen: zu"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Careful now. Modal verbs, like can, must and want, never take the small word. The second verb simply goes to the end.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Ich kann heute nicht kommen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "This is the classic mistake. Say it without the extra word. {de:Ich kann kommen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Wishes work the same way. {de:Ich möchte Deutsch lernen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Compare it with trying. That verb does need the small word. {de:Ich versuche, Deutsch zu lernen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Going to do something needs no small word either. {de:Ich gehe einkaufen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I can't come today?",
+              "expected": [
+                "Ich kann heute nicht kommen.",
+                "Heute kann ich nicht kommen."
+              ]
+            },
+            {
+              "question": "How do you say: I would like to learn German?",
+              "expected": [
+                "Ich möchte Deutsch lernen."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "zu is not every English to",
+        "explanation_en": "Do not translate every English \"to\" with zu. After a modal verb there is no zu. For a place you go to, use a preposition: nach Berlin, ins Kino. For a purpose (in order to) German uses um ... zu, which comes in the next lesson.",
+        "examples": [
+          {
+            "de": "Ich will nach Berlin fahren.",
+            "en": "I want to go to Berlin.",
+            "highlight": [
+              "nach",
+              "fahren"
+            ]
+          },
+          {
+            "de": "Wir gehen heute Abend ins Kino.",
+            "en": "We are going to the cinema tonight.",
+            "highlight": [
+              "ins",
+              "Kino"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich will zu fahren nach Berlin.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich will nach Berlin fahren.",
+              "en": "I want to go to Berlin."
+            },
+            "note_en": "No zu after wollen, the place takes nach, and the infinitive goes to the end."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "In order to ... is um ... zu: Ich lerne Deutsch, um hier zu arbeiten. That is the next lesson."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "English uses the word to everywhere. German doesn't.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "With a modal verb there's no small word, and a city takes a different preposition. {de:Ich will nach Berlin fahren.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's the mistake to avoid. Three things go wrong at once.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "For a place like the cinema: {de:Wir gehen heute Abend ins Kino.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "One more meaning, in order to, has its own pattern. That's the next lesson. {de:Ich lerne Deutsch, um hier zu arbeiten.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I want to go to Berlin? Use the verb for travelling.",
+              "expected": [
+                "Ich will nach Berlin fahren.",
+                "Ich möchte nach Berlin fahren."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Making plans",
+        "explanation_en": "Anna and Tom make plans for the weekend. Listen for the zu groups after Zeit, vorhaben, Lust, versuchen and vergessen.",
+        "examples": [
+          {
+            "de": "Hast du am Samstag Zeit, mit mir zu wandern?",
+            "en": "Do you have time to go hiking with me on Saturday?",
+            "highlight": [
+              "Zeit",
+              "zu",
+              "wandern"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Plans for the weekend",
+            "lines": [
+              {
+                "speaker": "Anna",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Hallo Tom! Hast du am Samstag Zeit, mit mir zu wandern?",
+                "en": "Hi Tom! Do you have time to go hiking with me on Saturday?",
+                "highlight": [
+                  "Zeit",
+                  "zu wandern"
+                ]
+              },
+              {
+                "speaker": "Tom",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Leider nicht. Ich habe vor, meine Wohnung aufzuräumen.",
+                "en": "Unfortunately not. I'm planning to tidy my flat.",
+                "highlight": [
+                  "habe vor",
+                  "aufzuräumen"
+                ]
+              },
+              {
+                "speaker": "Anna",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Schade. Und am Sonntag? Hast du Lust, ins Kino zu gehen?",
+                "en": "What a pity. And on Sunday? Do you feel like going to the cinema?",
+                "highlight": [
+                  "Lust",
+                  "zu gehen"
+                ]
+              },
+              {
+                "speaker": "Tom",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ja, gern! Ich versuche, mehr Filme auf Deutsch zu sehen.",
+                "en": "Yes, I'd love to! I'm trying to watch more films in German.",
+                "highlight": [
+                  "versuche",
+                  "zu sehen"
+                ]
+              },
+              {
+                "speaker": "Anna",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Super. Vergiss nicht, mich am Sonntag anzurufen!",
+                "en": "Great. Don't forget to call me on Sunday!",
+                "highlight": [
+                  "Vergiss",
+                  "anzurufen"
+                ]
+              },
+              {
+                "speaker": "Tom",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Okay, ich rufe dich um zehn Uhr an.",
+                "en": "Okay, I'll call you at ten o'clock.",
+                "highlight": [
+                  "rufe",
+                  "an"
+                ]
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Anna and Tom are making plans. Follow the conversation.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Anna asks about Saturday. {de:Hast du am Samstag Zeit, mit mir zu wandern?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Tom says no and gives his plan. {de:Leider nicht. Ich habe vor, meine Wohnung aufzuräumen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then Anna asks about Sunday. {de:Hast du Lust, ins Kino zu gehen?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Tom says yes, and Anna reminds him to call. {de:Vergiss nicht, mich am Sonntag anzurufen!}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Answer Anna: say that you are planning to tidy your flat.",
+              "expected": [
+                "Ich habe vor, meine Wohnung aufzuräumen."
+              ],
+              "hint_en": "vorhaben, then aufzuräumen at the end."
+            },
+            {
+              "question": "Ask a friend: Do you feel like going to the cinema?",
+              "expected": [
+                "Hast du Lust, ins Kino zu gehen?"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "zu + infinitive goes to the end: Ich versuche, Deutsch zu lernen",
+      "Verbs with zu: versuchen, vergessen, anfangen, aufhören, vorhaben, hoffen",
+      "Nouns and expressions with zu: Zeit haben, Lust haben, Es ist wichtig / schwer / schön, ... zu ...",
+      "Separable verbs take zu inside, as one word: anzurufen, aufzustehen, aufzuräumen",
+      "No zu after modal verbs: Ich kann kommen"
+    ],
+    "vocab": [
+      {
+        "de": "versuchen, hat versucht",
+        "en": "to try",
+        "audio": true,
+        "picture": "flexed_biceps"
+      },
+      {
+        "de": "vergessen, hat vergessen",
+        "en": "to forget",
+        "audio": true,
+        "picture": "thought_balloon"
+      },
+      {
+        "de": "anfangen, hat angefangen",
+        "en": "to start, to begin",
+        "audio": true
+      },
+      {
+        "de": "aufhören, hat aufgehört",
+        "en": "to stop",
+        "audio": true,
+        "picture": "cross_mark"
+      },
+      {
+        "de": "vorhaben, hat vorgehabt",
+        "en": "to plan, to intend",
+        "audio": true,
+        "picture": "spiral_calendar"
+      },
+      {
+        "de": "hoffen, hat gehofft",
+        "en": "to hope",
+        "audio": true,
+        "picture": "crossed_fingers"
+      },
+      {
+        "de": "üben, hat geübt",
+        "en": "to practise",
+        "audio": true,
+        "picture": "writing_hand"
+      },
+      {
+        "de": "aufräumen, hat aufgeräumt",
+        "en": "to tidy up",
+        "audio": true,
+        "picture": "broom"
+      },
+      {
+        "de": "kennenlernen, hat kennengelernt",
+        "en": "to get to know",
+        "audio": true,
+        "picture": "handshake"
+      },
+      {
+        "de": "einladen, hat eingeladen",
+        "en": "to invite",
+        "audio": true,
+        "picture": "envelope"
+      },
+      {
+        "de": "ausmachen, hat ausgemacht",
+        "en": "to switch off",
+        "audio": true,
+        "picture": "light_bulb"
+      },
+      {
+        "de": "wandern, ist gewandert",
+        "en": "to hike",
+        "audio": true,
+        "picture": "hiking_boot"
+      },
+      {
+        "de": "Zeit haben",
+        "en": "to have time",
+        "audio": true,
+        "picture": "hourglass_done"
+      },
+      {
+        "de": "Lust haben",
+        "en": "to feel like (doing something)",
+        "audio": true
+      },
+      {
+        "de": "die Lust",
+        "en": "desire, wish",
+        "audio": true
+      },
+      {
+        "de": "der Spaß",
+        "en": "fun",
+        "audio": true,
+        "picture": "party_popper"
+      },
+      {
+        "de": "es ist wichtig",
+        "en": "it is important",
+        "audio": true
+      },
+      {
+        "de": "schwer",
+        "en": "difficult, hard",
+        "audio": true
+      },
+      {
+        "de": "leicht",
+        "en": "easy",
+        "audio": true
+      },
+      {
+        "de": "verboten",
+        "en": "forbidden, not allowed",
+        "audio": true,
+        "picture": "no_smoking"
+      },
+      {
+        "de": "die Prüfung",
+        "en": "exam",
+        "audio": true,
+        "picture": "memo"
+      },
+      {
+        "de": "das Fitnessstudio",
+        "en": "gym",
+        "audio": true,
+        "picture": "person_lifting_weights"
+      },
+      {
+        "de": "das Licht",
+        "en": "light",
+        "audio": true,
+        "picture": "light_bulb"
+      },
+      {
+        "de": "der Plan",
+        "en": "plan",
+        "audio": true,
+        "picture": "clipboard"
+      },
+      {
+        "de": "jeden Tag",
+        "en": "every day",
+        "audio": true,
+        "picture": "tear_off_calendar"
+      },
+      {
+        "de": "bald",
+        "en": "soon",
+        "audio": true
+      },
+      {
+        "de": "ins Kino gehen",
+        "en": "to go to the cinema",
+        "audio": true,
+        "picture": "cinema"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-zu-01-01",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap so that the sentence is complete.",
+      "prompt_de": "Ich versuche, Deutsch ___ lernen.",
+      "expected": [
+        "Ich versuche, Deutsch zu lernen."
+      ],
+      "wrong_answers": [
+        "Ich versuche, Deutsch lernen."
+      ],
+      "hint_en": "versuchen needs zu before the infinitive.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-02",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of anrufen.",
+      "prompt_de": "Ich habe Zeit, dich ___.",
+      "expected": [
+        "Ich habe Zeit, dich anzurufen."
+      ],
+      "wrong_answers": [
+        "Ich habe Zeit, dich zu anrufen.",
+        "Ich habe Zeit, dich anrufen."
+      ],
+      "hint_en": "Separable verb: zu goes between prefix and stem.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-03",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with kommen, with or without zu.",
+      "prompt_de": "Ich kann heute nicht ___.",
+      "expected": [
+        "Ich kann heute nicht kommen."
+      ],
+      "wrong_answers": [
+        "Ich kann heute nicht zu kommen."
+      ],
+      "hint_en": "können is a modal verb.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-04",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of aufstehen.",
+      "prompt_de": "Es ist schwer, früh ___.",
+      "expected": [
+        "Es ist schwer, früh aufzustehen."
+      ],
+      "wrong_answers": [
+        "Es ist schwer, früh zu aufstehen.",
+        "Es ist schwer, früh aufstehen."
+      ],
+      "hint_en": "auf + zu + stehen, one word.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-05",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with gehen in the right form.",
+      "prompt_de": "Hast du Lust, ins Kino ___?",
+      "expected": [
+        "Hast du Lust, ins Kino zu gehen?"
+      ],
+      "wrong_answers": [
+        "Hast du Lust, ins Kino gehen?"
+      ],
+      "hint_en": "Lust haben takes a zu group.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-06",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich möchte Deutsch zu lernen.",
+        "Ich möchte Deutsch lernen.",
+        "Ich möchte zu Deutsch lernen."
+      ],
+      "expected": [
+        "Ich möchte Deutsch lernen."
+      ],
+      "wrong_answers": [
+        "Ich möchte Deutsch zu lernen."
+      ],
+      "hint_en": "möchte is a modal verb.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-07",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of einkaufen.",
+      "prompt_de": "Ich habe heute keine Zeit, ___.",
+      "choices": [
+        "einzukaufen",
+        "zu einkaufen",
+        "einkaufen"
+      ],
+      "expected": [
+        "einzukaufen"
+      ],
+      "wrong_answers": [
+        "zu einkaufen"
+      ],
+      "hint_en": "einkaufen is separable.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-08",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich vergesse oft, Wasser zu trinken.",
+        "Ich vergesse oft, Wasser trinken.",
+        "Ich vergesse oft, zu Wasser trinken."
+      ],
+      "expected": [
+        "Ich vergesse oft, Wasser zu trinken."
+      ],
+      "wrong_answers": [
+        "Ich vergesse oft, Wasser trinken."
+      ],
+      "hint_en": "zu stands directly before the infinitive at the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-09",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I am trying to call you. (informal you)",
+      "expected": [
+        "Ich versuche, dich anzurufen."
+      ],
+      "wrong_answers": [
+        "Ich versuche, dich zu anrufen.",
+        "Ich versuche, dich anrufen."
+      ],
+      "hint_en": "anrufen becomes anzurufen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-10",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: It is important to practise every day.",
+      "expected": [
+        "Es ist wichtig, jeden Tag zu üben."
+      ],
+      "wrong_answers": [
+        "Es ist wichtig, jeden Tag üben.",
+        "Es ist wichtig, zu üben jeden Tag."
+      ],
+      "hint_en": "Es ist wichtig, ... zu + infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-11",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I have no time to do sport today.",
+      "expected": [
+        "Ich habe heute keine Zeit, Sport zu machen.",
+        "Heute habe ich keine Zeit, Sport zu machen."
+      ],
+      "wrong_answers": [
+        "Ich habe heute keine Zeit, Sport machen.",
+        "Ich habe heute keine Zeit, zu machen Sport."
+      ],
+      "hint_en": "Zeit haben takes a zu group.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-12",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: vor / ich / habe / zu / am Samstag / wandern",
+      "expected": [
+        "Ich habe vor, am Samstag zu wandern."
+      ],
+      "wrong_answers": [
+        "Ich habe vor, zu wandern am Samstag.",
+        "Ich habe am Samstag zu wandern vor."
+      ],
+      "hint_en": "habe in position 2, vor after the first part, zu wandern at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-13",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order to make a question: Lust / du / hast / ins Kino / zu / gehen",
+      "expected": [
+        "Hast du Lust, ins Kino zu gehen?"
+      ],
+      "wrong_answers": [
+        "Hast du Lust, zu gehen ins Kino?"
+      ],
+      "hint_en": "Yes/no question: the verb first. zu gehen at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-14",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Tom planning to do at the weekend?",
+      "audio_de": "Tom hat vor, am Wochenende seine Wohnung aufzuräumen.",
+      "choices": [
+        "seine Wohnung aufräumen",
+        "ins Kino gehen",
+        "wandern"
+      ],
+      "expected": [
+        "seine Wohnung aufräumen"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-15",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When will the speaker call?",
+      "audio_de": "Ich habe heute leider keine Zeit, dich anzurufen. Ich rufe dich morgen an.",
+      "choices": [
+        "morgen",
+        "heute",
+        "am Wochenende"
+      ],
+      "expected": [
+        "morgen"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-16",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How long does Lisa try to study German every day?",
+      "audio_de": "Lisa versucht, jeden Tag zwanzig Minuten Deutsch zu lernen.",
+      "choices": [
+        "zwanzig Minuten",
+        "zwei Stunden",
+        "zehn Minuten"
+      ],
+      "expected": [
+        "zwanzig Minuten"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-17",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich habe vor, meine Oma zu besuchen.",
+      "expected": [
+        "Ich habe vor, meine Oma zu besuchen."
+      ],
+      "wrong_answers": [
+        "Ich habe vor, meine Oma besuchen."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-18",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich versuche, Deutsch zu lernen.",
+      "expected": [
+        "Ich versuche, Deutsch zu lernen."
+      ],
+      "wrong_answers": [
+        "Ich versuche, Deutsch lernen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-19",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Es ist schön, dich zu sehen.",
+      "expected": [
+        "Es ist schön, dich zu sehen."
+      ],
+      "wrong_answers": [
+        "Es ist schön, dich sehen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-20",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich habe Zeit, dich anzurufen.",
+      "expected": [
+        "Ich habe Zeit, dich anzurufen."
+      ],
+      "wrong_answers": [
+        "Ich habe Zeit, dich zu anrufen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-21",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: It is hard to get up early.",
+      "expected": [
+        "Es ist schwer, früh aufzustehen."
+      ],
+      "wrong_answers": [
+        "Es ist schwer, früh zu aufstehen.",
+        "Es ist schwer, früh aufstehen."
+      ],
+      "hint_en": "aufstehen: auf + zu + stehen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-22",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "A friend invites you. Answer with a full sentence: yes with Lust, or no with Zeit.",
+      "prompt_de": "Hast du Lust, heute Abend ins Kino zu gehen?",
+      "expected": [
+        "Ja, ich habe Lust, ins Kino zu gehen.",
+        "Nein, ich habe heute Abend keine Zeit, ins Kino zu gehen.",
+        "Nein, leider habe ich heute Abend keine Zeit.",
+        "Nein, ich habe keine Lust, ins Kino zu gehen."
+      ],
+      "wrong_answers": [
+        "Ja, ich habe Lust, ins Kino gehen.",
+        "Ja, ich habe Lust, zu gehen ins Kino."
+      ],
+      "accept_rule": "A full answer with Lust haben or Zeit haben; any zu group has zu + infinitive at the end.",
+      "hint_en": "Ja, ich habe Lust, ... zu gehen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-23",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you are planning to do at the weekend. Start with \"Ich habe vor, ...\".",
+      "prompt_de": "Was hast du am Wochenende vor?",
+      "expected": [
+        "Ich habe vor, meine Wohnung aufzuräumen.",
+        "Ich habe vor zu wandern.",
+        "Ich habe vor, ins Kino zu gehen.",
+        "Ich habe vor, meine Freunde zu besuchen.",
+        "Ich habe vor, Sport zu machen."
+      ],
+      "wrong_answers": [
+        "Ich habe vor, meine Wohnung zu aufräumen.",
+        "Ich habe vor, ins Kino gehen."
+      ],
+      "accept_rule": "Ich habe vor + a zu group with zu + infinitive at the end; separable verbs take zu inside (aufzuräumen).",
+      "hint_en": "Ich habe vor, ... zu + infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-24",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Tom is planning to do on Saturday. Start with \"Tom hat vor, ...\".",
+      "expected": [
+        "Tom hat vor, ins Fitnessstudio zu gehen, seine Wohnung aufzuräumen und seine Mutter anzurufen."
+      ],
+      "wrong_answers": [
+        "Tom hat vor, ins Fitnessstudio gehen, seine Wohnung zu aufräumen und seine Mutter zu anrufen."
+      ],
+      "accept_rule": "Tom hat vor + the three activities (gym, tidying up, phoning), each with zu + infinitive at the end of its part; aufzuräumen and anzurufen written as one word.",
+      "hint_en": "aufräumen: aufzuräumen; anrufen: anzurufen.",
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "person_lifting_weights",
+              "label_de": null
+            },
+            {
+              "picture": "broom",
+              "label_de": null
+            },
+            {
+              "picture": "telephone_receiver",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Tom's plans for Saturday"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-zu-01-25",
+      "lesson_id": "A2-zu-01",
+      "skill_id": "grammar.infinitive_zu",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend invites you to the cinema on Friday. Say that you have no time on Friday, and ask if they feel like going on Saturday.",
+      "prompt_de": "Hast du Lust, am Freitag ins Kino zu gehen?",
+      "expected": [
+        "Am Freitag habe ich leider keine Zeit. Hast du Lust, am Samstag ins Kino zu gehen?",
+        "Leider habe ich am Freitag keine Zeit. Hast du am Samstag Lust, ins Kino zu gehen?",
+        "Ich habe am Freitag leider keine Zeit. Hast du Lust, am Samstag zu gehen?"
+      ],
+      "wrong_answers": [
+        "Am Freitag ich habe keine Zeit. Hast du Lust, am Samstag ins Kino gehen?"
+      ],
+      "accept_rule": "A refusal for Friday and a new invitation with Hast du Lust, ... zu gehen? Verb in position 2 after Am Freitag.",
+      "hint_en": "Hast du Lust, am Samstag ins Kino zu gehen?",
+      "difficulty": 3
+    }
+  ]
+}

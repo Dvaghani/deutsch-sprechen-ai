@@ -1,0 +1,61 @@
+skill_id: grammar.perfekt_haben_sein
+kind: grammar
+level: A2
+order: 410
+topic: Reisen und Verkehr
+title: 'Perfekt: choosing haben or sein'
+rule_en: 'The Perfekt is the usual way to talk about the past in conversation. It does not copy the English
+  present perfect: Ich habe gestern gearbeitet means I worked yesterday. The present form of haben or
+  sein stands in the normal verb position (position 2 in a statement, first in a yes/no question) and
+  the participle goes to the end. Most verbs take haben, including every verb with an accusative object.
+  sein is used by intransitive verbs of movement from one place to another (gehen, fahren, fliegen, laufen,
+  umziehen, einsteigen, aussteigen, umsteigen, abfahren) and of change of state (aufwachen, einschlafen,
+  werden, sterben), and by sein, bleiben and passieren: Wir sind zu Hause geblieben. Was ist passiert?
+  The same verb can change: with an object fahren takes haben (Ich habe das Auto gefahren), without one
+  it takes sein (Ich bin nach Berlin gefahren). Movement meaning alone is not enough: besuchen, abholen
+  and verpassen have an object and take haben. Learn the auxiliary together with the verb. In southern
+  Germany, Austria and Switzerland sitzen, stehen and liegen take sein; in the north and in most textbooks
+  they take haben. Being born is passive: Ich bin 1990 geboren is short for Ich bin geboren worden, so
+  geboren is not a normal active sein participle.'
+examples:
+- de: Ich habe einen Kaffee getrunken.
+  en: I drank a coffee.
+  highlight:
+  - habe
+  - getrunken
+- de: Sie ist nach Berlin gefahren.
+  en: She travelled to Berlin.
+  highlight:
+  - ist
+  - gefahren
+- de: Wir sind zu Hause geblieben.
+  en: We stayed at home.
+  highlight:
+  - sind
+  - geblieben
+- de: Ich habe das Auto gefahren.
+  en: I drove the car.
+  highlight:
+  - habe
+  - gefahren
+- de: Wir sind nach Hamburg umgezogen.
+  en: We moved to Hamburg.
+  highlight:
+  - sind
+  - umgezogen
+prerequisites:
+- grammar.participle_forms
+- grammar.perfekt_sein
+common_errors:
+- wrong: Ich bin meine Oma besucht.
+  right: Ich habe meine Oma besucht.
+  note_en: besuchen has an object, so it takes haben.
+- wrong: Was hat passiert?
+  right: Was ist passiert?
+  note_en: passieren takes sein.
+- wrong: Wir haben in Köln umgestiegen.
+  right: Wir sind in Köln umgestiegen.
+  note_en: umsteigen is a change of place without an object, so it takes sein.
+- wrong: Er hat Arzt geworden.
+  right: Er ist Arzt geworden.
+  note_en: werden (to become) is a change of state and takes sein.

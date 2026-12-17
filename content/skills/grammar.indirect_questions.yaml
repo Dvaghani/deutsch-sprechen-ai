@@ -1,0 +1,54 @@
+skill_id: grammar.indirect_questions
+kind: grammar
+level: A2
+order: 540
+topic: Reisen und Verkehr
+title: Indirect questions with a question word or ob
+rule_en: 'An indirect question puts a question inside another sentence, often to ask politely: Können
+  Sie mir sagen, ...? Wissen Sie, ...? Ich weiß nicht, ... It is a subordinate clause: a comma comes
+  before it and its conjugated verb goes to the very end. A W-question keeps its question word: Wo ist
+  der Bahnhof? becomes Können Sie mir sagen, wo der Bahnhof ist? A yes/no question has no question word,
+  so it is introduced by ob ("whether", "if"): Kommt er? becomes Ich weiß nicht, ob er kommt. Do not use
+  wenn here: wenn is a condition, ob is an open yes/no question. A separable verb stays joined at the
+  end (wann der Zug ankommt), and with a modal the infinitive comes just before the modal at the end
+  (wo man Tickets kaufen kann). The whole sentence ends with a question mark only when the outer sentence
+  is a question (Weißt du, wann der Zug fährt?); otherwise it ends with a full stop (Ich weiß nicht,
+  wann der Zug fährt.). These are indirect questions, not relative clauses.'
+examples:
+- de: Ich weiß nicht, ob er kommt.
+  en: I do not know whether he is coming.
+  highlight:
+  - ob
+  - kommt
+- de: Können Sie mir sagen, wo der Bahnhof ist?
+  en: Can you tell me where the station is?
+  highlight:
+  - wo
+  - ist
+- de: Weißt du, wann der Zug fährt?
+  en: Do you know when the train leaves?
+  highlight:
+  - wann
+  - fährt
+- de: Wissen Sie, ob der Supermarkt heute offen ist?
+  en: Do you know if the supermarket is open today?
+  highlight:
+  - ob
+  - ist
+prerequisites:
+- grammar.weil_dass
+- grammar.w_questions
+- grammar.yes_no_questions
+common_errors:
+- wrong: Können Sie mir sagen, wo ist der Bahnhof?
+  right: Können Sie mir sagen, wo der Bahnhof ist?
+  note_en: In an indirect question the conjugated verb goes to the end.
+- wrong: Ich weiß nicht, wenn er kommt.
+  right: Ich weiß nicht, ob er kommt.
+  note_en: An embedded yes/no question takes ob, not wenn.
+- wrong: Ich weiß nicht, kommt er.
+  right: Ich weiß nicht, ob er kommt.
+  note_en: A yes/no question needs ob when it goes inside another sentence.
+- wrong: Wissen Sie, wann der Zug kommt an?
+  right: Wissen Sie, wann der Zug ankommt?
+  note_en: At the end of the clause a separable verb stays in one piece.

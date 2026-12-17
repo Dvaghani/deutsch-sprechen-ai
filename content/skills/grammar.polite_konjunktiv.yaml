@@ -1,0 +1,55 @@
+skill_id: grammar.polite_konjunktiv
+kind: grammar
+level: A2
+order: 580
+topic: Dienstleistungen
+title: 'Polite requests: könnte, hätte, würde, wäre'
+rule_en: 'The Konjunktiv II forms of können, haben, werden and sein make a request or wish less direct
+  and more polite. Könnten Sie ...? means "Could you ...?" (informal: Könntest du ...?); the second verb
+  goes to the end as an infinitive: Könnten Sie mir bitte helfen? Ich hätte gern ... means "I would like
+  (to have) ..." and takes an accusative object: Ich hätte gern einen Kaffee. Würden Sie ...? means "Would
+  you ...?" and also takes a bare infinitive (without zu) at the end: Würden Sie bitte die Tür schließen?
+  Ich würde gern ... + infinitive says what you would like to do, and ich wäre gern ... describes a wished-for
+  state (Ich wäre jetzt gern zu Hause). Ich möchte ... is also a polite wish. Forms: könnte, könntest,
+  könnte, könnten, könntet, könnten; hätte, hättest, hätte, hätten, hättet, hätten; würde, würdest, würde,
+  würden, würdet, würden; wäre, wärst, wäre, wären, wärt, wären. Add bitte to sound friendlier, and keep
+  polite Sie and Ihnen capitalised. Watch the umlaut: konnte and hatte are ordinary past tense (could, had),
+  while könnte and hätte are the polite subjunctive; the umlaut changes the meaning, not merely the spelling.'
+examples:
+- de: Könnten Sie mir bitte helfen?
+  en: Could you please help me?
+  highlight:
+  - Könnten
+  - helfen
+- de: Ich hätte gern einen Kaffee.
+  en: I would like a coffee.
+  highlight:
+  - hätte
+  - gern
+- de: Würden Sie bitte die Tür schließen?
+  en: Would you please close the door?
+  highlight:
+  - Würden
+  - schließen
+- de: Könntest du das Fenster öffnen?
+  en: Could you open the window?
+  highlight:
+  - Könntest
+  - öffnen
+- de: Ich wäre jetzt gern zu Hause.
+  en: I would like to be at home now.
+  highlight:
+  - wäre
+prerequisites:
+- grammar.modal_verbs_2
+- chunk.shopping_ordering
+common_errors:
+- wrong: Konnten Sie mir bitte helfen?
+  right: Könnten Sie mir bitte helfen?
+  note_en: Konnten without the umlaut is the past tense (could, were able to). A polite request needs könnten.
+- wrong: Ich hatte gern einen Tee.
+  right: Ich hätte gern einen Tee.
+  note_en: Hatte is the past tense of haben. The polite "I would like" is hätte gern.
+- wrong: Würden Sie bitte die Tür schließt?
+  right: Würden Sie bitte die Tür schließen?
+  note_en: After würden the second verb is an infinitive at the end, not a conjugated form.

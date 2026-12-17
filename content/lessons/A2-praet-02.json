@@ -1,0 +1,1816 @@
+{
+  "lesson": {
+    "lesson_id": "A2-praet-02",
+    "skill_ids": [
+      "grammar.praeteritum_regular_strong"
+    ],
+    "level": "A2",
+    "goal": "Tell a story in the Präteritum with regular, strong and mixed verbs",
+    "slides": [
+      {
+        "title": "Stories use a one-word past",
+        "explanation_en": "In everyday conversation Germans mostly use the Perfekt. In written stories, reports and the news, the Präteritum is the normal past: one verb form in position 2, no helper verb. The choice also depends on region, style and the verb itself; it is not about whether something still has an effect. Learn each verb with its three main forms: gehen, ging, gegangen.",
+        "examples": [
+          {
+            "de": "Sie arbeitete gestern.",
+            "en": "She worked yesterday.",
+            "highlight": [
+              "arbeitete"
+            ]
+          },
+          {
+            "de": "Er ging nach Hause.",
+            "en": "He went home.",
+            "highlight": [
+              "ging"
+            ]
+          }
+        ],
+        "say_it": "Er ging nach Hause.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Er ist nach Hause gegangen.",
+            "after": "Er ging nach Hause.",
+            "label_en": "Perfekt in conversation, Präteritum in a story"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "You already know war, hatte and the modal forms like konnte. In this lesson every other verb gets its one-word past too."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In conversation you mostly use the two-part past. In stories and written reports, German prefers a one-word past instead.",
+              "cue": {
+                "target": "title"
+              }
+            },
+            {
+              "say": "Watch the same sentence change. {de:Er ist nach Hause gegangen. Er ging nach Hause.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here is the story version again. No helper verb, just one word in position two. {de:Er ging nach Hause.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Regular verbs simply add a short syllable with a t. Listen. {de:Sie arbeitete gestern.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "You already know the past forms of to be, to have and the modal verbs. Now we add all the others.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Say it aloud. {de:Er ging nach Hause.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you write in a story: He went home?",
+              "expected": [
+                "Er ging nach Hause."
+              ],
+              "hint_en": "One word in position two, no helper verb."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Regular verbs: stem + -te",
+        "explanation_en": "Regular verbs add -te to the stem: machen becomes machte. The endings are ich -te, du -test, er/sie/es -te, wir -ten, ihr -tet, sie/Sie -ten. The ich and er/sie/es forms are the same.",
+        "examples": [
+          {
+            "de": "Wir spielten im Park Fußball.",
+            "en": "We played football in the park.",
+            "highlight": [
+              "spielten"
+            ]
+          },
+          {
+            "de": "Sie kaufte ein Kleid.",
+            "en": "She bought a dress.",
+            "highlight": [
+              "kaufte"
+            ]
+          },
+          {
+            "de": "Ich lernte jeden Abend Deutsch.",
+            "en": "I studied German every evening.",
+            "highlight": [
+              "lernte"
+            ]
+          }
+        ],
+        "say_it": "Ich lernte jeden Abend Deutsch.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "machen",
+            "en": "to do, to make",
+            "tense": "praeteritum",
+            "forms": {
+              "ich": "machte",
+              "du": "machtest",
+              "er_sie_es": "machte",
+              "wir": "machten",
+              "ihr": "machtet",
+              "sie_Sie": "machten"
+            },
+            "highlight": [
+              "ich",
+              "er_sie_es"
+            ],
+            "irregular_note_en": "ich and er/sie/es are the same: machte. They add nothing after -te."
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Regular verbs in the Präteritum",
+            "items": [
+              {
+                "de": "spielen – spielte",
+                "en": "to play – played",
+                "picture": "soccer_ball"
+              },
+              {
+                "de": "kaufen – kaufte",
+                "en": "to buy – bought",
+                "picture": "shopping_cart"
+              },
+              {
+                "de": "lernen – lernte",
+                "en": "to learn – learned",
+                "picture": "books"
+              },
+              {
+                "de": "hören – hörte",
+                "en": "to hear – heard",
+                "picture": "headphone"
+              },
+              {
+                "de": "sagen – sagte",
+                "en": "to say – said",
+                "picture": "speaking_head"
+              },
+              {
+                "de": "wohnen – wohnte",
+                "en": "to live – lived",
+                "picture": "house"
+              },
+              {
+                "de": "leben – lebte",
+                "en": "to live – lived",
+                "picture": "house_with_garden"
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Regular verbs are easy. Take the stem and add a short syllable with a t. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The forms for I and for he or she are identical. Listen. {de:Ich machte. Er machte. Wir machten.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's a sentence with the plural ending. {de:Wir spielten im Park Fußball.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now a woman bought something. {de:Sie kaufte ein Kleid.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And one about learning. {de:Ich lernte jeden Abend Deutsch.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "More regular verbs are in the grid. Here are three. {de:Sagte. Hörte. Wohnte.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Repeat after me. {de:Ich lernte jeden Abend Deutsch.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you write: She bought a dress?",
+              "expected": [
+                "Sie kaufte ein Kleid."
+              ],
+              "hint_en": "Stem plus the syllable with t."
+            },
+            {
+              "question": "How do you write: We played football in the park?",
+              "expected": [
+                "Wir spielten im Park Fußball.",
+                "Im Park spielten wir Fußball."
+              ],
+              "hint_en": "The plural form ends in -ten."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Stems ending in -t or -d: -ete",
+        "explanation_en": "If the stem ends in -t or -d, add an extra e so you can say it: arbeiten becomes arbeitete, warten becomes wartete, baden becomes badete. Verbs like regnen and öffnen do the same: regnete, öffnete.",
+        "examples": [
+          {
+            "de": "Sie arbeitete gestern.",
+            "en": "She worked yesterday.",
+            "highlight": [
+              "arbeitete"
+            ]
+          },
+          {
+            "de": "Er wartete eine Stunde auf den Bus.",
+            "en": "He waited an hour for the bus.",
+            "highlight": [
+              "wartete"
+            ]
+          },
+          {
+            "de": "Am Sonntag regnete es den ganzen Tag.",
+            "en": "On Sunday it rained all day.",
+            "highlight": [
+              "regnete"
+            ]
+          }
+        ],
+        "say_it": "Sie arbeitete gestern.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "arbeiten",
+            "en": "to work",
+            "tense": "praeteritum",
+            "forms": {
+              "ich": "arbeitete",
+              "du": "arbeitetest",
+              "er_sie_es": "arbeitete",
+              "wir": "arbeiteten",
+              "ihr": "arbeitetet",
+              "sie_Sie": "arbeiteten"
+            },
+            "highlight": [
+              "ich",
+              "er_sie_es"
+            ],
+            "irregular_note_en": "An extra e comes before the ending: arbeit-e-te."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Sie arbeitte gestern.",
+              "en": null
+            },
+            "right": {
+              "de": "Sie arbeitete gestern.",
+              "en": "She worked yesterday."
+            },
+            "note_en": "The stem ends in t, so add an extra e: arbeitete."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some stems already end in a t or d sound. Two t sounds in a row are hard to say, so German adds a small e in between.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the forms. {de:Ich arbeitete. Du arbeitetest. Wir arbeiteten.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's our example. {de:Sie arbeitete gestern.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The verb for to wait works the same way. {de:Er wartete eine Stunde auf den Bus.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "So does the verb for to rain. {de:Am Sonntag regnete es den ganzen Tag.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Don't swallow that extra syllable. Say it aloud. {de:Sie arbeitete gestern.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you write: He waited for the bus?",
+              "expected": [
+                "Er wartete auf den Bus."
+              ],
+              "hint_en": "The stem ends in t, so you need the extra e."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Strong verbs change the stem",
+        "explanation_en": "Strong verbs change their stem in the Präteritum: gehen becomes ging, kommen becomes kam, essen becomes aß. The ich and er/sie/es forms have no ending at all. The other forms add -st, -en, -t, -en. There is no rule for the new stem, so learn it with the verb.",
+        "examples": [
+          {
+            "de": "Er ging nach Hause.",
+            "en": "He went home.",
+            "highlight": [
+              "ging"
+            ]
+          },
+          {
+            "de": "Gestern sahen wir einen Film.",
+            "en": "Yesterday we watched a film.",
+            "highlight": [
+              "sahen"
+            ]
+          },
+          {
+            "de": "Ich trank einen Kaffee und las die Zeitung.",
+            "en": "I drank a coffee and read the newspaper.",
+            "highlight": [
+              "trank",
+              "las"
+            ]
+          }
+        ],
+        "say_it": "Ich trank einen Kaffee und las die Zeitung.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "gehen",
+            "en": "to go",
+            "tense": "praeteritum",
+            "forms": {
+              "ich": "ging",
+              "du": "gingst",
+              "er_sie_es": "ging",
+              "wir": "gingen",
+              "ihr": "gingt",
+              "sie_Sie": "gingen"
+            },
+            "highlight": [
+              "ich",
+              "er_sie_es"
+            ],
+            "irregular_note_en": "ich and er/sie/es have no ending: ich ging, er ging."
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Strong verbs in the Präteritum",
+            "items": [
+              {
+                "de": "gehen – ging",
+                "en": "to go – went",
+                "picture": "person_walking"
+              },
+              {
+                "de": "kommen – kam",
+                "en": "to come – came",
+                "picture": null
+              },
+              {
+                "de": "sehen – sah",
+                "en": "to see – saw",
+                "picture": "eyes"
+              },
+              {
+                "de": "essen – aß",
+                "en": "to eat – ate",
+                "picture": "fork_and_knife"
+              },
+              {
+                "de": "trinken – trank",
+                "en": "to drink – drank",
+                "picture": "hot_beverage"
+              },
+              {
+                "de": "fahren – fuhr",
+                "en": "to drive – drove",
+                "picture": "automobile"
+              },
+              {
+                "de": "schreiben – schrieb",
+                "en": "to write – wrote",
+                "picture": "writing_hand"
+              },
+              {
+                "de": "lesen – las",
+                "en": "to read – read",
+                "picture": "open_book"
+              },
+              {
+                "de": "schlafen – schlief",
+                "en": "to sleep – slept",
+                "picture": "person_in_bed"
+              },
+              {
+                "de": "nehmen – nahm",
+                "en": "to take – took",
+                "picture": null
+              },
+              {
+                "de": "finden – fand",
+                "en": "to find – found",
+                "picture": null
+              },
+              {
+                "de": "sprechen – sprach",
+                "en": "to speak – spoke",
+                "picture": "speaking_head"
+              },
+              {
+                "de": "helfen – half",
+                "en": "to help – helped",
+                "picture": null
+              },
+              {
+                "de": "singen – sang",
+                "en": "to sing – sang",
+                "picture": "microphone"
+              },
+              {
+                "de": "treffen – traf",
+                "en": "to meet – met",
+                "picture": "handshake"
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Strong verbs don't add a syllable with a t. Instead, the stem itself changes. Look at the verb for to go.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich ging. Du gingst. Er ging. Wir gingen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The forms for I and for he or she have no ending at all. {de:Er ging nach Hause.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here the verb for to see changes its vowel. {de:Gestern sahen wir einen Film.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Two strong verbs in one sentence. {de:Ich trank einen Kaffee und las die Zeitung.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The grid shows the most useful strong verbs. There's no rule for the new stem, so learn each verb with its past. Listen. {de:Kommen, kam. Essen, aß. Fahren, fuhr.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Repeat after me. {de:Ich trank einen Kaffee und las die Zeitung.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you write: Yesterday we watched a film?",
+              "expected": [
+                "Gestern sahen wir einen Film.",
+                "Wir sahen gestern einen Film."
+              ],
+              "hint_en": "The verb for to see becomes sah, plus the plural ending."
+            },
+            {
+              "question": "How do you write: I came at eight o'clock?",
+              "expected": [
+                "Ich kam um acht Uhr."
+              ],
+              "hint_en": "No ending for I."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Mixed verbs: new stem + -te",
+        "explanation_en": "A few verbs mix both patterns: the stem changes like a strong verb, but they take the -te endings of regular verbs. The most important are denken – dachte, bringen – brachte, kennen – kannte, wissen – wusste, nennen – nannte and rennen – rannte.",
+        "examples": [
+          {
+            "de": "Wir dachten an dich.",
+            "en": "We thought of you.",
+            "highlight": [
+              "dachten"
+            ]
+          },
+          {
+            "de": "Er brachte mir Blumen.",
+            "en": "He brought me flowers.",
+            "highlight": [
+              "brachte"
+            ]
+          },
+          {
+            "de": "Ich wusste das nicht.",
+            "en": "I didn't know that.",
+            "highlight": [
+              "wusste"
+            ]
+          }
+        ],
+        "say_it": "Ich wusste das nicht.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "denken",
+            "en": "to think",
+            "tense": "praeteritum",
+            "forms": {
+              "ich": "dachte",
+              "du": "dachtest",
+              "er_sie_es": "dachte",
+              "wir": "dachten",
+              "ihr": "dachtet",
+              "sie_Sie": "dachten"
+            },
+            "highlight": [
+              "ich",
+              "du",
+              "er_sie_es",
+              "wir",
+              "ihr",
+              "sie_Sie"
+            ],
+            "irregular_note_en": "New stem dach-, but regular endings: -te, -test, -ten, -tet."
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Mixed verbs",
+            "items": [
+              {
+                "de": "denken – dachte",
+                "en": "to think – thought",
+                "picture": "thinking_face"
+              },
+              {
+                "de": "bringen – brachte",
+                "en": "to bring – brought",
+                "picture": "wrapped_gift"
+              },
+              {
+                "de": "kennen – kannte",
+                "en": "to know (a person) – knew",
+                "picture": "handshake"
+              },
+              {
+                "de": "wissen – wusste",
+                "en": "to know (a fact) – knew",
+                "picture": "light_bulb"
+              },
+              {
+                "de": "rennen – rannte",
+                "en": "to run – ran",
+                "picture": "person_running"
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A small group of verbs mixes both patterns. The stem changes, but the endings are the regular ones with a t.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the verb for to think. {de:Ich dachte. Du dachtest. Wir dachten.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's a friendly sentence. {de:Wir dachten an dich.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now the verb for to bring. {de:Er brachte mir Blumen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And the verb for knowing a fact. {de:Ich wusste das nicht.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Only a handful of verbs work like this, so learn them as a group. {de:Kennen, kannte. Rennen, rannte.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Say it aloud. {de:Ich wusste das nicht.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you write: We thought of you?",
+              "expected": [
+                "Wir dachten an dich."
+              ],
+              "hint_en": "New stem, regular plural ending."
+            },
+            {
+              "question": "How do you write: I didn't know that?",
+              "expected": [
+                "Ich wusste das nicht."
+              ],
+              "hint_en": "The verb for knowing a fact is mixed."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Separable verbs in the Präteritum",
+        "explanation_en": "Separable verbs split in the Präteritum just like in the present: the past form goes in position 2 and the prefix goes to the end. aufstehen: Ich stand um sechs Uhr auf. ankommen: Der Zug kam an. einkaufen: Sie kaufte ein.",
+        "examples": [
+          {
+            "de": "Ich stand um sechs Uhr auf.",
+            "en": "I got up at six o'clock.",
+            "highlight": [
+              "stand",
+              "auf"
+            ]
+          },
+          {
+            "de": "Der Zug kam pünktlich an.",
+            "en": "The train arrived on time.",
+            "highlight": [
+              "kam",
+              "an"
+            ]
+          },
+          {
+            "de": "Am Samstag kaufte sie im Supermarkt ein.",
+            "en": "On Saturday she did the shopping at the supermarket.",
+            "highlight": [
+              "kaufte",
+              "ein"
+            ]
+          }
+        ],
+        "say_it": "Ich stand um sechs Uhr auf.",
+        "blocks": [
+          {
+            "type": "separable_verb",
+            "infinitive": "aufstehen",
+            "prefix": "auf",
+            "sentence": "Ich stand um sechs Uhr auf."
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Der Zug",
+                "role": "subject"
+              },
+              {
+                "text": "kam",
+                "role": "verb"
+              },
+              {
+                "text": "pünktlich",
+                "role": "manner"
+              },
+              {
+                "text": "an",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 2,
+            "caption_en": "The past form kam is in position 2, the prefix an goes to the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Separable verbs behave the same way in the past as in the present. The verb splits, and the little prefix jumps to the end.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich stand um sechs Uhr auf.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the slots. Position two holds the strong past form, and the prefix waits at the end. {de:Der Zug kam pünktlich an.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The prefix closes the sentence, whatever comes in between.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "A regular separable verb works the same way. {de:Am Samstag kaufte sie im Supermarkt ein.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Your turn. {de:Ich stand um sechs Uhr auf.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you write: The train arrived on time?",
+              "expected": [
+                "Der Zug kam pünktlich an."
+              ],
+              "hint_en": "The prefix goes to the end."
+            },
+            {
+              "question": "How do you write: I got up at six o'clock?",
+              "expected": [
+                "Ich stand um sechs Uhr auf.",
+                "Um sechs Uhr stand ich auf."
+              ],
+              "hint_en": "The past form of the verb for to stand, and the prefix last."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Grandma tells a story",
+        "explanation_en": "Older people often tell stories about the past in the Präteritum, especially in the north of Germany. Listen to Oma Hilde telling her grandson Paul about her school days.",
+        "examples": [
+          {
+            "de": "Wir gingen jeden Tag zu Fuß zur Schule.",
+            "en": "We walked to school every day.",
+            "highlight": [
+              "gingen"
+            ]
+          }
+        ],
+        "say_it": "Wir gingen jeden Tag zu Fuß zur Schule.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "How was school in the old days?",
+            "lines": [
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Oma, wie war die Schule früher?",
+                "en": "Grandma, what was school like in the old days?",
+                "highlight": [
+                  "war"
+                ]
+              },
+              {
+                "speaker": "Oma Hilde",
+                "voice": "female",
+                "avatar": "old_woman",
+                "de": "Wir hatten kein Auto. Wir gingen jeden Tag zu Fuß zur Schule.",
+                "en": "We didn't have a car. We walked to school every day.",
+                "highlight": [
+                  "hatten",
+                  "gingen"
+                ]
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Wie lange dauerte das?",
+                "en": "How long did that take?",
+                "highlight": [
+                  "dauerte"
+                ]
+              },
+              {
+                "speaker": "Oma Hilde",
+                "voice": "female",
+                "avatar": "old_woman",
+                "de": "Eine Stunde. Im Winter war es sehr kalt.",
+                "en": "An hour. In winter it was very cold.",
+                "highlight": [
+                  "war"
+                ]
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Und was machtet ihr nach der Schule?",
+                "en": "And what did you do after school?",
+                "highlight": [
+                  "machtet"
+                ]
+              },
+              {
+                "speaker": "Oma Hilde",
+                "voice": "female",
+                "avatar": "old_woman",
+                "de": "Wir halfen unseren Eltern im Garten.",
+                "en": "We helped our parents in the garden.",
+                "highlight": [
+                  "halfen"
+                ]
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Hattet ihr einen Fernseher?",
+                "en": "Did you have a TV?",
+                "highlight": [
+                  "Hattet"
+                ]
+              },
+              {
+                "speaker": "Oma Hilde",
+                "voice": "female",
+                "avatar": "old_woman",
+                "de": "Nein. Am Abend lasen wir oder sangen zusammen.",
+                "en": "No. In the evening we read or sang together.",
+                "highlight": [
+                  "lasen",
+                  "sangen"
+                ]
+              },
+              {
+                "speaker": "Paul",
+                "voice": "male",
+                "avatar": "boy",
+                "de": "Das klingt schön, Oma.",
+                "en": "That sounds nice, Grandma.",
+                "highlight": [
+                  "klingt"
+                ]
+              },
+              {
+                "speaker": "Oma Hilde",
+                "voice": "female",
+                "avatar": "old_woman",
+                "de": "Ja, wir lebten einfach, aber wir waren glücklich.",
+                "en": "Yes, we lived simply, but we were happy.",
+                "highlight": [
+                  "lebten",
+                  "waren"
+                ]
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Let's listen to a grandmother telling her grandson about the old days. Older speakers often use the one-word past for stories like this.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Her grandson asks a question. {de:Oma, wie war die Schule früher?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's her answer. {de:Wir gingen jeden Tag zu Fuß zur Schule.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then she tells him what they did in the evening. {de:Am Abend lasen wir oder sangen zusammen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "As you read the chat, spot the regular forms with a t and the strong forms with a new vowel.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say Oma's sentence. {de:Wir gingen jeden Tag zu Fuß zur Schule.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you write: We helped our parents?",
+              "expected": [
+                "Wir halfen unseren Eltern."
+              ],
+              "hint_en": "The verb for to help is strong: half, halfen."
+            },
+            {
+              "question": "How do you write: In the evening we read?",
+              "expected": [
+                "Am Abend lasen wir.",
+                "Wir lasen am Abend."
+              ],
+              "hint_en": "The verb for to read becomes las."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "A participle is not a simple past: Ich ging, but Ich bin gegangen. Strong verbs never take -te, and their ich and er/sie/es forms have no ending. Do not try to build every past form from one rule; memorise the strong stems.",
+        "examples": [
+          {
+            "de": "Er ging nach Hause.",
+            "en": "He went home.",
+            "highlight": [
+              "ging"
+            ]
+          },
+          {
+            "de": "Ich kam um acht Uhr.",
+            "en": "I came at eight o'clock.",
+            "highlight": [
+              "kam"
+            ]
+          }
+        ],
+        "say_it": "Er ging nach Hause.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich gegangen nach Hause.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich ging nach Hause.",
+              "en": "I went home."
+            },
+            "note_en": "gegangen is the participle. Without a helper verb you need the past form ging."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Er gehte nach Hause.",
+              "en": null
+            },
+            "right": {
+              "de": "Er ging nach Hause.",
+              "en": "He went home."
+            },
+            "note_en": "gehen is strong: no -te, the stem changes to ging."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich kamte um acht Uhr.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich kam um acht Uhr.",
+              "en": "I came at eight o'clock."
+            },
+            "note_en": "Strong verbs have no ending in the ich and er/sie/es forms."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Three traps to avoid. First, a participle on its own is not a past tense.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Either use the helper verb, or use the one-word past. Listen. {de:Ich bin nach Hause gegangen. Ich ging nach Hause.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, strong verbs never get the regular syllable with a t.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Er ging nach Hause.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Third, the forms for I and for he or she have no ending at all.",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Listen. {de:Ich kam um acht Uhr.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Say it correctly. {de:Er ging nach Hause.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you write: She worked yesterday?",
+              "expected": [
+                "Sie arbeitete gestern.",
+                "Gestern arbeitete sie."
+              ],
+              "hint_en": "Remember the extra e."
+            },
+            {
+              "question": "How do you write: He went home?",
+              "expected": [
+                "Er ging nach Hause."
+              ],
+              "hint_en": "Strong verb, no ending."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "Präteritum = one verb form, typical for stories and written texts; conversation mostly uses the Perfekt",
+      "Regular: stem + -te (machte, machten); stems ending in -t/-d add -ete (arbeitete)",
+      "Strong: new stem, no ending for ich and er/sie/es (ging, kam, sah, aß)",
+      "Mixed: new stem + -te (dachte, brachte, kannte, wusste)",
+      "Separable verbs split: Ich stand um sechs Uhr auf."
+    ],
+    "vocab": [
+      {
+        "de": "gehen – ging – ist gegangen",
+        "en": "to go",
+        "audio": true,
+        "picture": "person_walking"
+      },
+      {
+        "de": "kommen – kam – ist gekommen",
+        "en": "to come",
+        "audio": true
+      },
+      {
+        "de": "sehen – sah – hat gesehen",
+        "en": "to see",
+        "audio": true,
+        "picture": "eyes"
+      },
+      {
+        "de": "essen – aß – hat gegessen",
+        "en": "to eat",
+        "audio": true,
+        "picture": "fork_and_knife"
+      },
+      {
+        "de": "trinken – trank – hat getrunken",
+        "en": "to drink",
+        "audio": true,
+        "picture": "hot_beverage"
+      },
+      {
+        "de": "fahren – fuhr – ist gefahren",
+        "en": "to drive, to go (by vehicle)",
+        "audio": true,
+        "picture": "automobile"
+      },
+      {
+        "de": "schreiben – schrieb – hat geschrieben",
+        "en": "to write",
+        "audio": true,
+        "picture": "writing_hand"
+      },
+      {
+        "de": "lesen – las – hat gelesen",
+        "en": "to read",
+        "audio": true,
+        "picture": "open_book"
+      },
+      {
+        "de": "schlafen – schlief – hat geschlafen",
+        "en": "to sleep",
+        "audio": true,
+        "picture": "person_in_bed"
+      },
+      {
+        "de": "nehmen – nahm – hat genommen",
+        "en": "to take",
+        "audio": true
+      },
+      {
+        "de": "finden – fand – hat gefunden",
+        "en": "to find",
+        "audio": true
+      },
+      {
+        "de": "sprechen – sprach – hat gesprochen",
+        "en": "to speak",
+        "audio": true,
+        "picture": "speaking_head"
+      },
+      {
+        "de": "helfen – half – hat geholfen",
+        "en": "to help",
+        "audio": true
+      },
+      {
+        "de": "singen – sang – hat gesungen",
+        "en": "to sing",
+        "audio": true,
+        "picture": "microphone"
+      },
+      {
+        "de": "treffen – traf – hat getroffen",
+        "en": "to meet",
+        "audio": true,
+        "picture": "handshake"
+      },
+      {
+        "de": "denken – dachte – hat gedacht",
+        "en": "to think",
+        "audio": true,
+        "picture": "thinking_face"
+      },
+      {
+        "de": "bringen – brachte – hat gebracht",
+        "en": "to bring",
+        "audio": true,
+        "picture": "wrapped_gift"
+      },
+      {
+        "de": "kennen – kannte – hat gekannt",
+        "en": "to know (a person, a place)",
+        "audio": true
+      },
+      {
+        "de": "wissen – wusste – hat gewusst",
+        "en": "to know (a fact)",
+        "audio": true,
+        "picture": "light_bulb"
+      },
+      {
+        "de": "machen – machte – hat gemacht",
+        "en": "to do, to make",
+        "audio": true
+      },
+      {
+        "de": "arbeiten – arbeitete – hat gearbeitet",
+        "en": "to work",
+        "audio": true,
+        "picture": "briefcase"
+      },
+      {
+        "de": "warten – wartete – hat gewartet",
+        "en": "to wait",
+        "audio": true,
+        "picture": "hourglass_done"
+      },
+      {
+        "de": "regnen – regnete – hat geregnet",
+        "en": "to rain",
+        "audio": true,
+        "picture": "cloud_with_rain"
+      },
+      {
+        "de": "leben – lebte – hat gelebt",
+        "en": "to live",
+        "audio": true,
+        "picture": "house_with_garden"
+      },
+      {
+        "de": "aufstehen – stand auf – ist aufgestanden",
+        "en": "to get up",
+        "audio": true,
+        "picture": "alarm_clock"
+      },
+      {
+        "de": "ankommen – kam an – ist angekommen",
+        "en": "to arrive",
+        "audio": true,
+        "picture": "station"
+      },
+      {
+        "de": "die Geschichte, die Geschichten",
+        "en": "story; history",
+        "audio": true,
+        "picture": "open_book"
+      },
+      {
+        "de": "früher",
+        "en": "in the past, in the old days",
+        "audio": true
+      },
+      {
+        "de": "pünktlich",
+        "en": "on time",
+        "audio": true
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-praet-02-01",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the Präteritum of machen.",
+      "prompt_de": "Gestern ___ ich das Abendessen.",
+      "expected": [
+        "Gestern machte ich das Abendessen."
+      ],
+      "wrong_answers": [
+        "Gestern gemacht ich das Abendessen.",
+        "Gestern machtete ich das Abendessen."
+      ],
+      "hint_en": "Regular: stem + -te, no extra ending for ich.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-02",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the Präteritum of arbeiten.",
+      "prompt_de": "Er ___ bis sechs Uhr.",
+      "expected": [
+        "Er arbeitete bis sechs Uhr."
+      ],
+      "wrong_answers": [
+        "Er arbeitte bis sechs Uhr.",
+        "Er arbeitet bis sechs Uhr."
+      ],
+      "hint_en": "The stem ends in -t, so add -ete.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-03",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the Präteritum of gehen.",
+      "prompt_de": "Wir ___ ins Kino.",
+      "expected": [
+        "Wir gingen ins Kino."
+      ],
+      "wrong_answers": [
+        "Wir gehten ins Kino.",
+        "Wir gegangen ins Kino."
+      ],
+      "hint_en": "gehen is strong: ging, wir gingen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-04",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the Präteritum of denken.",
+      "prompt_de": "Ich ___ an meine Familie.",
+      "expected": [
+        "Ich dachte an meine Familie."
+      ],
+      "wrong_answers": [
+        "Ich denkte an meine Familie."
+      ],
+      "hint_en": "denken is mixed: new stem dach- with -te.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-05",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in both gaps with the Präteritum of aufstehen.",
+      "prompt_de": "Sie ___ um sieben Uhr ___.",
+      "expected": [
+        "Sie stand um sieben Uhr auf."
+      ],
+      "wrong_answers": [
+        "Sie aufstand um sieben Uhr.",
+        "Sie stehte um sieben Uhr auf."
+      ],
+      "hint_en": "stehen becomes stand; the prefix goes to the end.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-06",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form.",
+      "prompt_de": "Am Montag ___ es den ganzen Tag.",
+      "choices": [
+        "regnete",
+        "regnte",
+        "geregnet"
+      ],
+      "expected": [
+        "regnete"
+      ],
+      "wrong_answers": [
+        "regnte"
+      ],
+      "hint_en": "regnen adds an extra e: regnete.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-07",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form.",
+      "prompt_de": "Er ___ einen Brief.",
+      "choices": [
+        "schrieb",
+        "schreibte",
+        "geschrieben"
+      ],
+      "expected": [
+        "schrieb"
+      ],
+      "wrong_answers": [
+        "schreibte"
+      ],
+      "hint_en": "schreiben is strong.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-08",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich kam um acht Uhr.",
+        "Ich kamte um acht Uhr.",
+        "Ich gekommen um acht Uhr."
+      ],
+      "expected": [
+        "Ich kam um acht Uhr."
+      ],
+      "wrong_answers": [
+        "Ich kamte um acht Uhr."
+      ],
+      "hint_en": "Strong verbs: no ending for ich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-09",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (story style, Präteritum): She drank a tea.",
+      "expected": [
+        "Sie trank einen Tee."
+      ],
+      "wrong_answers": [
+        "Sie trinkte einen Tee.",
+        "Sie getrunken einen Tee."
+      ],
+      "hint_en": "trinken – trank.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-10",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (story style, Präteritum): We waited for the bus.",
+      "expected": [
+        "Wir warteten auf den Bus."
+      ],
+      "wrong_answers": [
+        "Wir wartten auf den Bus.",
+        "Wir warten auf den Bus."
+      ],
+      "hint_en": "warten adds -ete.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-11",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (story style, Präteritum): He brought me flowers.",
+      "expected": [
+        "Er brachte mir Blumen."
+      ],
+      "wrong_answers": [
+        "Er bringte mir Blumen.",
+        "Er brang mir Blumen."
+      ],
+      "hint_en": "bringen is mixed: brachte.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-12",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did Tom do in the evening?",
+      "audio_de": "Am Abend las Tom ein Buch und hörte Musik.",
+      "choices": [
+        "Er las ein Buch und hörte Musik.",
+        "Er sah einen Film.",
+        "Er schrieb eine E-Mail."
+      ],
+      "expected": [
+        "Er las ein Buch und hörte Musik."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-13",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When did the train arrive?",
+      "audio_de": "Der Zug kam um halb zehn an.",
+      "choices": [
+        "um halb zehn",
+        "um halb elf",
+        "um zehn Uhr"
+      ],
+      "expected": [
+        "um halb zehn"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-14",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How did Lisa get home in the evening?",
+      "audio_de": "Am Morgen fuhr Lisa mit dem Fahrrad zur Arbeit. Am Abend nahm sie den Bus.",
+      "choices": [
+        "mit dem Bus",
+        "mit dem Fahrrad",
+        "mit dem Auto"
+      ],
+      "expected": [
+        "mit dem Bus"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-15",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wir gingen jeden Tag zu Fuß zur Schule.",
+      "expected": [
+        "Wir gingen jeden Tag zu Fuß zur Schule."
+      ],
+      "wrong_answers": [
+        "Wir gehten jeden Tag zu Fuß zur Schule."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-16",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er ging nach Hause.",
+      "expected": [
+        "Er ging nach Hause."
+      ],
+      "wrong_answers": [
+        "Er gehte nach Hause."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-17",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Sie arbeitete gestern.",
+      "expected": [
+        "Sie arbeitete gestern."
+      ],
+      "wrong_answers": [
+        "Sie arbeitte gestern."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-18",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir dachten an dich.",
+      "expected": [
+        "Wir dachten an dich."
+      ],
+      "wrong_answers": [
+        "Wir denkten an dich."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-19",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "You are telling the story of your day yesterday. Answer in the Präteritum.",
+      "prompt_de": "Wann standest du gestern auf?",
+      "expected": [
+        "Ich stand um sieben Uhr auf.",
+        "Ich stand um sechs Uhr auf.",
+        "Ich stand um acht Uhr auf."
+      ],
+      "wrong_answers": [
+        "Ich aufstand um sieben Uhr.",
+        "Ich stehte um sieben Uhr auf."
+      ],
+      "accept_rule": "Ich stand um ... auf, with any time; stand in position 2 and auf at the end.",
+      "hint_en": "stehen – stand; the prefix goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-20",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Keep telling the story. Answer in the Präteritum.",
+      "prompt_de": "Was trankst du zum Frühstück?",
+      "expected": [
+        "Ich trank einen Kaffee.",
+        "Ich trank einen Tee.",
+        "Ich trank Wasser.",
+        "Ich trank Saft."
+      ],
+      "wrong_answers": [
+        "Ich trinkte einen Kaffee.",
+        "Ich trinkte einen Tee."
+      ],
+      "accept_rule": "Ich trank + any drink.",
+      "hint_en": "trinken – trank.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-21",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German, story style: We watched a film and ate pizza.",
+      "expected": [
+        "Wir sahen einen Film und aßen Pizza."
+      ],
+      "wrong_answers": [
+        "Wir sehten einen Film und essten Pizza.",
+        "Wir gesehen einen Film und gegessen Pizza."
+      ],
+      "hint_en": "sehen – sah, essen – aß; add -en for wir.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-22",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Tell Anna's morning as a story. Start with \"Anna stand ...\".",
+      "expected": [
+        "Anna stand um sieben Uhr auf, trank einen Kaffee und fuhr mit dem Bus zur Arbeit."
+      ],
+      "wrong_answers": [
+        "Anna aufstand um sieben Uhr, trinkte einen Kaffee und fahrte mit dem Bus zur Arbeit."
+      ],
+      "accept_rule": "Three actions in the Präteritum: stand ... auf, trank, fuhr (with the bus to work); any time is fine.",
+      "hint_en": "aufstehen – stand auf, trinken – trank, fahren – fuhr.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "alarm_clock",
+              "label_de": null
+            },
+            {
+              "picture": "hot_beverage",
+              "label_de": null
+            },
+            {
+              "picture": "bus",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Anna's morning yesterday"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-23",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend asks how your trip to Berlin was. Tell the story: you went by train, arrived late and met friends.",
+      "prompt_de": "Wie war deine Reise nach Berlin?",
+      "expected": [
+        "Ich fuhr mit dem Zug nach Berlin. Ich kam spät an und traf Freunde.",
+        "Ich fuhr mit dem Zug nach Berlin, kam spät an und traf Freunde."
+      ],
+      "wrong_answers": [
+        "Ich fahrte mit dem Zug nach Berlin. Ich ankam spät und treffte Freunde."
+      ],
+      "accept_rule": "Three actions in the Präteritum: fuhr, kam ... an (prefix at the end), traf.",
+      "hint_en": "fahren – fuhr, ankommen – kam an, treffen – traf.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-24",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: um sechs Uhr / auf / ich / stand",
+      "expected": [
+        "Ich stand um sechs Uhr auf.",
+        "Um sechs Uhr stand ich auf."
+      ],
+      "wrong_answers": [
+        "Ich aufstand um sechs Uhr.",
+        "Um sechs Uhr ich stand auf."
+      ],
+      "hint_en": "stand in position 2, auf at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-praet-02-25",
+      "lesson_id": "A2-praet-02",
+      "skill_id": "grammar.praeteritum_regular_strong",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: nach Hause / er / gestern / ging",
+      "expected": [
+        "Er ging gestern nach Hause.",
+        "Gestern ging er nach Hause."
+      ],
+      "wrong_answers": [
+        "Gestern er ging nach Hause."
+      ],
+      "hint_en": "The verb is in position 2.",
+      "difficulty": 1
+    }
+  ]
+}

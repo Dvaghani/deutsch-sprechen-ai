@@ -1,0 +1,1577 @@
+{
+  "lesson": {
+    "lesson_id": "A2-nachricht-01",
+    "skill_ids": [
+      "grammar.messages_register"
+    ],
+    "level": "A2",
+    "goal": "Leave a voice message and write a short message or email in the right register",
+    "slides": [
+      {
+        "title": "du or Sie?",
+        "explanation_en": "Before you write or call, choose the register and keep it to the end. Friends, family and children: du, dein, dir. People you address with Herr or Frau: Sie, Ihr, Ihnen, always with a capital letter.",
+        "examples": [
+          {
+            "de": "Kannst du mich heute Abend anrufen?",
+            "en": "Can you call me this evening?",
+            "highlight": [
+              "Kannst",
+              "du"
+            ]
+          },
+          {
+            "de": "Könnten Sie mich bitte zurückrufen?",
+            "en": "Could you please call me back?",
+            "highlight": [
+              "Könnten",
+              "Sie"
+            ]
+          },
+          {
+            "de": "Vielen Dank für Ihre E-Mail.",
+            "en": "Thank you very much for your email.",
+            "highlight": [
+              "Ihre"
+            ]
+          }
+        ],
+        "say_it": "Könnten Sie mich bitte zurückrufen?",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Kannst du mich anrufen?",
+            "after": "Könnten Sie mich bitte anrufen?",
+            "label_en": "informal to formal"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "du, dein, dir or Sie, Ihr, Ihnen: never mix them in one message."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Before you write or call, decide how you address the person. Friends get the informal form. People you call Mr or Ms get the formal one. Then keep it to the end.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "To a friend: {de:Kannst du mich heute Abend anrufen?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To someone you address formally: {de:Könnten Sie mich bitte zurückrufen?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The word for your changes too. {de:Vielen Dank für Ihre E-Mail.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Watch the informal request become formal. {de:Kannst du mich anrufen? Könnten Sie mich bitte anrufen?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask a friend: Can you call me this evening?",
+              "expected": [
+                "Kannst du mich heute Abend anrufen?"
+              ]
+            },
+            {
+              "question": "Ask formally: Could you please call me back?",
+              "expected": [
+                "Könnten Sie mich bitte zurückrufen?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "The greeting",
+        "explanation_en": "Informal: Liebe Anna, / Lieber Tom, / Hallo Tom,. Formal: Sehr geehrte Frau Müller, / Sehr geehrter Herr Weber, / Guten Tag, Frau Müller,. For a woman the greeting ends in -e (liebe, geehrte), for a man in -er (lieber, geehrter). After the comma, the text continues in lowercase unless the next word needs a capital (a noun, a name, Sie).",
+        "examples": [
+          {
+            "de": "Liebe Anna, wie geht es dir?",
+            "en": "Dear Anna, how are you?",
+            "highlight": [
+              "Liebe",
+              "dir"
+            ]
+          },
+          {
+            "de": "Lieber Tom, danke für deine Nachricht.",
+            "en": "Dear Tom, thanks for your message.",
+            "highlight": [
+              "Lieber",
+              "deine"
+            ]
+          },
+          {
+            "de": "Sehr geehrte Frau Müller, vielen Dank für Ihre E-Mail.",
+            "en": "Dear Ms Müller, thank you very much for your email.",
+            "highlight": [
+              "geehrte",
+              "vielen",
+              "Ihre"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Sehr geehrte Herr Weber,",
+              "en": null
+            },
+            "right": {
+              "de": "Sehr geehrter Herr Weber,",
+              "en": "Dear Mr Weber,"
+            },
+            "note_en": "For a man the greeting takes -er: geehrter, lieber."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "After the greeting comma, go on in lowercase: Liebe Anna, wie geht es dir?"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Start with a greeting and a comma. Friends get one set of greetings, formal letters another.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "To a woman you know well: {de:Liebe Anna, wie geht es dir?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "To a man, the ending changes. {de:Lieber Tom, danke für deine Nachricht.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "In a formal email: {de:Sehr geehrte Frau Müller, vielen Dank für Ihre E-Mail.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "For a man, the formal greeting also takes the masculine ending. {de:Sehr geehrter Herr Weber.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "After the comma, the next word is lowercase, unless it's a noun, a name or the formal you.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Start a message to your friend Anna: Dear Anna, how are you?",
+              "expected": [
+                "Liebe Anna, wie geht es dir?"
+              ]
+            },
+            {
+              "question": "Begin a formal email to Mr Weber: Dear Mr Weber, thank you very much for your email.",
+              "expected": [
+                "Sehr geehrter Herr Weber, vielen Dank für Ihre E-Mail."
+              ],
+              "hint_en": "For a man: geehrter."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Give a reason: weil or denn",
+        "explanation_en": "Most messages give a reason. Weil sends the conjugated verb to the end of its clause. Denn keeps normal main-clause order (denn, subject, verb). Both come after a comma.",
+        "examples": [
+          {
+            "de": "Ich kann nicht kommen, weil ich arbeiten muss.",
+            "en": "I can't come because I have to work.",
+            "highlight": [
+              "weil",
+              "muss"
+            ]
+          },
+          {
+            "de": "Ich kann nicht kommen, denn ich muss arbeiten.",
+            "en": "I can't come, because I have to work.",
+            "highlight": [
+              "denn",
+              "muss"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich kann nicht kommen, denn ich muss arbeiten.",
+            "after": "Ich kann nicht kommen, weil ich arbeiten muss.",
+            "label_en": "denn: normal order; weil: verb at the end"
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich kann nicht kommen, weil ich muss arbeiten.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich kann nicht kommen, weil ich arbeiten muss.",
+              "en": "I can't come because I have to work."
+            },
+            "note_en": "After weil the conjugated verb goes to the very end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Most messages give a reason. You have two options. One sends the verb to the end, the other keeps normal word order.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Ich kann nicht kommen, weil ich arbeiten muss.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now the second option. {de:Ich kann nicht kommen, denn ich muss arbeiten.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Watch the verb move to the end.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Don't mix them up. With the first word, the conjugated verb goes to the very end. {de:Ich kann nicht kommen, weil ich arbeiten muss.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say: I can't come because I am ill. Put the verb at the end.",
+              "expected": [
+                "Ich kann nicht kommen, weil ich krank bin.",
+                "Ich kann leider nicht kommen, weil ich krank bin."
+              ],
+              "hint_en": "weil ... krank bin."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Ask politely",
+        "explanation_en": "For a request use Könnten Sie ...? (formal) or Kannst du ...? (informal), with the second verb at the end. Bitte makes it friendlier. Say the next step in the present tense: Ich rufe Sie morgen wieder an.",
+        "examples": [
+          {
+            "de": "Könnten Sie mir einen neuen Termin geben?",
+            "en": "Could you give me a new appointment?",
+            "highlight": [
+              "Könnten",
+              "mir",
+              "geben"
+            ]
+          },
+          {
+            "de": "Kannst du mir bitte die Adresse schicken?",
+            "en": "Can you send me the address, please?",
+            "highlight": [
+              "Kannst",
+              "schicken"
+            ]
+          },
+          {
+            "de": "Ich rufe Sie morgen wieder an.",
+            "en": "I'll call you again tomorrow.",
+            "highlight": [
+              "rufe",
+              "an"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Könnten",
+                "role": "verb"
+              },
+              {
+                "text": "Sie",
+                "role": "subject"
+              },
+              {
+                "text": "mir",
+                "role": "object"
+              },
+              {
+                "text": "einen neuen Termin",
+                "role": "object"
+              },
+              {
+                "text": "geben",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 5,
+            "caption_en": "Könnten first, the action (geben) at the end."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Könnten with ö is polite (could you). Konnten without ö is past tense (were able to)."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "For a request, start with a polite verb and put the action at the end.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Here's a formal request. {de:Könnten Sie mir einen neuen Termin geben?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The polite verb comes first, and the action waits at the end.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "To a friend: {de:Kannst du mir bitte die Adresse schicken?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Then say what happens next. {de:Ich rufe Sie morgen wieder an.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Careful with the dots on the vowel. Without them, the verb is in the past.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask formally: Could you give me a new appointment?",
+              "expected": [
+                "Könnten Sie mir einen neuen Termin geben?",
+                "Könnten Sie mir bitte einen neuen Termin geben?"
+              ]
+            },
+            {
+              "question": "Ask a friend: Can you send me the address, please?",
+              "expected": [
+                "Kannst du mir bitte die Adresse schicken?",
+                "Kannst du mir die Adresse schicken?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Closing the message",
+        "explanation_en": "Finish with a friendly sentence, then the closing: Viele Grüße or Liebe Grüße for friends, Mit freundlichen Grüßen in formal messages. There is no comma after the closing; your name goes on the next line.",
+        "examples": [
+          {
+            "de": "Ich freue mich auf deine Antwort.",
+            "en": "I'm looking forward to your answer.",
+            "highlight": [
+              "freue",
+              "deine"
+            ]
+          },
+          {
+            "de": "Vielen Dank für Ihre Hilfe.",
+            "en": "Thank you very much for your help.",
+            "highlight": [
+              "Ihre",
+              "Hilfe"
+            ]
+          },
+          {
+            "de": "Viele Grüße und bis bald!",
+            "en": "Best wishes and see you soon!",
+            "highlight": [
+              "Viele",
+              "Grüße"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Mit freundlichen Grüßen,",
+            "after": "Mit freundlichen Grüßen",
+            "label_en": "no comma after the closing"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Closings",
+            "items": [
+              {
+                "de": "Viele Grüße",
+                "en": "best wishes (informal)",
+                "picture": "waving_hand"
+              },
+              {
+                "de": "Liebe Grüße",
+                "en": "love, warm wishes (informal)",
+                "picture": "red_heart"
+              },
+              {
+                "de": "Mit freundlichen Grüßen",
+                "en": "kind regards (formal)",
+                "picture": "handshake"
+              },
+              {
+                "de": "Bis bald",
+                "en": "see you soon",
+                "picture": "spiral_calendar"
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Finish with a friendly sentence and a closing. Then your name.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "To a friend: {de:Ich freue mich auf deine Antwort.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "In a formal message: {de:Vielen Dank für Ihre Hilfe.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "A typical informal ending: {de:Viele Grüße und bis bald!}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "These are the usual closings. Listen to the formal one. {de:Mit freundlichen Grüßen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "One detail people get wrong. There's no comma after the closing. Your name simply goes on the next line.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "End a message to a friend: I'm looking forward to your answer.",
+              "expected": [
+                "Ich freue mich auf deine Antwort."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Leaving a voice message",
+        "explanation_en": "On the phone, say who you are, why you are calling, what you need, and say goodbye: Guten Tag, hier ist ... / Ich rufe an, weil ... / Könnten Sie mich bitte zurückrufen? / Vielen Dank und auf Wiederhören!",
+        "examples": [
+          {
+            "de": "Guten Tag, hier ist Priya Sharma.",
+            "en": "Hello, this is Priya Sharma.",
+            "highlight": [
+              "hier",
+              "ist"
+            ]
+          },
+          {
+            "de": "Ich rufe an, weil ich meinen Termin absagen muss.",
+            "en": "I'm calling because I have to cancel my appointment.",
+            "highlight": [
+              "weil",
+              "muss"
+            ]
+          },
+          {
+            "de": "Könnten Sie mich bitte zurückrufen?",
+            "en": "Could you please call me back?",
+            "highlight": [
+              "zurückrufen"
+            ]
+          },
+          {
+            "de": "Vielen Dank und auf Wiederhören!",
+            "en": "Thank you very much and goodbye!",
+            "highlight": [
+              "Wiederhören"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "On the phone Germans say auf Wiederhören (until we hear each other again), not auf Wiedersehen."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A voice message has four parts. Who you are, why you're calling, what you need, and goodbye.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "First, your name. {de:Guten Tag, hier ist Priya Sharma.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then the reason, with the verb at the end. {de:Ich rufe an, weil ich meinen Termin absagen muss.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Then what you need. {de:Könnten Sie mich bitte zurückrufen?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "And goodbye. On the phone, it's a special word. {de:Vielen Dank und auf Wiederhören!}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "You only hear each other on the phone, you don't see each other.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say: I'm calling because I have to cancel my appointment.",
+              "expected": [
+                "Ich rufe an, weil ich meinen Termin absagen muss."
+              ],
+              "hint_en": "weil ... absagen muss."
+            },
+            {
+              "question": "Ask formally: Could you please call me back?",
+              "expected": [
+                "Könnten Sie mich bitte zurückrufen?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "On the phone: a new appointment",
+        "explanation_en": "Herr Kumar calls his doctor's practice to move an appointment. He explains the problem with weil, the receptionist asks with Könnten Sie, and both stay formal with Sie, Ihnen and Ihre.",
+        "examples": [
+          {
+            "de": "Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss.",
+            "en": "I have an appointment tomorrow, but I can't come because I have to work.",
+            "highlight": [
+              "weil",
+              "muss"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Calling the practice",
+            "lines": [
+              {
+                "speaker": "Frau Roth",
+                "voice": "female",
+                "avatar": "woman_office_worker",
+                "de": "Praxis Weber, guten Morgen.",
+                "en": "Weber practice, good morning.",
+                "highlight": []
+              },
+              {
+                "speaker": "Herr Kumar",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Guten Morgen, hier ist Ravi Kumar. Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss.",
+                "en": "Good morning, this is Ravi Kumar. I have an appointment tomorrow, but I can't come because I have to work.",
+                "highlight": [
+                  "weil",
+                  "muss"
+                ]
+              },
+              {
+                "speaker": "Frau Roth",
+                "voice": "female",
+                "avatar": "woman_office_worker",
+                "de": "Kein Problem. Könnten Sie am Donnerstag um vierzehn Uhr kommen?",
+                "en": "No problem. Could you come on Thursday at two p.m.?",
+                "highlight": [
+                  "Könnten Sie"
+                ]
+              },
+              {
+                "speaker": "Herr Kumar",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Am Donnerstag arbeite ich bis fünfzehn Uhr. Geht es später?",
+                "en": "On Thursday I work until three p.m. Is later possible?",
+                "highlight": []
+              },
+              {
+                "speaker": "Frau Roth",
+                "voice": "female",
+                "avatar": "woman_office_worker",
+                "de": "Dann kann ich Ihnen Freitag um neun Uhr anbieten.",
+                "en": "Then I can offer you Friday at nine.",
+                "highlight": [
+                  "Ihnen"
+                ]
+              },
+              {
+                "speaker": "Herr Kumar",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Das passt. Vielen Dank für Ihre Hilfe. Auf Wiederhören!",
+                "en": "That works. Thank you for your help. Goodbye!",
+                "highlight": [
+                  "Ihre",
+                  "Wiederhören"
+                ]
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Mr Kumar calls his doctor's practice. Follow the call.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "He explains his problem and gives a reason. {de:Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The receptionist asks politely. {de:Könnten Sie am Donnerstag um vierzehn Uhr kommen?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Finally he ends the call politely. {de:Das passt. Vielen Dank für Ihre Hilfe. Auf Wiederhören!}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Tell the practice: I can't come because I have to work.",
+              "expected": [
+                "Ich kann nicht kommen, weil ich arbeiten muss.",
+                "Ich kann leider nicht kommen, weil ich arbeiten muss."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "A short formal email",
+        "explanation_en": "Put it together: greeting, news, reason, request, closing. Keep the same register all the way through: a formal greeting with Frau or Herr goes with Sie, never with du.",
+        "examples": [
+          {
+            "de": "Sehr geehrte Frau Müller, ich kann am Montag leider nicht zum Kurs kommen.",
+            "en": "Dear Ms Müller, unfortunately I can't come to the course on Monday.",
+            "highlight": [
+              "geehrte",
+              "ich"
+            ]
+          },
+          {
+            "de": "Ich muss zum Arzt, weil ich Fieber habe.",
+            "en": "I have to go to the doctor because I have a temperature.",
+            "highlight": [
+              "weil",
+              "habe"
+            ]
+          },
+          {
+            "de": "Könnten Sie mir bitte die Hausaufgaben schicken?",
+            "en": "Could you please send me the homework?",
+            "highlight": [
+              "Könnten",
+              "schicken"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Sehr geehrte Frau Müller, kannst du mir die Hausaufgaben schicken?",
+              "en": null
+            },
+            "right": {
+              "de": "Sehr geehrte Frau Müller, könnten Sie mir die Hausaufgaben schicken?",
+              "en": "Dear Ms Müller, could you send me the homework?"
+            },
+            "note_en": "A formal greeting with Frau or Herr goes with Sie, not du."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Greeting, reason, request, then Mit freundlichen Grüßen and your name on the next line."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now put it all together. Greeting, reason, request, closing.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "The greeting and the news. {de:Sehr geehrte Frau Müller, ich kann am Montag leider nicht zum Kurs kommen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The reason. {de:Ich muss zum Arzt, weil ich Fieber habe.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The request. {de:Könnten Sie mir bitte die Hausaufgaben schicken?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "And the most common mistake: a formal greeting followed by the informal you. Keep it formal. {de:Sehr geehrte Frau Müller, könnten Sie mir die Hausaufgaben schicken?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then the formal closing and your name.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Ask your teacher formally: Could you please send me the homework?",
+              "expected": [
+                "Könnten Sie mir bitte die Hausaufgaben schicken?",
+                "Könnten Sie mir die Hausaufgaben schicken?"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "Pick du (du, dein, dir) or Sie (Sie, Ihr, Ihnen) and keep it to the end",
+      "Greetings: Liebe Anna, / Lieber Tom, / Sehr geehrte Frau ..., / Sehr geehrter Herr ...,; continue in lowercase after the comma",
+      "Reason: weil + verb at the end, or denn + normal word order",
+      "Request: Könnten Sie ...? / Kannst du ...? with the second verb at the end",
+      "Closing: Viele Grüße or Mit freundlichen Grüßen, no comma after it; on the phone: auf Wiederhören"
+    ],
+    "vocab": [
+      {
+        "de": "die Nachricht",
+        "en": "message",
+        "audio": true,
+        "picture": "speech_balloon"
+      },
+      {
+        "de": "die Sprachnachricht",
+        "en": "voice message",
+        "audio": true,
+        "picture": "studio_microphone"
+      },
+      {
+        "de": "die Mailbox",
+        "en": "voicemail",
+        "audio": true,
+        "picture": "mobile_phone"
+      },
+      {
+        "de": "die E-Mail",
+        "en": "email",
+        "audio": true,
+        "picture": "e_mail"
+      },
+      {
+        "de": "die Anrede",
+        "en": "form of address, greeting",
+        "audio": true,
+        "picture": "waving_hand"
+      },
+      {
+        "de": "Liebe Anna, / Lieber Tom,",
+        "en": "Dear Anna, / Dear Tom, (informal)",
+        "audio": true
+      },
+      {
+        "de": "Sehr geehrte Frau Müller,",
+        "en": "Dear Ms Müller, (formal)",
+        "audio": true
+      },
+      {
+        "de": "Sehr geehrter Herr Weber,",
+        "en": "Dear Mr Weber, (formal)",
+        "audio": true
+      },
+      {
+        "de": "der Gruß",
+        "en": "greeting, regards",
+        "audio": true
+      },
+      {
+        "de": "Viele Grüße",
+        "en": "best wishes",
+        "audio": true
+      },
+      {
+        "de": "Mit freundlichen Grüßen",
+        "en": "kind regards, yours sincerely",
+        "audio": true,
+        "picture": "handshake"
+      },
+      {
+        "de": "auf Wiederhören",
+        "en": "goodbye (on the phone)",
+        "audio": true,
+        "picture": "telephone_receiver"
+      },
+      {
+        "de": "zurückrufen, hat zurückgerufen",
+        "en": "to call back",
+        "audio": true,
+        "picture": "telephone_receiver"
+      },
+      {
+        "de": "schicken, hat geschickt",
+        "en": "to send",
+        "audio": true,
+        "picture": "outbox_tray"
+      },
+      {
+        "de": "antworten, hat geantwortet",
+        "en": "to answer, to reply",
+        "audio": true,
+        "picture": "inbox_tray"
+      },
+      {
+        "de": "absagen, hat abgesagt",
+        "en": "to cancel",
+        "audio": true,
+        "picture": "cross_mark"
+      },
+      {
+        "de": "verschieben, hat verschoben",
+        "en": "to postpone, to move",
+        "audio": true,
+        "picture": "spiral_calendar"
+      },
+      {
+        "de": "anbieten, hat angeboten",
+        "en": "to offer",
+        "audio": true
+      },
+      {
+        "de": "sich freuen auf",
+        "en": "to look forward to",
+        "audio": true
+      },
+      {
+        "de": "die Antwort",
+        "en": "answer",
+        "audio": true
+      },
+      {
+        "de": "die Hilfe",
+        "en": "help",
+        "audio": true
+      },
+      {
+        "de": "die Einladung",
+        "en": "invitation",
+        "audio": true,
+        "picture": "envelope"
+      },
+      {
+        "de": "der Termin",
+        "en": "appointment",
+        "audio": true,
+        "picture": "calendar"
+      },
+      {
+        "de": "die Hausaufgaben",
+        "en": "homework",
+        "audio": true,
+        "picture": "memo"
+      },
+      {
+        "de": "weil",
+        "en": "because (verb at the end)",
+        "audio": true
+      },
+      {
+        "de": "denn",
+        "en": "because (normal word order)",
+        "audio": true
+      },
+      {
+        "de": "Könnten Sie ...?",
+        "en": "Could you ...?",
+        "audio": true
+      },
+      {
+        "de": "bis bald",
+        "en": "see you soon",
+        "audio": true
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-nachricht-01-01",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap: a formal greeting for Herr Weber.",
+      "prompt_de": "Sehr ___ Herr Weber, vielen Dank für Ihre E-Mail.",
+      "expected": [
+        "Sehr geehrter Herr Weber, vielen Dank für Ihre E-Mail."
+      ],
+      "wrong_answers": [
+        "Sehr geehrte Herr Weber, vielen Dank für Ihre E-Mail."
+      ],
+      "hint_en": "For a man: -er.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-02",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap: an informal greeting for your friend Anna.",
+      "prompt_de": "___ Anna, wie geht es dir?",
+      "expected": [
+        "Liebe Anna, wie geht es dir?",
+        "Hallo Anna, wie geht es dir?"
+      ],
+      "wrong_answers": [
+        "Lieber Anna, wie geht es dir?",
+        "Sehr geehrte Anna, wie geht es dir?"
+      ],
+      "hint_en": "For a woman: liebe.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-03",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of müssen.",
+      "prompt_de": "Ich kann nicht kommen, weil ich arbeiten ___.",
+      "expected": [
+        "Ich kann nicht kommen, weil ich arbeiten muss."
+      ],
+      "wrong_answers": [
+        "Ich kann nicht kommen, weil ich muss arbeiten."
+      ],
+      "hint_en": "After weil the conjugated verb goes to the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-04",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap: the message is formal.",
+      "prompt_de": "Sehr geehrte Frau Müller, vielen Dank für ___ E-Mail.",
+      "expected": [
+        "Sehr geehrte Frau Müller, vielen Dank für Ihre E-Mail."
+      ],
+      "wrong_answers": [
+        "Sehr geehrte Frau Müller, vielen Dank für deine E-Mail."
+      ],
+      "hint_en": "Formal: Sie, Ihr, Ihnen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-05",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which closing fits a formal email to Herr Weber?",
+      "choices": [
+        "Mit freundlichen Grüßen",
+        "Liebe Grüße",
+        "Bis bald"
+      ],
+      "expected": [
+        "Mit freundlichen Grüßen"
+      ],
+      "wrong_answers": [
+        "Liebe Grüße"
+      ],
+      "hint_en": "Liebe Grüße is for friends.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-06",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence fits an email to Frau Müller?",
+      "choices": [
+        "Könnten Sie mir bitte helfen?",
+        "Kannst du mir bitte helfen?",
+        "Könnten du mir bitte helfen?"
+      ],
+      "expected": [
+        "Könnten Sie mir bitte helfen?"
+      ],
+      "wrong_answers": [
+        "Kannst du mir bitte helfen?"
+      ],
+      "hint_en": "Frau Müller: formal Sie.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-07",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich kann nicht kommen, weil ich bin krank.",
+        "Ich kann nicht kommen, weil ich krank bin.",
+        "Ich kann nicht kommen, denn ich krank bin."
+      ],
+      "expected": [
+        "Ich kann nicht kommen, weil ich krank bin."
+      ],
+      "wrong_answers": [
+        "Ich kann nicht kommen, weil ich bin krank."
+      ],
+      "hint_en": "weil: verb at the end; denn: normal order.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-08",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (formal): Could you please call me back?",
+      "expected": [
+        "Könnten Sie mich bitte zurückrufen?"
+      ],
+      "wrong_answers": [
+        "Könnten Sie mir bitte zurückrufen?",
+        "Kannst du mich bitte zurückrufen?"
+      ],
+      "hint_en": "zurückrufen takes the accusative: mich.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-09",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: weil / ich / muss / arbeiten / ich / kann / nicht / kommen",
+      "expected": [
+        "Ich kann nicht kommen, weil ich arbeiten muss."
+      ],
+      "wrong_answers": [
+        "Ich kann nicht kommen, weil ich muss arbeiten."
+      ],
+      "hint_en": "The conjugated verb muss closes the weil clause.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-10",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order to make a polite question: Sie / mir / könnten / einen neuen Termin / geben",
+      "expected": [
+        "Könnten Sie mir einen neuen Termin geben?"
+      ],
+      "wrong_answers": [
+        "Könnten Sie mir geben einen neuen Termin?",
+        "Sie könnten mir einen neuen Termin geben?"
+      ],
+      "hint_en": "Könnten first, geben at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-11",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the voice message. What should the person who hears it do?",
+      "audio_de": "Guten Tag, hier ist Lena Becker. Ich rufe an, weil ich am Freitag nicht kommen kann. Könnten Sie mich bitte zurückrufen? Vielen Dank und auf Wiederhören!",
+      "choices": [
+        "Lena zurückrufen",
+        "Lena eine E-Mail schreiben",
+        "am Freitag kommen"
+      ],
+      "expected": [
+        "Lena zurückrufen"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-12",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why can't Tom come this evening?",
+      "audio_de": "Hallo Anna, ich kann heute Abend leider nicht kommen, denn ich bin krank. Viele Grüße!",
+      "choices": [
+        "Er ist krank.",
+        "Er muss arbeiten.",
+        "Er hat keine Zeit."
+      ],
+      "expected": [
+        "Er ist krank."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-13",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the phone call. When is Herr Kumar's new appointment?",
+      "choices": [
+        "am Freitag um neun Uhr",
+        "am Donnerstag um vierzehn Uhr",
+        "morgen"
+      ],
+      "expected": [
+        "am Freitag um neun Uhr"
+      ],
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Calling the practice",
+          "lines": [
+            {
+              "speaker": "Frau Roth",
+              "voice": "female",
+              "avatar": "woman_office_worker",
+              "de": "Praxis Weber, guten Morgen.",
+              "en": "Weber practice, good morning.",
+              "highlight": []
+            },
+            {
+              "speaker": "Herr Kumar",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Guten Morgen, hier ist Ravi Kumar. Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss.",
+              "en": "Good morning, this is Ravi Kumar. I have an appointment tomorrow, but I can't come because I have to work.",
+              "highlight": [
+                "weil",
+                "muss"
+              ]
+            },
+            {
+              "speaker": "Frau Roth",
+              "voice": "female",
+              "avatar": "woman_office_worker",
+              "de": "Kein Problem. Könnten Sie am Donnerstag um vierzehn Uhr kommen?",
+              "en": "No problem. Could you come on Thursday at two p.m.?",
+              "highlight": [
+                "Könnten Sie"
+              ]
+            },
+            {
+              "speaker": "Herr Kumar",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Am Donnerstag arbeite ich bis fünfzehn Uhr. Geht es später?",
+              "en": "On Thursday I work until three p.m. Is later possible?",
+              "highlight": []
+            },
+            {
+              "speaker": "Frau Roth",
+              "voice": "female",
+              "avatar": "woman_office_worker",
+              "de": "Dann kann ich Ihnen Freitag um neun Uhr anbieten.",
+              "en": "Then I can offer you Friday at nine.",
+              "highlight": [
+                "Ihnen"
+              ]
+            },
+            {
+              "speaker": "Herr Kumar",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Das passt. Vielen Dank für Ihre Hilfe. Auf Wiederhören!",
+              "en": "That works. Thank you for your help. Goodbye!",
+              "highlight": [
+                "Ihre",
+                "Wiederhören"
+              ]
+            }
+          ]
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-14",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Könnten Sie mir bitte einen neuen Termin geben?",
+      "expected": [
+        "Könnten Sie mir bitte einen neuen Termin geben?"
+      ],
+      "wrong_answers": [
+        "Konnten Sie mir bitte einen neuen Termin geben?"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-15",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the start of the email aloud.",
+      "prompt_de": "Sehr geehrte Frau Müller, vielen Dank für Ihre E-Mail.",
+      "expected": [
+        "Sehr geehrte Frau Müller, vielen Dank für Ihre E-Mail."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-16",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich kann nicht kommen, weil ich arbeiten muss.",
+      "expected": [
+        "Ich kann nicht kommen, weil ich arbeiten muss."
+      ],
+      "wrong_answers": [
+        "Ich kann nicht kommen, weil ich muss arbeiten."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-17",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the request aloud.",
+      "prompt_de": "Könnten Sie mich bitte zurückrufen?",
+      "expected": [
+        "Könnten Sie mich bitte zurückrufen?"
+      ],
+      "wrong_answers": [
+        "Konnten Sie mich bitte zurückrufen?"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-18",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German (formal): I'm calling because I have to cancel my appointment.",
+      "expected": [
+        "Ich rufe an, weil ich meinen Termin absagen muss."
+      ],
+      "wrong_answers": [
+        "Ich rufe an, weil ich muss meinen Termin absagen.",
+        "Ich rufe an, weil ich meinen Termin muss absagen."
+      ],
+      "hint_en": "weil ... absagen muss.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-19",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say to a friend: Thank you for your message.",
+      "expected": [
+        "Danke für deine Nachricht.",
+        "Vielen Dank für deine Nachricht."
+      ],
+      "wrong_answers": [
+        "Danke für Ihre Nachricht.",
+        "Vielen Dank für Ihre Nachricht."
+      ],
+      "hint_en": "A friend: dein.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-20",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say formally: Thank you very much for your help.",
+      "expected": [
+        "Vielen Dank für Ihre Hilfe."
+      ],
+      "wrong_answers": [
+        "Vielen Dank für deine Hilfe.",
+        "Vielen Dank für Sie Hilfe."
+      ],
+      "hint_en": "Formal possessive: Ihre.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-21",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Your friend asks why you can't come tomorrow. Give a reason with weil.",
+      "prompt_de": "Warum kannst du morgen nicht kommen?",
+      "expected": [
+        "Ich kann morgen nicht kommen, weil ich arbeiten muss.",
+        "Weil ich arbeiten muss.",
+        "Weil ich krank bin.",
+        "Ich kann morgen nicht kommen, weil ich einen Termin habe.",
+        "Weil ich keine Zeit habe."
+      ],
+      "wrong_answers": [
+        "Weil ich muss arbeiten.",
+        "Weil ich bin krank.",
+        "Weil ich habe einen Termin."
+      ],
+      "accept_rule": "A reason with weil and the conjugated verb at the end (full sentence or the weil clause alone).",
+      "hint_en": "Weil ich ... muss / bin / habe.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-22",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the receptionist: say that you are calling because you need a new appointment, and ask politely for one.",
+      "prompt_de": "Praxis Weber, guten Tag. Was kann ich für Sie tun?",
+      "expected": [
+        "Ich rufe an, weil ich einen neuen Termin brauche. Könnten Sie mir bitte einen Termin geben?",
+        "Guten Tag, ich brauche einen neuen Termin. Könnten Sie mir bitte helfen?",
+        "Ich rufe an, weil ich einen neuen Termin brauche. Könnten Sie mir helfen?"
+      ],
+      "wrong_answers": [
+        "Ich rufe an, weil ich brauche einen neuen Termin. Kannst du mir helfen?"
+      ],
+      "accept_rule": "Formal register (Sie), a reason or need, and a polite request with Könnten Sie ...?; after weil the verb goes to the end.",
+      "hint_en": "Ich rufe an, weil ... brauche. Könnten Sie ...?",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-23",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Look at the pictures and say why Tom can't come to the course. Start with \"Tom kann nicht zum Kurs kommen, weil ...\".",
+      "expected": [
+        "Tom kann nicht zum Kurs kommen, weil er krank ist.",
+        "Tom kann nicht zum Kurs kommen, weil er Fieber hat.",
+        "Tom kann nicht zum Kurs kommen, weil er krank ist und Fieber hat."
+      ],
+      "wrong_answers": [
+        "Tom kann nicht zum Kurs kommen, weil er ist krank.",
+        "Tom kann nicht zum Kurs kommen, weil er hat Fieber."
+      ],
+      "accept_rule": "A weil clause about being ill or having a temperature, with the conjugated verb at the end.",
+      "hint_en": "weil er krank ist.",
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "face_with_thermometer",
+              "label_de": null
+            },
+            {
+              "picture": "school",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Tom and his German course"
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-24",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "Leave a voice message for your teacher, Frau Müller: say who you are, that you can't come on Monday because you are ill, and ask her to call you back.",
+      "prompt_de": "Hier ist die Mailbox von Sabine Müller. Bitte sprechen Sie nach dem Ton.",
+      "expected": [
+        "Guten Tag, Frau Müller, hier ist Ravi Kumar. Ich kann am Montag nicht kommen, weil ich krank bin. Könnten Sie mich bitte zurückrufen? Vielen Dank und auf Wiederhören!",
+        "Guten Tag, hier ist Ravi Kumar. Ich kann am Montag leider nicht kommen, weil ich krank bin. Könnten Sie mich bitte zurückrufen?"
+      ],
+      "wrong_answers": [
+        "Hallo Frau Müller, hier ist Ravi. Ich kann am Montag nicht kommen, weil ich bin krank. Kannst du mich zurückrufen?"
+      ],
+      "accept_rule": "Your own name after hier ist; a weil clause with the verb at the end; a formal request with Könnten Sie (never du with Frau Müller); a goodbye such as auf Wiederhören.",
+      "hint_en": "Hier ist ... / weil ich krank bin / Könnten Sie mich bitte zurückrufen?",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-nachricht-01-25",
+      "lesson_id": "A2-nachricht-01",
+      "skill_id": "grammar.messages_register",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "Your friend Anna asks if you're coming to her party on Saturday. Answer: thank her, say you can't come because you have to work, and say goodbye.",
+      "prompt_de": "Hallo! Kommst du am Samstag zu meiner Party?",
+      "expected": [
+        "Danke für die Einladung! Ich kann am Samstag leider nicht kommen, weil ich arbeiten muss. Viele Grüße!",
+        "Liebe Anna, danke für die Einladung. Ich kann leider nicht kommen, weil ich arbeiten muss. Liebe Grüße und bis bald!",
+        "Danke! Ich kann leider nicht kommen, denn ich muss arbeiten. Bis bald!"
+      ],
+      "wrong_answers": [
+        "Danke für Ihre Einladung. Ich kann am Samstag nicht kommen, weil ich muss arbeiten."
+      ],
+      "accept_rule": "Informal register (du, dein); a thank you; a reason with weil (verb at the end) or denn (normal order); an informal goodbye.",
+      "hint_en": "Danke für die Einladung! ... weil ich arbeiten muss.",
+      "difficulty": 3
+    }
+  ]
+}

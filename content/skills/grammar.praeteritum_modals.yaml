@@ -1,0 +1,56 @@
+skill_id: grammar.praeteritum_modals
+kind: grammar
+level: A2
+order: 420
+topic: Gesundheit
+title: 'Präteritum of modal verbs; wurde and würde, konnte and könnte'
+rule_en: 'The Präteritum is a one-word past tense. In speech it is the normal past of sein (war), haben
+  (hatte) and the modal verbs; most other verbs use the Perfekt in conversation. Modal verbs drop the umlaut
+  and add -te: können – konnte, müssen – musste, dürfen – durfte, sollen – sollte, wollen – wollte, mögen
+  – mochte. Endings: ich -te, du -test, er/sie/es -te, wir -ten, ihr -tet, sie/Sie -ten; ich and er/sie/es
+  have the same form (ich konnte, er konnte). The modal stands in position 2 and the second verb stays
+  an infinitive at the end: Ich konnte gestern nicht kommen. The past of möchte is wollte: Ich wollte ins
+  Kino gehen (not möchte). wurde is the past of werden and means became (Es wurde kalt; er wurde Arzt)
+  or marks the passive; würde with an umlaut means would (Ich würde gern kommen). In the same way konnte
+  is past ability (Ich konnte nicht kommen), while könnte is hypothetical or polite (Könnten Sie mir helfen?).
+  The choice between Perfekt and Präteritum is not about whether something still has an effect; context,
+  register, region and the verb decide, and written stories use the Präteritum more.'
+examples:
+- de: Gestern war ich krank.
+  en: Yesterday I was ill.
+  highlight:
+  - war
+- de: Ich konnte gestern nicht kommen.
+  en: I couldn't come yesterday.
+  highlight:
+  - konnte
+  - kommen
+- de: Wir mussten lange warten.
+  en: We had to wait a long time.
+  highlight:
+  - mussten
+  - warten
+- de: Es wurde schnell dunkel.
+  en: It quickly got dark.
+  highlight:
+  - wurde
+- de: Könnten Sie morgen kommen?
+  en: Could you come tomorrow?
+  highlight:
+  - Könnten
+prerequisites:
+- grammar.praeteritum_sein_haben
+- grammar.modal_verbs_2
+common_errors:
+- wrong: Ich könnte gestern nicht kommen.
+  right: Ich konnte gestern nicht kommen.
+  note_en: Past ability has no umlaut; könnte means could in a hypothetical or polite sense.
+- wrong: Ich möchte gestern ins Kino gehen.
+  right: Ich wollte gestern ins Kino gehen.
+  note_en: möchte has no past form of its own; use wollte.
+- wrong: Wir musste lange warten.
+  right: Wir mussten lange warten.
+  note_en: wir takes the ending -ten.
+- wrong: Es würde schnell dunkel.
+  right: Es wurde schnell dunkel.
+  note_en: wurde (no umlaut) means became; würde means would.

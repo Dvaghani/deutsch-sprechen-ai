@@ -1,0 +1,631 @@
+{
+  "lesson": {
+    "lesson_id": "A2-hoeflich-01",
+    "skill_ids": ["grammar.polite_konjunktiv"],
+    "level": "A2",
+    "goal": "Ask and order politely with könnten, hätte gern, würden and wäre",
+    "slides": [
+      {
+        "title": "Softer than können: Könnten Sie ...?",
+        "explanation_en": "Könnten Sie ...? (Could you ...?) sounds softer and more polite than Können Sie ...? It is the Konjunktiv II of können. The second verb still goes to the end as an infinitive.",
+        "examples": [
+          {"de": "Könnten Sie mir bitte helfen?", "en": "Could you please help me?", "highlight": ["Könnten", "helfen"]},
+          {"de": "Könnten Sie das bitte wiederholen?", "en": "Could you repeat that, please?", "highlight": ["Könnten", "wiederholen"]}
+        ],
+        "say_it": "Könnten Sie mir bitte helfen?",
+        "blocks": [
+          {"type": "transform", "before": "Können Sie mir helfen?", "after": "Könnten Sie mir bitte helfen?", "label_en": "Konjunktiv II plus bitte: softer and more polite"},
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Könnten", "role": "verb"},
+              {"text": "Sie", "role": "subject"},
+              {"text": "mir", "role": "object"},
+              {"text": "bitte", "role": "other"},
+              {"text": "helfen", "role": "verb_part"}
+            ],
+            "highlight_position": 1,
+            "caption_en": "Könnten comes first in the question; the infinitive goes to the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "To ask politely, use the soft form of can. It sounds more polite than the plain question.", "cue": {"target": "explanation"}},
+            {"say": "Look how the plain question turns into a polite one.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Könnten Sie mir bitte helfen?}", "cue": {"target": "example", "index": 0}},
+            {"say": "The second verb still goes to the end. {de:Könnten Sie das bitte wiederholen?}", "cue": {"target": "example", "index": 1}},
+            {"say": "Look at the order. The polite verb comes first and the infinitive comes last.", "cue": {"target": "block", "index": 1}},
+            {"say": "Now you say it. {de:Könnten Sie mir bitte helfen?}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "Ask a stranger politely: Could you please help me?", "expected": ["Könnten Sie mir bitte helfen?", "Könnten Sie mir helfen?"]},
+            {"question": "Ask politely: Could you repeat that, please?", "expected": ["Könnten Sie das bitte wiederholen?", "Könnten Sie das wiederholen?"]}
+          ]
+        }
+      },
+      {
+        "title": "With friends: Könntest du ...?",
+        "explanation_en": "With friends and family use du: Könntest du ...? The forms are könnte, könntest, könnte, könnten, könntet, könnten: the past tense forms of können with an umlaut.",
+        "examples": [
+          {"de": "Könntest du mir das Salz geben?", "en": "Could you pass me the salt?", "highlight": ["Könntest", "geben"]},
+          {"de": "Könntest du das Fenster öffnen?", "en": "Could you open the window?", "highlight": ["Könntest", "öffnen"]},
+          {"de": "Könntet ihr bitte leise sein?", "en": "Could you all please be quiet?", "highlight": ["Könntet", "sein"]}
+        ],
+        "say_it": "Könntest du das Fenster öffnen?",
+        "blocks": [
+          {"type": "transform", "before": "Kannst du mir helfen?", "after": "Könntest du mir helfen?", "label_en": "The du form: könntest"},
+          {"type": "callout", "tone": "memory_trick", "text_en": "Polite forms: ich könnte, du könntest, er könnte, wir könnten, ihr könntet, Sie könnten."}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "With friends and family, use the informal form. It ends like the you form you already know.", "cue": {"target": "explanation"}},
+            {"say": "{de:Könntest du mir das Salz geben?}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Könntest du das Fenster öffnen?}", "cue": {"target": "example", "index": 1}},
+            {"say": "And for several friends. {de:Könntet ihr bitte leise sein?}", "cue": {"target": "example", "index": 2}},
+            {"say": "Look at the change. {de:Kannst du mir helfen? Könntest du mir helfen?}", "cue": {"target": "block", "index": 0}},
+            {"say": "Here are all the forms.", "cue": {"target": "block", "index": 1}},
+            {"say": "Now you say it. {de:Könntest du das Fenster öffnen?}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "Ask a friend: Could you open the window?", "expected": ["Könntest du das Fenster öffnen?", "Könntest du bitte das Fenster öffnen?", "Könntest du das Fenster bitte öffnen?"]}
+          ]
+        }
+      },
+      {
+        "title": "Ordering: Ich hätte gern ...",
+        "explanation_en": "Ich hätte gern ... means I would like (to have) .... It is the polite way to order or ask for something, and it takes an accusative object. Ich will ... sounds demanding in a shop or café.",
+        "examples": [
+          {"de": "Ich hätte gern einen Kaffee.", "en": "I would like a coffee.", "highlight": ["hätte", "gern"]},
+          {"de": "Ich hätte gern zwei Brötchen.", "en": "I would like two bread rolls.", "highlight": ["hätte", "gern"]},
+          {"de": "Wir hätten gern die Rechnung.", "en": "We would like the bill.", "highlight": ["hätten", "gern"]}
+        ],
+        "say_it": "Ich hätte gern einen Kaffee.",
+        "blocks": [
+          {"type": "transform", "before": "Ich will einen Kaffee.", "after": "Ich hätte gern einen Kaffee.", "label_en": "Less direct, more polite"},
+          {
+            "type": "vocab_grid",
+            "title_en": "Things to order",
+            "items": [
+              {"de": "der Kaffee", "en": "coffee", "picture": "hot_beverage"},
+              {"de": "der Tee", "en": "tea", "picture": "teacup_without_handle"},
+              {"de": "das Brötchen", "en": "bread roll", "picture": "bread"},
+              {"de": "das Croissant", "en": "croissant", "picture": "croissant"},
+              {"de": "das Stück Kuchen", "en": "piece of cake", "picture": "shortcake"},
+              {"de": "die Rechnung", "en": "bill", "picture": "receipt"}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "To order, say that you would like to have something. It takes an accusative object, so watch the masculine ending.", "cue": {"target": "explanation"}},
+            {"say": "{de:Ich hätte gern einen Kaffee.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Ich hätte gern zwei Brötchen.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Wir hätten gern die Rechnung.}", "cue": {"target": "example", "index": 2}},
+            {"say": "The plain verb for want sounds demanding in a café. Look at the softer version.", "cue": {"target": "block", "index": 0}},
+            {"say": "Now you say it. {de:Ich hätte gern einen Kaffee.}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "Order politely: I would like a tea.", "expected": ["Ich hätte gern einen Tee.", "Ich hätte gerne einen Tee.", "Ich möchte einen Tee."]},
+            {"question": "Ask for the bill: We would like the bill.", "expected": ["Wir hätten gern die Rechnung.", "Wir hätten gerne die Rechnung."]}
+          ]
+        }
+      },
+      {
+        "title": "Würden Sie ...? and ich würde gern",
+        "explanation_en": "Würden Sie ...? (Would you ...?) is another polite request. Like könnten, it sends a bare infinitive, without zu, to the end. Ich würde gern + infinitive says what you would like to do.",
+        "examples": [
+          {"de": "Würden Sie bitte die Tür schließen?", "en": "Would you please close the door?", "highlight": ["Würden", "schließen"]},
+          {"de": "Würden Sie das bitte buchstabieren?", "en": "Would you spell that, please?", "highlight": ["Würden", "buchstabieren"]},
+          {"de": "Ich würde gern einen Termin machen.", "en": "I would like to make an appointment.", "highlight": ["würde", "machen"]}
+        ],
+        "say_it": "Würden Sie bitte die Tür schließen?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Würden", "role": "verb"},
+              {"text": "Sie", "role": "subject"},
+              {"text": "bitte", "role": "other"},
+              {"text": "die Tür", "role": "object"},
+              {"text": "schließen", "role": "verb_part"}
+            ],
+            "highlight_position": 5,
+            "caption_en": "würden first, the infinitive at the end, without zu."
+          },
+          {"type": "callout", "tone": "tip", "text_en": "Polite Sie and Ihnen are always written with a capital letter: Könnten Sie mir helfen? Ich danke Ihnen."}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Another polite request uses the word for would. The infinitive goes to the end, just like with can.", "cue": {"target": "explanation"}},
+            {"say": "{de:Würden Sie bitte die Tür schließen?}", "cue": {"target": "example", "index": 0}},
+            {"say": "Look at the end of the sentence. There is only the infinitive, nothing else.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Würden Sie das bitte buchstabieren?}", "cue": {"target": "example", "index": 1}},
+            {"say": "To say what you would like to do, add the word for gladly. {de:Ich würde gern einen Termin machen.}", "cue": {"target": "example", "index": 2}},
+            {"say": "In writing, the polite you always starts with a capital letter.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "Ask politely: Would you please close the door?", "expected": ["Würden Sie bitte die Tür schließen?", "Würden Sie die Tür bitte schließen?"]},
+            {"question": "How do you say: I would like to make an appointment?", "expected": ["Ich würde gern einen Termin machen.", "Ich würde gerne einen Termin machen.", "Ich möchte einen Termin machen."]}
+          ]
+        }
+      },
+      {
+        "title": "Wishes: ich möchte, ich wäre gern",
+        "explanation_en": "Ich möchte ... is a polite wish you already know. Ich wäre gern ... (I would like to be ...) describes a state you wish for. Wie wäre es mit ...? (How about ...?) makes a suggestion.",
+        "examples": [
+          {"de": "Ich möchte bitte bezahlen.", "en": "I would like to pay, please.", "highlight": ["möchte"]},
+          {"de": "Ich wäre jetzt gern zu Hause.", "en": "I would like to be at home now.", "highlight": ["wäre"]},
+          {"de": "Wie wäre es mit Freitag?", "en": "How about Friday?", "highlight": ["wäre"]}
+        ],
+        "blocks": [
+          {"type": "callout", "tone": "tip", "text_en": "hätte gern: you would like to have something. wäre gern: you would like to be somewhere or something. würde gern: you would like to do something."}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "You already know the polite word for would like. {de:Ich möchte bitte bezahlen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "To wish for a state, use the soft form of to be. {de:Ich wäre jetzt gern zu Hause.}", "cue": {"target": "example", "index": 1}},
+            {"say": "And to make a suggestion. {de:Wie wäre es mit Freitag?}", "cue": {"target": "example", "index": 2}},
+            {"say": "Look at the three polite wishes: to have, to be and to do.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you say: I would like to pay, please?", "expected": ["Ich möchte bitte bezahlen.", "Ich möchte bezahlen, bitte.", "Ich würde gern bezahlen."]},
+            {"question": "Suggest a day: How about Friday?", "expected": ["Wie wäre es mit Freitag?"]}
+          ]
+        }
+      },
+      {
+        "title": "Watch the umlaut: konnte or könnte?",
+        "explanation_en": "konnte and hatte without an umlaut are the past tense (could, had). könnte and hätte with an umlaut are the polite forms. The two dots change the meaning, not only the spelling.",
+        "examples": [
+          {"de": "Ich konnte gestern nicht kommen.", "en": "I couldn't come yesterday.", "highlight": ["konnte"]},
+          {"de": "Könnten Sie morgen kommen?", "en": "Could you come tomorrow?", "highlight": ["Könnten"]},
+          {"de": "Ich hatte keine Zeit.", "en": "I had no time.", "highlight": ["hatte"]},
+          {"de": "Ich hätte gern einen Termin.", "en": "I would like an appointment.", "highlight": ["hätte"]}
+        ],
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Konnten Sie mir bitte helfen?", "en": null},
+            "right": {"de": "Könnten Sie mir bitte helfen?", "en": "Could you please help me?"},
+            "note_en": "Konnten without the umlaut is the past tense. A polite request needs könnten."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich hatte gern einen Tee.", "en": null},
+            "right": {"de": "Ich hätte gern einen Tee.", "en": "I would like a tea."},
+            "note_en": "Hatte is the past tense of haben. The polite wish is hätte gern."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Careful with the two dots. Without them, these verbs are the past tense. With them, they are the polite forms.", "cue": {"target": "explanation"}},
+            {"say": "This is the past. {de:Ich konnte gestern nicht kommen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "This is a polite request. {de:Könnten Sie morgen kommen?}", "cue": {"target": "example", "index": 1}},
+            {"say": "The past again. {de:Ich hatte keine Zeit.}", "cue": {"target": "example", "index": 2}},
+            {"say": "And polite. {de:Ich hätte gern einen Termin.}", "cue": {"target": "example", "index": 3}},
+            {"say": "Look at the first typical mistake. {de:Könnten Sie mir bitte helfen?}", "cue": {"target": "block", "index": 0}},
+            {"say": "And the second one. {de:Ich hätte gern einen Tee.}", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "Make it polite: Could you please help me?", "expected": ["Könnten Sie mir bitte helfen?", "Könnten Sie mir helfen?"]},
+            {"question": "How do you say: I had no time?", "expected": ["Ich hatte keine Zeit."]}
+          ]
+        }
+      },
+      {
+        "title": "On the phone: changing an appointment",
+        "explanation_en": "Herr Klein calls the doctor's practice to change his appointment. Both speakers use polite forms: Könnten Sie ...?, Hätten Sie ...?, Würden Sie ...?",
+        "examples": [
+          {"de": "Hätten Sie am Freitag einen Termin frei?", "en": "Would you have an appointment free on Friday?", "highlight": ["Hätten"]}
+        ],
+        "say_it": "Hätten Sie am Freitag einen Termin frei?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Calling the doctor's practice",
+            "lines": [
+              {"speaker": "Frau Berger", "voice": "female", "avatar": "woman_health_worker", "de": "Praxis Weber, guten Morgen.", "en": "Weber practice, good morning.", "highlight": []},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man", "de": "Guten Morgen. Ich habe morgen einen Termin, aber ich kann leider nicht kommen.", "en": "Good morning. I have an appointment tomorrow, but unfortunately I can't come.", "highlight": []},
+              {"speaker": "Frau Berger", "voice": "female", "avatar": "woman_health_worker", "de": "Kein Problem. Könnten Sie am Donnerstag um zehn Uhr kommen?", "en": "No problem. Could you come on Thursday at ten?", "highlight": ["Könnten"]},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man", "de": "Am Donnerstag arbeite ich. Hätten Sie am Freitag einen Termin frei?", "en": "On Thursday I'm working. Would you have an appointment free on Friday?", "highlight": ["Hätten"]},
+              {"speaker": "Frau Berger", "voice": "female", "avatar": "woman_health_worker", "de": "Ja, am Freitag um neun Uhr.", "en": "Yes, on Friday at nine.", "highlight": []},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man", "de": "Entschuldigung, könnten Sie das bitte wiederholen?", "en": "Sorry, could you repeat that, please?", "highlight": ["könnten"]},
+              {"speaker": "Frau Berger", "voice": "female", "avatar": "woman_health_worker", "de": "Am Freitag um neun Uhr. Würden Sie bitte Ihre Karte mitbringen?", "en": "On Friday at nine. Would you please bring your health insurance card?", "highlight": ["Würden"]},
+              {"speaker": "Herr Klein", "voice": "male", "avatar": "man", "de": "Ja, natürlich. Vielen Dank für Ihre Hilfe!", "en": "Yes, of course. Thank you very much for your help!", "highlight": []}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Mister Klein calls the doctor's practice. He has to change his appointment.", "cue": {"target": "block", "index": 0}},
+            {"say": "The receptionist offers a new time. {de:Könnten Sie am Donnerstag um zehn Uhr kommen?}", "cue": {"target": "block", "index": 0}},
+            {"say": "He can't come then, so he asks politely. {de:Hätten Sie am Freitag einen Termin frei?}", "cue": {"target": "example", "index": 0}},
+            {"say": "He didn't hear the time well. {de:Entschuldigung, könnten Sie das bitte wiederholen?}", "cue": {"target": "block", "index": 0}},
+            {"say": "Now you say it. {de:Hätten Sie am Freitag einen Termin frei?}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "Ask politely if they have an appointment free on Friday.", "expected": ["Hätten Sie am Freitag einen Termin frei?", "Hätten Sie am Freitag noch einen Termin frei?"]},
+            {"question": "You didn't understand. Ask politely: Could you repeat that, please?", "expected": ["Könnten Sie das bitte wiederholen?", "Entschuldigung, könnten Sie das bitte wiederholen?"]}
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "Könnten Sie ...? and Könntest du ...? are polite requests; the second verb goes to the end as an infinitive",
+      "Ich hätte gern + accusative is the polite way to order: Ich hätte gern einen Kaffee",
+      "Würden Sie ...? also takes a bare infinitive at the end, without zu; ich würde gern + infinitive = I would like to do",
+      "Ich wäre gern ... = I would like to be ...; Wie wäre es mit ...? = How about ...?",
+      "konnte and hatte are past tense; könnte and hätte (with umlaut) are polite",
+      "Polite Sie and Ihnen always start with a capital letter"
+    ],
+    "vocab": [
+      {"de": "könnten", "en": "could (polite)", "audio": true},
+      {"de": "hätte gern", "en": "would like (to have)", "audio": true},
+      {"de": "würden", "en": "would", "audio": true},
+      {"de": "wäre", "en": "would be", "audio": true},
+      {"de": "bitte", "en": "please", "audio": true, "picture": "folded_hands"},
+      {"de": "Entschuldigung", "en": "excuse me, sorry", "audio": true, "picture": "person_raising_hand"},
+      {"de": "helfen", "en": "to help", "audio": true},
+      {"de": "wiederholen", "en": "to repeat", "audio": true, "picture": "repeat_button"},
+      {"de": "buchstabieren", "en": "to spell", "audio": true},
+      {"de": "schließen", "en": "to close", "audio": true},
+      {"de": "öffnen", "en": "to open", "audio": true},
+      {"de": "geben", "en": "to give", "audio": true},
+      {"de": "bezahlen", "en": "to pay", "audio": true, "picture": "credit_card"},
+      {"de": "mitbringen", "en": "to bring along", "audio": true},
+      {"de": "die Tür", "en": "door", "audio": true, "picture": "door"},
+      {"de": "das Fenster", "en": "window", "audio": true, "picture": "window"},
+      {"de": "das Salz", "en": "salt", "audio": true, "picture": "salt"},
+      {"de": "die Rechnung", "en": "bill", "audio": true, "picture": "receipt"},
+      {"de": "der Termin", "en": "appointment", "audio": true, "picture": "spiral_calendar"},
+      {"de": "die Praxis", "en": "doctor's practice", "audio": true, "picture": "hospital"},
+      {"de": "die Karte", "en": "card", "audio": true, "picture": "credit_card"},
+      {"de": "die Hilfe", "en": "help", "audio": true},
+      {"de": "das Brötchen", "en": "bread roll", "audio": true, "picture": "bread"},
+      {"de": "das Croissant", "en": "croissant", "audio": true, "picture": "croissant"},
+      {"de": "der Kaffee", "en": "coffee", "audio": true, "picture": "hot_beverage"},
+      {"de": "der Tee", "en": "tea", "audio": true, "picture": "teacup_without_handle"},
+      {"de": "frei", "en": "free, available", "audio": true},
+      {"de": "leise", "en": "quiet", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-hoeflich-01-01",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Make the request polite with a form of können.",
+      "prompt_de": "___ Sie mir bitte helfen?",
+      "expected": ["Könnten Sie mir bitte helfen?"],
+      "wrong_answers": ["Konnten Sie mir bitte helfen?"],
+      "hint_en": "The polite form has an umlaut.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-02",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Order politely with a form of haben.",
+      "prompt_de": "Ich ___ gern einen Tee.",
+      "expected": ["Ich hätte gern einen Tee."],
+      "wrong_answers": ["Ich hatte gern einen Tee."],
+      "hint_en": "hatte is the past tense. The polite form has an umlaut.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-03",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Ask a friend politely with a form of können.",
+      "prompt_de": "___ du mir das Salz geben?",
+      "expected": ["Könntest du mir das Salz geben?"],
+      "wrong_answers": ["Konntest du mir das Salz geben?", "Könnte du mir das Salz geben?"],
+      "hint_en": "The du form ends in -st.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-04",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the right form of schließen.",
+      "prompt_de": "Würden Sie bitte die Tür ___?",
+      "expected": ["Würden Sie bitte die Tür schließen?"],
+      "wrong_answers": ["Würden Sie bitte die Tür schließt?", "Würden Sie bitte die Tür zu schließen?"],
+      "hint_en": "After würden: an infinitive at the end, without zu.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-05",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Ask for the bill politely with a form of haben.",
+      "prompt_de": "Wir ___ gern die Rechnung.",
+      "expected": ["Wir hätten gern die Rechnung."],
+      "wrong_answers": ["Wir hatten gern die Rechnung."],
+      "hint_en": "The wir form of hätte ends in -en.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-06",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is a polite request?",
+      "choices": ["Könnten Sie mir helfen?", "Konnten Sie mir helfen?", "Helfen Sie mir!"],
+      "expected": ["Könnten Sie mir helfen?"],
+      "wrong_answers": ["Konnten Sie mir helfen?"],
+      "hint_en": "Look for the umlaut.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-07",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Order politely. Choose the right word.",
+      "prompt_de": "Ich ___ gern ein Wasser.",
+      "choices": ["hätte", "hatte", "habe"],
+      "expected": ["hätte"],
+      "wrong_answers": ["hatte"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-08",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Würden Sie bitte das Fenster öffnen?", "Würden Sie bitte das Fenster öffnet?", "Würden Sie bitte öffnen das Fenster?"],
+      "expected": ["Würden Sie bitte das Fenster öffnen?"],
+      "wrong_answers": ["Würden Sie bitte öffnen das Fenster?"],
+      "hint_en": "The infinitive goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-09",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate politely: Could you please help me?",
+      "expected": ["Könnten Sie mir bitte helfen?", "Könntest du mir bitte helfen?", "Könntet ihr mir bitte helfen?"],
+      "wrong_answers": ["Konnten Sie mir bitte helfen?", "Könnten Sie helfen mir bitte?"],
+      "hint_en": "Use the polite form of können and put helfen at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-10",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate politely: I would like a coffee.",
+      "expected": ["Ich hätte gern einen Kaffee.", "Ich hätte gerne einen Kaffee.", "Ich möchte einen Kaffee.", "Ich möchte gern einen Kaffee."],
+      "wrong_answers": ["Ich hatte gern einen Kaffee.", "Ich hätte gern ein Kaffee."],
+      "hint_en": "Kaffee is masculine and the object.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-11",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate politely with würden: Would you please close the door?",
+      "expected": ["Würden Sie bitte die Tür schließen?", "Würden Sie die Tür bitte schließen?", "Würdest du bitte die Tür schließen?", "Würdest du die Tür bitte schließen?"],
+      "wrong_answers": ["Würden Sie bitte die Tür schließt?", "Würden Sie bitte schließen die Tür?"],
+      "hint_en": "The infinitive goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-12",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Könnten Sie das bitte wiederholen?",
+      "expected": ["Könnten Sie das bitte wiederholen?"],
+      "wrong_answers": ["Konnten Sie das bitte wiederholen?"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-13",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What would the customer like?",
+      "audio_de": "Ich hätte gern zwei Brötchen und einen Kaffee.",
+      "choices": ["zwei Brötchen und einen Kaffee", "ein Brötchen und einen Tee", "zwei Croissants und einen Kaffee"],
+      "expected": ["zwei Brötchen und einen Kaffee"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-14",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Is the speaker talking about the past or asking politely?",
+      "audio_de": "Ich konnte gestern nicht kommen.",
+      "choices": ["about the past", "asking politely"],
+      "expected": ["about the past"],
+      "hint_en": "Listen for the vowel: konnte or könnte?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-15",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What does the woman order?",
+      "choices": ["einen Tee und ein Stück Kuchen", "einen Kaffee und ein Stück Kuchen", "einen Tee und ein Brötchen"],
+      "expected": ["einen Tee und ein Stück Kuchen"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "In the café",
+          "lines": [
+            {"speaker": "Kellner", "voice": "male", "avatar": "man", "de": "Guten Tag! Was hätten Sie gern?", "en": "Hello! What would you like?", "highlight": ["hätten"]},
+            {"speaker": "Frau Roth", "voice": "female", "avatar": "woman", "de": "Ich hätte gern einen Tee und ein Stück Kuchen.", "en": "I would like a tea and a piece of cake.", "highlight": ["hätte"]},
+            {"speaker": "Kellner", "voice": "male", "avatar": "man", "de": "Gern. Sonst noch etwas?", "en": "Sure. Anything else?", "highlight": []},
+            {"speaker": "Frau Roth", "voice": "female", "avatar": "woman", "de": "Nein, danke. Könnten Sie mir später die Rechnung bringen?", "en": "No, thank you. Could you bring me the bill later?", "highlight": ["Könnten"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-16",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Könnten Sie mir bitte helfen?",
+      "expected": ["Könnten Sie mir bitte helfen?"],
+      "wrong_answers": ["Konnten Sie mir bitte helfen?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-17",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich hätte gern die Rechnung.",
+      "expected": ["Ich hätte gern die Rechnung."],
+      "wrong_answers": ["Ich hatte gern die Rechnung."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-18",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Würden Sie bitte die Tür schließen?",
+      "expected": ["Würden Sie bitte die Tür schließen?"],
+      "wrong_answers": ["Wurden Sie bitte die Tür schließen?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-19",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "You are in a café. Order a drink politely.",
+      "prompt_de": "Was hätten Sie gern?",
+      "expected": ["Ich hätte gern einen Kaffee.", "Ich hätte gern einen Tee.", "Ich hätte gern ein Wasser.", "Ich hätte gerne einen Kaffee.", "Ich möchte einen Kaffee."],
+      "wrong_answers": ["Ich hatte gern einen Kaffee.", "Ich hätte gern ein Kaffee."],
+      "accept_rule": "A polite drink order with hätte gern or möchte and a correct accusative article.",
+      "hint_en": "Kaffee and Tee are masculine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-20",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "A shop assistant offers help. Ask politely if they could show you the jacket.",
+      "prompt_de": "Kann ich Ihnen helfen?",
+      "expected": ["Ja, könnten Sie mir bitte die Jacke zeigen?", "Könnten Sie mir bitte die Jacke zeigen?", "Ja, könnten Sie mir die Jacke zeigen?", "Könnten Sie mir die Jacke zeigen?", "Ja, würden Sie mir bitte die Jacke zeigen?"],
+      "wrong_answers": ["Konnten Sie mir bitte die Jacke zeigen?", "Könnten Sie mir bitte zeigen die Jacke?"],
+      "accept_rule": "A polite question with könnten or würden and zeigen at the end.",
+      "hint_en": "zeigen goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-21",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: Could you repeat that, please?",
+      "expected": ["Könnten Sie das bitte wiederholen?", "Könntest du das bitte wiederholen?", "Würden Sie das bitte wiederholen?"],
+      "wrong_answers": ["Konnten Sie das bitte wiederholen?"],
+      "hint_en": "wiederholen goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-22",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "You are at a bakery counter. Order these two things politely. Start with \"Ich hätte gern ...\".",
+      "expected": ["Ich hätte gern einen Kaffee und ein Croissant.", "Ich hätte gern ein Croissant und einen Kaffee.", "Ich hätte gerne einen Kaffee und ein Croissant."],
+      "wrong_answers": ["Ich hatte gern einen Kaffee und ein Croissant.", "Ich hätte gern ein Kaffee und ein Croissant."],
+      "accept_rule": "Ich hätte gern + einen Kaffee and ein Croissant, in either order.",
+      "hint_en": "Kaffee is masculine, Croissant is neuter.",
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "hot_beverage", "label_de": null},
+            {"picture": "croissant", "label_de": null}
+          ],
+          "caption_en": "What would you like?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-23",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You call a doctor's practice. Ask politely for an appointment tomorrow.",
+      "prompt_de": "Praxis Weber, guten Tag.",
+      "expected": ["Guten Tag, könnte ich morgen einen Termin bekommen?", "Könnte ich bitte morgen einen Termin bekommen?", "Guten Tag, ich hätte gern einen Termin für morgen.", "Ich hätte gern morgen einen Termin.", "Hätten Sie morgen einen Termin frei?", "Guten Tag, ich würde gern einen Termin für morgen machen."],
+      "wrong_answers": ["Konnte ich morgen einen Termin bekommen?", "Ich hatte gern einen Termin für morgen."],
+      "accept_rule": "A polite request for an appointment tomorrow with könnte, hätte, hätten or würde.",
+      "hint_en": "Try: Könnte ich ...? or Ich hätte gern ...",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-24",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Make a polite question. Put the words in order: Sie / mir / könnten / helfen / bitte",
+      "expected": ["Könnten Sie mir bitte helfen?"],
+      "wrong_answers": ["Könnten Sie helfen mir bitte?"],
+      "hint_en": "Könnten first, the infinitive last.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-hoeflich-01-25",
+      "lesson_id": "A2-hoeflich-01",
+      "skill_id": "grammar.polite_konjunktiv",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: gern / ich / einen / hätte / Tee",
+      "expected": ["Ich hätte gern einen Tee."],
+      "wrong_answers": ["Ich gern hätte einen Tee."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    }
+  ]
+}

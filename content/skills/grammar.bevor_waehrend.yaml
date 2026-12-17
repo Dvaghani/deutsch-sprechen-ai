@@ -1,0 +1,51 @@
+skill_id: grammar.bevor_waehrend
+kind: grammar
+level: A2
+order: 570
+topic: Tagesablauf
+title: bevor and während
+rule_en: 'Bevor ("before") and während ("while") join two actions in time. Bevor introduces the action
+  that happens later: Ich lese, bevor ich ins Bett gehe. Während introduces an action that happens at
+  the same time: Während ich koche, hört er Musik. Both start a subordinate clause, so a comma comes
+  before it and its conjugated verb goes to the end; a separable verb stays joined there (bevor ich
+  aufstehe). When the time clause comes first, it fills position 1 of the whole sentence, so the main
+  clause starts with its conjugated verb after the comma: Bevor ich frühstücke, dusche ich. Before a
+  noun use the preposition vor with the dative, not bevor: vor dem Essen, but bevor ich esse. Während
+  can also be a preposition before a noun; then it normally takes the genitive: während des Kurses,
+  während der Arbeit.'
+examples:
+- de: Ich lese, bevor ich ins Bett gehe.
+  en: I read before I go to bed.
+  highlight:
+  - bevor
+  - gehe
+- de: Während ich koche, hört er Musik.
+  en: While I cook, he listens to music.
+  highlight:
+  - Während
+  - hört
+- de: Vor dem Essen wasche ich mir die Hände.
+  en: Before the meal I wash my hands.
+  highlight:
+  - Vor
+- de: Bevor ich frühstücke, dusche ich.
+  en: Before I have breakfast, I take a shower.
+  highlight:
+  - Bevor
+  - dusche
+prerequisites:
+- grammar.weil_dass
+- grammar.genitive
+common_errors:
+- wrong: Bevor dem Essen wasche ich mir die Hände.
+  right: Vor dem Essen wasche ich mir die Hände.
+  note_en: Before a noun use the preposition vor; bevor needs a whole clause.
+- wrong: Bevor ich frühstücke, ich dusche.
+  right: Bevor ich frühstücke, dusche ich.
+  note_en: The bevor clause fills position 1, so the main clause starts with its verb.
+- wrong: Ich lese, bevor ich gehe ins Bett.
+  right: Ich lese, bevor ich ins Bett gehe.
+  note_en: In the bevor clause the conjugated verb goes to the end.
+- wrong: Während ich fernsehe, ich esse.
+  right: Während ich fernsehe, esse ich.
+  note_en: After a während clause the main clause starts with its verb.

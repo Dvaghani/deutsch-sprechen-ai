@@ -31,6 +31,20 @@
       "but"
     ]
   },
+  "abfahren_v": {
+    "lemma_id": "abfahren_v",
+    "lemma": "abfahren",
+    "pos": "verb",
+    "separable_prefix": "ab",
+    "perfect_auxiliary": "sein",
+    "participle": "abgefahren",
+    "irregular": true,
+    "en": [
+      "to leave",
+      "to depart"
+    ],
+    "note_en": "Separable, vowel change a to ä: Der Zug fährt um acht ab."
+  },
   "abholen_v": {
     "lemma_id": "abholen_v",
     "lemma": "abholen",
@@ -134,6 +148,16 @@
       "first name"
     ]
   },
+  "alle_pron": {
+    "lemma_id": "alle_pron",
+    "lemma": "alle",
+    "pos": "pronoun",
+    "en": [
+      "all",
+      "everyone"
+    ],
+    "note_en": "Plural of jeder/alles: alle Freunde, wir alle."
+  },
   "allein_adv": {
     "lemma_id": "allein_adv",
     "lemma": "allein",
@@ -188,6 +212,38 @@
       "first name"
     ]
   },
+  "anbieten_v": {
+    "lemma_id": "anbieten_v",
+    "lemma": "anbieten",
+    "pos": "verb",
+    "separable_prefix": "an",
+    "perfect_auxiliary": "haben",
+    "participle": "angeboten",
+    "irregular": true,
+    "en": [
+      "to offer"
+    ],
+    "note_en": "Separable: the prefix 'an' goes to the end of the sentence."
+  },
+  "ander_adj": {
+    "lemma_id": "ander_adj",
+    "lemma": "ander",
+    "pos": "adjective",
+    "en": [
+      "other",
+      "different"
+    ],
+    "note_en": "Always with an ending: der andere, die anderen."
+  },
+  "anders_adv": {
+    "lemma_id": "anders_adv",
+    "lemma": "anders",
+    "pos": "adverb",
+    "en": [
+      "differently",
+      "different"
+    ]
+  },
   "anfangen_v": {
     "lemma_id": "anfangen_v",
     "lemma": "anfangen",
@@ -201,6 +257,18 @@
       "to start"
     ],
     "note_en": "Separable: the prefix 'an' goes to the end of the sentence ('an' is split off in the present)."
+  },
+  "Angebot_n": {
+    "lemma_id": "Angebot_n",
+    "lemma": "Angebot",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Angebote",
+    "genitive": "Angebots",
+    "en": [
+      "offer",
+      "special offer"
+    ]
   },
   "Anita_prop": {
     "lemma_id": "Anita_prop",
@@ -242,6 +310,17 @@
       "to try on"
     ]
   },
+  "Anrede_n": {
+    "lemma_id": "Anrede_n",
+    "lemma": "Anrede",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Anreden",
+    "en": [
+      "form of address",
+      "salutation"
+    ]
+  },
   "anrufen_v": {
     "lemma_id": "anrufen_v",
     "lemma": "anrufen",
@@ -273,6 +352,17 @@
     "plural": "Antworten",
     "en": [
       "answer"
+    ]
+  },
+  "antworten_v": {
+    "lemma_id": "antworten_v",
+    "lemma": "antworten",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geantwortet",
+    "en": [
+      "to answer",
+      "to reply"
     ]
   },
   "anziehen_v": {
@@ -487,6 +577,29 @@
     ],
     "note_en": "Always with the dative. 'Ich komme aus Indien' = 'I come from India'."
   },
+  "Ausbildung_n": {
+    "lemma_id": "Ausbildung_n",
+    "lemma": "Ausbildung",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Ausbildungen",
+    "en": [
+      "vocational training",
+      "apprenticeship"
+    ]
+  },
+  "Ausflug_n": {
+    "lemma_id": "Ausflug_n",
+    "lemma": "Ausflug",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Ausflüge",
+    "genitive": "Ausflugs",
+    "en": [
+      "trip",
+      "excursion"
+    ]
+  },
   "ausgehen_v": {
     "lemma_id": "ausgehen_v",
     "lemma": "ausgehen",
@@ -499,6 +612,45 @@
       "to go out"
     ],
     "note_en": "Separable: the prefix 'aus' goes to the end of the sentence ('aus' is split off in the present)."
+  },
+  "ausmachen_v": {
+    "lemma_id": "ausmachen_v",
+    "lemma": "ausmachen",
+    "pos": "verb",
+    "separable_prefix": "aus",
+    "perfect_auxiliary": "haben",
+    "participle": "ausgemacht",
+    "en": [
+      "to turn off",
+      "to arrange (a time)"
+    ],
+    "note_en": "Separable: the prefix 'aus' goes to the end of the sentence."
+  },
+  "ausruhen_v": {
+    "lemma_id": "ausruhen_v",
+    "lemma": "ausruhen",
+    "pos": "verb",
+    "separable_prefix": "aus",
+    "perfect_auxiliary": "haben",
+    "participle": "ausgeruht",
+    "en": [
+      "to rest"
+    ],
+    "note_en": "Reflexive and separable: Ich ruhe mich aus."
+  },
+  "aussteigen_v": {
+    "lemma_id": "aussteigen_v",
+    "lemma": "aussteigen",
+    "pos": "verb",
+    "separable_prefix": "aus",
+    "perfect_auxiliary": "sein",
+    "participle": "ausgestiegen",
+    "irregular": true,
+    "en": [
+      "to get off",
+      "to get out"
+    ],
+    "note_en": "Separable: the prefix 'aus' goes to the end of the sentence."
   },
   "ausziehen_v": {
     "lemma_id": "ausziehen_v",
@@ -523,6 +675,18 @@
       "car"
     ]
   },
+  "Automat_n": {
+    "lemma_id": "Automat_n",
+    "lemma": "Automat",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Automaten",
+    "genitive": "Automaten",
+    "en": [
+      "machine",
+      "vending machine"
+    ]
+  },
   "Ayşe_prop": {
     "lemma_id": "Ayşe_prop",
     "lemma": "Ayşe",
@@ -540,6 +704,17 @@
     "genitive": "Babys",
     "en": [
       "baby"
+    ]
+  },
+  "backen_v": {
+    "lemma_id": "backen_v",
+    "lemma": "backen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gebacken",
+    "irregular": true,
+    "en": [
+      "to bake"
     ]
   },
   "Bad_n": {
@@ -574,6 +749,14 @@
     "genitive": "Bahnhofs",
     "en": [
       "train station"
+    ]
+  },
+  "bald_adv": {
+    "lemma_id": "bald_adv",
+    "lemma": "bald",
+    "pos": "adverb",
+    "en": [
+      "soon"
     ]
   },
   "Balkon_n": {
@@ -647,6 +830,29 @@
       "surname"
     ]
   },
+  "bedanken_v": {
+    "lemma_id": "bedanken_v",
+    "lemma": "bedanken",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "bedankt",
+    "en": [
+      "to thank",
+      "to say thank you"
+    ],
+    "note_en": "Reflexive: sich bedanken bei + person, für + thing."
+  },
+  "beeilen_v": {
+    "lemma_id": "beeilen_v",
+    "lemma": "beeilen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "beeilt",
+    "en": [
+      "to hurry"
+    ],
+    "note_en": "Reflexive: Ich beeile mich. Beeil dich!"
+  },
   "beginnen_v": {
     "lemma_id": "beginnen_v",
     "lemma": "beginnen",
@@ -681,12 +887,33 @@
       "leg"
     ]
   },
+  "bekommen_v": {
+    "lemma_id": "bekommen_v",
+    "lemma": "bekommen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "bekommen",
+    "irregular": true,
+    "en": [
+      "to get",
+      "to receive"
+    ],
+    "note_en": "Not 'to become' (that is werden)."
+  },
   "Ben_prop": {
     "lemma_id": "Ben_prop",
     "lemma": "Ben",
     "pos": "proper_noun",
     "en": [
       "first name"
+    ]
+  },
+  "bequem_adj": {
+    "lemma_id": "bequem_adj",
+    "lemma": "bequem",
+    "pos": "adjective",
+    "en": [
+      "comfortable"
     ]
   },
   "Berg_n": {
@@ -741,6 +968,26 @@
     ],
     "note_en": "Only used in 'Gute Besserung!' = 'Get well soon!'."
   },
+  "bestehen_v": {
+    "lemma_id": "bestehen_v",
+    "lemma": "bestehen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "bestanden",
+    "irregular": true,
+    "en": [
+      "to pass (an exam)"
+    ]
+  },
+  "bestimmt_adv": {
+    "lemma_id": "bestimmt_adv",
+    "lemma": "bestimmt",
+    "pos": "adverb",
+    "en": [
+      "certainly",
+      "definitely"
+    ]
+  },
   "besuchen_v": {
     "lemma_id": "besuchen_v",
     "lemma": "besuchen",
@@ -762,6 +1009,15 @@
       "bed"
     ]
   },
+  "bevor_conj": {
+    "lemma_id": "bevor_conj",
+    "lemma": "bevor",
+    "pos": "conjunction",
+    "en": [
+      "before"
+    ],
+    "note_en": "Starts a subordinate clause: the verb goes to the end."
+  },
   "bewölkt_adj": {
     "lemma_id": "bewölkt_adj",
     "lemma": "bewölkt",
@@ -780,6 +1036,16 @@
       "to pay"
     ]
   },
+  "Bibliothek_n": {
+    "lemma_id": "Bibliothek_n",
+    "lemma": "Bibliothek",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Bibliotheken",
+    "en": [
+      "library"
+    ]
+  },
   "Bier_n": {
     "lemma_id": "Bier_n",
     "lemma": "Bier",
@@ -791,6 +1057,18 @@
       "beer"
     ],
     "note_en": "'Zwei Bier, bitte' is normal; the plural is rare."
+  },
+  "Bild_n": {
+    "lemma_id": "Bild_n",
+    "lemma": "Bild",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Bilder",
+    "genitive": "Bildes",
+    "en": [
+      "picture",
+      "painting"
+    ]
   },
   "billig_adj": {
     "lemma_id": "billig_adj",
@@ -849,12 +1127,30 @@
       "to remain"
     ]
   },
+  "Blume_n": {
+    "lemma_id": "Blume_n",
+    "lemma": "Blume",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Blumen",
+    "en": [
+      "flower"
+    ]
+  },
   "Bonn_prop": {
     "lemma_id": "Bonn_prop",
     "lemma": "Bonn",
     "pos": "proper_noun",
     "en": [
       "Bonn (city in Germany)"
+    ]
+  },
+  "Brandt_prop": {
+    "lemma_id": "Brandt_prop",
+    "lemma": "Brandt",
+    "pos": "proper_noun",
+    "en": [
+      "Brandt (surname)"
     ]
   },
   "brauchen_v": {
@@ -865,6 +1161,14 @@
     "participle": "gebraucht",
     "en": [
       "to need"
+    ]
+  },
+  "braun_adj": {
+    "lemma_id": "braun_adj",
+    "lemma": "braun",
+    "pos": "adjective",
+    "en": [
+      "brown"
     ]
   },
   "Braun_prop": {
@@ -885,6 +1189,17 @@
       "pretzel"
     ]
   },
+  "Brief_n": {
+    "lemma_id": "Brief_n",
+    "lemma": "Brief",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Briefe",
+    "genitive": "Briefes",
+    "en": [
+      "letter"
+    ]
+  },
   "Brille_n": {
     "lemma_id": "Brille_n",
     "lemma": "Brille",
@@ -895,6 +1210,19 @@
       "glasses"
     ],
     "note_en": "Singular in German: 'die Brille' = one pair of glasses."
+  },
+  "bringen_v": {
+    "lemma_id": "bringen_v",
+    "lemma": "bringen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gebracht",
+    "irregular": true,
+    "en": [
+      "to bring",
+      "to take"
+    ],
+    "note_en": "Mixed verb: brachte, hat gebracht."
   },
   "Brot_n": {
     "lemma_id": "Brot_n",
@@ -940,6 +1268,16 @@
       "book"
     ]
   },
+  "buchstabieren_v": {
+    "lemma_id": "buchstabieren_v",
+    "lemma": "buchstabieren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "buchstabiert",
+    "en": [
+      "to spell"
+    ]
+  },
   "Bus_n": {
     "lemma_id": "Bus_n",
     "lemma": "Bus",
@@ -949,6 +1287,16 @@
     "genitive": "Busses",
     "en": [
       "bus"
+    ]
+  },
+  "Bäckerei_n": {
+    "lemma_id": "Bäckerei_n",
+    "lemma": "Bäckerei",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Bäckereien",
+    "en": [
+      "bakery"
     ]
   },
   "Büro_n": {
@@ -1056,6 +1404,17 @@
       "cousin (female)"
     ]
   },
+  "Croissant_n": {
+    "lemma_id": "Croissant_n",
+    "lemma": "Croissant",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Croissants",
+    "genitive": "Croissants",
+    "en": [
+      "croissant"
+    ]
+  },
   "da_adv": {
     "lemma_id": "da_adv",
     "lemma": "da",
@@ -1065,6 +1424,24 @@
       "here"
     ],
     "note_en": "'Tom war nicht da' = 'Tom was not there (not around)'."
+  },
+  "damals_adv": {
+    "lemma_id": "damals_adv",
+    "lemma": "damals",
+    "pos": "adverb",
+    "en": [
+      "back then",
+      "at that time"
+    ]
+  },
+  "damit_conj": {
+    "lemma_id": "damit_conj",
+    "lemma": "damit",
+    "pos": "conjunction",
+    "en": [
+      "so that"
+    ],
+    "note_en": "Starts a subordinate clause: the verb goes to the end."
   },
   "danach_adv": {
     "lemma_id": "danach_adv",
@@ -1103,6 +1480,16 @@
       "then"
     ]
   },
+  "darum_adv": {
+    "lemma_id": "darum_adv",
+    "lemma": "darum",
+    "pos": "adverb",
+    "en": [
+      "that's why",
+      "therefore"
+    ],
+    "note_en": "The verb comes right after it: Darum bleibe ich zu Hause."
+  },
   "das_pron": {
     "lemma_id": "das_pron",
     "lemma": "das",
@@ -1113,6 +1500,26 @@
       "it"
     ],
     "note_en": "Demonstrative: 'Das ist ...' means 'That is ...' or 'This is ...'."
+  },
+  "dass_conj": {
+    "lemma_id": "dass_conj",
+    "lemma": "dass",
+    "pos": "conjunction",
+    "en": [
+      "that"
+    ],
+    "note_en": "Starts a subordinate clause: the verb goes to the end."
+  },
+  "dauern_v": {
+    "lemma_id": "dauern_v",
+    "lemma": "dauern",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gedauert",
+    "en": [
+      "to last",
+      "to take (time)"
+    ]
   },
   "dein_art": {
     "lemma_id": "dein_art",
@@ -1130,6 +1537,18 @@
     "en": [
       "Delhi (city in India)"
     ]
+  },
+  "denken_v": {
+    "lemma_id": "denken_v",
+    "lemma": "denken",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gedacht",
+    "irregular": true,
+    "en": [
+      "to think"
+    ],
+    "note_en": "Mixed verb: dachte, hat gedacht."
   },
   "denn_part": {
     "lemma_id": "denn_part",
@@ -1149,6 +1568,26 @@
     ],
     "note_en": "The definite article changes with gender, number and case: der, die, das, den, dem, des."
   },
+  "deshalb_adv": {
+    "lemma_id": "deshalb_adv",
+    "lemma": "deshalb",
+    "pos": "adverb",
+    "en": [
+      "therefore",
+      "that's why"
+    ],
+    "note_en": "The verb comes right after it."
+  },
+  "deswegen_adv": {
+    "lemma_id": "deswegen_adv",
+    "lemma": "deswegen",
+    "pos": "adverb",
+    "en": [
+      "therefore",
+      "that's why"
+    ],
+    "note_en": "The verb comes right after it."
+  },
   "Deutsch_n": {
     "lemma_id": "Deutsch_n",
     "lemma": "Deutsch",
@@ -1158,6 +1597,17 @@
       "German (language)"
     ],
     "note_en": "Language names are neuter and usually used without an article: 'Ich spreche Deutsch.'"
+  },
+  "Deutschkurs_n": {
+    "lemma_id": "Deutschkurs_n",
+    "lemma": "Deutschkurs",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Deutschkurse",
+    "genitive": "Deutschkurses",
+    "en": [
+      "German course"
+    ]
   },
   "Deutschland_prop": {
     "lemma_id": "Deutschland_prop",
@@ -1177,6 +1627,18 @@
       "December"
     ],
     "note_en": "'im Dezember' = 'in December'."
+  },
+  "Dienst_n": {
+    "lemma_id": "Dienst_n",
+    "lemma": "Dienst",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Dienste",
+    "genitive": "Dienstes",
+    "en": [
+      "service",
+      "duty"
+    ]
   },
   "Dienstag_n": {
     "lemma_id": "Dienstag_n",
@@ -1271,6 +1733,14 @@
       "three"
     ]
   },
+  "dreihundert_num": {
+    "lemma_id": "dreihundert_num",
+    "lemma": "dreihundert",
+    "pos": "numeral",
+    "en": [
+      "three hundred"
+    ]
+  },
   "dreimal_adv": {
     "lemma_id": "dreimal_adv",
     "lemma": "dreimal",
@@ -1303,6 +1773,15 @@
     "en": [
       "thirteen"
     ]
+  },
+  "drüben_adv": {
+    "lemma_id": "drüben_adv",
+    "lemma": "drüben",
+    "pos": "adverb",
+    "en": [
+      "over there"
+    ],
+    "note_en": "Usually 'dort drüben'."
   },
   "du_pron": {
     "lemma_id": "du_pron",
@@ -1398,6 +1877,16 @@
     ],
     "note_en": "Also 'one' in clock times (ein Uhr). There is no plural: use no article or kein."
   },
+  "einfach_adj": {
+    "lemma_id": "einfach_adj",
+    "lemma": "einfach",
+    "pos": "adjective",
+    "en": [
+      "simple",
+      "easy",
+      "simply"
+    ]
+  },
   "einkaufen_v": {
     "lemma_id": "einkaufen_v",
     "lemma": "einkaufen",
@@ -1410,6 +1899,39 @@
       "to buy"
     ],
     "note_en": "Separable: the prefix 'ein' goes to the end of the sentence ('ein' is split off in the present)."
+  },
+  "einladen_v": {
+    "lemma_id": "einladen_v",
+    "lemma": "einladen",
+    "pos": "verb",
+    "separable_prefix": "ein",
+    "perfect_auxiliary": "haben",
+    "participle": "eingeladen",
+    "irregular": true,
+    "en": [
+      "to invite"
+    ],
+    "note_en": "Separable: the prefix 'ein' goes to the end of the sentence."
+  },
+  "Einladung_n": {
+    "lemma_id": "Einladung_n",
+    "lemma": "Einladung",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Einladungen",
+    "en": [
+      "invitation"
+    ]
+  },
+  "einmal_adv": {
+    "lemma_id": "einmal_adv",
+    "lemma": "einmal",
+    "pos": "adverb",
+    "en": [
+      "once",
+      "one time"
+    ],
+    "note_en": "'noch einmal' = 'once more, again'."
   },
   "eins_num": {
     "lemma_id": "eins_num",
@@ -1432,6 +1954,20 @@
       "to fall asleep"
     ],
     "note_en": "du schläfst ein, er schläft ein."
+  },
+  "einsteigen_v": {
+    "lemma_id": "einsteigen_v",
+    "lemma": "einsteigen",
+    "pos": "verb",
+    "separable_prefix": "ein",
+    "perfect_auxiliary": "sein",
+    "participle": "eingestiegen",
+    "irregular": true,
+    "en": [
+      "to get on",
+      "to get in"
+    ],
+    "note_en": "Separable: the prefix 'ein' goes to the end of the sentence."
   },
   "einundzwanzig_num": {
     "lemma_id": "einundzwanzig_num",
@@ -1506,6 +2042,15 @@
       "first name"
     ]
   },
+  "endlich_adv": {
+    "lemma_id": "endlich_adv",
+    "lemma": "endlich",
+    "pos": "adverb",
+    "en": [
+      "finally",
+      "at last"
+    ]
+  },
   "England_prop": {
     "lemma_id": "England_prop",
     "lemma": "England",
@@ -1541,6 +2086,37 @@
       "it"
     ]
   },
+  "erinnern_v": {
+    "lemma_id": "erinnern_v",
+    "lemma": "erinnern",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "erinnert",
+    "en": [
+      "to remember",
+      "to remind"
+    ],
+    "note_en": "sich erinnern an + accusative = to remember."
+  },
+  "erklären_v": {
+    "lemma_id": "erklären_v",
+    "lemma": "erklären",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "erklärt",
+    "en": [
+      "to explain"
+    ]
+  },
+  "erkältet_adj": {
+    "lemma_id": "erkältet_adj",
+    "lemma": "erkältet",
+    "pos": "adjective",
+    "en": [
+      "having a cold"
+    ],
+    "note_en": "Ich bin erkältet = I have a cold."
+  },
   "Erkältung_n": {
     "lemma_id": "Erkältung_n",
     "lemma": "Erkältung",
@@ -1549,6 +2125,27 @@
     "plural": "Erkältungen",
     "en": [
       "cold (illness)"
+    ]
+  },
+  "erst_adv": {
+    "lemma_id": "erst_adv",
+    "lemma": "erst",
+    "pos": "adverb",
+    "en": [
+      "only (not until)",
+      "first"
+    ],
+    "note_en": "erst um neun = not until nine."
+  },
+  "erzählen_v": {
+    "lemma_id": "erzählen_v",
+    "lemma": "erzählen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "erzählt",
+    "en": [
+      "to tell",
+      "to narrate"
     ]
   },
   "es_pron": {
@@ -1625,6 +2222,28 @@
       "to go (by vehicle)"
     ],
     "note_en": "Vowel change a to ä in the du and er/sie/es forms."
+  },
+  "fahren_v2": {
+    "lemma_id": "fahren_v2",
+    "lemma": "fahren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gefahren",
+    "irregular": true,
+    "en": [
+      "to drive (a car, someone)"
+    ],
+    "note_en": "With a direct object fahren takes haben: Ich habe das Auto gefahren. Er hat seinen Sohn zum Bahnhof gefahren."
+  },
+  "Fahrkarte_n": {
+    "lemma_id": "Fahrkarte_n",
+    "lemma": "Fahrkarte",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Fahrkarten",
+    "en": [
+      "ticket (bus, train)"
+    ]
   },
   "Fahrrad_n": {
     "lemma_id": "Fahrrad_n",
@@ -1712,6 +2331,15 @@
       "TV set"
     ]
   },
+  "fertig_adj": {
+    "lemma_id": "fertig_adj",
+    "lemma": "fertig",
+    "pos": "adjective",
+    "en": [
+      "ready",
+      "finished"
+    ]
+  },
   "Fieber_n": {
     "lemma_id": "Fieber_n",
     "lemma": "Fieber",
@@ -1779,6 +2407,17 @@
       "in good shape"
     ]
   },
+  "Fitnessstudio_n": {
+    "lemma_id": "Fitnessstudio_n",
+    "lemma": "Fitnessstudio",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Fitnessstudios",
+    "genitive": "Fitnessstudios",
+    "en": [
+      "gym"
+    ]
+  },
   "Fleisch_n": {
     "lemma_id": "Fleisch_n",
     "lemma": "Fleisch",
@@ -1799,6 +2438,17 @@
     "irregular": true,
     "en": [
       "to fly"
+    ]
+  },
+  "Flughafen_n": {
+    "lemma_id": "Flughafen_n",
+    "lemma": "Flughafen",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Flughäfen",
+    "genitive": "Flughafens",
+    "en": [
+      "airport"
     ]
   },
   "Flugzeug_n": {
@@ -1952,6 +2602,16 @@
       "girlfriend"
     ]
   },
+  "freundlich_adj": {
+    "lemma_id": "freundlich_adj",
+    "lemma": "freundlich",
+    "pos": "adjective",
+    "en": [
+      "friendly",
+      "kind"
+    ],
+    "note_en": "'Mit freundlichen Grüßen' = 'Kind regards' (formal letters)."
+  },
   "frisch_adj": {
     "lemma_id": "frisch_adj",
     "lemma": "frisch",
@@ -2034,6 +2694,17 @@
       "soccer"
     ]
   },
+  "fühlen_v": {
+    "lemma_id": "fühlen_v",
+    "lemma": "fühlen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gefühlt",
+    "en": [
+      "to feel"
+    ],
+    "note_en": "Reflexive for how you feel: Ich fühle mich gut."
+  },
   "fünf_num": {
     "lemma_id": "fünf_num",
     "lemma": "fünf",
@@ -2094,6 +2765,17 @@
     ],
     "note_en": "Takes the accusative."
   },
+  "ganz_adj": {
+    "lemma_id": "ganz_adj",
+    "lemma": "ganz",
+    "pos": "adjective",
+    "en": [
+      "whole",
+      "entire",
+      "quite"
+    ],
+    "note_en": "Also an adverb: ganz normal = quite normally."
+  },
   "Garten_n": {
     "lemma_id": "Garten_n",
     "lemma": "Garten",
@@ -2127,6 +2809,15 @@
     ],
     "note_en": "'es gibt' = 'there is / there are'."
   },
+  "geboren_adj": {
+    "lemma_id": "geboren_adj",
+    "lemma": "geboren",
+    "pos": "adjective",
+    "en": [
+      "born"
+    ],
+    "note_en": "Ich bin 1990 geboren."
+  },
   "Geburtstag_n": {
     "lemma_id": "Geburtstag_n",
     "lemma": "Geburtstag",
@@ -2137,6 +2828,29 @@
     "en": [
       "birthday"
     ]
+  },
+  "geehrt_adj": {
+    "lemma_id": "geehrt_adj",
+    "lemma": "geehrt",
+    "pos": "adjective",
+    "en": [
+      "dear (formal)",
+      "honoured"
+    ],
+    "note_en": "Letter opening: Sehr geehrte Frau ..., Sehr geehrter Herr ..."
+  },
+  "gefallen_v": {
+    "lemma_id": "gefallen_v",
+    "lemma": "gefallen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gefallen",
+    "irregular": true,
+    "en": [
+      "to please",
+      "to like"
+    ],
+    "note_en": "Das gefällt mir = I like that (dative)."
   },
   "gehen_v": {
     "lemma_id": "gehen_v",
@@ -2177,6 +2891,16 @@
     "en": [
       "cosy"
     ]
+  },
+  "genau_adv": {
+    "lemma_id": "genau_adv",
+    "lemma": "genau",
+    "pos": "adverb",
+    "en": [
+      "exactly",
+      "precisely"
+    ],
+    "note_en": "'Genau!' = 'Exactly!'"
   },
   "gerade_adv": {
     "lemma_id": "gerade_adv",
@@ -2229,6 +2953,17 @@
       "gift"
     ]
   },
+  "Geschichte_n": {
+    "lemma_id": "Geschichte_n",
+    "lemma": "Geschichte",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Geschichten",
+    "en": [
+      "story",
+      "history"
+    ]
+  },
   "Geschwister_n": {
     "lemma_id": "Geschwister_n",
     "lemma": "Geschwister",
@@ -2275,6 +3010,18 @@
       "separately"
     ]
   },
+  "Getränk_n": {
+    "lemma_id": "Getränk_n",
+    "lemma": "Getränk",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Getränke",
+    "genitive": "Getränks",
+    "en": [
+      "drink",
+      "beverage"
+    ]
+  },
   "Gewitter_n": {
     "lemma_id": "Gewitter_n",
     "lemma": "Gewitter",
@@ -2296,6 +3043,17 @@
       "guitar"
     ]
   },
+  "glauben_v": {
+    "lemma_id": "glauben_v",
+    "lemma": "glauben",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geglaubt",
+    "en": [
+      "to believe",
+      "to think"
+    ]
+  },
   "gleich_adv": {
     "lemma_id": "gleich_adv",
     "lemma": "gleich",
@@ -2304,6 +3062,19 @@
       "right away",
       "in a moment"
     ]
+  },
+  "Gleis_n": {
+    "lemma_id": "Gleis_n",
+    "lemma": "Gleis",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Gleise",
+    "genitive": "Gleises",
+    "en": [
+      "platform",
+      "track"
+    ],
+    "note_en": "'Der Zug fährt auf Gleis 3 ab.'"
   },
   "Glück_n": {
     "lemma_id": "Glück_n",
@@ -2316,6 +3087,15 @@
       "happiness"
     ],
     "note_en": "'Glück haben' = 'to be lucky'."
+  },
+  "glücklich_adj": {
+    "lemma_id": "glücklich_adj",
+    "lemma": "glücklich",
+    "pos": "adjective",
+    "en": [
+      "happy",
+      "lucky"
+    ]
   },
   "Gott_n": {
     "lemma_id": "Gott_n",
@@ -2340,6 +3120,14 @@
       "degree"
     ],
     "note_en": "After a number it stays the same: 'zehn Grad'."
+  },
+  "grau_adj": {
+    "lemma_id": "grau_adj",
+    "lemma": "grau",
+    "pos": "adjective",
+    "en": [
+      "grey"
+    ]
   },
   "groß_adj": {
     "lemma_id": "groß_adj",
@@ -2380,6 +3168,30 @@
     "en": [
       "grandfather"
     ]
+  },
+  "Grund_n": {
+    "lemma_id": "Grund_n",
+    "lemma": "Grund",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Gründe",
+    "genitive": "Grunds",
+    "en": [
+      "reason"
+    ],
+    "note_en": "'aus diesem Grund' = 'for this reason'."
+  },
+  "Gruß_n": {
+    "lemma_id": "Gruß_n",
+    "lemma": "Gruß",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Grüße",
+    "genitive": "Grußes",
+    "en": [
+      "greeting"
+    ],
+    "note_en": "At the end of a letter: 'Viele Grüße' or 'Liebe Grüße'."
   },
   "Größe_n": {
     "lemma_id": "Größe_n",
@@ -2428,6 +3240,18 @@
       "well"
     ],
     "note_en": "Also used as an adverb ('Das geht gut')."
+  },
+  "Haar_n": {
+    "lemma_id": "Haar_n",
+    "lemma": "Haar",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Haare",
+    "genitive": "Haars",
+    "en": [
+      "hair"
+    ],
+    "note_en": "Usually plural: 'Sie hat lange Haare.'"
   },
   "haben_v": {
     "lemma_id": "haben_v",
@@ -2703,6 +3527,38 @@
       "here"
     ]
   },
+  "Hilfe_n": {
+    "lemma_id": "Hilfe_n",
+    "lemma": "Hilfe",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Hilfen",
+    "en": [
+      "help"
+    ]
+  },
+  "hinaus_adv": {
+    "lemma_id": "hinaus_adv",
+    "lemma": "hinaus",
+    "pos": "adverb",
+    "en": [
+      "out",
+      "outside"
+    ],
+    "note_en": "Movement away from the speaker: 'Wir gehen hinaus.'"
+  },
+  "hinausgehen_v": {
+    "lemma_id": "hinausgehen_v",
+    "lemma": "hinausgehen",
+    "pos": "verb",
+    "separable_prefix": "hinaus",
+    "perfect_auxiliary": "sein",
+    "participle": "hinausgegangen",
+    "irregular": true,
+    "en": [
+      "to go out (outside)"
+    ]
+  },
   "Hindi_n": {
     "lemma_id": "Hindi_n",
     "lemma": "Hindi",
@@ -2731,6 +3587,16 @@
     "genitive": "Hobbys",
     "en": [
       "hobby"
+    ]
+  },
+  "hoffen_v": {
+    "lemma_id": "hoffen_v",
+    "lemma": "hoffen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gehofft",
+    "en": [
+      "to hope"
     ]
   },
   "Hose_n": {
@@ -2873,6 +3739,15 @@
       "you (informal, two or more people)"
     ]
   },
+  "immer_adv": {
+    "lemma_id": "immer_adv",
+    "lemma": "immer",
+    "pos": "adverb",
+    "en": [
+      "always"
+    ],
+    "note_en": "'immer wenn' = 'whenever'. 'immer noch' = 'still'."
+  },
   "in_prep": {
     "lemma_id": "in_prep",
     "lemma": "in",
@@ -2931,6 +3806,17 @@
     "en": [
       "interesting"
     ]
+  },
+  "interessieren_v": {
+    "lemma_id": "interessieren_v",
+    "lemma": "interessieren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "interessiert",
+    "en": [
+      "to interest"
+    ],
+    "note_en": "Reflexive: 'sich interessieren für' = 'to be interested in'. 'Ich interessiere mich für Musik.'"
   },
   "Italien_prop": {
     "lemma_id": "Italien_prop",
@@ -3184,6 +4070,18 @@
       "potato"
     ]
   },
+  "Kasse_n": {
+    "lemma_id": "Kasse_n",
+    "lemma": "Kasse",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Kassen",
+    "en": [
+      "checkout",
+      "till",
+      "cash desk"
+    ]
+  },
   "Katze_n": {
     "lemma_id": "Katze_n",
     "lemma": "Katze",
@@ -3243,6 +4141,31 @@
       "waitress"
     ]
   },
+  "kennen_v": {
+    "lemma_id": "kennen_v",
+    "lemma": "kennen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gekannt",
+    "irregular": true,
+    "en": [
+      "to know (a person, place)"
+    ],
+    "note_en": "Mixed verb: kannte, hat gekannt."
+  },
+  "kennenlernen_v": {
+    "lemma_id": "kennenlernen_v",
+    "lemma": "kennenlernen",
+    "pos": "verb",
+    "separable_prefix": "kennen",
+    "perfect_auxiliary": "haben",
+    "participle": "kennengelernt",
+    "en": [
+      "to get to know",
+      "to meet (for the first time)"
+    ],
+    "note_en": "'Ich lerne ihn kennen.' 'Wir haben uns 2010 kennengelernt.'"
+  },
   "Kilo_n": {
     "lemma_id": "Kilo_n",
     "lemma": "Kilo",
@@ -3278,6 +4201,16 @@
     ],
     "note_en": "nursery"
   },
+  "Kindheit_n": {
+    "lemma_id": "Kindheit_n",
+    "lemma": "Kindheit",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Kindheiten",
+    "en": [
+      "childhood"
+    ]
+  },
   "Kino_n": {
     "lemma_id": "Kino_n",
     "lemma": "Kino",
@@ -3299,6 +4232,16 @@
     "en": [
       "church"
     ]
+  },
+  "klar_adj": {
+    "lemma_id": "klar_adj",
+    "lemma": "klar",
+    "pos": "adjective",
+    "en": [
+      "clear",
+      "sure"
+    ],
+    "note_en": "'Klar!' = 'Sure! Of course!'"
   },
   "Klavier_n": {
     "lemma_id": "Klavier_n",
@@ -3343,6 +4286,18 @@
       "small",
       "short"
     ]
+  },
+  "klingen_v": {
+    "lemma_id": "klingen_v",
+    "lemma": "klingen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geklungen",
+    "irregular": true,
+    "en": [
+      "to sound"
+    ],
+    "note_en": "'Das klingt gut!' = 'That sounds good!'"
   },
   "Koch_n": {
     "lemma_id": "Koch_n",
@@ -3462,6 +4417,27 @@
       "hospital"
     ]
   },
+  "Krankenpfleger_n": {
+    "lemma_id": "Krankenpfleger_n",
+    "lemma": "Krankenpfleger",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Krankenpfleger",
+    "genitive": "Krankenpflegers",
+    "en": [
+      "nurse (male)"
+    ]
+  },
+  "Krankenpflegerin_n": {
+    "lemma_id": "Krankenpflegerin_n",
+    "lemma": "Krankenpflegerin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Krankenpflegerinnen",
+    "en": [
+      "nurse (female)"
+    ]
+  },
   "Krimi_n": {
     "lemma_id": "Krimi_n",
     "lemma": "Krimi",
@@ -3504,6 +4480,26 @@
       "course",
       "class"
     ]
+  },
+  "kurz_adj": {
+    "lemma_id": "kurz_adj",
+    "lemma": "kurz",
+    "pos": "adjective",
+    "en": [
+      "short",
+      "brief"
+    ]
+  },
+  "kämmen_v": {
+    "lemma_id": "kämmen_v",
+    "lemma": "kämmen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gekämmt",
+    "en": [
+      "to comb"
+    ],
+    "note_en": "Reflexive: 'sich die Haare kämmen'."
   },
   "Käse_n": {
     "lemma_id": "Käse_n",
@@ -3641,6 +4637,17 @@
       "boring"
     ]
   },
+  "Laptop_n": {
+    "lemma_id": "Laptop_n",
+    "lemma": "Laptop",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Laptops",
+    "genitive": "Laptops",
+    "en": [
+      "laptop"
+    ]
+  },
   "laufen_v": {
     "lemma_id": "laufen_v",
     "lemma": "laufen",
@@ -3669,6 +4676,16 @@
     "en": [
       "loud",
       "noisy"
+    ]
+  },
+  "leben_v": {
+    "lemma_id": "leben_v",
+    "lemma": "leben",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gelebt",
+    "en": [
+      "to live"
     ]
   },
   "lecker_adj": {
@@ -3701,6 +4718,15 @@
       "teacher (woman)"
     ]
   },
+  "leicht_adj": {
+    "lemma_id": "leicht_adj",
+    "lemma": "leicht",
+    "pos": "adjective",
+    "en": [
+      "easy",
+      "light"
+    ]
+  },
   "leider_adv": {
     "lemma_id": "leider_adv",
     "lemma": "leider",
@@ -3724,6 +4750,14 @@
     "pos": "proper_noun",
     "en": [
       "first name"
+    ]
+  },
+  "Leo_prop": {
+    "lemma_id": "Leo_prop",
+    "lemma": "Leo",
+    "pos": "proper_noun",
+    "en": [
+      "Leo (a name)"
     ]
   },
   "Leon_prop": {
@@ -3756,6 +4790,51 @@
     ],
     "note_en": "Vowel change in the du- and er-form: du liest, er liest."
   },
+  "Leute_n": {
+    "lemma_id": "Leute_n",
+    "lemma": "Leute",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "people"
+    ],
+    "note_en": "Plural only: 'Die Leute sind nett.'"
+  },
+  "Licht_n": {
+    "lemma_id": "Licht_n",
+    "lemma": "Licht",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Lichter",
+    "genitive": "Lichts",
+    "en": [
+      "light"
+    ]
+  },
+  "lieb_adj": {
+    "lemma_id": "lieb_adj",
+    "lemma": "lieb",
+    "pos": "adjective",
+    "en": [
+      "dear",
+      "kind",
+      "sweet"
+    ],
+    "note_en": "In letters: 'Liebe Anna', 'Liebe Grüße'."
+  },
+  "liegen_v": {
+    "lemma_id": "liegen_v",
+    "lemma": "liegen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gelegen",
+    "irregular": true,
+    "en": [
+      "to lie",
+      "to be located"
+    ],
+    "note_en": "In southern Germany, Austria and Switzerland also with sein."
+  },
   "links_adv": {
     "lemma_id": "links_adv",
     "lemma": "links",
@@ -3773,6 +4852,16 @@
       "first name"
     ]
   },
+  "Liste_n": {
+    "lemma_id": "Liste_n",
+    "lemma": "Liste",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Listen",
+    "en": [
+      "list"
+    ]
+  },
   "London_prop": {
     "lemma_id": "London_prop",
     "lemma": "London",
@@ -3781,6 +4870,16 @@
       "London (city in England)"
     ]
   },
+  "los_adv": {
+    "lemma_id": "los_adv",
+    "lemma": "los",
+    "pos": "adverb",
+    "en": [
+      "going on",
+      "off"
+    ],
+    "note_en": "'Was ist los?' = 'What's the matter? What's going on?' 'Los!' = 'Go!'"
+  },
   "Lukas_prop": {
     "lemma_id": "Lukas_prop",
     "lemma": "Lukas",
@@ -3788,6 +4887,18 @@
     "en": [
       "first name"
     ]
+  },
+  "Lust_n": {
+    "lemma_id": "Lust_n",
+    "lemma": "Lust",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Lüste",
+    "en": [
+      "desire",
+      "wish"
+    ],
+    "note_en": "'Ich habe Lust auf Pizza.' = 'I feel like pizza.' 'Hast du Lust?' = 'Do you want to?'"
   },
   "lustig_adj": {
     "lemma_id": "lustig_adj",
@@ -3818,6 +4929,27 @@
       "May"
     ],
     "note_en": "'im Mai' = 'in May'."
+  },
+  "Mailbox_n": {
+    "lemma_id": "Mailbox_n",
+    "lemma": "Mailbox",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Mailboxen",
+    "en": [
+      "voicemail",
+      "mailbox"
+    ]
+  },
+  "mal_part": {
+    "lemma_id": "mal_part",
+    "lemma": "mal",
+    "pos": "particle",
+    "en": [
+      "just (softening)",
+      "once"
+    ],
+    "note_en": "Makes a request softer: 'Schau mal!' 'Komm mal her!'"
   },
   "malen_v": {
     "lemma_id": "malen_v",
@@ -3853,6 +4985,16 @@
       "people"
     ],
     "note_en": "Used like English 'you' or 'one': 'Man spricht Deutsch.'"
+  },
+  "mancher_art": {
+    "lemma_id": "mancher_art",
+    "lemma": "mancher",
+    "pos": "article",
+    "en": [
+      "some",
+      "many a"
+    ],
+    "note_en": "Mostly plural: 'manche Leute' = 'some people'."
   },
   "manchmal_adv": {
     "lemma_id": "manchmal_adv",
@@ -3919,6 +5061,17 @@
       "first name"
     ]
   },
+  "Meeting_n": {
+    "lemma_id": "Meeting_n",
+    "lemma": "Meeting",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Meetings",
+    "genitive": "Meetings",
+    "en": [
+      "meeting"
+    ]
+  },
   "mein_art": {
     "lemma_id": "mein_art",
     "lemma": "mein",
@@ -3927,6 +5080,17 @@
       "my"
     ],
     "note_en": "Possessive article; it takes the same endings as ein."
+  },
+  "meinen_v": {
+    "lemma_id": "meinen_v",
+    "lemma": "meinen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gemeint",
+    "en": [
+      "to mean",
+      "to think (have an opinion)"
+    ]
   },
   "Mia_prop": {
     "lemma_id": "Mia_prop",
@@ -3944,6 +5108,16 @@
     "plural": "Mieten",
     "en": [
       "rent"
+    ]
+  },
+  "mieten_v": {
+    "lemma_id": "mieten_v",
+    "lemma": "mieten",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gemietet",
+    "en": [
+      "to rent"
     ]
   },
   "Milch_n": {
@@ -3983,6 +5157,19 @@
       "with"
     ],
     "note_en": "Always with the dative."
+  },
+  "mitbringen_v": {
+    "lemma_id": "mitbringen_v",
+    "lemma": "mitbringen",
+    "pos": "verb",
+    "separable_prefix": "mit",
+    "perfect_auxiliary": "haben",
+    "participle": "mitgebracht",
+    "irregular": true,
+    "en": [
+      "to bring along"
+    ],
+    "note_en": "Separable: the prefix 'mit' goes to the end of the sentence."
   },
   "mitkommen_v": {
     "lemma_id": "mitkommen_v",
@@ -4157,6 +5344,16 @@
     ],
     "note_en": "'im März' = 'in March'."
   },
+  "Möbel_n": {
+    "lemma_id": "Möbel_n",
+    "lemma": "Möbel",
+    "pos": "noun",
+    "gender": "pl_only",
+    "en": [
+      "furniture"
+    ],
+    "note_en": "Usually plural: 'die Möbel'. One piece of furniture is 'das Möbelstück'."
+  },
   "möchten_v": {
     "lemma_id": "möchten_v",
     "lemma": "möchten",
@@ -4169,6 +5366,18 @@
       "to want to"
     ],
     "note_en": "Polite 'would like'. Grammatically the Konjunktiv II of mögen; A1 learners use it like a modal verb: ich möchte, du möchtest, wir möchten."
+  },
+  "mögen_v": {
+    "lemma_id": "mögen_v",
+    "lemma": "mögen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gemocht",
+    "irregular": true,
+    "en": [
+      "to like"
+    ],
+    "note_en": "Irregular: ich mag, du magst, er mag. Präteritum mochte. 'ich möchte' (I would like) is its Konjunktiv II."
   },
   "müde_adj": {
     "lemma_id": "müde_adj",
@@ -4218,6 +5427,16 @@
       "woolly hat"
     ]
   },
+  "na_intj": {
+    "lemma_id": "na_intj",
+    "lemma": "na",
+    "pos": "interjection",
+    "en": [
+      "well",
+      "so"
+    ],
+    "note_en": "'Na gut.' = 'Okay then.' 'Na und?' = 'So what?'"
+  },
   "nach_prep": {
     "lemma_id": "nach_prep",
     "lemma": "nach",
@@ -4227,6 +5446,16 @@
       "after"
     ],
     "note_en": "Always with the dative. 'nach Hause' = 'home (going home)'."
+  },
+  "Nachbarin_n": {
+    "lemma_id": "Nachbarin_n",
+    "lemma": "Nachbarin",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Nachbarinnen",
+    "en": [
+      "neighbour (female)"
+    ]
   },
   "Nachmittag_n": {
     "lemma_id": "Nachmittag_n",
@@ -4240,6 +5469,18 @@
     ],
     "note_en": "'am Nachmittag' = 'in the afternoon'."
   },
+  "Nachricht_n": {
+    "lemma_id": "Nachricht_n",
+    "lemma": "Nachricht",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Nachrichten",
+    "en": [
+      "message",
+      "news"
+    ],
+    "note_en": "'die Nachrichten' = 'the news'."
+  },
   "Nacht_n": {
     "lemma_id": "Nacht_n",
     "lemma": "Nacht",
@@ -4249,6 +5490,16 @@
     "en": [
       "night"
     ]
+  },
+  "nah_adj": {
+    "lemma_id": "nah_adj",
+    "lemma": "nah",
+    "pos": "adjective",
+    "en": [
+      "near",
+      "close"
+    ],
+    "note_en": "Irregular: näher, am nächsten. 'nächste Woche' = 'next week'."
   },
   "Name_n": {
     "lemma_id": "Name_n",
@@ -4394,6 +5645,15 @@
     ],
     "note_en": "'Sonst noch etwas?' = 'Anything else?'"
   },
+  "normal_adj": {
+    "lemma_id": "normal_adj",
+    "lemma": "normal",
+    "pos": "adjective",
+    "en": [
+      "normal",
+      "normally"
+    ]
+  },
   "Novak_prop": {
     "lemma_id": "Novak_prop",
     "lemma": "Novak",
@@ -4440,12 +5700,39 @@
       "just"
     ]
   },
+  "ob_conj": {
+    "lemma_id": "ob_conj",
+    "lemma": "ob",
+    "pos": "conjunction",
+    "en": [
+      "whether",
+      "if"
+    ],
+    "note_en": "Starts a subordinate clause, the verb goes to the end: 'Ich weiß nicht, ob er kommt.'"
+  },
+  "obwohl_conj": {
+    "lemma_id": "obwohl_conj",
+    "lemma": "obwohl",
+    "pos": "conjunction",
+    "en": [
+      "although"
+    ],
+    "note_en": "Subordinate clause, verb at the end: 'Obwohl es regnet, gehen wir spazieren.'"
+  },
   "oder_conj": {
     "lemma_id": "oder_conj",
     "lemma": "oder",
     "pos": "conjunction",
     "en": [
       "or"
+    ]
+  },
+  "offen_adj": {
+    "lemma_id": "offen_adj",
+    "lemma": "offen",
+    "pos": "adjective",
+    "en": [
+      "open"
     ]
   },
   "oft_adv": {
@@ -4463,6 +5750,15 @@
     "en": [
       "oh"
     ]
+  },
+  "ohne_prep": {
+    "lemma_id": "ohne_prep",
+    "lemma": "ohne",
+    "pos": "preposition",
+    "en": [
+      "without"
+    ],
+    "note_en": "Always with the accusative: 'ohne meinen Schirm'."
   },
   "Ohr_n": {
     "lemma_id": "Ohr_n",
@@ -4515,6 +5811,14 @@
       "uncle"
     ]
   },
+  "online_adv": {
+    "lemma_id": "online_adv",
+    "lemma": "online",
+    "pos": "adverb",
+    "en": [
+      "online"
+    ]
+  },
   "Opa_n": {
     "lemma_id": "Opa_n",
     "lemma": "Opa",
@@ -4524,6 +5828,18 @@
     "genitive": "Opas",
     "en": [
       "grandpa"
+    ]
+  },
+  "Paket_n": {
+    "lemma_id": "Paket_n",
+    "lemma": "Paket",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Pakete",
+    "genitive": "Pakets",
+    "en": [
+      "parcel",
+      "package"
     ]
   },
   "Papa_n": {
@@ -4582,6 +5898,16 @@
     ],
     "note_en": "Takes the dative: 'Das passt mir.'"
   },
+  "passieren_v": {
+    "lemma_id": "passieren_v",
+    "lemma": "passieren",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "passiert",
+    "en": [
+      "to happen"
+    ]
+  },
   "Pasta_n": {
     "lemma_id": "Pasta_n",
     "lemma": "Pasta",
@@ -4611,12 +5937,30 @@
       "pause"
     ]
   },
+  "perfekt_adj": {
+    "lemma_id": "perfekt_adj",
+    "lemma": "perfekt",
+    "pos": "adjective",
+    "en": [
+      "perfect"
+    ]
+  },
   "Peter_prop": {
     "lemma_id": "Peter_prop",
     "lemma": "Peter",
     "pos": "proper_noun",
     "en": [
       "first name"
+    ]
+  },
+  "Pflanze_n": {
+    "lemma_id": "Pflanze_n",
+    "lemma": "Pflanze",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Pflanzen",
+    "en": [
+      "plant"
     ]
   },
   "Pizza_n": {
@@ -4638,6 +5982,17 @@
       "plural"
     ],
     "note_en": "Short for 'Plural'; dictionaries mark plural-only nouns this way."
+  },
+  "Plan_n": {
+    "lemma_id": "Plan_n",
+    "lemma": "Plan",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Pläne",
+    "genitive": "Plans",
+    "en": [
+      "plan"
+    ]
   },
   "Polizist_n": {
     "lemma_id": "Polizist_n",
@@ -4707,6 +6062,17 @@
       "first name"
     ]
   },
+  "probieren_v": {
+    "lemma_id": "probieren_v",
+    "lemma": "probieren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "probiert",
+    "en": [
+      "to try",
+      "to taste"
+    ]
+  },
   "Problem_n": {
     "lemma_id": "Problem_n",
     "lemma": "Problem",
@@ -4717,6 +6083,18 @@
     "en": [
       "problem"
     ]
+  },
+  "Prüfung_n": {
+    "lemma_id": "Prüfung_n",
+    "lemma": "Prüfung",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Prüfungen",
+    "en": [
+      "exam",
+      "test"
+    ],
+    "note_en": "'eine Prüfung bestehen' = 'to pass an exam'."
   },
   "Pullover_n": {
     "lemma_id": "Pullover_n",
@@ -4763,6 +6141,28 @@
     ],
     "note_en": "'Rad fahren' = 'to ride a bike'."
   },
+  "Rakete_n": {
+    "lemma_id": "Rakete_n",
+    "lemma": "Rakete",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Raketen",
+    "genitive": "Rakete",
+    "en": [
+      "rocket"
+    ]
+  },
+  "rasieren_v": {
+    "lemma_id": "rasieren_v",
+    "lemma": "rasieren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "rasiert",
+    "en": [
+      "to shave"
+    ],
+    "note_en": "Usually reflexive: sich rasieren. No ge- in the Partizip II (verbs in -ieren)."
+  },
   "rauchen_v": {
     "lemma_id": "rauchen_v",
     "lemma": "rauchen",
@@ -4772,6 +6172,16 @@
     "en": [
       "to smoke"
     ]
+  },
+  "raus_adv": {
+    "lemma_id": "raus_adv",
+    "lemma": "raus",
+    "pos": "adverb",
+    "en": [
+      "out",
+      "outside"
+    ],
+    "note_en": "Colloquial short form of heraus/hinaus."
   },
   "Ravi_prop": {
     "lemma_id": "Ravi_prop",
@@ -4798,6 +6208,18 @@
     "en": [
       "on the right",
       "right"
+    ]
+  },
+  "Regal_n": {
+    "lemma_id": "Regal_n",
+    "lemma": "Regal",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Regale",
+    "genitive": "Regals",
+    "en": [
+      "shelf",
+      "bookcase"
     ]
   },
   "Regen_n": {
@@ -4865,6 +6287,30 @@
     ],
     "note_en": "The stem ends in -s, so the du-form is reist, the same as er/sie/es."
   },
+  "rennen_v": {
+    "lemma_id": "rennen_v",
+    "lemma": "rennen",
+    "pos": "verb",
+    "perfect_auxiliary": "sein",
+    "participle": "gerannt",
+    "irregular": true,
+    "en": [
+      "to run"
+    ],
+    "note_en": "Mixed verb: rennen – rannte – ist gerannt."
+  },
+  "reparieren_v": {
+    "lemma_id": "reparieren_v",
+    "lemma": "reparieren",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "repariert",
+    "en": [
+      "to repair",
+      "to fix"
+    ],
+    "note_en": "No ge- in the Partizip II (verbs in -ieren)."
+  },
   "Restaurant_n": {
     "lemma_id": "Restaurant_n",
     "lemma": "Restaurant",
@@ -4912,6 +6358,18 @@
       "surname"
     ]
   },
+  "Rucksack_n": {
+    "lemma_id": "Rucksack_n",
+    "lemma": "Rucksack",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Rucksäcke",
+    "genitive": "Rucksacks",
+    "en": [
+      "backpack",
+      "rucksack"
+    ]
+  },
   "rufen_v": {
     "lemma_id": "rufen_v",
     "lemma": "rufen",
@@ -4931,6 +6389,14 @@
     "en": [
       "quiet",
       "calm"
+    ]
+  },
+  "rund_adj": {
+    "lemma_id": "rund_adj",
+    "lemma": "rund",
+    "pos": "adjective",
+    "en": [
+      "round"
     ]
   },
   "Rücken_n": {
@@ -4973,6 +6439,17 @@
       "juice"
     ]
   },
+  "sagen_v": {
+    "lemma_id": "sagen_v",
+    "lemma": "sagen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gesagt",
+    "en": [
+      "to say",
+      "to tell"
+    ]
+  },
   "Salat_n": {
     "lemma_id": "Salat_n",
     "lemma": "Salat",
@@ -4994,6 +6471,17 @@
     "genitive": "Salons",
     "en": [
       "salon (e.g. hairdresser's)"
+    ]
+  },
+  "Salz_n": {
+    "lemma_id": "Salz_n",
+    "lemma": "Salz",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Salze",
+    "genitive": "Salzes",
+    "en": [
+      "salt"
     ]
   },
   "Sam_prop": {
@@ -5034,6 +6522,18 @@
     ],
     "note_en": "'Schade!' = 'What a shame!'"
   },
+  "schaffen_v": {
+    "lemma_id": "schaffen_v",
+    "lemma": "schaffen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschafft",
+    "en": [
+      "to manage",
+      "to make it"
+    ],
+    "note_en": "Ich habe es geschafft! = I did it!"
+  },
   "Schal_n": {
     "lemma_id": "Schal_n",
     "lemma": "Schal",
@@ -5068,6 +6568,27 @@
       "to seem"
     ]
   },
+  "schenken_v": {
+    "lemma_id": "schenken_v",
+    "lemma": "schenken",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschenkt",
+    "en": [
+      "to give (as a present)"
+    ],
+    "note_en": "jemandem (dative) etwas (accusative) schenken."
+  },
+  "schicken_v": {
+    "lemma_id": "schicken_v",
+    "lemma": "schicken",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschickt",
+    "en": [
+      "to send"
+    ]
+  },
   "schlafen_v": {
     "lemma_id": "schlafen_v",
     "lemma": "schlafen",
@@ -5100,6 +6621,18 @@
       "poor"
     ]
   },
+  "schließen_v": {
+    "lemma_id": "schließen_v",
+    "lemma": "schließen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschlossen",
+    "irregular": true,
+    "en": [
+      "to close",
+      "to shut"
+    ]
+  },
   "Schlüssel_n": {
     "lemma_id": "Schlüssel_n",
     "lemma": "Schlüssel",
@@ -5117,6 +6650,28 @@
     "pos": "proper_noun",
     "en": [
       "surname"
+    ]
+  },
+  "schminken_v": {
+    "lemma_id": "schminken_v",
+    "lemma": "schminken",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geschminkt",
+    "en": [
+      "to put on make-up"
+    ],
+    "note_en": "Reflexive: sich schminken."
+  },
+  "Schnecke_n": {
+    "lemma_id": "Schnecke_n",
+    "lemma": "Schnecke",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Schnecken",
+    "genitive": "Schnecke",
+    "en": [
+      "snail"
     ]
   },
   "Schnee_n": {
@@ -5238,6 +6793,15 @@
     ],
     "note_en": "Always with an article: 'die Schweiz', 'aus der Schweiz'."
   },
+  "schwer_adj": {
+    "lemma_id": "schwer_adj",
+    "lemma": "schwer",
+    "pos": "adjective",
+    "en": [
+      "heavy",
+      "difficult"
+    ]
+  },
   "Schwester_n": {
     "lemma_id": "Schwester_n",
     "lemma": "Schwester",
@@ -5292,6 +6856,18 @@
     "en": [
       "sixty"
     ]
+  },
+  "See_n": {
+    "lemma_id": "See_n",
+    "lemma": "See",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Seen",
+    "genitive": "Sees",
+    "en": [
+      "lake"
+    ],
+    "note_en": "der See = lake; die See = the sea."
   },
   "sehen_v": {
     "lemma_id": "sehen_v",
@@ -5356,6 +6932,29 @@
       "September"
     ],
     "note_en": "'im September' = 'in September'."
+  },
+  "Sessel_n": {
+    "lemma_id": "Sessel_n",
+    "lemma": "Sessel",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Sessel",
+    "genitive": "Sessels",
+    "en": [
+      "armchair"
+    ]
+  },
+  "setzen_v": {
+    "lemma_id": "setzen_v",
+    "lemma": "setzen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gesetzt",
+    "en": [
+      "to set",
+      "to put"
+    ],
+    "note_en": "sich setzen = to sit down."
   },
   "Sharma_prop": {
     "lemma_id": "Sharma_prop",
@@ -5456,6 +7055,19 @@
       "to sing"
     ]
   },
+  "sitzen_v": {
+    "lemma_id": "sitzen_v",
+    "lemma": "sitzen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gesessen",
+    "irregular": true,
+    "en": [
+      "to sit",
+      "to be sitting"
+    ],
+    "note_en": "In southern Germany, Austria and Switzerland the perfect is often with sein: 'ist gesessen'."
+  },
   "Ski_n": {
     "lemma_id": "Ski_n",
     "lemma": "Ski",
@@ -5518,6 +7130,19 @@
     "en": [
       "son"
     ]
+  },
+  "sollen_v": {
+    "lemma_id": "sollen_v",
+    "lemma": "sollen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gesollt",
+    "irregular": true,
+    "en": [
+      "should",
+      "to be supposed to"
+    ],
+    "note_en": "Modal verb: the second verb goes to the end as an infinitive. No ending in ich and er/sie/es: ich soll, er soll."
   },
   "Sommer_n": {
     "lemma_id": "Sommer_n",
@@ -5595,6 +7220,28 @@
       "Spanish (language)"
     ]
   },
+  "sparen_v": {
+    "lemma_id": "sparen_v",
+    "lemma": "sparen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gespart",
+    "en": [
+      "to save (money, time)"
+    ]
+  },
+  "Spaß_n": {
+    "lemma_id": "Spaß_n",
+    "lemma": "Spaß",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Späße",
+    "genitive": "Spaßes",
+    "en": [
+      "fun"
+    ],
+    "note_en": "'Das macht Spaß' = 'That is fun'; 'Viel Spaß!' = 'Have fun!'"
+  },
   "spazieren-gehen_phr": {
     "lemma_id": "spazieren-gehen_phr",
     "lemma": "spazieren gehen",
@@ -5647,6 +7294,28 @@
       "language"
     ]
   },
+  "Sprachkurs_n": {
+    "lemma_id": "Sprachkurs_n",
+    "lemma": "Sprachkurs",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Sprachkurse",
+    "genitive": "Sprachkurses",
+    "en": [
+      "language course"
+    ]
+  },
+  "Sprachnachricht_n": {
+    "lemma_id": "Sprachnachricht_n",
+    "lemma": "Sprachnachricht",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Sprachnachrichten",
+    "genitive": "Sprachnachricht",
+    "en": [
+      "voice message"
+    ]
+  },
   "sprechen_v": {
     "lemma_id": "sprechen_v",
     "lemma": "sprechen",
@@ -5697,6 +7366,26 @@
       "strong"
     ]
   },
+  "statt_prep": {
+    "lemma_id": "statt_prep",
+    "lemma": "statt",
+    "pos": "preposition",
+    "en": [
+      "instead of"
+    ],
+    "note_en": "Takes the genitive (statt des Autos); also anstatt."
+  },
+  "Stau_n": {
+    "lemma_id": "Stau_n",
+    "lemma": "Stau",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Staus",
+    "genitive": "Staus",
+    "en": [
+      "traffic jam"
+    ]
+  },
   "stehen_v": {
     "lemma_id": "stehen_v",
     "lemma": "stehen",
@@ -5709,6 +7398,31 @@
     ],
     "note_en": "Also: 'Das Buch steht im Regal.'"
   },
+  "Stelle_n": {
+    "lemma_id": "Stelle_n",
+    "lemma": "Stelle",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Stellen",
+    "genitive": "Stelle",
+    "en": [
+      "job",
+      "position",
+      "place"
+    ]
+  },
+  "stellen_v": {
+    "lemma_id": "stellen_v",
+    "lemma": "stellen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gestellt",
+    "en": [
+      "to put (upright)",
+      "to place"
+    ],
+    "note_en": "'eine Frage stellen' = 'to ask a question'."
+  },
   "Stift_n": {
     "lemma_id": "Stift_n",
     "lemma": "Stift",
@@ -5719,6 +7433,18 @@
     "en": [
       "pen"
     ]
+  },
+  "stimmen_v": {
+    "lemma_id": "stimmen_v",
+    "lemma": "stimmen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gestimmt",
+    "en": [
+      "to be right",
+      "to be correct"
+    ],
+    "note_en": "'Stimmt!' = 'That's right!'"
   },
   "Strand_n": {
     "lemma_id": "Strand_n",
@@ -5983,6 +7709,18 @@
       "tennis"
     ]
   },
+  "Teppich_n": {
+    "lemma_id": "Teppich_n",
+    "lemma": "Teppich",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Teppiche",
+    "genitive": "Teppichs",
+    "en": [
+      "carpet",
+      "rug"
+    ]
+  },
   "Termin_n": {
     "lemma_id": "Termin_n",
     "lemma": "Termin",
@@ -6024,6 +7762,28 @@
     "genitive": "Textes",
     "en": [
       "text"
+    ]
+  },
+  "Ticket_n": {
+    "lemma_id": "Ticket_n",
+    "lemma": "Ticket",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Tickets",
+    "genitive": "Tickets",
+    "en": [
+      "ticket"
+    ]
+  },
+  "Tier_n": {
+    "lemma_id": "Tier_n",
+    "lemma": "Tier",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Tiere",
+    "genitive": "Tiers",
+    "en": [
+      "animal"
     ]
   },
   "Tim_prop": {
@@ -6092,6 +7852,19 @@
       "tomato"
     ]
   },
+  "Ton_n": {
+    "lemma_id": "Ton_n",
+    "lemma": "Ton",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Töne",
+    "genitive": "Tons",
+    "en": [
+      "tone",
+      "sound",
+      "beep"
+    ]
+  },
   "tragen_v": {
     "lemma_id": "tragen_v",
     "lemma": "tragen",
@@ -6105,6 +7878,19 @@
     ],
     "note_en": "The stem vowel changes a to ä: du trägst, er trägt."
   },
+  "treffen_v": {
+    "lemma_id": "treffen_v",
+    "lemma": "treffen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "getroffen",
+    "irregular": true,
+    "en": [
+      "to meet",
+      "to hit"
+    ],
+    "note_en": "Strong verb: du triffst, er trifft; Präteritum traf."
+  },
   "trinken_v": {
     "lemma_id": "trinken_v",
     "lemma": "trinken",
@@ -6115,6 +7901,26 @@
     "en": [
       "to drink"
     ]
+  },
+  "trotz_prep": {
+    "lemma_id": "trotz_prep",
+    "lemma": "trotz",
+    "pos": "preposition",
+    "en": [
+      "despite",
+      "in spite of"
+    ],
+    "note_en": "Takes the genitive: trotz des Regens."
+  },
+  "trotzdem_adv": {
+    "lemma_id": "trotzdem_adv",
+    "lemma": "trotzdem",
+    "pos": "adverb",
+    "en": [
+      "nevertheless",
+      "anyway"
+    ],
+    "note_en": "Verb comes straight after it: Es regnet, trotzdem gehen wir raus."
   },
   "tschüss_intj": {
     "lemma_id": "tschüss_intj",
@@ -6199,6 +8005,44 @@
     ],
     "note_en": "'um acht Uhr' = 'at eight o'clock'; takes the accusative."
   },
+  "umsteigen_v": {
+    "lemma_id": "umsteigen_v",
+    "lemma": "umsteigen",
+    "pos": "verb",
+    "separable_prefix": "um",
+    "perfect_auxiliary": "sein",
+    "participle": "umgestiegen",
+    "irregular": true,
+    "en": [
+      "to change (trains, buses)"
+    ]
+  },
+  "umziehen_v": {
+    "lemma_id": "umziehen_v",
+    "lemma": "umziehen",
+    "pos": "verb",
+    "separable_prefix": "um",
+    "perfect_auxiliary": "sein",
+    "participle": "umgezogen",
+    "irregular": true,
+    "en": [
+      "to move (house)"
+    ],
+    "note_en": "Ich bin nach Berlin umgezogen."
+  },
+  "umziehen_v2": {
+    "lemma_id": "umziehen_v2",
+    "lemma": "umziehen",
+    "pos": "verb",
+    "separable_prefix": "um",
+    "perfect_auxiliary": "haben",
+    "participle": "umgezogen",
+    "irregular": true,
+    "en": [
+      "to get changed (sich umziehen)"
+    ],
+    "note_en": "Reflexive: Ich habe mich umgezogen."
+  },
   "und_conj": {
     "lemma_id": "und_conj",
     "lemma": "und",
@@ -6206,6 +8050,19 @@
     "en": [
       "and"
     ]
+  },
+  "Uni_n": {
+    "lemma_id": "Uni_n",
+    "lemma": "Uni",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Unis",
+    "genitive": "Uni",
+    "en": [
+      "university",
+      "uni"
+    ],
+    "note_en": "Short for die Universität."
   },
   "Universität_n": {
     "lemma_id": "Universität_n",
@@ -6260,12 +8117,55 @@
       "father"
     ]
   },
+  "verboten_adj": {
+    "lemma_id": "verboten_adj",
+    "lemma": "verboten",
+    "pos": "adjective",
+    "en": [
+      "forbidden",
+      "not allowed"
+    ],
+    "note_en": "Partizip II of verbieten, used as an adjective."
+  },
+  "verdienen_v": {
+    "lemma_id": "verdienen_v",
+    "lemma": "verdienen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "verdient",
+    "en": [
+      "to earn",
+      "to deserve"
+    ]
+  },
+  "vergessen_v": {
+    "lemma_id": "vergessen_v",
+    "lemma": "vergessen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "vergessen",
+    "irregular": true,
+    "en": [
+      "to forget"
+    ],
+    "note_en": "du vergisst, er vergisst; imperative: Vergiss!"
+  },
   "verheiratet_adj": {
     "lemma_id": "verheiratet_adj",
     "lemma": "verheiratet",
     "pos": "adjective",
     "en": [
       "married"
+    ]
+  },
+  "verkaufen_v": {
+    "lemma_id": "verkaufen_v",
+    "lemma": "verkaufen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "verkauft",
+    "en": [
+      "to sell"
     ]
   },
   "Verkäufer_n": {
@@ -6292,6 +8192,61 @@
       "shop assistant (woman)"
     ]
   },
+  "verpassen_v": {
+    "lemma_id": "verpassen_v",
+    "lemma": "verpassen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "verpasst",
+    "en": [
+      "to miss (a train, a chance)"
+    ]
+  },
+  "verschieben_v": {
+    "lemma_id": "verschieben_v",
+    "lemma": "verschieben",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "verschoben",
+    "irregular": true,
+    "en": [
+      "to postpone",
+      "to move"
+    ]
+  },
+  "Verspätung_n": {
+    "lemma_id": "Verspätung_n",
+    "lemma": "Verspätung",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "Verspätungen",
+    "genitive": "Verspätung",
+    "en": [
+      "delay"
+    ],
+    "note_en": "'Der Zug hat Verspätung' = 'The train is late'."
+  },
+  "verstehen_v": {
+    "lemma_id": "verstehen_v",
+    "lemma": "verstehen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "verstanden",
+    "irregular": true,
+    "en": [
+      "to understand"
+    ]
+  },
+  "versuchen_v": {
+    "lemma_id": "versuchen_v",
+    "lemma": "versuchen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "versucht",
+    "en": [
+      "to try"
+    ]
+  },
   "viel_adv": {
     "lemma_id": "viel_adv",
     "lemma": "viel",
@@ -6301,6 +8256,15 @@
       "much"
     ],
     "note_en": "Before a noun it is also an adjective: viel Zeit = a lot of time."
+  },
+  "vielleicht_adv": {
+    "lemma_id": "vielleicht_adv",
+    "lemma": "vielleicht",
+    "pos": "adverb",
+    "en": [
+      "maybe",
+      "perhaps"
+    ]
   },
   "vier_num": {
     "lemma_id": "vier_num",
@@ -6407,6 +8371,20 @@
       "the day before yesterday"
     ]
   },
+  "vorhaben_v": {
+    "lemma_id": "vorhaben_v",
+    "lemma": "vorhaben",
+    "pos": "verb",
+    "separable_prefix": "vor",
+    "perfect_auxiliary": "haben",
+    "participle": "vorgehabt",
+    "irregular": true,
+    "en": [
+      "to plan",
+      "to intend"
+    ],
+    "note_en": "'Was hast du heute vor?' = 'What are your plans today?'"
+  },
   "vorher_adv": {
     "lemma_id": "vorher_adv",
     "lemma": "vorher",
@@ -6505,6 +8483,18 @@
       "what"
     ]
   },
+  "waschen_v": {
+    "lemma_id": "waschen_v",
+    "lemma": "waschen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gewaschen",
+    "irregular": true,
+    "en": [
+      "to wash"
+    ],
+    "note_en": "du wäschst, er wäscht. sich waschen = to wash (oneself)."
+  },
   "Wasser_n": {
     "lemma_id": "Wasser_n",
     "lemma": "Wasser",
@@ -6535,6 +8525,15 @@
       "alarm clock"
     ]
   },
+  "wegen_prep": {
+    "lemma_id": "wegen_prep",
+    "lemma": "wegen",
+    "pos": "preposition",
+    "en": [
+      "because of"
+    ],
+    "note_en": "Takes the genitive: wegen des Wetters."
+  },
   "wehtun_v": {
     "lemma_id": "wehtun_v",
     "lemma": "wehtun",
@@ -6547,6 +8546,15 @@
       "to hurt"
     ],
     "note_en": "'Mein Kopf tut weh.' = 'My head hurts.'"
+  },
+  "weil_conj": {
+    "lemma_id": "weil_conj",
+    "lemma": "weil",
+    "pos": "conjunction",
+    "en": [
+      "because"
+    ],
+    "note_en": "Sends the verb to the end: ..., weil ich müde bin."
   },
   "Wein_n": {
     "lemma_id": "Wein_n",
@@ -6584,6 +8592,27 @@
     ],
     "note_en": "Endings like der: welcher, welche, welches."
   },
+  "wenig_adj": {
+    "lemma_id": "wenig_adj",
+    "lemma": "wenig",
+    "pos": "adjective",
+    "en": [
+      "little",
+      "few"
+    ],
+    "note_en": "Comparative: weniger (less, fewer)."
+  },
+  "wenn_conj": {
+    "lemma_id": "wenn_conj",
+    "lemma": "wenn",
+    "pos": "conjunction",
+    "en": [
+      "if",
+      "when",
+      "whenever"
+    ],
+    "note_en": "Sends the verb to the end."
+  },
   "wer_pron": {
     "lemma_id": "wer_pron",
     "lemma": "wer",
@@ -6605,6 +8634,15 @@
     ],
     "note_en": "Also the auxiliary of the future: 'Ich werde kommen.'"
   },
+  "wessen_pron": {
+    "lemma_id": "wessen_pron",
+    "lemma": "wessen",
+    "pos": "pronoun",
+    "en": [
+      "whose"
+    ],
+    "note_en": "Genitive of wer: Wessen Auto ist das?"
+  },
   "Wetter_n": {
     "lemma_id": "Wetter_n",
     "lemma": "Wetter",
@@ -6616,6 +8654,14 @@
     ],
     "note_en": "Used without a plural."
   },
+  "wichtig_adj": {
+    "lemma_id": "wichtig_adj",
+    "lemma": "wichtig",
+    "pos": "adjective",
+    "en": [
+      "important"
+    ]
+  },
   "wie_adv": {
     "lemma_id": "wie_adv",
     "lemma": "wie",
@@ -6624,6 +8670,26 @@
       "how"
     ],
     "note_en": "Question word; 'Wie viel?' means 'How much?'."
+  },
+  "wieder_adv": {
+    "lemma_id": "wieder_adv",
+    "lemma": "wieder",
+    "pos": "adverb",
+    "en": [
+      "again"
+    ]
+  },
+  "wiederholen_v": {
+    "lemma_id": "wiederholen_v",
+    "lemma": "wiederholen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "wiederholt",
+    "en": [
+      "to repeat",
+      "to revise"
+    ],
+    "note_en": "Not separable: ich wiederhole, hat wiederholt."
   },
   "Wiederhören_n": {
     "lemma_id": "Wiederhören_n",
@@ -6693,6 +8759,18 @@
       "we"
     ]
   },
+  "wissen_v": {
+    "lemma_id": "wissen_v",
+    "lemma": "wissen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gewusst",
+    "irregular": true,
+    "en": [
+      "to know (a fact)"
+    ],
+    "note_en": "Irregular: ich weiß, du weißt, er weiß. Präteritum wusste. 'kennen' is for people and places."
+  },
   "wo_adv": {
     "lemma_id": "wo_adv",
     "lemma": "wo",
@@ -6722,6 +8800,16 @@
     "en": [
       "weekend"
     ]
+  },
+  "wofür_adv": {
+    "lemma_id": "wofür_adv",
+    "lemma": "wofür",
+    "pos": "adverb",
+    "en": [
+      "what for",
+      "for what"
+    ],
+    "note_en": "Question word for verbs with 'für': Wofür interessierst du dich?"
   },
   "woher_adv": {
     "lemma_id": "woher_adv",
@@ -6796,6 +8884,44 @@
     ],
     "note_en": "Modal verb: the second verb goes to the end as an infinitive. No ending in ich and er/sie/es: ich will, er will."
   },
+  "worauf_adv": {
+    "lemma_id": "worauf_adv",
+    "lemma": "worauf",
+    "pos": "adverb",
+    "en": [
+      "what … for",
+      "on what"
+    ],
+    "note_en": "Question word for verbs with 'auf': Worauf freust du dich?"
+  },
+  "wozu_adv": {
+    "lemma_id": "wozu_adv",
+    "lemma": "wozu",
+    "pos": "adverb",
+    "en": [
+      "what for",
+      "why"
+    ]
+  },
+  "während_conj": {
+    "lemma_id": "während_conj",
+    "lemma": "während",
+    "pos": "conjunction",
+    "en": [
+      "while"
+    ],
+    "note_en": "Sends the verb to the end: Während ich koche, hört er Musik. Before a noun it is a preposition with the genitive."
+  },
+  "während_prep": {
+    "lemma_id": "während_prep",
+    "lemma": "während",
+    "pos": "preposition",
+    "en": [
+      "during",
+      "while"
+    ],
+    "note_en": "Preposition with the genitive (während des Essens); also a conjunction 'while'."
+  },
   "Yilmaz_prop": {
     "lemma_id": "Yilmaz_prop",
     "lemma": "Yilmaz",
@@ -6832,6 +8958,16 @@
     "pos": "numeral",
     "en": [
       "ten"
+    ]
+  },
+  "zeigen_v": {
+    "lemma_id": "zeigen_v",
+    "lemma": "zeigen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gezeigt",
+    "en": [
+      "to show"
     ]
   },
   "Zeit_n": {
@@ -6874,6 +9010,17 @@
       "room"
     ]
   },
+  "Zoo_n": {
+    "lemma_id": "Zoo_n",
+    "lemma": "Zoo",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "Zoos",
+    "genitive": "Zoos",
+    "en": [
+      "zoo"
+    ]
+  },
   "zu_prep": {
     "lemma_id": "zu_prep",
     "lemma": "zu",
@@ -6904,6 +9051,16 @@
       "train"
     ]
   },
+  "Zukunft_n": {
+    "lemma_id": "Zukunft_n",
+    "lemma": "Zukunft",
+    "pos": "noun",
+    "gender": "f",
+    "genitive": "Zukunft",
+    "en": [
+      "future"
+    ]
+  },
   "zumachen_v": {
     "lemma_id": "zumachen_v",
     "lemma": "zumachen",
@@ -6914,6 +9071,19 @@
     "en": [
       "to close",
       "to shut"
+    ]
+  },
+  "zurückfahren_v": {
+    "lemma_id": "zurückfahren_v",
+    "lemma": "zurückfahren",
+    "pos": "verb",
+    "separable_prefix": "zurück",
+    "perfect_auxiliary": "sein",
+    "participle": "zurückgefahren",
+    "irregular": true,
+    "en": [
+      "to drive back",
+      "to go back"
     ]
   },
   "zurückkommen_v": {
@@ -6928,6 +9098,18 @@
       "to come back"
     ],
     "note_en": "Separable: the prefix 'zurück' goes to the end of the sentence ('zurück' is split off in the present)."
+  },
+  "zurückrufen_v": {
+    "lemma_id": "zurückrufen_v",
+    "lemma": "zurückrufen",
+    "pos": "verb",
+    "separable_prefix": "zurück",
+    "perfect_auxiliary": "haben",
+    "participle": "zurückgerufen",
+    "irregular": true,
+    "en": [
+      "to call back"
+    ]
   },
   "zusammen_adv": {
     "lemma_id": "zusammen_adv",
@@ -7014,6 +9196,16 @@
     "pos": "proper_noun",
     "en": [
       "Austria"
+    ]
+  },
+  "üben_v": {
+    "lemma_id": "üben_v",
+    "lemma": "üben",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "geübt",
+    "en": [
+      "to practise"
     ]
   },
   "über_prep": {

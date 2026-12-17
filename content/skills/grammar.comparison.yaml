@@ -1,0 +1,58 @@
+skill_id: grammar.comparison
+kind: grammar
+level: A2
+order: 590
+topic: Wohnen
+title: 'Comparison: größer als, so groß wie, am größten'
+rule_en: 'The comparative usually adds -er to the adjective: klein, kleiner; schnell, schneller. Many
+  short adjectives with a, o or u also take an umlaut: groß, größer; alt, älter; jung, jünger; warm, wärmer;
+  kalt, kälter. Adjectives ending in -er or -el drop that e: teuer, teurer; dunkel, dunkler. Use als (than)
+  for unequal things: Berlin ist größer als Bonn. Use so ... wie (as ... as) with the base form for equal
+  things: Anna ist so alt wie Tom; nicht so ... wie means less. Do not use wie after a comparative in
+  standard German, and do not build the comparative with mehr (mehr groß). After sein and with verbs the
+  superlative is am + adjective + -sten: am kleinsten, am schnellsten. After -d, -t, -s, -ß or -z it is
+  usually -esten: am ältesten, am kürzesten, but groß gives am größten. Learn the irregular ones by heart:
+  gut, besser, am besten; viel, mehr, am meisten; gern, lieber, am liebsten; hoch, höher, am höchsten.
+  Before a noun, the comparative and superlative still need the normal adjective endings: eine größere
+  Wohnung, ein kleineres Auto, das beste Buch.'
+examples:
+- de: Berlin ist größer als Bonn.
+  en: Berlin is bigger than Bonn.
+  highlight:
+  - größer
+  - als
+- de: Anna ist so alt wie Tom.
+  en: Anna is as old as Tom.
+  highlight:
+  - so
+  - wie
+- de: Der Zug ist am schnellsten.
+  en: The train is the fastest.
+  highlight:
+  - am
+  - schnellsten
+- de: Dieser Kaffee ist besser.
+  en: This coffee is better.
+  highlight:
+  - besser
+- de: Ich lese am liebsten zu Hause.
+  en: I like reading at home best.
+  highlight:
+  - am
+  - liebsten
+prerequisites:
+- grammar.adjectives_predicative
+- grammar.adjective_endings_indefinite
+common_errors:
+- wrong: Berlin ist größer wie Bonn.
+  right: Berlin ist größer als Bonn.
+  note_en: After a comparative standard German uses als (than). wie goes only with so ... wie.
+- wrong: Der Zug ist mehr schnell als der Bus.
+  right: Der Zug ist schneller als der Bus.
+  note_en: German builds the comparative with -er, not with mehr.
+- wrong: Ich trinke mehr gern Tee.
+  right: Ich trinke lieber Tee.
+  note_en: gern is irregular; its comparative is lieber.
+- wrong: Wir suchen eine größer Wohnung.
+  right: Wir suchen eine größere Wohnung.
+  note_en: Before a noun the comparative still takes an adjective ending.

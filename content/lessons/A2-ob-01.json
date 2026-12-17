@@ -1,0 +1,300 @@
+{
+  "lesson": {
+    "lesson_id": "A2-ob-01",
+    "skill_ids": ["grammar.indirect_questions"],
+    "level": "A2",
+    "goal": "Ask politely with indirect questions: Können Sie mir sagen, wo ...? Wissen Sie, ob ...?",
+    "key_points": [
+      "An indirect question sits inside another sentence: comma, then the conjugated verb at the very end",
+      "W-questions keep their question word: Wo ist der Bahnhof? becomes Können Sie mir sagen, wo der Bahnhof ist?",
+      "Yes/no questions take ob: Kommt er? becomes Ich weiß nicht, ob er kommt.",
+      "ob (whether) is not wenn (if, as a condition)",
+      "Separable verbs stay joined at the end (wann der Zug ankommt); a modal comes last (wo man Fahrkarten kaufen kann)",
+      "Question mark only when the outer sentence is a question"
+    ],
+    "vocab": [
+      {"de": "ob", "en": "whether, if", "audio": true, "picture": "red_question_mark"},
+      {"de": "wissen", "en": "to know (a fact)", "audio": true, "picture": "thinking_face"},
+      {"de": "Ich weiß nicht, ...", "en": "I don't know ...", "audio": true},
+      {"de": "Weißt du, ...?", "en": "Do you know ...?", "audio": true},
+      {"de": "Wissen Sie, ...?", "en": "Do you know ...? (formal)", "audio": true},
+      {"de": "Können Sie mir sagen, ...?", "en": "Can you tell me ...?", "audio": true},
+      {"de": "fragen", "en": "to ask", "audio": true},
+      {"de": "sagen", "en": "to say, to tell", "audio": true, "picture": "speaking_head"},
+      {"de": "Entschuldigung!", "en": "Excuse me!", "audio": true},
+      {"de": "der Bahnhof", "en": "railway station", "audio": true, "picture": "station"},
+      {"de": "der Zug", "en": "train", "audio": true, "picture": "train"},
+      {"de": "das Gleis", "en": "platform, track", "audio": true, "picture": "railway_track"},
+      {"de": "die Fahrkarte", "en": "ticket (bus, train)", "audio": true, "picture": "ticket"},
+      {"de": "der Automat", "en": "machine (ticket machine)", "audio": true},
+      {"de": "die Haltestelle", "en": "stop (bus, tram)", "audio": true, "picture": "bus_stop"},
+      {"de": "abfahren", "en": "to depart, to leave", "audio": true, "picture": "airplane_departure"},
+      {"de": "ankommen", "en": "to arrive", "audio": true, "picture": "airplane_arrival"},
+      {"de": "pünktlich", "en": "on time", "audio": true, "picture": "alarm_clock"},
+      {"de": "nächste", "en": "next", "audio": true},
+      {"de": "die Apotheke", "en": "pharmacy", "audio": true, "picture": "pill"},
+      {"de": "die Post", "en": "post office", "audio": true, "picture": "post_office"},
+      {"de": "der Supermarkt", "en": "supermarket", "audio": true, "picture": "shopping_cart"},
+      {"de": "das Museum", "en": "museum", "audio": true, "picture": "classical_building"},
+      {"de": "offen", "en": "open", "audio": true},
+      {"de": "öffnen", "en": "to open", "audio": true},
+      {"de": "kosten", "en": "to cost", "audio": true, "picture": "money_bag"},
+      {"de": "parken", "en": "to park", "audio": true, "picture": "p_button"},
+      {"de": "man", "en": "one, you (people in general)", "audio": true}
+    ],
+    "slides": [
+      {
+        "title": "A question inside a sentence",
+        "explanation_en": "An indirect question puts a question inside another sentence. It sounds more polite, and you use it when you say what you don't know. It is a subordinate clause: a comma comes before it and the conjugated verb goes to the very end.",
+        "examples": [
+          {"de": "Wo ist der Bahnhof?", "en": "Where is the station?", "highlight": ["ist"]},
+          {"de": "Können Sie mir sagen, wo der Bahnhof ist?", "en": "Can you tell me where the station is?", "highlight": ["wo", "ist"]}
+        ],
+        "blocks": [
+          {"type": "transform", "before": "Wo ist der Bahnhof?", "after": "Können Sie mir sagen, wo der Bahnhof ist?", "label_en": "Inside the sentence the verb goes to the end"}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here is a direct question. It's fine, but a bit short with a stranger. {de:Wo ist der Bahnhof?}", "cue": {"target": "example", "index": 0}},
+            {"say": "Put a polite opener in front, and the question goes inside the sentence. {de:Können Sie mir sagen, wo der Bahnhof ist?}", "cue": {"target": "example", "index": 1}},
+            {"say": "Watch the verb. In the direct question it's in position two. Inside the longer sentence it moves to the very end.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "Ask politely: Can you tell me where the station is?", "expected": ["Können Sie mir sagen, wo der Bahnhof ist?"], "hint_en": "The verb goes to the very end."}
+          ]
+        }
+      },
+      {
+        "title": "W-questions keep the question word",
+        "explanation_en": "If the direct question starts with a question word (wo, wann, was, wie, wer, warum), keep that word. It starts the indirect question, the subject follows, and the conjugated verb goes to the end.",
+        "examples": [
+          {"de": "Weißt du, wann der Zug fährt?", "en": "Do you know when the train leaves?", "highlight": ["wann", "fährt"]},
+          {"de": "Können Sie mir sagen, was die Fahrkarte kostet?", "en": "Can you tell me how much the ticket costs?", "highlight": ["was", "kostet"]},
+          {"de": "Ich weiß nicht, wie er heißt.", "en": "I don't know what his name is.", "highlight": ["wie", "heißt"]}
+        ],
+        "blocks": [
+          {"type": "word_order", "tokens": [
+            {"text": "Weißt du,", "role": "other"},
+            {"text": "wann", "role": "question_word"},
+            {"text": "der Zug", "role": "subject"},
+            {"text": "fährt?", "role": "verb"}
+          ], "highlight_position": 4, "caption_en": "Question word first, then the subject, the verb at the end."}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Keep the question word. Then comes the subject, and the verb goes last. {de:Weißt du, wann der Zug fährt?}", "cue": {"target": "example", "index": 0}},
+            {"say": "Look at the slots. The question word, the subject, and the verb at the end.", "cue": {"target": "block", "index": 0}},
+            {"say": "This one asks about the price. {de:Können Sie mir sagen, was die Fahrkarte kostet?}", "cue": {"target": "example", "index": 1}},
+            {"say": "And this isn't a question at all. You just say what you don't know, so it ends with a full stop. {de:Ich weiß nicht, wie er heißt.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "Ask a friend: Do you know when the train leaves?", "expected": ["Weißt du, wann der Zug fährt?", "Weißt du, wann der Zug abfährt?"]},
+            {"question": "How do you say: I don't know what his name is?", "expected": ["Ich weiß nicht, wie er heißt."]}
+          ]
+        }
+      },
+      {
+        "title": "Yes/no questions: ob",
+        "explanation_en": "A yes/no question has no question word. When it goes inside another sentence, it starts with ob, which means whether. The verb goes to the end, as always.",
+        "examples": [
+          {"de": "Ich weiß nicht, ob er kommt.", "en": "I don't know whether he is coming.", "highlight": ["ob", "kommt"]},
+          {"de": "Wissen Sie, ob der Supermarkt heute offen ist?", "en": "Do you know if the supermarket is open today?", "highlight": ["ob", "ist"]},
+          {"de": "Weißt du, ob Anna Zeit hat?", "en": "Do you know if Anna has time?", "highlight": ["ob", "hat"]}
+        ],
+        "blocks": [
+          {"type": "transform", "before": "Kommt er?", "after": "Ich weiß nicht, ob er kommt.", "label_en": "A yes/no question needs ob"}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here the direct question has no question word. The answer is just yes or no. {de:Kommt er?}", "cue": {"target": "block", "index": 0}},
+            {"say": "Inside a sentence it needs a little word that means whether. {de:Ich weiß nicht, ob er kommt.}", "cue": {"target": "example", "index": 0}},
+            {"say": "This is very useful for polite questions. {de:Wissen Sie, ob der Supermarkt heute offen ist?}", "cue": {"target": "example", "index": 1}},
+            {"say": "And with a friend. {de:Weißt du, ob Anna Zeit hat?}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: I don't know whether he is coming?", "expected": ["Ich weiß nicht, ob er kommt."], "hint_en": "Use the word for whether; the verb goes last."}
+          ]
+        }
+      },
+      {
+        "title": "Polite openers and the question mark",
+        "explanation_en": "These openers start an indirect question. The whole sentence ends with a question mark only when the opener is a question (Wissen Sie, ...?). After Ich weiß nicht or Ich möchte wissen it ends with a full stop.",
+        "examples": [
+          {"de": "Wissen Sie, wo die Apotheke ist?", "en": "Do you know where the pharmacy is?", "highlight": ["wo", "ist"]},
+          {"de": "Ich möchte wissen, wo die Apotheke ist.", "en": "I would like to know where the pharmacy is.", "highlight": ["wo", "ist"]}
+        ],
+        "blocks": [
+          {"type": "vocab_grid", "title_en": "Openers", "items": [
+            {"de": "Können Sie mir sagen, ...?", "en": "Can you tell me ...?", "picture": "speaking_head"},
+            {"de": "Wissen Sie, ...?", "en": "Do you know ...? (formal)", "picture": "person_tipping_hand"},
+            {"de": "Weißt du, ...?", "en": "Do you know ...? (friend)", "picture": "thinking_face"},
+            {"de": "Ich weiß nicht, ...", "en": "I don't know ...", "picture": "person_shrugging"},
+            {"de": "Ich möchte wissen, ...", "en": "I'd like to know ...", "picture": "red_question_mark"}
+          ]},
+          {"type": "callout", "tone": "tip", "text_en": "Question mark only if the opener is a question. Ich weiß nicht, wo die Apotheke ist. ends with a full stop."}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are five openers. The first three are questions, the last two are statements.", "cue": {"target": "block", "index": 0}},
+            {"say": "This one is a question, so your voice asks. {de:Wissen Sie, wo die Apotheke ist?}", "cue": {"target": "example", "index": 0}},
+            {"say": "This one is a statement, so it ends with a full stop. {de:Ich möchte wissen, wo die Apotheke ist.}", "cue": {"target": "example", "index": 1}},
+            {"say": "Either way, the verb of the inside question goes last.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "Ask politely: Do you know where the pharmacy is?", "expected": ["Wissen Sie, wo die Apotheke ist?", "Können Sie mir sagen, wo die Apotheke ist?"]}
+          ]
+        }
+      },
+      {
+        "title": "Separable verbs and modals at the end",
+        "explanation_en": "A separable verb comes back together at the end of the indirect question: wann der Zug ankommt. With a modal verb, the infinitive comes first and the modal is the very last word: wo man Fahrkarten kaufen kann.",
+        "examples": [
+          {"de": "Wissen Sie, wann der Zug ankommt?", "en": "Do you know when the train arrives?", "highlight": ["ankommt"]},
+          {"de": "Weißt du, wo man Fahrkarten kaufen kann?", "en": "Do you know where you can buy tickets?", "highlight": ["kaufen", "kann"]},
+          {"de": "Können Sie mir sagen, ob ich hier parken darf?", "en": "Can you tell me if I'm allowed to park here?", "highlight": ["ob", "parken", "darf"]}
+        ],
+        "blocks": [
+          {"type": "transform", "before": "Wann kommt der Zug an?", "after": "Wissen Sie, wann der Zug ankommt?", "label_en": "The separable verb joins up at the end"},
+          {"type": "word_order", "tokens": [
+            {"text": "Weißt du,", "role": "other"},
+            {"text": "wo", "role": "question_word"},
+            {"text": "man", "role": "subject"},
+            {"text": "Fahrkarten", "role": "object"},
+            {"text": "kaufen", "role": "verb_part"},
+            {"text": "kann?", "role": "verb"}
+          ], "highlight_position": 6, "caption_en": "The modal kann is the very last word."}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "In a direct question the prefix of a separable verb sits at the end. Inside a longer sentence the verb comes back together. {de:Wann kommt der Zug an? Wissen Sie, wann der Zug ankommt?}", "cue": {"target": "block", "index": 0}},
+            {"say": "Listen once more. {de:Wissen Sie, wann der Zug ankommt?}", "cue": {"target": "example", "index": 0}},
+            {"say": "With a modal verb, the modal is the very last word. {de:Weißt du, wo man Fahrkarten kaufen kann?}", "cue": {"target": "block", "index": 1}},
+            {"say": "Read the example again. {de:Weißt du, wo man Fahrkarten kaufen kann?}", "cue": {"target": "example", "index": 1}},
+            {"say": "And with whether. {de:Können Sie mir sagen, ob ich hier parken darf?}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "Ask politely: Do you know when the train arrives?", "expected": ["Wissen Sie, wann der Zug ankommt?", "Können Sie mir sagen, wann der Zug ankommt?"], "hint_en": "The separable verb stays in one piece at the end."}
+          ]
+        }
+      },
+      {
+        "title": "ob is not wenn",
+        "explanation_en": "English if has two jobs. If it means whether, an open yes/no question, German uses ob. If it means a condition, German uses wenn. Test it: if you can say whether in English, use ob.",
+        "examples": [
+          {"de": "Ich frage Anna, ob sie Zeit hat.", "en": "I'll ask Anna if she has time.", "highlight": ["ob"]},
+          {"de": "Wenn sie Zeit hat, kommt sie mit.", "en": "If she has time, she'll come along.", "highlight": ["Wenn"]}
+        ],
+        "blocks": [
+          {"type": "contrast_pair", "wrong": {"de": "Ich weiß nicht, wenn er kommt.", "en": null}, "right": {"de": "Ich weiß nicht, ob er kommt.", "en": "I don't know whether he is coming."}, "note_en": "An open yes/no question takes ob, not wenn."},
+          {"type": "callout", "tone": "memory_trick", "text_en": "Can you say whether in English? Then use ob."}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "English uses one word, if, for two different ideas. First, an open question. Does she have time or not? {de:Ich frage Anna, ob sie Zeit hat.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Second, a condition. {de:Wenn sie Zeit hat, kommt sie mit.}", "cue": {"target": "example", "index": 1}},
+            {"say": "So this sentence is wrong. You can say whether in English, so German needs the little question word. {de:Ich weiß nicht, ob er kommt.}", "cue": {"target": "block", "index": 0}},
+            {"say": "Here's a quick test to remember it.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: I'll ask Anna if she has time?", "expected": ["Ich frage Anna, ob sie Zeit hat."], "hint_en": "Here if means whether."}
+          ]
+        }
+      },
+      {
+        "title": "At the station",
+        "explanation_en": "A traveller asks at the information desk. Notice how every question is polite: the question goes inside Können Sie mir sagen or Wissen Sie, and the verb goes to the end.",
+        "examples": [
+          {"de": "Entschuldigung, können Sie mir sagen, wann der nächste Zug nach Köln fährt?", "en": "Excuse me, can you tell me when the next train to Cologne leaves?", "highlight": ["wann", "fährt"]},
+          {"de": "Wissen Sie auch, ob der Zug pünktlich ist?", "en": "Do you also know if the train is on time?", "highlight": ["ob", "ist"]}
+        ],
+        "say_it": "Können Sie mir sagen, wo ich eine Fahrkarte kaufen kann?",
+        "blocks": [
+          {"type": "dialogue", "title_en": "At the information desk", "lines": [
+            {"speaker": "Frau Berg", "voice": "female", "avatar": "woman", "de": "Entschuldigung, können Sie mir sagen, wann der nächste Zug nach Köln fährt?", "en": "Excuse me, can you tell me when the next train to Cologne leaves?", "highlight": ["wann", "fährt"]},
+            {"speaker": "Herr Wolf", "voice": "male", "avatar": "man", "de": "Der nächste Zug fährt um zehn Uhr fünfzehn.", "en": "The next train leaves at ten fifteen.", "highlight": []},
+            {"speaker": "Frau Berg", "voice": "female", "avatar": "woman", "de": "Wissen Sie auch, ob der Zug pünktlich ist?", "en": "Do you also know if the train is on time?", "highlight": ["ob", "ist"]},
+            {"speaker": "Herr Wolf", "voice": "male", "avatar": "man", "de": "Ja, heute ist er pünktlich. Er fährt von Gleis drei.", "en": "Yes, today it's on time. It leaves from platform three.", "highlight": []},
+            {"speaker": "Frau Berg", "voice": "female", "avatar": "woman", "de": "Und können Sie mir sagen, wo ich eine Fahrkarte kaufen kann?", "en": "And can you tell me where I can buy a ticket?", "highlight": ["wo", "kann"]},
+            {"speaker": "Herr Wolf", "voice": "male", "avatar": "man", "de": "Dort drüben am Automaten.", "en": "Over there at the machine.", "highlight": []},
+            {"speaker": "Frau Berg", "voice": "female", "avatar": "woman", "de": "Vielen Dank!", "en": "Thank you very much!", "highlight": []},
+            {"speaker": "Herr Wolf", "voice": "male", "avatar": "man", "de": "Gern. Gute Reise!", "en": "You're welcome. Have a good trip!", "highlight": []}
+          ]}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Frau Berg is at the information desk. She starts politely. {de:Entschuldigung, können Sie mir sagen, wann der nächste Zug nach Köln fährt?}", "cue": {"target": "example", "index": 0}},
+            {"say": "The answer comes straight away. {de:Der nächste Zug fährt um zehn Uhr fünfzehn.}", "cue": {"target": "block", "index": 0}},
+            {"say": "Then a yes or no question, so she uses the word for whether. {de:Wissen Sie auch, ob der Zug pünktlich ist?}", "cue": {"target": "example", "index": 1}},
+            {"say": "Finally she asks where to buy a ticket. Say it with her. {de:Können Sie mir sagen, wo ich eine Fahrkarte kaufen kann?}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "Ask politely: Can you tell me where I can buy a ticket?", "expected": ["Können Sie mir sagen, wo ich eine Fahrkarte kaufen kann?", "Wissen Sie, wo ich eine Fahrkarte kaufen kann?"]},
+            {"question": "Ask politely: Do you know if the train is on time?", "expected": ["Wissen Sie, ob der Zug pünktlich ist?", "Können Sie mir sagen, ob der Zug pünktlich ist?"]}
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: the verb stays in position 2, wenn instead of ob, and a separable verb that is split at the end.",
+        "examples": [
+          {"de": "Können Sie mir sagen, wo der Bahnhof ist?", "en": "Can you tell me where the station is?", "highlight": ["ist"]}
+        ],
+        "say_it": "Ich weiß nicht, ob er kommt.",
+        "blocks": [
+          {"type": "contrast_pair", "wrong": {"de": "Können Sie mir sagen, wo ist der Bahnhof?", "en": null}, "right": {"de": "Können Sie mir sagen, wo der Bahnhof ist?", "en": "Can you tell me where the station is?"}, "note_en": "In an indirect question the verb goes to the end."},
+          {"type": "contrast_pair", "wrong": {"de": "Ich weiß nicht, kommt er.", "en": null}, "right": {"de": "Ich weiß nicht, ob er kommt.", "en": "I don't know whether he is coming."}, "note_en": "A yes/no question needs ob inside another sentence."},
+          {"type": "contrast_pair", "wrong": {"de": "Wissen Sie, wann der Zug kommt an?", "en": null}, "right": {"de": "Wissen Sie, wann der Zug ankommt?", "en": "Do you know when the train arrives?"}, "note_en": "At the end a separable verb stays in one piece."}
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Three traps to avoid. First, don't leave the verb in position two. Push it to the end. {de:Können Sie mir sagen, wo der Bahnhof ist?}", "cue": {"target": "example", "index": 0}},
+            {"say": "Look at the first pair again. The verb moves behind the subject.", "cue": {"target": "block", "index": 0}},
+            {"say": "Second, a yes or no question needs the word for whether. {de:Ich weiß nicht, ob er kommt.}", "cue": {"target": "block", "index": 1}},
+            {"say": "Third, a separable verb stays in one piece at the end. {de:Wissen Sie, wann der Zug ankommt?}", "cue": {"target": "block", "index": 2}},
+            {"say": "Say it aloud. {de:Ich weiß nicht, ob er kommt.}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "Ask politely: Can you tell me where the station is?", "expected": ["Können Sie mir sagen, wo der Bahnhof ist?"]},
+            {"question": "How do you say: I don't know whether he is coming?", "expected": ["Ich weiß nicht, ob er kommt."]}
+          ]
+        }
+      }
+    ]
+  },
+  "exercises": [
+    {"exercise_id": "ex-a2-ob-01-01", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "fill_blank", "prompt_en": "Fill in the gap. The direct question was: Kommt er?", "prompt_de": "Ich weiß nicht, ___ er kommt.", "expected": ["Ich weiß nicht, ob er kommt."], "wrong_answers": ["Ich weiß nicht, wenn er kommt."], "hint_en": "A yes/no question inside a sentence.", "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-02", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "fill_blank", "prompt_en": "Fill in the gap with the verb sein.", "prompt_de": "Können Sie mir sagen, wo der Bahnhof ___?", "expected": ["Können Sie mir sagen, wo der Bahnhof ist?"], "wrong_answers": ["Können Sie mir sagen, wo der Bahnhof sind?"], "hint_en": "der Bahnhof is singular.", "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-03", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "fill_blank", "prompt_en": "Fill in the gap with the question word for when.", "prompt_de": "Weißt du, ___ der Zug fährt?", "expected": ["Weißt du, wann der Zug fährt?"], "wrong_answers": ["Weißt du, wenn der Zug fährt?"], "hint_en": "Keep the question word of the direct question.", "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-04", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "fill_blank", "prompt_en": "Fill in the gap. The direct question was: Ist die Apotheke offen?", "prompt_de": "Wissen Sie, ___ die Apotheke offen ist?", "expected": ["Wissen Sie, ob die Apotheke offen ist?"], "wrong_answers": ["Wissen Sie, wenn die Apotheke offen ist?"], "hint_en": "A yes/no question takes ob.", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-05", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "fill_blank", "prompt_en": "Fill in the gap with ankommen in the right form.", "prompt_de": "Wissen Sie, wann der Zug ___?", "expected": ["Wissen Sie, wann der Zug ankommt?"], "wrong_answers": ["Wissen Sie, wann der Zug kommt an?"], "hint_en": "At the end the separable verb stays in one piece.", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-06", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "multiple_choice", "prompt_en": "Which sentence is correct?", "choices": ["Können Sie mir sagen, wo die Apotheke ist?", "Können Sie mir sagen, wo ist die Apotheke?", "Können Sie mir sagen, die Apotheke wo ist?"], "expected": ["Können Sie mir sagen, wo die Apotheke ist?"], "wrong_answers": ["Können Sie mir sagen, wo ist die Apotheke?"], "hint_en": "Question word, subject, verb at the end.", "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-07", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "multiple_choice", "prompt_en": "Which word fits the gap?", "prompt_de": "Ich frage Tom, ___ er Zeit hat.", "choices": ["ob", "wenn", "wo"], "expected": ["ob"], "wrong_answers": ["wenn"], "hint_en": "Here if means whether.", "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-08", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "multiple_choice", "prompt_en": "Make an indirect question from: Ist der Supermarkt heute offen?", "prompt_de": "Wissen Sie, ...", "choices": ["Wissen Sie, ob der Supermarkt heute offen ist?", "Wissen Sie, ob ist der Supermarkt heute offen?", "Wissen Sie, wenn der Supermarkt heute offen ist?"], "expected": ["Wissen Sie, ob der Supermarkt heute offen ist?"], "wrong_answers": ["Wissen Sie, wenn der Supermarkt heute offen ist?"], "hint_en": "ob, and the verb at the end.", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-09", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "reorder", "prompt_en": "Put the words in order, starting with Weißt du: Weißt du / fährt / wann / der Zug", "expected": ["Weißt du, wann der Zug fährt?"], "wrong_answers": ["Weißt du, wann fährt der Zug?"], "hint_en": "The verb goes to the end.", "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-10", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "reorder", "prompt_en": "Put the words in order, starting with Ich weiß nicht: Ich weiß nicht / kommt / ob / heute / er", "expected": ["Ich weiß nicht, ob er heute kommt."], "wrong_answers": ["Ich weiß nicht, ob kommt er heute.", "Ich weiß nicht, ob er kommt heute."], "hint_en": "ob, subject, time, verb at the end.", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-11", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "translate", "prompt_en": "Translate: I don't know where the station is.", "expected": ["Ich weiß nicht, wo der Bahnhof ist."], "wrong_answers": ["Ich weiß nicht, wo ist der Bahnhof."], "hint_en": "The verb goes to the end.", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-12", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "translate", "prompt_en": "Translate (ask a friend): Do you know if Anna is coming?", "expected": ["Weißt du, ob Anna kommt?"], "wrong_answers": ["Weißt du, wenn Anna kommt?", "Weißt du, ob kommt Anna?"], "hint_en": "if means whether here.", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-13", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "write", "type": "translate", "prompt_en": "Translate (formal): Can you tell me how much the ticket costs?", "expected": ["Können Sie mir sagen, was die Fahrkarte kostet?", "Können Sie mir sagen, wie viel die Fahrkarte kostet?"], "wrong_answers": ["Können Sie mir sagen, was kostet die Fahrkarte?"], "hint_en": "Question word, subject, verb at the end.", "difficulty": 3},
+    {"exercise_id": "ex-a2-ob-01-14", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "listen", "type": "dictation", "prompt_en": "Listen and write the sentence.", "audio_de": "Können Sie mir sagen, wo der Bahnhof ist?", "expected": ["Können Sie mir sagen, wo der Bahnhof ist?"], "wrong_answers": ["Können Sie mir sagen, wo ist der Bahnhof?"], "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-15", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "listen", "type": "multiple_choice", "prompt_en": "Listen. What does the woman want to know?", "audio_de": "Entschuldigung, wissen Sie, wo die Apotheke ist?", "choices": ["wo die Apotheke ist", "ob die Apotheke offen ist", "wann die Apotheke öffnet"], "expected": ["wo die Apotheke ist"], "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-16", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "listen", "type": "multiple_choice", "prompt_en": "Listen. What does Tom not know?", "audio_de": "Der Zug fährt um acht Uhr, aber ich weiß nicht, ob er pünktlich ist.", "choices": ["ob der Zug pünktlich ist", "wann der Zug fährt", "wo der Zug fährt"], "expected": ["ob der Zug pünktlich ist"], "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-17", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "listen", "type": "multiple_choice", "prompt_en": "Listen to the dialogue. How much does a ticket for the museum cost?", "choices": ["zwölf Euro", "zehn Euro", "zwanzig Euro"], "expected": ["zwölf Euro"], "difficulty": 2, "blocks": [
+      {"type": "dialogue", "title_en": "At the hotel reception", "lines": [
+        {"speaker": "Herr Kaya", "voice": "male", "avatar": "man", "de": "Können Sie mir sagen, wann das Museum öffnet?", "en": "Can you tell me when the museum opens?", "highlight": ["wann", "öffnet"]},
+        {"speaker": "Frau Roth", "voice": "female", "avatar": "woman", "de": "Das Museum öffnet um zehn Uhr.", "en": "The museum opens at ten.", "highlight": []},
+        {"speaker": "Herr Kaya", "voice": "male", "avatar": "man", "de": "Und wissen Sie, ob man dort Tickets kaufen kann?", "en": "And do you know if you can buy tickets there?", "highlight": ["ob", "kann"]},
+        {"speaker": "Frau Roth", "voice": "female", "avatar": "woman", "de": "Ja, an der Kasse. Ein Ticket kostet zwölf Euro.", "en": "Yes, at the ticket desk. A ticket costs twelve euros.", "highlight": []}
+      ]}
+    ]},
+    {"exercise_id": "ex-a2-ob-01-18", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "speak", "type": "read_aloud", "prompt_en": "Read the sentence aloud.", "prompt_de": "Ich weiß nicht, ob er kommt.", "expected": ["Ich weiß nicht, ob er kommt."], "wrong_answers": ["Ich weiß nicht, wenn er kommt."], "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-19", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "speak", "type": "read_aloud", "prompt_en": "Read the sentence aloud.", "prompt_de": "Weißt du, wann der Zug fährt?", "expected": ["Weißt du, wann der Zug fährt?"], "wrong_answers": ["Weißt du, wann fährt der Zug?"], "difficulty": 1},
+    {"exercise_id": "ex-a2-ob-01-20", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "speak", "type": "read_aloud", "prompt_en": "Read the sentence aloud.", "prompt_de": "Wissen Sie, wo man Fahrkarten kaufen kann?", "expected": ["Wissen Sie, wo man Fahrkarten kaufen kann?"], "wrong_answers": ["Wissen Sie, wo kann man Fahrkarten kaufen?"], "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-21", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "speak", "type": "translate", "prompt_en": "Say politely in German: Can you tell me where the bus stop is?", "expected": ["Können Sie mir sagen, wo die Haltestelle ist?"], "wrong_answers": ["Können Sie mir sagen, wo ist die Haltestelle?"], "hint_en": "The verb goes to the end.", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-22", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "speak", "type": "answer_question", "prompt_en": "A friend asks you. Answer that you don't know when the course starts.", "prompt_de": "Weißt du, wann der Kurs beginnt?", "expected": ["Nein, ich weiß nicht, wann der Kurs beginnt.", "Ich weiß nicht, wann der Kurs beginnt.", "Nein, leider weiß ich nicht, wann der Kurs beginnt."], "wrong_answers": ["Nein, ich weiß nicht, wann beginnt der Kurs."], "accept_rule": "Ich weiß nicht, wann der Kurs beginnt, with beginnt at the end; Nein or leider in front is fine.", "hint_en": "Ich weiß nicht, wann ...", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-23", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "speak", "type": "answer_question", "prompt_en": "A colleague asks you. Say that you don't know if Anna is coming today.", "prompt_de": "Kommt Anna heute?", "expected": ["Ich weiß nicht, ob Anna heute kommt.", "Ich weiß nicht, ob sie heute kommt."], "wrong_answers": ["Ich weiß nicht, wenn Anna heute kommt.", "Ich weiß nicht, ob Anna kommt heute."], "accept_rule": "Ich weiß nicht, ob + Anna or sie + heute + kommt at the end.", "hint_en": "Use ob; kommt goes last.", "difficulty": 2},
+    {"exercise_id": "ex-a2-ob-01-24", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "speak", "type": "describe_picture", "prompt_en": "You are at the station and want to go to Berlin. Ask someone politely when the train leaves. Start with \"Können Sie mir sagen, ...\".", "expected": ["Können Sie mir sagen, wann der Zug nach Berlin fährt?", "Können Sie mir sagen, wann der Zug nach Berlin abfährt?", "Entschuldigung, können Sie mir sagen, wann der Zug nach Berlin fährt?"], "wrong_answers": ["Können Sie mir sagen, wann fährt der Zug nach Berlin?", "Können Sie mir sagen, wann der Zug nach Berlin fährt ab?"], "accept_rule": "Können Sie mir sagen, wann der Zug nach Berlin fährt or abfährt, with the verb at the end.", "hint_en": "wann, then der Zug nach Berlin, then the verb.", "difficulty": 3, "blocks": [
+      {"type": "picture_scene", "pictures": [{"picture": "station", "label_de": null}, {"picture": "train", "label_de": null}, {"picture": "alarm_clock", "label_de": null}, {"picture": "red_question_mark", "label_de": null}], "caption_en": "When does the train to Berlin leave?"}
+    ]},
+    {"exercise_id": "ex-a2-ob-01-25", "lesson_id": "A2-ob-01", "skill_id": "grammar.indirect_questions", "mode": "speak", "type": "roleplay", "prompt_en": "You are new in town. A passer-by offers help. Ask politely whether the post office is open today.", "prompt_de": "Guten Tag! Kann ich Ihnen helfen?", "expected": ["Ja, bitte. Wissen Sie, ob die Post heute offen ist?", "Wissen Sie, ob die Post heute offen ist?", "Können Sie mir sagen, ob die Post heute offen ist?", "Ja, bitte. Können Sie mir sagen, ob die Post heute offen ist?"], "wrong_answers": ["Wissen Sie, wenn die Post heute offen ist?", "Wissen Sie, ob ist die Post heute offen?"], "accept_rule": "A polite opener (Wissen Sie or Können Sie mir sagen), then ob die Post heute offen ist with ist at the end.", "hint_en": "A yes/no question inside a sentence takes ob.", "difficulty": 3}
+  ]
+}
