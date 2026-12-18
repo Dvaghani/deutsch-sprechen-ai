@@ -67,7 +67,7 @@
             {"say": "Now you say it. {de:Könntest du das Fenster öffnen?}", "cue": {"target": "say_it"}}
           ],
           "checks": [
-            {"question": "Ask a friend: Could you open the window?", "expected": ["Könntest du das Fenster öffnen?", "Könntest du bitte das Fenster öffnen?", "Könntest du das Fenster bitte öffnen?"]}
+            {"question": "Ask a friend: Could you open the window?", "expected": ["Könntest du das Fenster öffnen?", "Könntest du bitte das Fenster öffnen?", "Könntest du das Fenster bitte öffnen?", "Könntest du das Fenster aufmachen?", "Könntest du bitte das Fenster aufmachen?"]}
           ]
         }
       },
@@ -106,7 +106,7 @@
           ],
           "checks": [
             {"question": "Order politely: I would like a tea.", "expected": ["Ich hätte gern einen Tee.", "Ich hätte gerne einen Tee.", "Ich möchte einen Tee."]},
-            {"question": "Ask for the bill: We would like the bill.", "expected": ["Wir hätten gern die Rechnung.", "Wir hätten gerne die Rechnung."]}
+            {"question": "Ask for the bill: We would like the bill.", "expected": ["Wir hätten gern die Rechnung.", "Wir hätten gerne die Rechnung.", "Wir möchten die Rechnung.", "Wir möchten bitte die Rechnung."]}
           ]
         }
       },
@@ -144,7 +144,7 @@
             {"say": "In writing, the polite you always starts with a capital letter.", "cue": {"target": "block", "index": 1}}
           ],
           "checks": [
-            {"question": "Ask politely: Would you please close the door?", "expected": ["Würden Sie bitte die Tür schließen?", "Würden Sie die Tür bitte schließen?"]},
+            {"question": "Ask politely: Would you please close the door?", "expected": ["Würden Sie bitte die Tür schließen?", "Würden Sie die Tür bitte schließen?", "Würden Sie bitte die Tür zumachen?"]},
             {"question": "How do you say: I would like to make an appointment?", "expected": ["Ich würde gern einen Termin machen.", "Ich würde gerne einen Termin machen.", "Ich möchte einen Termin machen."]}
           ]
         }
@@ -425,7 +425,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate politely with würden: Would you please close the door?",
-      "expected": ["Würden Sie bitte die Tür schließen?", "Würden Sie die Tür bitte schließen?", "Würdest du bitte die Tür schließen?", "Würdest du die Tür bitte schließen?"],
+      "expected": ["Würden Sie bitte die Tür schließen?", "Würden Sie die Tür bitte schließen?", "Würdest du bitte die Tür schließen?", "Würdest du die Tür bitte schließen?", "Würden Sie bitte die Tür zumachen?", "Würdest du bitte die Tür zumachen?"],
       "wrong_answers": ["Würden Sie bitte die Tür schließt?", "Würden Sie bitte schließen die Tür?"],
       "hint_en": "The infinitive goes to the end.",
       "difficulty": 2
@@ -561,7 +561,7 @@
       "mode": "speak",
       "type": "translate",
       "prompt_en": "Say in German: Could you repeat that, please?",
-      "expected": ["Könnten Sie das bitte wiederholen?", "Könntest du das bitte wiederholen?", "Würden Sie das bitte wiederholen?"],
+      "expected": ["Könnten Sie das bitte wiederholen?", "Könntest du das bitte wiederholen?", "Würden Sie das bitte wiederholen?", "Könnten Sie das wiederholen, bitte?", "Könntest du das wiederholen, bitte?", "Würdest du das bitte wiederholen?"],
       "wrong_answers": ["Konnten Sie das bitte wiederholen?"],
       "hint_en": "wiederholen goes to the end.",
       "difficulty": 2
@@ -622,7 +622,7 @@
       "mode": "write",
       "type": "reorder",
       "prompt_en": "Put the words in order: gern / ich / einen / hätte / Tee",
-      "expected": ["Ich hätte gern einen Tee."],
+      "expected": ["Ich hätte gern einen Tee.", "Einen Tee hätte ich gern.", "Gern hätte ich einen Tee."],
       "wrong_answers": ["Ich gern hätte einen Tee."],
       "hint_en": "The verb comes second.",
       "difficulty": 1

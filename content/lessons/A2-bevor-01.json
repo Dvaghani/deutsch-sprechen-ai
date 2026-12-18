@@ -88,7 +88,7 @@
             {"say": "One more. {de:Bevor wir essen, waschen wir uns die Hände.}", "cue": {"target": "example", "index": 1}}
           ],
           "checks": [
-            {"question": "How do you say: Before I have breakfast, I take a shower?", "expected": ["Bevor ich frühstücke, dusche ich."], "hint_en": "Verb, then subject after the comma."}
+            {"question": "How do you say: Before I have breakfast, I take a shower?", "expected": ["Bevor ich frühstücke, dusche ich.", "Ich dusche, bevor ich frühstücke."], "hint_en": "Verb, then subject after the comma."}
           ]
         }
       },
@@ -132,7 +132,7 @@
             {"say": "Never put the long word in front of a noun.", "cue": {"target": "block", "index": 1}}
           ],
           "checks": [
-            {"question": "How do you say: Before the meal I wash my hands?", "expected": ["Vor dem Essen wasche ich mir die Hände.", "Ich wasche mir vor dem Essen die Hände."], "hint_en": "A noun follows, so use vor."}
+            {"question": "How do you say: Before the meal I wash my hands?", "expected": ["Vor dem Essen wasche ich mir die Hände.", "Ich wasche mir vor dem Essen die Hände.", "Ich wasche mir die Hände vor dem Essen."], "hint_en": "A noun follows, so use vor."}
           ]
         }
       },
@@ -214,7 +214,7 @@
             {"say": "Now you say it. {de:Bevor ich zur Arbeit fahre, dusche ich.}", "cue": {"target": "say_it"}}
           ],
           "checks": [
-            {"question": "How do you say: Before I go to work, I take a shower?", "expected": ["Bevor ich zur Arbeit fahre, dusche ich.", "Bevor ich zur Arbeit gehe, dusche ich.", "Ich dusche, bevor ich zur Arbeit fahre."]},
+            {"question": "How do you say: Before I go to work, I take a shower?", "expected": ["Bevor ich zur Arbeit fahre, dusche ich.", "Bevor ich zur Arbeit gehe, dusche ich.", "Ich dusche, bevor ich zur Arbeit fahre.", "Ich dusche, bevor ich zur Arbeit gehe."]},
             {"question": "How do you say: While I'm shopping, you cook?", "expected": ["Während ich einkaufe, kochst du.", "Du kochst, während ich einkaufe."]}
           ]
         }
@@ -241,7 +241,7 @@
           ],
           "checks": [
             {"question": "How do you say: While I watch TV, I eat?", "expected": ["Während ich fernsehe, esse ich.", "Ich esse, während ich fernsehe."]},
-            {"question": "How do you say: Before the meal I wash my hands?", "expected": ["Vor dem Essen wasche ich mir die Hände.", "Ich wasche mir vor dem Essen die Hände."]}
+            {"question": "How do you say: Before the meal I wash my hands?", "expected": ["Vor dem Essen wasche ich mir die Hände.", "Ich wasche mir vor dem Essen die Hände.", "Ich wasche mir die Hände vor dem Essen."]}
           ]
         }
       }
@@ -256,8 +256,8 @@
     {"exercise_id": "ex-a2-bevor-01-06", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "multiple_choice", "prompt_en": "Which sentence is correct?", "choices": ["Bevor ich esse, wasche ich mir die Hände.", "Bevor ich esse, ich wasche mir die Hände.", "Bevor esse ich, wasche ich mir die Hände."], "expected": ["Bevor ich esse, wasche ich mir die Hände."], "wrong_answers": ["Bevor ich esse, ich wasche mir die Hände."], "hint_en": "Verb at the end of the bevor clause, then the main verb.", "difficulty": 2},
     {"exercise_id": "ex-a2-bevor-01-07", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "multiple_choice", "prompt_en": "Which word fits the gap?", "prompt_de": "___ der Arbeit trinke ich einen Kaffee.", "choices": ["Vor", "Bevor", "Wenn"], "expected": ["Vor"], "wrong_answers": ["Bevor"], "hint_en": "A noun follows.", "difficulty": 1},
     {"exercise_id": "ex-a2-bevor-01-08", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "multiple_choice", "prompt_en": "Which word fits the gap? The two things happen at the same time.", "prompt_de": "Er liest Zeitung, ___ sie frühstückt.", "choices": ["während", "bevor", "vor"], "expected": ["während"], "wrong_answers": ["vor"], "hint_en": "while = während.", "difficulty": 1},
-    {"exercise_id": "ex-a2-bevor-01-09", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "reorder", "prompt_en": "Put the words in order, starting with Bevor: Bevor / frühstücke / ich / dusche / ich", "expected": ["Bevor ich frühstücke, dusche ich."], "wrong_answers": ["Bevor ich frühstücke, ich dusche.", "Bevor frühstücke ich, dusche ich."], "hint_en": "frühstücke at the end of the bevor clause, dusche right after the comma.", "difficulty": 2},
-    {"exercise_id": "ex-a2-bevor-01-10", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "reorder", "prompt_en": "Put the words in order, starting with Während: Während / koche / ich / hört / er / Musik", "expected": ["Während ich koche, hört er Musik."], "wrong_answers": ["Während ich koche, er hört Musik.", "Während koche ich, hört er Musik."], "hint_en": "koche at the end of the während clause, hört right after the comma.", "difficulty": 2},
+    {"exercise_id": "ex-a2-bevor-01-09", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "reorder", "prompt_en": "Put the words in order, starting with Bevor: Bevor / frühstücke / ich / dusche / ich", "expected": ["Bevor ich frühstücke, dusche ich.", "Bevor ich dusche, frühstücke ich."], "wrong_answers": ["Bevor ich frühstücke, ich dusche.", "Bevor frühstücke ich, dusche ich."], "hint_en": "frühstücke at the end of the bevor clause, dusche right after the comma.", "difficulty": 2},
+    {"exercise_id": "ex-a2-bevor-01-10", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "reorder", "prompt_en": "Put the words in order, starting with Während: Während / koche / ich / hört / er / Musik", "expected": ["Während ich koche, hört er Musik.", "Während er Musik hört, koche ich."], "wrong_answers": ["Während ich koche, er hört Musik.", "Während koche ich, hört er Musik."], "hint_en": "koche at the end of the während clause, hört right after the comma.", "difficulty": 2},
     {"exercise_id": "ex-a2-bevor-01-11", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "translate", "prompt_en": "Translate: I read before I go to bed.", "expected": ["Ich lese, bevor ich ins Bett gehe.", "Bevor ich ins Bett gehe, lese ich."], "wrong_answers": ["Ich lese, bevor ich gehe ins Bett.", "Ich lese, vor ich ins Bett gehe."], "hint_en": "The verb of the bevor clause goes to the end.", "difficulty": 2},
     {"exercise_id": "ex-a2-bevor-01-12", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "translate", "prompt_en": "Translate: Before breakfast I take a shower.", "expected": ["Vor dem Frühstück dusche ich.", "Ich dusche vor dem Frühstück."], "wrong_answers": ["Bevor dem Frühstück dusche ich.", "Vor dem Frühstück ich dusche."], "hint_en": "A noun follows: vor + dative.", "difficulty": 2},
     {"exercise_id": "ex-a2-bevor-01-13", "lesson_id": "A2-bevor-01", "skill_id": "grammar.bevor_waehrend", "mode": "write", "type": "translate", "prompt_en": "Translate: While the children watch TV, I tidy up the kitchen.", "expected": ["Während die Kinder fernsehen, räume ich die Küche auf.", "Ich räume die Küche auf, während die Kinder fernsehen."], "wrong_answers": ["Während die Kinder sehen fern, räume ich die Küche auf.", "Während die Kinder fernsehen, ich räume die Küche auf."], "hint_en": "fernsehen stays together at the end of the während clause.", "difficulty": 3},

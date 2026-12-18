@@ -562,7 +562,8 @@
             {
               "question": "How do you write: I came at eight o'clock?",
               "expected": [
-                "Ich kam um acht Uhr."
+                "Ich kam um acht Uhr.",
+                "Um acht Uhr kam ich."
               ],
               "hint_en": "No ending for I."
             }
@@ -705,7 +706,7 @@
           ],
           "checks": [
             {
-              "question": "How do you write: We thought of you?",
+              "question": "How do you write to a friend: We thought of you?",
               "expected": [
                 "Wir dachten an dich."
               ],
@@ -1415,7 +1416,7 @@
       "skill_id": "grammar.praeteritum_regular_strong",
       "mode": "write",
       "type": "fill_blank",
-      "prompt_en": "Fill in both gaps with the Präteritum of aufstehen.",
+      "prompt_en": "Fill in both gaps with the Präteritum of aufstehen. The sentence is about one woman.",
       "prompt_de": "Sie ___ um sieben Uhr ___.",
       "expected": [
         "Sie stand um sieben Uhr auf."
@@ -1712,7 +1713,8 @@
       "type": "translate",
       "prompt_en": "Say in German, story style: We watched a film and ate pizza.",
       "expected": [
-        "Wir sahen einen Film und aßen Pizza."
+        "Wir sahen einen Film und aßen Pizza.",
+        "Wir sahen einen Film und aßen eine Pizza."
       ],
       "wrong_answers": [
         "Wir sehten einen Film und essten Pizza.",

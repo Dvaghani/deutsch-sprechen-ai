@@ -103,7 +103,8 @@
             {
               "question": "How do you say: She travelled to Berlin?",
               "expected": [
-                "Sie ist nach Berlin gefahren."
+                "Sie ist nach Berlin gefahren.",
+                "Sie ist nach Berlin gereist."
               ],
               "hint_en": "A trip from A to B."
             }
@@ -240,7 +241,7 @@
           ],
           "checks": [
             {
-              "question": "How do you say: We moved to Hamburg?",
+              "question": "How do you say with umziehen: We moved to Hamburg?",
               "expected": [
                 "Wir sind nach Hamburg umgezogen."
               ],
@@ -848,7 +849,8 @@
             {
               "question": "How do you say: I took the train to the lake?",
               "expected": [
-                "Ich bin mit dem Zug an den See gefahren."
+                "Ich bin mit dem Zug an den See gefahren.",
+                "Ich bin mit dem Zug zum See gefahren."
               ],
               "hint_en": "A trip from A to B."
             },
@@ -953,7 +955,7 @@
               "hint_en": "Change of place."
             },
             {
-              "question": "How do you say: I picked you up?",
+              "question": "How do you tell a friend: I picked you up?",
               "expected": [
                 "Ich habe dich abgeholt."
               ],
@@ -1212,7 +1214,8 @@
       "prompt_en": "Fill in the gap with the right form of haben or sein.",
       "prompt_de": "Sie ___ Ärztin geworden.",
       "expected": [
-        "Sie ist Ärztin geworden."
+        "Sie ist Ärztin geworden.",
+        "Sie sind Ärztin geworden."
       ],
       "wrong_answers": [
         "Sie hat Ärztin geworden."
@@ -1289,7 +1292,7 @@
       "skill_id": "grammar.perfekt_haben_sein",
       "mode": "write",
       "type": "translate",
-      "prompt_en": "Translate: We moved to Hamburg.",
+      "prompt_en": "Translate with umziehen: We moved to Hamburg.",
       "expected": [
         "Wir sind nach Hamburg umgezogen."
       ],
@@ -1306,7 +1309,7 @@
       "skill_id": "grammar.perfekt_haben_sein",
       "mode": "write",
       "type": "translate",
-      "prompt_en": "Translate: I picked you up at the station.",
+      "prompt_en": "Translate: I picked you up at the station. (to a friend)",
       "expected": [
         "Ich habe dich am Bahnhof abgeholt.",
         "Ich habe dich vom Bahnhof abgeholt."
@@ -1649,7 +1652,8 @@
       "expected": [
         "Er hat gestern den Zug verpasst.",
         "Gestern hat er den Zug verpasst.",
-        "Er hat den Zug gestern verpasst."
+        "Er hat den Zug gestern verpasst.",
+        "Den Zug hat er gestern verpasst."
       ],
       "wrong_answers": [
         "Er hat verpasst gestern den Zug.",

@@ -88,7 +88,8 @@
             {
               "question": "How do you say: He opened the door?",
               "expected": [
-                "Er hat die Tür aufgemacht."
+                "Er hat die Tür aufgemacht.",
+                "Er hat die Tür geöffnet."
               ],
               "hint_en": "The prefix of this separable verb stays in front of the extra syllable."
             }
@@ -97,7 +98,7 @@
       },
       {
         "title": "Regular verbs: -t or -et",
-        "explanation_en": "Regular verbs keep their stem and take ge- + stem + -t. When the stem ends in -t or -d, or in a consonant + n like öffn-, add -et so you can say it: warten becomes gewartet, antworten becomes geantwortet, öffnen becomes geöffnet.",
+        "explanation_en": "Regular verbs keep their stem and take ge- + stem + -t. When the stem ends in -t or -d, or in consonants that are hard to say before -t, like öffn-, add -et so you can say it: warten becomes gewartet, antworten becomes geantwortet, öffnen becomes geöffnet.",
         "examples": [
           {
             "de": "Wir haben lange gewartet.",
@@ -189,7 +190,7 @@
               }
             },
             {
-              "say": "And with a stem that ends in a consonant and n, like the verb for to open. {de:Sie hat das Fenster geöffnet.}",
+              "say": "And it happens when the stem is hard to say before a t, like the verb for to open. {de:Sie hat das Fenster geöffnet.}",
               "cue": {
                 "target": "example",
                 "index": 2
@@ -414,7 +415,7 @@
               "de": "Er hat Blumen gebracht.",
               "en": "He brought flowers."
             },
-            "note_en": "bringen is a mixed verb: new stem bracht, ending -t."
+            "note_en": "bringen is a mixed verb: new stem brach-, ending -t."
           }
         ],
         "narration": {
@@ -457,7 +458,7 @@
           ],
           "checks": [
             {
-              "question": "How do you say: I thought of you?",
+              "question": "How do you tell a friend: I thought of you?",
               "expected": [
                 "Ich habe an dich gedacht."
               ],
@@ -570,7 +571,7 @@
           ],
           "checks": [
             {
-              "question": "How do you say: I called you yesterday?",
+              "question": "How do you tell a friend: I called you yesterday?",
               "expected": [
                 "Ich habe dich gestern angerufen.",
                 "Gestern habe ich dich angerufen."
@@ -580,7 +581,8 @@
             {
               "question": "How do you say: She brought a cake?",
               "expected": [
-                "Sie hat einen Kuchen mitgebracht."
+                "Sie hat einen Kuchen mitgebracht.",
+                "Sie hat einen Kuchen gebracht."
               ],
               "hint_en": "Prefix, extra syllable, then the mixed form of to bring."
             }
@@ -899,7 +901,7 @@
       },
       {
         "title": "Typical mistakes",
-        "explanation_en": "The most common participle mistakes: ge- on a verb with an inseparable prefix or -ieren, ge- in front of a separable prefix, and a regular ending on a mixed verb.",
+        "explanation_en": "The most common participle mistakes: ge- on a verb with an inseparable prefix or -ieren, ge- in front of a separable prefix, and the unchanged stem in a mixed verb.",
         "examples": [
           {
             "de": "Sie hat in Berlin studiert.",
@@ -1556,7 +1558,7 @@
       "skill_id": "grammar.participle_forms",
       "mode": "speak",
       "type": "translate",
-      "prompt_en": "Say in German: I called you yesterday.",
+      "prompt_en": "Say in German: I called you yesterday. (to a friend)",
       "expected": [
         "Ich habe dich gestern angerufen.",
         "Gestern habe ich dich angerufen."
@@ -1623,7 +1625,9 @@
       "prompt_de": "Ist alles fertig für die Party?",
       "expected": [
         "Ja, ich habe alle Freunde eingeladen und Anna hat einen Kuchen mitgebracht.",
-        "Ich habe alle Freunde eingeladen und Anna hat einen Kuchen mitgebracht."
+        "Ich habe alle Freunde eingeladen und Anna hat einen Kuchen mitgebracht.",
+        "Ja, ich habe alle meine Freunde eingeladen und Anna hat einen Kuchen mitgebracht.",
+        "Ich habe alle meine Freunde eingeladen und Anna hat einen Kuchen mitgebracht."
       ],
       "wrong_answers": [
         "Ja, ich habe alle Freunde geeinladen und Anna hat einen Kuchen mitgebringt."
@@ -1640,7 +1644,8 @@
       "type": "reorder",
       "prompt_en": "Put the words in order: hat / Lisa / einen Kuchen / gebacken",
       "expected": [
-        "Lisa hat einen Kuchen gebacken."
+        "Lisa hat einen Kuchen gebacken.",
+        "Einen Kuchen hat Lisa gebacken."
       ],
       "wrong_answers": [
         "Lisa hat gebacken einen Kuchen."
@@ -1657,7 +1662,8 @@
       "prompt_en": "Put the words in order: ich / dich / habe / gestern / angerufen",
       "expected": [
         "Ich habe dich gestern angerufen.",
-        "Gestern habe ich dich angerufen."
+        "Gestern habe ich dich angerufen.",
+        "Dich habe ich gestern angerufen."
       ],
       "wrong_answers": [
         "Ich habe angerufen dich gestern.",

@@ -54,12 +54,12 @@
           "checks": [
             {
               "question": "How do you say: I am going for a walk although it is raining?",
-              "expected": ["Ich gehe spazieren, obwohl es regnet."],
+              "expected": ["Ich gehe spazieren, obwohl es regnet.", "Obwohl es regnet, gehe ich spazieren."],
               "hint_en": "The verb for to rain is the last word."
             },
             {
               "question": "How do you say: He is working although he is ill?",
-              "expected": ["Er arbeitet, obwohl er krank ist."],
+              "expected": ["Er arbeitet, obwohl er krank ist.", "Obwohl er krank ist, arbeitet er."],
               "hint_en": "The verb for to be goes to the end."
             }
           ]
@@ -133,7 +133,7 @@
         "title": "Two verbs in an obwohl clause",
         "explanation_en": "With a modal verb or the Perfekt, the conjugated verb is the last word of the obwohl clause: obwohl ich früh aufstehen muss, obwohl sie wenig gelernt hat. A separable verb stays in one piece: obwohl der Film erst spät anfängt.",
         "examples": [
-          {"de": "Ich sehe noch einen Film, obwohl ich früh aufstehen muss.", "en": "I am still watching a film although I have to get up early.", "highlight": ["aufstehen", "muss"]},
+          {"de": "Ich sehe noch einen Film, obwohl ich früh aufstehen muss.", "en": "I am watching one more film although I have to get up early.", "highlight": ["aufstehen", "muss"]},
           {"de": "Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat.", "en": "She passed the exam although she studied little.", "highlight": ["gelernt", "hat"]},
           {"de": "Wir gehen ins Kino, obwohl der Film erst spät anfängt.", "en": "We are going to the cinema although the film only starts late.", "highlight": ["anfängt"]}
         ],
@@ -177,13 +177,13 @@
           ],
           "checks": [
             {
-              "question": "How do you say: I am still watching a film although I have to get up early?",
-              "expected": ["Ich sehe noch einen Film, obwohl ich früh aufstehen muss."],
+              "question": "How do you say: I am watching one more film although I have to get up early?",
+              "expected": ["Ich sehe noch einen Film, obwohl ich früh aufstehen muss.", "Obwohl ich früh aufstehen muss, sehe ich noch einen Film."],
               "hint_en": "The modal verb is the last word."
             },
             {
               "question": "How do you say: She passed the exam although she studied little?",
-              "expected": ["Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat."],
+              "expected": ["Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat.", "Obwohl sie wenig gelernt hat, hat sie die Prüfung bestanden."],
               "hint_en": "The helper verb comes after the participle."
             }
           ]
@@ -306,12 +306,12 @@
           "checks": [
             {
               "question": "How do you say: I am going to work although I am ill?",
-              "expected": ["Ich gehe zur Arbeit, obwohl ich krank bin."],
+              "expected": ["Ich gehe zur Arbeit, obwohl ich krank bin.", "Obwohl ich krank bin, gehe ich zur Arbeit."],
               "hint_en": "A surprising result."
             },
             {
               "question": "How do you say: I am staying at home because I am ill?",
-              "expected": ["Ich bleibe zu Hause, weil ich krank bin."],
+              "expected": ["Ich bleibe zu Hause, weil ich krank bin.", "Weil ich krank bin, bleibe ich zu Hause."],
               "hint_en": "An expected result."
             }
           ]
@@ -428,7 +428,7 @@
             },
             {
               "question": "How do you say: He is working although he is ill?",
-              "expected": ["Er arbeitet, obwohl er krank ist."],
+              "expected": ["Er arbeitet, obwohl er krank ist.", "Obwohl er krank ist, arbeitet er."],
               "hint_en": "The verb for to be is last."
             }
           ]
@@ -585,7 +585,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: I am going for a walk although it is raining.",
-      "expected": ["Ich gehe spazieren, obwohl es regnet."],
+      "expected": ["Ich gehe spazieren, obwohl es regnet.", "Obwohl es regnet, gehe ich spazieren."],
       "wrong_answers": ["Ich gehe spazieren, weil es regnet."],
       "hint_en": "obwohl, and regnet at the end.",
       "difficulty": 2
@@ -609,7 +609,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: He is drinking coffee although it is already late.",
-      "expected": ["Er trinkt Kaffee, obwohl es schon spät ist."],
+      "expected": ["Er trinkt Kaffee, obwohl es schon spät ist.", "Obwohl es schon spät ist, trinkt er Kaffee."],
       "wrong_answers": ["Er trinkt Kaffee, obwohl es ist schon spät."],
       "hint_en": "ist goes to the end.",
       "difficulty": 2
@@ -740,7 +740,7 @@
       "mode": "speak",
       "type": "translate",
       "prompt_en": "Say in German: I am going to work although I am ill.",
-      "expected": ["Ich gehe zur Arbeit, obwohl ich krank bin."],
+      "expected": ["Ich gehe zur Arbeit, obwohl ich krank bin.", "Obwohl ich krank bin, gehe ich zur Arbeit."],
       "wrong_answers": ["Ich gehe zur Arbeit, obwohl ich bin krank.", "Ich gehe zur Arbeit, weil ich krank bin."],
       "hint_en": "obwohl, and bin at the end.",
       "difficulty": 2

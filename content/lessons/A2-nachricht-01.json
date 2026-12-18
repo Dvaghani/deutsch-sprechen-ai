@@ -422,7 +422,8 @@
               "question": "Ask a friend: Can you send me the address, please?",
               "expected": [
                 "Kannst du mir bitte die Adresse schicken?",
-                "Kannst du mir die Adresse schicken?"
+                "Kannst du mir die Adresse schicken?",
+                "Kannst du mir die Adresse bitte schicken?"
               ]
             }
           ]
@@ -635,7 +636,8 @@
             {
               "question": "Say: I'm calling because I have to cancel my appointment.",
               "expected": [
-                "Ich rufe an, weil ich meinen Termin absagen muss."
+                "Ich rufe an, weil ich meinen Termin absagen muss.",
+                "Ich rufe an, denn ich muss meinen Termin absagen."
               ],
               "hint_en": "weil ... absagen muss."
             },
@@ -763,7 +765,9 @@
               "question": "Tell the practice: I can't come because I have to work.",
               "expected": [
                 "Ich kann nicht kommen, weil ich arbeiten muss.",
-                "Ich kann leider nicht kommen, weil ich arbeiten muss."
+                "Ich kann leider nicht kommen, weil ich arbeiten muss.",
+                "Ich kann nicht kommen, denn ich muss arbeiten.",
+                "Ich kann leider nicht kommen, denn ich muss arbeiten."
               ]
             }
           ]
@@ -1197,7 +1201,8 @@
       "type": "reorder",
       "prompt_en": "Put the words in order: weil / ich / muss / arbeiten / ich / kann / nicht / kommen",
       "expected": [
-        "Ich kann nicht kommen, weil ich arbeiten muss."
+        "Ich kann nicht kommen, weil ich arbeiten muss.",
+        "Weil ich arbeiten muss, kann ich nicht kommen."
       ],
       "wrong_answers": [
         "Ich kann nicht kommen, weil ich muss arbeiten."
@@ -1410,7 +1415,8 @@
       "type": "translate",
       "prompt_en": "Say in German (formal): I'm calling because I have to cancel my appointment.",
       "expected": [
-        "Ich rufe an, weil ich meinen Termin absagen muss."
+        "Ich rufe an, weil ich meinen Termin absagen muss.",
+        "Ich rufe an, denn ich muss meinen Termin absagen."
       ],
       "wrong_answers": [
         "Ich rufe an, weil ich muss meinen Termin absagen.",

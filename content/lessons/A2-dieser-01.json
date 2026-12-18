@@ -46,7 +46,7 @@
       },
       {
         "title": "diesen, diesem: the case changes the ending",
-        "explanation_en": "dieser changes with the case exactly like der. In the accusative only the masculine changes: den becomes diesen. In the dative: dem becomes diesem, der becomes dieser. Feminine, neuter and plural stay the same in the accusative.",
+        "explanation_en": "dieser changes with the case exactly like der. In the accusative only the masculine changes: den becomes diesen. In the dative: dem becomes diesem, der becomes dieser, plural den becomes diesen. Feminine, neuter and plural stay the same in the accusative.",
         "examples": [
           {"de": "Ich nehme diesen Pullover.", "en": "I'll take this jumper.", "highlight": ["diesen"]},
           {"de": "Ich kaufe diese Tasche.", "en": "I'm buying this bag.", "highlight": ["diese"]},
@@ -64,7 +64,7 @@
           },
           {
             "type": "transform",
-            "before": "Ich nehme dieser Pullover.",
+            "before": "Dieser Pullover ist schön.",
             "after": "Ich nehme diesen Pullover.",
             "label_en": "Masculine object: dieser becomes diesen"
           }
@@ -74,7 +74,7 @@
             {"say": "This word changes with the case, exactly like the article.", "cue": {"target": "explanation"}},
             {"say": "A masculine object changes, just like the article does. {de:Ich nehme diesen Pullover.}", "cue": {"target": "example", "index": 0}},
             {"say": "Look at the table. Only the masculine article changes in the accusative.", "cue": {"target": "block", "index": 0}},
-            {"say": "Compare the wrong and the right sentence.", "cue": {"target": "block", "index": 1}},
+            {"say": "Watch the ending change when the jumper becomes the object.", "cue": {"target": "block", "index": 1}},
             {"say": "Feminine stays the same. {de:Ich kaufe diese Tasche.}", "cue": {"target": "example", "index": 1}},
             {"say": "After a dative preposition it changes again, like the dative article. {de:Ich fahre mit diesem Bus.}", "cue": {"target": "example", "index": 2}},
             {"say": "{de:Wir sprechen mit dieser Verkäuferin.}", "cue": {"target": "example", "index": 3}}
@@ -528,7 +528,7 @@
       "skill_id": "grammar.determiners_dieser_welcher",
       "mode": "listen",
       "type": "multiple_choice",
-      "prompt_en": "Listen. What does the woman buy?",
+      "prompt_en": "Listen. What does the speaker buy?",
       "audio_de": "Diese Tasche ist zu teuer. Ich nehme diesen Rucksack.",
       "choices": ["den Rucksack", "die Tasche", "die Uhr"],
       "expected": ["den Rucksack"],
@@ -682,7 +682,8 @@
       "expected": [
         "Ja, wie viel kostet dieser Pullover? Kann ich ihn anprobieren?",
         "Wie viel kostet dieser Pullover? Kann ich ihn anprobieren?",
-        "Wie viel kostet dieser Pullover? Kann ich diesen Pullover anprobieren?"
+        "Wie viel kostet dieser Pullover? Kann ich diesen Pullover anprobieren?",
+        "Was kostet dieser Pullover? Kann ich ihn anprobieren?"
       ],
       "wrong_answers": ["Wie viel kostet diesen Pullover? Kann ich ihn anprobieren?", "Wie viele kostet dieser Pullover? Kann ich ihn anprobieren?"],
       "accept_rule": "Asks the price with wie viel (or was) kostet dieser Pullover and asks to try it on with anprobieren; diesen Pullover or ihn as the object.",

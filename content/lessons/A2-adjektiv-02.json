@@ -107,7 +107,7 @@
             {"say": "Look at the dative articles. Each one has a clear ending, so the adjective can rest.", "cue": {"target": "block", "index": 0}}
           ],
           "checks": [
-            {"question": "How do you say: She lives with a nice family?", "expected": ["Sie wohnt bei einer netten Familie."]}
+            {"question": "How do you say: She lives with a nice family?", "expected": ["Sie wohnt bei einer netten Familie.", "Sie lebt bei einer netten Familie."]}
           ]
         }
       },
@@ -183,7 +183,7 @@
             {"say": "Sometimes there's no article at all, often with food and drinks. Then the adjective takes the ending the article would have.", "cue": {"target": "explanation"}},
             {"say": "{de:Ich trinke kaltes Wasser.}", "cue": {"target": "example", "index": 0}},
             {"say": "The article disappears, and its last letter moves to the adjective.", "cue": {"target": "block", "index": 1}},
-            {"say": "A masculine object copies the masculine object article. {de:Ich mag heißen Kaffee.}", "cue": {"target": "example", "index": 0}},
+            {"say": "A masculine object copies the masculine object article. {de:Ich mag heißen Kaffee.}", "cue": {"target": "example", "index": 1}},
             {"say": "{de:Frisches Brot ist lecker.}", "cue": {"target": "example", "index": 2}},
             {"say": "In the dative, it copies the dative article. {de:Ich trinke Tee mit warmer Milch.}", "cue": {"target": "example", "index": 3}},
             {"say": "Tap the cards and listen.", "cue": {"target": "block", "index": 0}}
@@ -463,7 +463,7 @@
       "mode": "write",
       "type": "reorder",
       "prompt_en": "Put the words in order: Kaffee / ich / heißen / trinke / gern",
-      "expected": ["Ich trinke gern heißen Kaffee.", "Heißen Kaffee trinke ich gern."],
+      "expected": ["Ich trinke gern heißen Kaffee.", "Ich trinke heißen Kaffee gern.", "Heißen Kaffee trinke ich gern."],
       "wrong_answers": ["Ich trinke heißen gern Kaffee.", "Ich gern trinke heißen Kaffee."],
       "hint_en": "The verb comes second; gern comes after the verb.",
       "difficulty": 2
@@ -475,7 +475,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: She lives with a nice family.",
-      "expected": ["Sie wohnt bei einer netten Familie."],
+      "expected": ["Sie wohnt bei einer netten Familie.", "Sie lebt bei einer netten Familie."],
       "wrong_answers": ["Sie wohnt bei einer nette Familie."],
       "hint_en": "bei + dative.",
       "difficulty": 2
@@ -498,7 +498,7 @@
       "skill_id": "grammar.adjective_endings_indefinite",
       "mode": "write",
       "type": "translate",
-      "prompt_en": "Translate: That is a nice present.",
+      "prompt_en": "Translate with schön: That is a nice present.",
       "expected": ["Das ist ein schönes Geschenk."],
       "wrong_answers": ["Das ist ein schöne Geschenk.", "Das ist ein schöner Geschenk."],
       "hint_en": "das Geschenk.",

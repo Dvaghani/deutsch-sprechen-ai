@@ -165,7 +165,7 @@
           {
             "type": "callout",
             "tone": "memory_trick",
-            "text_en": "Five cells take -e: der, die and das in the nominative, die and das in the accusative. Every other cell takes -en."
+            "text_en": "Five singular cells take -e: der, die and das in the nominative, die and das in the accusative. Every other cell, and every plural, takes -en."
           },
           {
             "type": "transform",

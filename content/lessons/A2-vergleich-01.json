@@ -146,7 +146,7 @@
       },
       {
         "title": "Short words take an umlaut",
-        "explanation_en": "Many short adjectives with a, o or u also take an umlaut: alt, älter; groß, größer; jung, jünger; warm, wärmer; kalt, kälter; kurz, kürzer; lang, länger. Adjectives ending in -er or -el drop that e: teuer, teurer; dunkel, dunkler.",
+        "explanation_en": "Many short adjectives with a, o or u also take an umlaut: alt, älter; groß, größer; jung, jünger; warm, wärmer; kalt, kälter; kurz, kürzer; lang, länger. Adjectives ending in -el drop that e, and so does teuer: dunkel, dunkler; teuer, teurer.",
         "examples": [
           {
             "de": "Mein Bruder ist älter.",
@@ -257,7 +257,7 @@
               }
             },
             {
-              "say": "Adjectives that end in an e and an r drop the e. {de:Die Wohnung ist teurer.}",
+              "say": "The word for expensive drops an e. {de:Die Wohnung ist teurer.}",
               "cue": {
                 "target": "example",
                 "index": 3
@@ -389,7 +389,8 @@
             {
               "question": "How do you say: Anna is as old as Tom?",
               "expected": [
-                "Anna ist so alt wie Tom."
+                "Anna ist so alt wie Tom.",
+                "Anna ist genauso alt wie Tom."
               ]
             }
           ]
@@ -760,7 +761,7 @@
         "examples": [
           {
             "de": "Ich wohne lieber am See.",
-            "en": "I'd rather live by the lake.",
+            "en": "I prefer to live by the lake.",
             "highlight": [
               "lieber"
             ]
@@ -820,7 +821,7 @@
                 "voice": "female",
                 "avatar": "woman",
                 "de": "Stimmt. Aber am See ist es viel ruhiger. Ich wohne lieber am See.",
-                "en": "True. But it is much quieter by the lake. I'd rather live by the lake.",
+                "en": "True. But it is much quieter by the lake. I prefer to live by the lake.",
                 "highlight": [
                   "ruhiger",
                   "lieber"
@@ -884,7 +885,7 @@
               ]
             },
             {
-              "question": "How do you say: I'd rather live by the lake?",
+              "question": "How do you say: I prefer to live by the lake?",
               "expected": [
                 "Ich wohne lieber am See."
               ]
@@ -1365,7 +1366,10 @@
       "type": "translate",
       "prompt_en": "Translate: I like reading at home best.",
       "expected": [
-        "Ich lese am liebsten zu Hause."
+        "Ich lese am liebsten zu Hause.",
+        "Am liebsten lese ich zu Hause.",
+        "Ich lese zu Hause am liebsten.",
+        "Zu Hause lese ich am liebsten."
       ],
       "wrong_answers": [
         "Ich lese am meisten gern zu Hause."
@@ -1672,7 +1676,7 @@
       "expected": [
         "Berlin ist größer als Bonn."
       ],
-      "hint_en": "The als part comes at the end.",
+      "hint_en": "Berlin is the bigger city. The als part comes at the end.",
       "difficulty": 1
     },
     {
@@ -1683,7 +1687,10 @@
       "type": "reorder",
       "prompt_en": "Put the words in order: am / ich / lese / liebsten / zu Hause",
       "expected": [
-        "Ich lese am liebsten zu Hause."
+        "Ich lese am liebsten zu Hause.",
+        "Am liebsten lese ich zu Hause.",
+        "Ich lese zu Hause am liebsten.",
+        "Zu Hause lese ich am liebsten."
       ],
       "wrong_answers": [
         "Ich am liebsten lese zu Hause."

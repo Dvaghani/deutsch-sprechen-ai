@@ -62,7 +62,7 @@
             {"say": "Keep this trick in mind. A question about time, a condition or a habit, and one single time in the past.", "cue": {"target": "block", "index": 0}}
           ],
           "checks": [
-            {"question": "How do you ask: When does the course start?", "expected": ["Wann beginnt der Kurs?"], "hint_en": "Use the question word for time."}
+            {"question": "How do you ask: When does the course start?", "expected": ["Wann beginnt der Kurs?", "Wann fängt der Kurs an?"], "hint_en": "Use the question word for time."}
           ]
         }
       },
@@ -92,7 +92,7 @@
       },
       {
         "title": "wenn: if",
-        "explanation_en": "Wenn gives a condition, like English if. The wenn clause is a subordinate clause: its conjugated verb goes to the end, followed by a comma. When the wenn clause comes first, it fills position 1, so the main clause starts with its verb.",
+        "explanation_en": "Wenn gives a condition, like English if. The wenn clause is a subordinate clause: its conjugated verb goes to the end, and a comma separates it from the main clause. When the wenn clause comes first, it fills position 1, so the main clause starts with its verb.",
         "examples": [
           {"de": "Wenn ich Zeit habe, komme ich.", "en": "If I have time, I will come.", "highlight": ["Wenn", "habe", "komme"]},
           {"de": "Wenn es regnet, bleiben wir zu Hause.", "en": "If it rains, we stay at home.", "highlight": ["Wenn", "regnet", "bleiben"]},
@@ -141,7 +141,7 @@
             {"say": "That was every visit to grandma, not just one. That's why it's this word, and not the word for one single time.", "cue": {"target": "block", "index": 0}}
           ],
           "checks": [
-            {"question": "How do you say: When I come home, I cook?", "expected": ["Wenn ich nach Hause komme, koche ich.", "Ich koche, wenn ich nach Hause komme."]}
+            {"question": "How do you say: When I come home, I cook?", "expected": ["Wenn ich nach Hause komme, koche ich.", "Ich koche, wenn ich nach Hause komme.", "Wenn ich nach Hause komme, dann koche ich."]}
           ]
         }
       },
@@ -174,8 +174,8 @@
             {"say": "Again the verb goes to the end of the first part, and the main verb follows the comma.", "cue": {"target": "block", "index": 1}}
           ],
           "checks": [
-            {"question": "How do you say: When I was a child, I lived in India?", "expected": ["Als ich ein Kind war, wohnte ich in Indien.", "Als ich ein Kind war, habe ich in Indien gewohnt."], "hint_en": "Childhood happened once."},
-            {"question": "How do you say: When I was twenty, I didn't have a car?", "expected": ["Als ich zwanzig war, hatte ich kein Auto."]}
+            {"question": "How do you say: When I was a child, I lived in India?", "expected": ["Als ich ein Kind war, wohnte ich in Indien.", "Als ich ein Kind war, habe ich in Indien gewohnt.", "Als ich ein Kind war, habe ich in Indien gelebt.", "Als ich ein Kind war, lebte ich in Indien.", "Ich wohnte in Indien, als ich ein Kind war.", "Ich habe in Indien gewohnt, als ich ein Kind war."], "hint_en": "Childhood happened once."},
+            {"question": "How do you say: When I was twenty, I didn't have a car?", "expected": ["Als ich zwanzig war, hatte ich kein Auto.", "Ich hatte kein Auto, als ich zwanzig war."]}
           ]
         }
       },
@@ -237,7 +237,7 @@
             {"say": "Now you say it. {de:Immer wenn ich Zeit habe, besuche ich meine Eltern.}", "cue": {"target": "say_it"}}
           ],
           "checks": [
-            {"question": "Say: Whenever I have time, I visit my parents.", "expected": ["Immer wenn ich Zeit habe, besuche ich meine Eltern.", "Wenn ich Zeit habe, besuche ich meine Eltern."]},
+            {"question": "Say: Whenever I have time, I visit my parents.", "expected": ["Immer wenn ich Zeit habe, besuche ich meine Eltern.", "Wenn ich Zeit habe, besuche ich meine Eltern.", "Ich besuche meine Eltern, wenn ich Zeit habe.", "Ich besuche meine Eltern, immer wenn ich Zeit habe."]},
             {"question": "Ask a friend: Where did you live when you were a child?", "expected": ["Wo hast du gewohnt, als du ein Kind warst?", "Wo hast du als Kind gewohnt?", "Wo hast du gewohnt, als du klein warst?"]}
           ]
         }
@@ -264,7 +264,7 @@
           ],
           "checks": [
             {"question": "How do you say: If I have time, I will come?", "expected": ["Wenn ich Zeit habe, komme ich.", "Wenn ich Zeit habe, dann komme ich.", "Ich komme, wenn ich Zeit habe."]},
-            {"question": "How do you say: When I was ten, we moved to Berlin?", "expected": ["Als ich zehn war, sind wir nach Berlin umgezogen."], "hint_en": "One time in the past; the move takes sein in the Perfekt."}
+            {"question": "How do you say: When I was ten, we moved to Berlin?", "expected": ["Als ich zehn war, sind wir nach Berlin umgezogen.", "Wir sind nach Berlin umgezogen, als ich zehn war."], "hint_en": "One time in the past; the move takes sein in the Perfekt."}
           ]
         }
       }
@@ -283,10 +283,10 @@
     {"exercise_id": "ex-a2-wenn-01-10", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "write", "type": "reorder", "prompt_en": "Put the words in order, starting with Als: Als / war / ich / ein Kind / wohnte / ich / in Indien", "expected": ["Als ich ein Kind war, wohnte ich in Indien."], "wrong_answers": ["Als ich war ein Kind, wohnte ich in Indien.", "Als ich ein Kind war, ich wohnte in Indien."], "hint_en": "war at the end of the als clause, wohnte right after the comma.", "difficulty": 2},
     {"exercise_id": "ex-a2-wenn-01-11", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "write", "type": "translate", "prompt_en": "Translate: When does the train leave?", "expected": ["Wann fährt der Zug?", "Wann fährt der Zug ab?"], "wrong_answers": ["Wenn fährt der Zug?"], "hint_en": "A question about time.", "difficulty": 1},
     {"exercise_id": "ex-a2-wenn-01-12", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "write", "type": "translate", "prompt_en": "Translate: If I am ill, I stay at home.", "expected": ["Wenn ich krank bin, bleibe ich zu Hause.", "Wenn ich krank bin, dann bleibe ich zu Hause.", "Ich bleibe zu Hause, wenn ich krank bin."], "wrong_answers": ["Wenn ich krank bin, ich bleibe zu Hause.", "Wann ich krank bin, bleibe ich zu Hause."], "hint_en": "Start with Wenn; the main verb comes right after the comma.", "difficulty": 2},
-    {"exercise_id": "ex-a2-wenn-01-13", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "write", "type": "translate", "prompt_en": "Translate: When I was young, I had a bike.", "expected": ["Als ich jung war, hatte ich ein Fahrrad.", "Als ich jung war, habe ich ein Fahrrad gehabt.", "Ich hatte ein Fahrrad, als ich jung war."], "wrong_answers": ["Wenn ich jung war, hatte ich ein Fahrrad.", "Als ich jung war, ich hatte ein Fahrrad."], "hint_en": "One period in the past.", "difficulty": 3},
+    {"exercise_id": "ex-a2-wenn-01-13", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "write", "type": "translate", "prompt_en": "Translate: When I was young, I had a bike.", "expected": ["Als ich jung war, hatte ich ein Fahrrad.", "Als ich jung war, habe ich ein Fahrrad gehabt.", "Ich hatte ein Fahrrad, als ich jung war.", "Ich habe ein Fahrrad gehabt, als ich jung war."], "wrong_answers": ["Wenn ich jung war, hatte ich ein Fahrrad.", "Als ich jung war, ich hatte ein Fahrrad."], "hint_en": "One period in the past.", "difficulty": 3},
     {"exercise_id": "ex-a2-wenn-01-14", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "listen", "type": "dictation", "prompt_en": "Listen and write the sentence.", "audio_de": "Wenn es regnet, bleiben wir zu Hause.", "expected": ["Wenn es regnet, bleiben wir zu Hause."], "wrong_answers": ["Wann es regnet, bleiben wir zu Hause."], "difficulty": 2},
     {"exercise_id": "ex-a2-wenn-01-15", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "listen", "type": "multiple_choice", "prompt_en": "Listen. When can the speaker come?", "audio_de": "Am Samstag habe ich keine Zeit. Aber wenn du willst, komme ich am Sonntag.", "choices": ["am Sonntag", "am Samstag", "heute Abend"], "expected": ["am Sonntag"], "difficulty": 1},
-    {"exercise_id": "ex-a2-wenn-01-16", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "listen", "type": "multiple_choice", "prompt_en": "Listen. Where did Maria live as a child?", "audio_de": "Als ich ein Kind war, habe ich in Wien gewohnt. Jetzt wohne ich in Köln.", "choices": ["in Wien", "in Köln", "in Berlin"], "expected": ["in Wien"], "difficulty": 2},
+    {"exercise_id": "ex-a2-wenn-01-16", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "listen", "type": "multiple_choice", "prompt_en": "Listen. Where did the speaker live as a child?", "audio_de": "Als ich ein Kind war, habe ich in Wien gewohnt. Jetzt wohne ich in Köln.", "choices": ["in Wien", "in Köln", "in Berlin"], "expected": ["in Wien"], "difficulty": 2},
     {"exercise_id": "ex-a2-wenn-01-17", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "listen", "type": "multiple_choice", "prompt_en": "Listen to the dialogue. What does Ben do if it rains?", "choices": ["Er bleibt zu Hause und sieht fern.", "Er fährt Fahrrad.", "Er besucht seine Oma."], "expected": ["Er bleibt zu Hause und sieht fern."], "difficulty": 2, "blocks": [
       {"type": "dialogue", "title_en": "Plans for the weekend", "lines": [
         {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Was machst du am Wochenende, wenn das Wetter schön ist?", "en": "What are you doing at the weekend if the weather is nice?", "highlight": ["wenn"]},
@@ -304,6 +304,6 @@
     {"exercise_id": "ex-a2-wenn-01-24", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "speak", "type": "describe_picture", "prompt_en": "Say what you do when it rains. Start with \"Wenn es regnet, ...\".", "expected": ["Wenn es regnet, bleibe ich zu Hause und sehe fern.", "Wenn es regnet, dann bleibe ich zu Hause und sehe fern."], "wrong_answers": ["Wenn es regnet, ich bleibe zu Hause und sehe fern.", "Wann es regnet, bleibe ich zu Hause und sehe fern."], "accept_rule": "Wenn es regnet, then the conjugated verb right after the comma: staying at home and watching TV.", "hint_en": "zu Hause bleiben, fernsehen.", "difficulty": 3, "blocks": [
       {"type": "picture_scene", "pictures": [{"picture": "cloud_with_rain", "label_de": null}, {"picture": "house", "label_de": null}, {"picture": "television", "label_de": null}], "caption_en": "What do you do when it rains?"}
     ]},
-    {"exercise_id": "ex-a2-wenn-01-25", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "speak", "type": "roleplay", "prompt_en": "A friend invites you to the cinema on Saturday. Say that you will come if you don't have to work.", "prompt_de": "Kommst du am Samstag mit ins Kino?", "expected": ["Wenn ich nicht arbeiten muss, komme ich.", "Wenn ich nicht arbeiten muss, dann komme ich.", "Ich komme, wenn ich nicht arbeiten muss.", "Ja, wenn ich nicht arbeiten muss."], "wrong_answers": ["Wenn ich muss nicht arbeiten, komme ich.", "Wenn ich nicht arbeiten muss, ich komme."], "accept_rule": "A wenn clause with muss at the end (nicht arbeiten muss), and komme right after the comma or a main clause first.", "hint_en": "In the wenn clause the modal goes to the very end.", "difficulty": 3}
+    {"exercise_id": "ex-a2-wenn-01-25", "lesson_id": "A2-wenn-01", "skill_id": "grammar.wann_wenn_als", "mode": "speak", "type": "roleplay", "prompt_en": "A friend invites you to the cinema on Saturday. Say that you will come if you don't have to work.", "prompt_de": "Kommst du am Samstag mit ins Kino?", "expected": ["Wenn ich nicht arbeiten muss, komme ich.", "Wenn ich nicht arbeiten muss, dann komme ich.", "Ich komme, wenn ich nicht arbeiten muss.", "Ja, wenn ich nicht arbeiten muss.", "Wenn ich nicht arbeiten muss, komme ich mit.", "Ich komme mit, wenn ich nicht arbeiten muss."], "wrong_answers": ["Wenn ich muss nicht arbeiten, komme ich.", "Wenn ich nicht arbeiten muss, ich komme."], "accept_rule": "A wenn clause with muss at the end (nicht arbeiten muss), and komme right after the comma or a main clause first.", "hint_en": "In the wenn clause the modal goes to the very end.", "difficulty": 3}
   ]
 }

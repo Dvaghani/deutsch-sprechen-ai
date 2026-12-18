@@ -54,12 +54,12 @@
           "checks": [
             {
               "question": "How do you say: I study because I need German?",
-              "expected": ["Ich lerne, weil ich Deutsch brauche."],
+              "expected": ["Ich lerne, weil ich Deutsch brauche.", "Weil ich Deutsch brauche, lerne ich."],
               "hint_en": "Put the verb for to need at the end."
             },
             {
               "question": "How do you say: I am learning German because I work in Berlin?",
-              "expected": ["Ich lerne Deutsch, weil ich in Berlin arbeite."],
+              "expected": ["Ich lerne Deutsch, weil ich in Berlin arbeite.", "Weil ich in Berlin arbeite, lerne ich Deutsch."],
               "hint_en": "The verb for to work goes last."
             }
           ]
@@ -122,7 +122,7 @@
             },
             {
               "question": "How do you say: She isn't coming today because she has no time?",
-              "expected": ["Sie kommt heute nicht, weil sie keine Zeit hat."],
+              "expected": ["Sie kommt heute nicht, weil sie keine Zeit hat.", "Weil sie keine Zeit hat, kommt sie heute nicht."],
               "hint_en": "The verb for to have goes to the end of the reason."
             }
           ]
@@ -186,12 +186,12 @@
           "checks": [
             {
               "question": "How do you say: I can't come because I have to work?",
-              "expected": ["Ich kann nicht kommen, weil ich arbeiten muss."],
+              "expected": ["Ich kann nicht kommen, weil ich arbeiten muss.", "Weil ich arbeiten muss, kann ich nicht kommen."],
               "hint_en": "The modal verb goes after the infinitive, at the very end."
             },
             {
               "question": "How do you say: He is sleeping because he worked for a long time?",
-              "expected": ["Er schläft, weil er lange gearbeitet hat."],
+              "expected": ["Er schläft, weil er lange gearbeitet hat.", "Weil er lange gearbeitet hat, schläft er."],
               "hint_en": "The helper verb comes after the participle."
             }
           ]
@@ -431,7 +431,7 @@
           "checks": [
             {
               "question": "How do you say: I am staying at home because I am ill?",
-              "expected": ["Ich bleibe zu Hause, weil ich krank bin."],
+              "expected": ["Ich bleibe zu Hause, weil ich krank bin.", "Weil ich krank bin, bleibe ich zu Hause."],
               "hint_en": "The verb for to be is the last word."
             },
             {
@@ -595,7 +595,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: I am staying at home because I am ill.",
-      "expected": ["Ich bleibe zu Hause, weil ich krank bin."],
+      "expected": ["Ich bleibe zu Hause, weil ich krank bin.", "Weil ich krank bin, bleibe ich zu Hause."],
       "wrong_answers": ["Ich bleibe zu Hause, weil ich bin krank."],
       "hint_en": "The verb for to be goes last.",
       "difficulty": 2
@@ -750,7 +750,7 @@
       "mode": "speak",
       "type": "translate",
       "prompt_en": "Say in German: I can't come because I have to work.",
-      "expected": ["Ich kann nicht kommen, weil ich arbeiten muss."],
+      "expected": ["Ich kann nicht kommen, weil ich arbeiten muss.", "Weil ich arbeiten muss, kann ich nicht kommen."],
       "wrong_answers": ["Ich kann nicht kommen, weil ich muss arbeiten."],
       "hint_en": "The modal verb is the last word.",
       "difficulty": 2

@@ -363,12 +363,14 @@
               "question": "How do you say: It will rain tomorrow?",
               "expected": [
                 "Morgen wird es regnen.",
-                "Es wird morgen regnen."
+                "Es wird morgen regnen.",
+                "Morgen regnet es.",
+                "Es regnet morgen."
               ],
               "hint_en": "The helper for it is the same as for he."
             },
             {
-              "question": "How do you promise: I will call you?",
+              "question": "How do you promise a friend: I will call you?",
               "expected": [
                 "Ich werde dich anrufen."
               ],
@@ -379,7 +381,7 @@
       },
       {
         "title": "Questions, nicht and separable verbs",
-        "explanation_en": "In a yes/no question werden comes first; after a question word it is in position 2. nicht goes before the infinitive. Separable verbs stay together as one word at the end: anrufen, aufstehen.",
+        "explanation_en": "In a yes/no question werden comes first; after a question word it is in position 2. nicht goes before the infinitive, or before the word it negates: nicht lange bleiben. Separable verbs stay together as one word at the end: anrufen, aufstehen.",
         "examples": [
           {
             "de": "Wirst du morgen kommen?",
@@ -474,7 +476,7 @@
               }
             },
             {
-              "say": "The word for not goes right before the infinitive. {de:Ich werde nicht lange bleiben.}",
+              "say": "The word for not comes before the infinitive. If it negates another word, it goes before that word, as here: not long. {de:Ich werde nicht lange bleiben.}",
               "cue": {
                 "target": "example",
                 "index": 2
@@ -513,9 +515,10 @@
             {
               "question": "How do you say: I won't stay long?",
               "expected": [
-                "Ich werde nicht lange bleiben."
+                "Ich werde nicht lange bleiben.",
+                "Ich bleibe nicht lange."
               ],
-              "hint_en": "The negation goes before the infinitive."
+              "hint_en": "The negation goes before the word for long, and the infinitive is last."
             }
           ]
         }
@@ -786,7 +789,9 @@
               "question": "How do you say: Next year I'll do more sport?",
               "expected": [
                 "Nächstes Jahr werde ich mehr Sport machen.",
-                "Ich werde nächstes Jahr mehr Sport machen."
+                "Ich werde nächstes Jahr mehr Sport machen.",
+                "Nächstes Jahr mache ich mehr Sport.",
+                "Ich mache nächstes Jahr mehr Sport."
               ],
               "hint_en": "After the time phrase, the helper comes next."
             },
@@ -1273,7 +1278,9 @@
       "prompt_en": "Translate: It will rain tomorrow.",
       "expected": [
         "Morgen wird es regnen.",
-        "Es wird morgen regnen."
+        "Es wird morgen regnen.",
+        "Morgen regnet es.",
+        "Es regnet morgen."
       ],
       "wrong_answers": [
         "Morgen will es regnen.",
@@ -1520,7 +1527,7 @@
         "Nächstes Jahr ich werde mehr Sport machen.",
         "Ich werde mehr Sport machen nächstes Jahr."
       ],
-      "accept_rule": "A sentence with a form of werden in position 2 and the infinitive at the end.",
+      "accept_rule": "A plan for next year with a form of werden in position 2 and the infinitive at the end, or the present tense (Nächstes Jahr mache ich ...).",
       "hint_en": "After Nächstes Jahr the helper comes next.",
       "difficulty": 2
     },
@@ -1595,7 +1602,7 @@
         "Ich werde machen eine Ausbildung und dann in München arbeiten.",
         "Ich will eine Ausbildung machen und dann in München arbeite."
       ],
-      "accept_rule": "Futur I: werde in position 2, the infinitives machen and arbeiten at the end.",
+      "accept_rule": "Both plans with werde in position 2 and the infinitives machen and arbeiten at the end, or in the present tense (Ich mache ... und arbeite dann ...).",
       "hint_en": "Ich werde ... machen, dann ... arbeiten.",
       "difficulty": 3
     },
@@ -1608,7 +1615,9 @@
       "prompt_en": "Put the words in order: werde / ich / am Samstag / besuchen / meine Oma",
       "expected": [
         "Ich werde am Samstag meine Oma besuchen.",
-        "Am Samstag werde ich meine Oma besuchen."
+        "Am Samstag werde ich meine Oma besuchen.",
+        "Ich werde meine Oma am Samstag besuchen.",
+        "Meine Oma werde ich am Samstag besuchen."
       ],
       "wrong_answers": [
         "Ich werde besuchen am Samstag meine Oma.",

@@ -749,7 +749,7 @@
                 "voice": "male",
                 "avatar": "man",
                 "de": "Nein, danke. Sprich ganz normal, damit ich viel lerne!",
-                "en": "No, thanks. Speak quite normally so that I learn a lot!",
+                "en": "No, thanks. Just speak normally so that I learn a lot!",
                 "highlight": [
                   "damit",
                   "lerne"
@@ -1125,7 +1125,9 @@
       "type": "translate",
       "prompt_en": "Translate: I am saving money to buy a bike.",
       "expected": [
-        "Ich spare Geld, um ein Fahrrad zu kaufen."
+        "Ich spare Geld, um ein Fahrrad zu kaufen.",
+        "Ich spare Geld, um mir ein Fahrrad zu kaufen.",
+        "Ich spare Geld, damit ich ein Fahrrad kaufen kann."
       ],
       "wrong_answers": [
         "Ich spare Geld, um ein Fahrrad kaufen.",
@@ -1177,7 +1179,9 @@
       "type": "reorder",
       "prompt_en": "Put the words in order: um / ich / zu / arbeiten / lerne / hier / Deutsch",
       "expected": [
-        "Ich lerne Deutsch, um hier zu arbeiten."
+        "Ich lerne Deutsch, um hier zu arbeiten.",
+        "Um hier zu arbeiten, lerne ich Deutsch.",
+        "Ich lerne hier Deutsch, um zu arbeiten."
       ],
       "wrong_answers": [
         "Ich lerne Deutsch, um zu arbeiten hier.",
@@ -1194,7 +1198,8 @@
       "type": "reorder",
       "prompt_en": "Put the words in order: damit / du / verstehst / mich / ich / spreche / langsam",
       "expected": [
-        "Ich spreche langsam, damit du mich verstehst."
+        "Ich spreche langsam, damit du mich verstehst.",
+        "Damit du mich verstehst, spreche ich langsam."
       ],
       "wrong_answers": [
         "Ich spreche langsam, damit du verstehst mich.",
@@ -1329,7 +1334,8 @@
       "type": "translate",
       "prompt_en": "Say in German: She goes to the gym to stay fit.",
       "expected": [
-        "Sie geht ins Fitnessstudio, um fit zu bleiben."
+        "Sie geht ins Fitnessstudio, um fit zu bleiben.",
+        "Sie geht ins Fitnessstudio, damit sie fit bleibt."
       ],
       "wrong_answers": [
         "Sie geht ins Fitnessstudio, um fit bleiben.",

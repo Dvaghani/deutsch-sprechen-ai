@@ -2505,6 +2505,17 @@
       "question"
     ]
   },
+  "fragen_v": {
+    "lemma_id": "fragen_v",
+    "lemma": "fragen",
+    "pos": "verb",
+    "perfect_auxiliary": "haben",
+    "participle": "gefragt",
+    "en": [
+      "to ask"
+    ],
+    "note_en": "With the accusative: 'Ich frage Anna, ob sie Zeit hat.'"
+  },
   "Frankreich_prop": {
     "lemma_id": "Frankreich_prop",
     "lemma": "Frankreich",
@@ -2577,7 +2588,7 @@
       "to please",
       "to be glad"
     ],
-    "note_en": "'Freut mich!' is short for 'Es freut mich' = 'Nice to meet you!'."
+    "note_en": "'Freut mich!' is short for 'Es freut mich' = 'Nice to meet you!'. 'sich freuen auf' = 'to look forward to'; 'sich freuen über' = 'to be happy about'."
   },
   "Freund_n": {
     "lemma_id": "Freund_n",
@@ -2902,6 +2913,15 @@
     ],
     "note_en": "'Genau!' = 'Exactly!'"
   },
+  "genauso_adv": {
+    "lemma_id": "genauso_adv",
+    "lemma": "genauso",
+    "pos": "adverb",
+    "en": [
+      "just as"
+    ],
+    "note_en": "'genauso alt wie' = 'just as old as'."
+  },
   "gerade_adv": {
     "lemma_id": "gerade_adv",
     "lemma": "gerade",
@@ -3060,8 +3080,10 @@
     "pos": "adverb",
     "en": [
       "right away",
-      "in a moment"
-    ]
+      "in a moment",
+      "equally"
+    ],
+    "note_en": "Before an adjective: 'gleich alt' = 'the same age'."
   },
   "Gleis_n": {
     "lemma_id": "Gleis_n",
@@ -4820,7 +4842,7 @@
       "kind",
       "sweet"
     ],
-    "note_en": "In letters: 'Liebe Anna', 'Liebe Grüße'."
+    "note_en": "In letters: 'Liebe Anna', 'Lieber Tom', 'Liebe Grüße'."
   },
   "liegen_v": {
     "lemma_id": "liegen_v",
@@ -4940,6 +4962,18 @@
       "voicemail",
       "mailbox"
     ]
+  },
+  "Mal_n": {
+    "lemma_id": "Mal_n",
+    "lemma": "Mal",
+    "pos": "noun",
+    "gender": "n",
+    "plural": "Male",
+    "genitive": "Mals",
+    "en": [
+      "time (occasion)"
+    ],
+    "note_en": "'dieses Mal' = 'this time'."
   },
   "mal_part": {
     "lemma_id": "mal_part",
@@ -7421,7 +7455,7 @@
       "to put (upright)",
       "to place"
     ],
-    "note_en": "'eine Frage stellen' = 'to ask a question'."
+    "note_en": "'eine Frage stellen' = 'to ask a question'. 'den Wecker stellen' = 'to set the alarm'."
   },
   "Stift_n": {
     "lemma_id": "Stift_n",
@@ -7994,6 +8028,15 @@
       "o'clock"
     ],
     "note_en": "In times it means 'o'clock': 'Es ist drei Uhr'."
+  },
+  "um_conj": {
+    "lemma_id": "um_conj",
+    "lemma": "um",
+    "pos": "conjunction",
+    "en": [
+      "in order to"
+    ],
+    "note_en": "'um ... zu' + infinitive gives a purpose: 'Ich lerne Deutsch, um hier zu arbeiten.'"
   },
   "um_prep": {
     "lemma_id": "um_prep",
@@ -8667,9 +8710,10 @@
     "lemma": "wie",
     "pos": "adverb",
     "en": [
-      "how"
+      "how",
+      "as"
     ],
-    "note_en": "Question word; 'Wie viel?' means 'How much?'."
+    "note_en": "Question word; 'Wie viel?' means 'How much?'. In comparisons 'so groß wie' = 'as big as'."
   },
   "wieder_adv": {
     "lemma_id": "wieder_adv",
@@ -8917,8 +8961,7 @@
     "lemma": "während",
     "pos": "preposition",
     "en": [
-      "during",
-      "while"
+      "during"
     ],
     "note_en": "Preposition with the genitive (während des Essens); also a conjunction 'while'."
   },
@@ -9020,6 +9063,16 @@
     "en": [
       "zoo"
     ]
+  },
+  "zu_part": {
+    "lemma_id": "zu_part",
+    "lemma": "zu",
+    "pos": "particle",
+    "en": [
+      "to (before an infinitive)",
+      "too"
+    ],
+    "note_en": "'Ich versuche, Deutsch zu lernen.' Before an adjective it means 'too': 'zu teuer' = 'too expensive'."
   },
   "zu_prep": {
     "lemma_id": "zu_prep",

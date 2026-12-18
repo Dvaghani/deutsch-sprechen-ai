@@ -112,7 +112,7 @@
       },
       {
         "title": "Verbs that take zu",
-        "explanation_en": "Learn these verbs together with the zu pattern: versuchen (to try), vergessen (to forget), anfangen (to start), aufhören (to stop), vorhaben (to plan) and hoffen (to hope). After them, the comma before the zu group is optional, but it is usual when the group has more than zu + infinitive.",
+        "explanation_en": "Learn these verbs together with the zu pattern: versuchen (to try), vergessen (to forget), anfangen (to start), aufhören (to stop), vorhaben (to plan) and hoffen (to hope). After them, put a comma before the zu group when it has more than zu + infinitive; before zu + infinitive alone the comma is optional.",
         "examples": [
           {
             "de": "Ich habe vor, am Samstag zu wandern.",
@@ -354,7 +354,8 @@
               "question": "How do you say: I have no time to do sport today?",
               "expected": [
                 "Ich habe heute keine Zeit, Sport zu machen.",
-                "Heute habe ich keine Zeit, Sport zu machen."
+                "Heute habe ich keine Zeit, Sport zu machen.",
+                "Ich habe keine Zeit, heute Sport zu machen."
               ]
             }
           ]
@@ -457,7 +458,8 @@
             {
               "question": "Greet a friend: It is nice to see you.",
               "expected": [
-                "Es ist schön, dich zu sehen."
+                "Es ist schön, dich zu sehen.",
+                "Schön, dich zu sehen."
               ]
             }
           ]
@@ -706,7 +708,7 @@
               "de": "Ich will nach Berlin fahren.",
               "en": "I want to go to Berlin."
             },
-            "note_en": "No zu after wollen, the place takes nach, and the infinitive goes to the end."
+            "note_en": "No zu after wollen, and the infinitive goes to the end."
           },
           {
             "type": "callout",
@@ -730,7 +732,7 @@
               }
             },
             {
-              "say": "Here's the mistake to avoid. Three things go wrong at once.",
+              "say": "Here's the mistake to avoid. Two things go wrong at once.",
               "cue": {
                 "target": "block",
                 "index": 0
@@ -1266,7 +1268,8 @@
       "prompt_en": "Translate: I have no time to do sport today.",
       "expected": [
         "Ich habe heute keine Zeit, Sport zu machen.",
-        "Heute habe ich keine Zeit, Sport zu machen."
+        "Heute habe ich keine Zeit, Sport zu machen.",
+        "Ich habe keine Zeit, heute Sport zu machen."
       ],
       "wrong_answers": [
         "Ich habe heute keine Zeit, Sport machen.",
@@ -1283,7 +1286,8 @@
       "type": "reorder",
       "prompt_en": "Put the words in order: vor / ich / habe / zu / am Samstag / wandern",
       "expected": [
-        "Ich habe vor, am Samstag zu wandern."
+        "Ich habe vor, am Samstag zu wandern.",
+        "Am Samstag habe ich vor zu wandern."
       ],
       "wrong_answers": [
         "Ich habe vor, zu wandern am Samstag.",

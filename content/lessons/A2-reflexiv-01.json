@@ -224,7 +224,7 @@
       },
       {
         "title": "Your morning routine",
-        "explanation_en": "Many daily routine verbs are reflexive: sich duschen, sich anziehen, sich ausziehen, sich umziehen, sich kämmen, sich rasieren, sich schminken, sich beeilen, sich ausruhen. The pronoun comes right after the conjugated verb, or after the subject pronoun when the verb comes first. A separable prefix still goes to the end.",
+        "explanation_en": "Many daily routine verbs are reflexive: sich duschen, sich anziehen, sich ausziehen, sich umziehen, sich kämmen, sich rasieren, sich schminken, sich beeilen, sich ausruhen. The pronoun comes right after the conjugated verb, or after the subject pronoun when the subject follows the verb. A separable prefix still goes to the end.",
         "examples": [
           {
             "de": "Ich dusche mich jeden Morgen.",
@@ -927,7 +927,8 @@
             {
               "question": "How do you tell a friend: Hurry up!",
               "expected": [
-                "Beeil dich!"
+                "Beeil dich!",
+                "Beeile dich!"
               ],
               "hint_en": "The imperative plus the pronoun for du."
             },
@@ -1438,7 +1439,7 @@
       "skill_id": "grammar.reflexive_verbs",
       "mode": "write",
       "type": "translate",
-      "prompt_en": "Translate, talking to a friend: Wash your hands!",
+      "prompt_en": "Translate with a reflexive pronoun, talking to a friend: Wash your hands!",
       "expected": [
         "Wasch dir die Hände!",
         "Wasche dir die Hände!"
@@ -1740,7 +1741,8 @@
       "type": "reorder",
       "prompt_en": "Put the words in order: mich / ich / an / ziehe / schnell",
       "expected": [
-        "Ich ziehe mich schnell an."
+        "Ich ziehe mich schnell an.",
+        "Schnell ziehe ich mich an."
       ],
       "wrong_answers": [
         "Ich ziehe schnell mich an.",
@@ -1755,7 +1757,7 @@
       "skill_id": "grammar.reflexive_verbs",
       "mode": "write",
       "type": "reorder",
-      "prompt_en": "Put the words in order: uns / wir / beeilen / müssen",
+      "prompt_en": "Put the words in order to make a statement: uns / wir / beeilen / müssen",
       "expected": [
         "Wir müssen uns beeilen."
       ],

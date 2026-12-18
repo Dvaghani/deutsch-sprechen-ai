@@ -1165,7 +1165,7 @@
       "skill_id": "grammar.genitive",
       "mode": "write",
       "type": "fill_blank",
-      "prompt_en": "Fill in the gap with the genitive of das Kind.",
+      "prompt_en": "Fill in the gap with the genitive of das Kind, with the -es ending.",
       "prompt_de": "Das Zimmer des ___ ist klein.",
       "expected": [
         "Das Zimmer des Kindes ist klein."
@@ -1312,7 +1312,7 @@
       "skill_id": "grammar.genitive",
       "mode": "write",
       "type": "translate",
-      "prompt_en": "Translate: Because of the rain I am staying at home.",
+      "prompt_en": "Translate with the genitive: Because of the rain I am staying at home.",
       "expected": [
         "Wegen des Regens bleibe ich zu Hause.",
         "Ich bleibe wegen des Regens zu Hause."
@@ -1494,7 +1494,7 @@
       "skill_id": "grammar.genitive",
       "mode": "speak",
       "type": "answer_question",
-      "prompt_en": "Say that the phone belongs to someone in your family.",
+      "prompt_en": "Say that the phone belongs to someone in your family. Use the genitive.",
       "prompt_de": "Wessen Handy ist das?",
       "expected": [
         "Das ist das Handy meines Bruders.",
@@ -1597,7 +1597,7 @@
       "skill_id": "grammar.genitive",
       "mode": "speak",
       "type": "roleplay",
-      "prompt_en": "You are showing a friend a photo. Your friend asks about a house. Say it is your grandparents' house.",
+      "prompt_en": "You are showing a friend a photo. Your friend asks about a house. Say it is your grandparents' house. Use the genitive.",
       "prompt_de": "Wessen Haus ist das?",
       "expected": [
         "Das ist das Haus meiner Großeltern."
@@ -1618,7 +1618,8 @@
       "type": "reorder",
       "prompt_en": "Put the words in order: Auto / das / meines / ist / Vaters / das",
       "expected": [
-        "Das ist das Auto meines Vaters."
+        "Das ist das Auto meines Vaters.",
+        "Das Auto ist das meines Vaters."
       ],
       "wrong_answers": [
         "Das ist meines Vaters das Auto."

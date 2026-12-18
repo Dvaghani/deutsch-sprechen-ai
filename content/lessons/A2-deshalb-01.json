@@ -128,7 +128,7 @@
       },
       {
         "title": "Expected or surprising?",
-        "explanation_en": "The first sentence is the same kind of fact; the second decides between deshalb and trotzdem. If the result follows logically, use deshalb. If it happens against the fact, use trotzdem.",
+        "explanation_en": "The first sentence states a fact; the second says what happens. If the result follows logically, use deshalb. If it happens against the fact, use trotzdem.",
         "examples": [
           {"de": "Das Wetter ist schön. Deshalb gehen wir in den Park.", "en": "The weather is nice. So we are going to the park.", "highlight": ["Deshalb", "gehen"]},
           {"de": "Das Wetter ist schlecht. Trotzdem gehen wir in den Park.", "en": "The weather is bad. We are going to the park anyway.", "highlight": ["Trotzdem", "gehen"]},
@@ -248,12 +248,12 @@
           "checks": [
             {
               "question": "Say it with because: I am staying at home because I am ill.",
-              "expected": ["Ich bleibe zu Hause, weil ich krank bin."],
+              "expected": ["Ich bleibe zu Hause, weil ich krank bin.", "Weil ich krank bin, bleibe ich zu Hause."],
               "hint_en": "The verb for to be goes last."
             },
             {
               "question": "Now the other way round: I am ill, so I am staying at home.",
-              "expected": ["Ich bin krank. Deshalb bleibe ich zu Hause.", "Ich bin krank, darum bleibe ich zu Hause."],
+              "expected": ["Ich bin krank. Deshalb bleibe ich zu Hause.", "Ich bin krank, darum bleibe ich zu Hause.", "Ich bin krank, deswegen bleibe ich zu Hause.", "Ich bin krank. Ich bleibe deshalb zu Hause."],
               "hint_en": "The verb comes right after the connector."
             }
           ]
@@ -309,7 +309,7 @@
           "checks": [
             {
               "question": "How do you say: That's why I have to work late today?",
-              "expected": ["Deshalb muss ich heute lange arbeiten.", "Ich muss deshalb heute lange arbeiten."],
+              "expected": ["Deshalb muss ich heute lange arbeiten.", "Ich muss deshalb heute lange arbeiten.", "Darum muss ich heute lange arbeiten.", "Deswegen muss ich heute lange arbeiten."],
               "hint_en": "Modal verb second, infinitive last."
             },
             {
@@ -368,7 +368,7 @@
           "checks": [
             {
               "question": "You have a cold. Say: That's why I am drinking lots of tea.",
-              "expected": ["Deshalb trinke ich viel Tee.", "Ich trinke deshalb viel Tee."],
+              "expected": ["Deshalb trinke ich viel Tee.", "Ich trinke deshalb viel Tee.", "Darum trinke ich viel Tee.", "Deswegen trinke ich viel Tee."],
               "hint_en": "Verb right after the connector."
             }
           ]
@@ -428,7 +428,7 @@
             },
             {
               "question": "I am ill. Say: So I am staying at home.",
-              "expected": ["Deshalb bleibe ich zu Hause.", "Ich bleibe deshalb zu Hause.", "Darum bleibe ich zu Hause."],
+              "expected": ["Deshalb bleibe ich zu Hause.", "Ich bleibe deshalb zu Hause.", "Darum bleibe ich zu Hause.", "Deswegen bleibe ich zu Hause."],
               "hint_en": "Verb before subject."
             }
           ]
@@ -584,7 +584,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: I am ill. That's why I am staying at home.",
-      "expected": ["Ich bin krank. Deshalb bleibe ich zu Hause.", "Ich bin krank. Darum bleibe ich zu Hause.", "Ich bin krank. Deswegen bleibe ich zu Hause."],
+      "expected": ["Ich bin krank. Deshalb bleibe ich zu Hause.", "Ich bin krank. Darum bleibe ich zu Hause.", "Ich bin krank. Deswegen bleibe ich zu Hause.", "Ich bin krank. Ich bleibe deshalb zu Hause."],
       "wrong_answers": ["Ich bin krank. Deshalb ich bleibe zu Hause."],
       "hint_en": "Verb before subject after deshalb.",
       "difficulty": 2
