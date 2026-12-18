@@ -1,0 +1,55 @@
+skill_id: grammar.adjective_endings_indefinite
+kind: grammar
+level: A2
+order: 480
+topic: Essen und Trinken
+title: 'Adjective endings after ein, kein, mein and without an article'
+rule_en: 'The less the article shows, the more the adjective does: der gute Wein, ein guter Wein, guter
+  Wein. After ein, kein and the possessive articles (mein, dein, sein, ihr, unser, euer) the endings are
+  mixed. Where the article itself has no ending, in the masculine nominative and the neuter nominative
+  and accusative, the adjective shows the gender: ein guter Plan, ein gutes Buch, ein neues Handy. Elsewhere
+  the endings are the same as after der: eine gute Idee, eine schöne Tasche (-e), and -en after einen,
+  einem and einer (einen neuen Laptop, mit einem guten Freund, bei einer netten Familie). There is no
+  plural of ein; after kein and possessives the plural adjective ends in -en (meine guten Freunde, keine
+  frischen Brötchen). Without any article the adjective takes the ending the article would have (strong
+  endings): kalter Kaffee, kalte Milch, kaltes Wasser, kalte Getränke; accusative heißen Kaffee; dative
+  mit warmer Milch, mit kaltem Wasser. Only in the masculine and neuter genitive does it end in -en (guten
+  Weines, frischen Brotes). Never invent a plural ein: eine guten Bücher is wrong; say gute Bücher or
+  keine guten Bücher.'
+examples:
+- de: Das ist ein guter Plan.
+  en: That is a good plan.
+  highlight:
+  - guter
+- de: Ich trinke kaltes Wasser.
+  en: I drink cold water.
+  highlight:
+  - kaltes
+- de: Ich treffe meine guten Freunde.
+  en: I am meeting my good friends.
+  highlight:
+  - guten
+- de: Ich habe einen neuen Laptop.
+  en: I have a new laptop.
+  highlight:
+  - neuen
+- de: Sie wohnt bei einer netten Familie.
+  en: She lives with a nice family.
+  highlight:
+  - netten
+prerequisites:
+- grammar.adjective_endings_definite
+- grammar.possessive_articles
+common_errors:
+- wrong: Das ist ein gute Plan.
+  right: Das ist ein guter Plan.
+  note_en: ein shows no gender in the masculine nominative, so the adjective takes -er.
+- wrong: Ich habe einen neue Laptop.
+  right: Ich habe einen neuen Laptop.
+  note_en: After einen the adjective ends in -en.
+- wrong: Ich trinke kalte Wasser.
+  right: Ich trinke kaltes Wasser.
+  note_en: Without an article the adjective shows the gender; Wasser is neuter, so -es.
+- wrong: Ich habe eine guten Bücher.
+  right: Ich habe gute Bücher.
+  note_en: There is no plural ein. Without an article the plural adjective ends in -e.

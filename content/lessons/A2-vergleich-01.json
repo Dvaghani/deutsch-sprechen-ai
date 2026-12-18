@@ -1,0 +1,1702 @@
+{
+  "lesson": {
+    "lesson_id": "A2-vergleich-01",
+    "skill_ids": [
+      "grammar.comparison"
+    ],
+    "level": "A2",
+    "goal": "Compare people and things: größer als, so groß wie, am größten",
+    "slides": [
+      {
+        "title": "Bigger, faster: the comparative",
+        "explanation_en": "To compare two things, add -er to the adjective: klein, kleiner; schnell, schneller; billig, billiger. It works for almost every adjective.",
+        "examples": [
+          {
+            "de": "Der Zug ist schneller.",
+            "en": "The train is faster.",
+            "highlight": [
+              "schneller"
+            ]
+          },
+          {
+            "de": "Mein Zimmer ist kleiner.",
+            "en": "My room is smaller.",
+            "highlight": [
+              "kleiner"
+            ]
+          },
+          {
+            "de": "Die Jacke ist billiger.",
+            "en": "The jacket is cheaper.",
+            "highlight": [
+              "billiger"
+            ]
+          }
+        ],
+        "say_it": "Der Zug ist schneller.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Der Bus ist schnell.",
+            "after": "Der Zug ist schneller.",
+            "label_en": "Comparative: add -er"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Add -er",
+            "items": [
+              {
+                "de": "kleiner",
+                "en": "smaller",
+                "picture": "mouse"
+              },
+              {
+                "de": "schneller",
+                "en": "faster",
+                "picture": "rocket"
+              },
+              {
+                "de": "langsamer",
+                "en": "slower",
+                "picture": "snail"
+              },
+              {
+                "de": "billiger",
+                "en": "cheaper",
+                "picture": null
+              },
+              {
+                "de": "schöner",
+                "en": "nicer",
+                "picture": null
+              },
+              {
+                "de": "heller",
+                "en": "brighter",
+                "picture": "sun"
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To compare two things, add an ending to the adjective. It sounds a lot like the English one.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the change. {de:Der Bus ist schnell. Der Zug ist schneller.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Zug ist schneller.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Mein Zimmer ist kleiner.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Die Jacke ist billiger.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Here are more comparatives.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you say it. {de:Der Zug ist schneller.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My room is smaller?",
+              "expected": [
+                "Mein Zimmer ist kleiner."
+              ]
+            },
+            {
+              "question": "How do you say: The jacket is cheaper?",
+              "expected": [
+                "Die Jacke ist billiger."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Short words take an umlaut",
+        "explanation_en": "Many short adjectives with a, o or u also take an umlaut: alt, älter; groß, größer; jung, jünger; warm, wärmer; kalt, kälter; kurz, kürzer; lang, länger. Adjectives ending in -el drop that e, and so does teuer: dunkel, dunkler; teuer, teurer.",
+        "examples": [
+          {
+            "de": "Mein Bruder ist älter.",
+            "en": "My brother is older.",
+            "highlight": [
+              "älter"
+            ]
+          },
+          {
+            "de": "Im Juli ist es wärmer.",
+            "en": "In July it is warmer.",
+            "highlight": [
+              "wärmer"
+            ]
+          },
+          {
+            "de": "Das Haus ist größer.",
+            "en": "The house is bigger.",
+            "highlight": [
+              "größer"
+            ]
+          },
+          {
+            "de": "Die Wohnung ist teurer.",
+            "en": "The flat is more expensive.",
+            "highlight": [
+              "teurer"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Comparatives with an umlaut",
+            "items": [
+              {
+                "de": "älter",
+                "en": "older",
+                "picture": "old_man"
+              },
+              {
+                "de": "jünger",
+                "en": "younger",
+                "picture": "baby"
+              },
+              {
+                "de": "größer",
+                "en": "bigger",
+                "picture": "elephant"
+              },
+              {
+                "de": "wärmer",
+                "en": "warmer",
+                "picture": "sun"
+              },
+              {
+                "de": "kälter",
+                "en": "colder",
+                "picture": "snowflake"
+              },
+              {
+                "de": "kürzer",
+                "en": "shorter",
+                "picture": null
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "teuer becomes teurer, not teuerer; dunkel becomes dunkler."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Many short adjectives also get two dots over the vowel. Listen to the vowel change.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Mein Bruder ist älter.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Im Juli ist es wärmer.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das Haus ist größer.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the list and listen for the vowels.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The word for expensive drops an e. {de:Die Wohnung ist teurer.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "So there is only one e before the ending.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: My brother is older?",
+              "expected": [
+                "Mein Bruder ist älter."
+              ]
+            },
+            {
+              "question": "How do you say: The flat is more expensive?",
+              "expected": [
+                "Die Wohnung ist teurer."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "als or so ... wie",
+        "explanation_en": "For things that are different, use the comparative + als (than). For things that are equal, use so + adjective + wie (as ... as). nicht so ... wie means less.",
+        "examples": [
+          {
+            "de": "Berlin ist größer als Bonn.",
+            "en": "Berlin is bigger than Bonn.",
+            "highlight": [
+              "größer",
+              "als"
+            ]
+          },
+          {
+            "de": "Anna ist so alt wie Tom.",
+            "en": "Anna is as old as Tom.",
+            "highlight": [
+              "so",
+              "wie"
+            ]
+          },
+          {
+            "de": "Der Bus ist nicht so schnell wie der Zug.",
+            "en": "The bus is not as fast as the train.",
+            "highlight": [
+              "so",
+              "wie"
+            ]
+          }
+        ],
+        "say_it": "Berlin ist größer als Bonn.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Berlin ist größer wie Bonn.",
+              "en": null
+            },
+            "right": {
+              "de": "Berlin ist größer als Bonn.",
+              "en": "Berlin is bigger than Bonn."
+            },
+            "note_en": "After a comparative, standard German uses als. wie goes only with so ... wie."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Different: comparative + als. Equal: so + base form + wie."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When two things are different, use the word for than. When they are equal, use the frame for as and as.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "{de:Berlin ist größer als Bonn.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Anna ist so alt wie Tom.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "With not, the equal frame means less. {de:Der Bus ist nicht so schnell wie der Zug.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "In casual speech you may hear the word for as after a comparative, but in standard German it's a mistake. Look at the correction.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now you say it. {de:Berlin ist größer als Bonn.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Berlin is bigger than Bonn?",
+              "expected": [
+                "Berlin ist größer als Bonn."
+              ]
+            },
+            {
+              "question": "How do you say: Anna is as old as Tom?",
+              "expected": [
+                "Anna ist so alt wie Tom.",
+                "Anna ist genauso alt wie Tom."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "The most: am ... -sten",
+        "explanation_en": "To say something is the most, use am + adjective + -sten: am kleinsten, am schnellsten, am wärmsten. After -d, -t, -s, -ß or -z add -esten: am ältesten, am kürzesten. groß is an exception: am größten.",
+        "examples": [
+          {
+            "de": "Die Rakete ist am schnellsten.",
+            "en": "The rocket is the fastest.",
+            "highlight": [
+              "am",
+              "schnellsten"
+            ]
+          },
+          {
+            "de": "Im August ist es am wärmsten.",
+            "en": "It is warmest in August.",
+            "highlight": [
+              "am",
+              "wärmsten"
+            ]
+          },
+          {
+            "de": "Mein Opa ist am ältesten.",
+            "en": "My grandpa is the oldest.",
+            "highlight": [
+              "am",
+              "ältesten"
+            ]
+          }
+        ],
+        "say_it": "Die Rakete ist am schnellsten.",
+        "blocks": [
+          {
+            "type": "picture_scene",
+            "pictures": [
+              {
+                "picture": "snail",
+                "label_de": "Die Schnecke ist langsam."
+              },
+              {
+                "picture": "bicycle",
+                "label_de": "Das Fahrrad ist schneller."
+              },
+              {
+                "picture": "rocket",
+                "label_de": "Die Rakete ist am schnellsten."
+              }
+            ],
+            "caption_en": "Slow, faster, the fastest"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "After d, t, s, ß or z add an extra e: am ältesten, am kürzesten. But: am größten."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To say something is the most, use a short frame. The adjective gets a longer ending.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the three pictures. {de:Die Schnecke ist langsam. Das Fahrrad ist schneller.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Die Rakete ist am schnellsten.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Im August ist es am wärmsten.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "After a t sound, add an extra e so it is easier to say. {de:Mein Opa ist am ältesten.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the tip. The word for big is the exception.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you say it. {de:Die Rakete ist am schnellsten.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It is warmest in August?",
+              "expected": [
+                "Im August ist es am wärmsten.",
+                "Es ist im August am wärmsten."
+              ]
+            },
+            {
+              "question": "How do you say: My grandpa is the oldest?",
+              "expected": [
+                "Mein Opa ist am ältesten.",
+                "Mein Großvater ist am ältesten."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Irregular: gut, viel, gern",
+        "explanation_en": "A few very common words are irregular. Learn them by heart: gut, besser, am besten; viel, mehr, am meisten; gern, lieber, am liebsten. Use lieber and am liebsten to say what you prefer.",
+        "examples": [
+          {
+            "de": "Dieser Kaffee ist besser.",
+            "en": "This coffee is better.",
+            "highlight": [
+              "besser"
+            ]
+          },
+          {
+            "de": "Tom isst mehr als ich.",
+            "en": "Tom eats more than me.",
+            "highlight": [
+              "mehr"
+            ]
+          },
+          {
+            "de": "Ich trinke lieber Tee.",
+            "en": "I prefer to drink tea.",
+            "highlight": [
+              "lieber"
+            ]
+          },
+          {
+            "de": "Ich lese am liebsten zu Hause.",
+            "en": "I like reading at home best.",
+            "highlight": [
+              "am",
+              "liebsten"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Irregular forms",
+            "items": [
+              {
+                "de": "gut, besser, am besten",
+                "en": "good, better, best",
+                "picture": "1st_place_medal"
+              },
+              {
+                "de": "viel, mehr, am meisten",
+                "en": "much, more, most",
+                "picture": null
+              },
+              {
+                "de": "gern, lieber, am liebsten",
+                "en": "gladly, rather, most of all",
+                "picture": null
+              }
+            ]
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich trinke mehr gern Tee.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich trinke lieber Tee.",
+              "en": "I prefer to drink tea."
+            },
+            "note_en": "gern is irregular: its comparative is lieber."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A few very common words are irregular. Learn them by heart.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the three groups. {de:Gut, besser, am besten. Viel, mehr, am meisten. Gern, lieber, am liebsten.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Dieser Kaffee ist besser.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Tom isst mehr als ich.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "To say what you prefer, use the irregular comparative of gladly. {de:Ich trinke lieber Tee.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "{de:Ich lese am liebsten zu Hause.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "Don't build it with the word for more. Look at the correction.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I prefer to drink tea?",
+              "expected": [
+                "Ich trinke lieber Tee."
+              ]
+            },
+            {
+              "question": "How do you say: This coffee is better?",
+              "expected": [
+                "Dieser Kaffee ist besser."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Before a noun: still an ending",
+        "explanation_en": "Before a noun, the comparative and superlative still take the normal adjective endings, after the -er or -st: eine größere Wohnung, ein kleineres Auto, der schnellste Zug, das beste Buch.",
+        "examples": [
+          {
+            "de": "Wir suchen eine größere Wohnung.",
+            "en": "We are looking for a bigger flat.",
+            "highlight": [
+              "größere"
+            ]
+          },
+          {
+            "de": "Er hat ein kleineres Auto.",
+            "en": "He has a smaller car.",
+            "highlight": [
+              "kleineres"
+            ]
+          },
+          {
+            "de": "Das ist der beste Kuchen.",
+            "en": "This is the best cake.",
+            "highlight": [
+              "beste"
+            ]
+          }
+        ],
+        "say_it": "Wir suchen eine größere Wohnung.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Die Wohnung ist größer.",
+            "after": "Wir suchen eine größere Wohnung.",
+            "label_en": "Before a noun: -er plus the adjective ending"
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Two endings in a row: größ-er-e Wohnung, klein-er-es Auto. Don't drop the second one."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Before a noun, the comparative still needs its normal ending. First comes the comparative ending, then the adjective ending.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Look at the change.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Wir suchen eine größere Wohnung.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Er hat ein kleineres Auto.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "{de:Das ist der beste Kuchen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "So don't drop the second ending.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Now you say it. {de:Wir suchen eine größere Wohnung.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We are looking for a bigger flat?",
+              "expected": [
+                "Wir suchen eine größere Wohnung."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Which flat is better?",
+        "explanation_en": "Mia and Ben are comparing two flats: one in the city and one by the lake. Listen for the comparatives, als and lieber.",
+        "examples": [
+          {
+            "de": "Ich wohne lieber am See.",
+            "en": "I prefer to live by the lake.",
+            "highlight": [
+              "lieber"
+            ]
+          }
+        ],
+        "say_it": "Ich wohne lieber am See.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Two flats",
+            "lines": [
+              {
+                "speaker": "Mia",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Welche Wohnung findest du besser?",
+                "en": "Which flat do you think is better?",
+                "highlight": [
+                  "besser"
+                ]
+              },
+              {
+                "speaker": "Ben",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Die Wohnung in der Stadt ist kleiner, aber sie ist billiger.",
+                "en": "The flat in the city is smaller, but it is cheaper.",
+                "highlight": [
+                  "kleiner",
+                  "billiger"
+                ]
+              },
+              {
+                "speaker": "Mia",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Die Wohnung am See ist größer und heller.",
+                "en": "The flat by the lake is bigger and brighter.",
+                "highlight": [
+                  "größer",
+                  "heller"
+                ]
+              },
+              {
+                "speaker": "Ben",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ja, aber sie ist auch teurer als die Wohnung in der Stadt.",
+                "en": "Yes, but it is also more expensive than the flat in the city.",
+                "highlight": [
+                  "teurer",
+                  "als"
+                ]
+              },
+              {
+                "speaker": "Mia",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Stimmt. Aber am See ist es viel ruhiger. Ich wohne lieber am See.",
+                "en": "True. But it is much quieter by the lake. I prefer to live by the lake.",
+                "highlight": [
+                  "ruhiger",
+                  "lieber"
+                ]
+              },
+              {
+                "speaker": "Ben",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Na gut. Dann nehmen wir die größere Wohnung.",
+                "en": "All right. Then we'll take the bigger flat.",
+                "highlight": [
+                  "größere"
+                ]
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Mia and Ben are comparing two flats. Listen for the comparisons.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Welche Wohnung findest du besser?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ben compares the prices. {de:Ja, aber sie ist auch teurer als die Wohnung in der Stadt.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Mia prefers the lake. {de:Ich wohne lieber am See.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now you say it. {de:Ich wohne lieber am See.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The flat in the city is cheaper?",
+              "expected": [
+                "Die Wohnung in der Stadt ist billiger."
+              ]
+            },
+            {
+              "question": "How do you say: I prefer to live by the lake?",
+              "expected": [
+                "Ich wohne lieber am See."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often with comparisons: building the comparative with mehr, keeping the e of teuer, and forgetting that gut is irregular.",
+        "examples": [
+          {
+            "de": "Der Zug ist schneller als der Bus.",
+            "en": "The train is faster than the bus.",
+            "highlight": [
+              "schneller",
+              "als"
+            ]
+          }
+        ],
+        "say_it": "Der Zug ist schneller als der Bus.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Der Zug ist mehr schnell als der Bus.",
+              "en": null
+            },
+            "right": {
+              "de": "Der Zug ist schneller als der Bus.",
+              "en": "The train is faster than the bus."
+            },
+            "note_en": "German builds the comparative with -er, not with mehr."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Die Wohnung ist teuerer.",
+              "en": null
+            },
+            "right": {
+              "de": "Die Wohnung ist teurer.",
+              "en": "The flat is more expensive."
+            },
+            "note_en": "teuer drops its e before the ending: teurer."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Der Kaffee ist guter.",
+              "en": null
+            },
+            "right": {
+              "de": "Der Kaffee ist besser.",
+              "en": "The coffee is better."
+            },
+            "note_en": "gut is irregular: gut, besser, am besten."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "These mistakes are very common.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "First, don't build the comparative with the word for more.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "{de:Der Zug ist schneller als der Bus.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, drop the e. {de:Die Wohnung ist teurer.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, the word for good is irregular. {de:Der Kaffee ist besser.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it yourself. {de:Der Zug ist schneller als der Bus.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: The train is faster than the bus?",
+              "expected": [
+                "Der Zug ist schneller als der Bus."
+              ]
+            },
+            {
+              "question": "How do you say: The coffee is better?",
+              "expected": [
+                "Der Kaffee ist besser."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "Comparative: adjective + -er (klein, kleiner); many short words add an umlaut (alt, älter; groß, größer)",
+      "teuer becomes teurer, dunkel becomes dunkler",
+      "Different: comparative + als (größer als); equal: so ... wie (so groß wie)",
+      "Superlative after sein and with verbs: am + -sten or -esten (am schnellsten, am ältesten, am größten)",
+      "Irregular: gut, besser, am besten; viel, mehr, am meisten; gern, lieber, am liebsten",
+      "Before a noun the normal adjective ending follows: eine größere Wohnung, der beste Kuchen"
+    ],
+    "vocab": [
+      {
+        "de": "klein",
+        "en": "small",
+        "audio": true,
+        "picture": "mouse"
+      },
+      {
+        "de": "groß",
+        "en": "big",
+        "audio": true,
+        "picture": "elephant"
+      },
+      {
+        "de": "alt",
+        "en": "old",
+        "audio": true,
+        "picture": "old_man"
+      },
+      {
+        "de": "jung",
+        "en": "young",
+        "audio": true,
+        "picture": "baby"
+      },
+      {
+        "de": "warm",
+        "en": "warm",
+        "audio": true,
+        "picture": "sun"
+      },
+      {
+        "de": "kalt",
+        "en": "cold",
+        "audio": true,
+        "picture": "snowflake"
+      },
+      {
+        "de": "schnell",
+        "en": "fast",
+        "audio": true,
+        "picture": "rocket"
+      },
+      {
+        "de": "langsam",
+        "en": "slow",
+        "audio": true,
+        "picture": "snail"
+      },
+      {
+        "de": "teuer",
+        "en": "expensive",
+        "audio": true,
+        "picture": "money_with_wings"
+      },
+      {
+        "de": "billig",
+        "en": "cheap",
+        "audio": true
+      },
+      {
+        "de": "hell",
+        "en": "bright",
+        "audio": true
+      },
+      {
+        "de": "ruhig",
+        "en": "quiet",
+        "audio": true
+      },
+      {
+        "de": "kurz",
+        "en": "short",
+        "audio": true
+      },
+      {
+        "de": "lang",
+        "en": "long",
+        "audio": true
+      },
+      {
+        "de": "gut",
+        "en": "good",
+        "audio": true
+      },
+      {
+        "de": "besser",
+        "en": "better",
+        "audio": true,
+        "picture": "1st_place_medal"
+      },
+      {
+        "de": "viel",
+        "en": "much, a lot",
+        "audio": true
+      },
+      {
+        "de": "mehr",
+        "en": "more",
+        "audio": true
+      },
+      {
+        "de": "gern",
+        "en": "gladly, like to",
+        "audio": true
+      },
+      {
+        "de": "lieber",
+        "en": "rather, prefer to",
+        "audio": true
+      },
+      {
+        "de": "als",
+        "en": "than",
+        "audio": true
+      },
+      {
+        "de": "so ... wie",
+        "en": "as ... as",
+        "audio": true
+      },
+      {
+        "de": "die Wohnung",
+        "en": "flat, apartment",
+        "audio": true,
+        "picture": "house"
+      },
+      {
+        "de": "die Stadt",
+        "en": "city",
+        "audio": true,
+        "picture": "cityscape"
+      },
+      {
+        "de": "der See",
+        "en": "lake",
+        "audio": true,
+        "picture": "water_wave"
+      },
+      {
+        "de": "der Zug",
+        "en": "train",
+        "audio": true,
+        "picture": "train"
+      },
+      {
+        "de": "die Rakete",
+        "en": "rocket",
+        "audio": true,
+        "picture": "rocket"
+      },
+      {
+        "de": "die Schnecke",
+        "en": "snail",
+        "audio": true,
+        "picture": "snail"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-vergleich-01-01",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the comparative of schnell.",
+      "prompt_de": "Der Zug ist ___ als der Bus.",
+      "expected": [
+        "Der Zug ist schneller als der Bus."
+      ],
+      "wrong_answers": [
+        "Der Zug ist mehr schnell als der Bus."
+      ],
+      "hint_en": "Add -er.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-02",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the comparative of alt.",
+      "prompt_de": "Mein Bruder ist ___ als ich.",
+      "expected": [
+        "Mein Bruder ist älter als ich."
+      ],
+      "wrong_answers": [
+        "Mein Bruder ist alter als ich."
+      ],
+      "hint_en": "alt takes an umlaut.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-03",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the missing word.",
+      "prompt_de": "Berlin ist größer ___ Bonn.",
+      "expected": [
+        "Berlin ist größer als Bonn."
+      ],
+      "wrong_answers": [
+        "Berlin ist größer wie Bonn."
+      ],
+      "hint_en": "After a comparative: than.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-04",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the missing word.",
+      "prompt_de": "Anna ist so alt ___ Tom.",
+      "expected": [
+        "Anna ist so alt wie Tom."
+      ],
+      "wrong_answers": [
+        "Anna ist so alt als Tom."
+      ],
+      "hint_en": "Equal things: so ... wie.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-05",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the superlative of warm.",
+      "prompt_de": "Im August ist es am ___.",
+      "expected": [
+        "Im August ist es am wärmsten."
+      ],
+      "wrong_answers": [
+        "Im August ist es am warmsten.",
+        "Im August ist es am wärmer."
+      ],
+      "hint_en": "am + umlaut + -sten.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-06",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Dieser Kaffee ist ___ als der Tee.",
+      "choices": [
+        "besser",
+        "guter",
+        "mehr gut"
+      ],
+      "expected": [
+        "besser"
+      ],
+      "wrong_answers": [
+        "mehr gut"
+      ],
+      "hint_en": "gut is irregular.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-07",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Ich trinke ___ Tee als Kaffee.",
+      "choices": [
+        "lieber",
+        "mehr gern",
+        "gerner"
+      ],
+      "expected": [
+        "lieber"
+      ],
+      "wrong_answers": [
+        "mehr gern"
+      ],
+      "hint_en": "gern is irregular.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-08",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Wir suchen eine größere Wohnung.",
+        "Wir suchen eine größer Wohnung.",
+        "Wir suchen eine mehr große Wohnung."
+      ],
+      "expected": [
+        "Wir suchen eine größere Wohnung."
+      ],
+      "wrong_answers": [
+        "Wir suchen eine größer Wohnung."
+      ],
+      "hint_en": "Before a noun the comparative needs an adjective ending.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-09",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: My sister is younger than me.",
+      "expected": [
+        "Meine Schwester ist jünger als ich."
+      ],
+      "wrong_answers": [
+        "Meine Schwester ist junger als ich.",
+        "Meine Schwester ist jünger wie ich."
+      ],
+      "hint_en": "jung takes an umlaut.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-10",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: Tea is as expensive as coffee.",
+      "expected": [
+        "Tee ist so teuer wie Kaffee.",
+        "Der Tee ist so teuer wie der Kaffee."
+      ],
+      "wrong_answers": [
+        "Tee ist so teuer als Kaffee."
+      ],
+      "hint_en": "Equal things: so ... wie with the base form.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-11",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I like reading at home best.",
+      "expected": [
+        "Ich lese am liebsten zu Hause.",
+        "Am liebsten lese ich zu Hause.",
+        "Ich lese zu Hause am liebsten.",
+        "Zu Hause lese ich am liebsten."
+      ],
+      "wrong_answers": [
+        "Ich lese am meisten gern zu Hause."
+      ],
+      "hint_en": "gern, lieber, am liebsten.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-12",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Im Winter ist es am kältesten.",
+      "expected": [
+        "Im Winter ist es am kältesten."
+      ],
+      "wrong_answers": [
+        "Im Winter ist es am kaltesten."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-13",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who is older?",
+      "audio_de": "Mein Bruder ist zwei Jahre älter als meine Schwester.",
+      "choices": [
+        "der Bruder",
+        "die Schwester",
+        "Sie sind gleich alt."
+      ],
+      "expected": [
+        "der Bruder"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-14",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Which flat is cheaper?",
+      "audio_de": "Die Wohnung in der Stadt ist teurer als die Wohnung am See.",
+      "choices": [
+        "die Wohnung am See",
+        "die Wohnung in der Stadt"
+      ],
+      "expected": [
+        "die Wohnung am See"
+      ],
+      "hint_en": "teurer means more expensive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-15",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Which jacket does the customer take?",
+      "choices": [
+        "die blaue Jacke",
+        "die schwarze Jacke",
+        "keine Jacke"
+      ],
+      "expected": [
+        "die blaue Jacke"
+      ],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Buying a jacket",
+          "lines": [
+            {
+              "speaker": "Verkäuferin",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Wie finden Sie die blaue Jacke?",
+              "en": "What do you think of the blue jacket?",
+              "highlight": []
+            },
+            {
+              "speaker": "Kunde",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Sie ist schön, aber die schwarze Jacke ist billiger.",
+              "en": "It is nice, but the black jacket is cheaper.",
+              "highlight": [
+                "billiger"
+              ]
+            },
+            {
+              "speaker": "Verkäuferin",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Ja, aber die blaue Jacke ist wärmer.",
+              "en": "Yes, but the blue jacket is warmer.",
+              "highlight": [
+                "wärmer"
+              ]
+            },
+            {
+              "speaker": "Kunde",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Im Winter ist das wichtiger. Ich nehme die wärmere Jacke.",
+              "en": "In winter that is more important. I'll take the warmer jacket.",
+              "highlight": [
+                "wichtiger",
+                "wärmere"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-16",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Berlin ist größer als Bonn.",
+      "expected": [
+        "Berlin ist größer als Bonn."
+      ],
+      "wrong_answers": [
+        "Berlin ist größer wie Bonn."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-17",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich trinke lieber Tee.",
+      "expected": [
+        "Ich trinke lieber Tee."
+      ],
+      "wrong_answers": [
+        "Ich trinke mehr gern Tee."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-18",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Der Elefant ist am größten.",
+      "expected": [
+        "Der Elefant ist am größten."
+      ],
+      "wrong_answers": [
+        "Der Elefant ist am meisten groß."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-19",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say which you prefer to drink.",
+      "prompt_de": "Was trinkst du lieber, Kaffee oder Tee?",
+      "expected": [
+        "Ich trinke lieber Kaffee.",
+        "Ich trinke lieber Tee.",
+        "Lieber Kaffee.",
+        "Lieber Tee."
+      ],
+      "wrong_answers": [
+        "Ich trinke mehr gern Kaffee.",
+        "Ich trinke mehr gern Tee."
+      ],
+      "accept_rule": "An answer with lieber and one of the two drinks.",
+      "hint_en": "gern, lieber, am liebsten.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-20",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say who is the oldest in your family.",
+      "prompt_de": "Wer ist in deiner Familie am ältesten?",
+      "expected": [
+        "Mein Opa ist am ältesten.",
+        "Meine Oma ist am ältesten.",
+        "Mein Großvater ist am ältesten.",
+        "Meine Großmutter ist am ältesten.",
+        "Mein Vater ist am ältesten.",
+        "Meine Mutter ist am ältesten."
+      ],
+      "wrong_answers": [
+        "Mein Opa ist am altesten.",
+        "Mein Opa ist der älteste am."
+      ],
+      "accept_rule": "A family member + ist am ältesten.",
+      "hint_en": "alt, älter, am ältesten.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-21",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: The train is faster than the bus.",
+      "expected": [
+        "Der Zug ist schneller als der Bus."
+      ],
+      "wrong_answers": [
+        "Der Zug ist schneller wie der Bus.",
+        "Der Zug ist mehr schnell als der Bus."
+      ],
+      "hint_en": "Comparative + als.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-22",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Compare the three animals by size. Use klein or groß, the comparative and the superlative.",
+      "expected": [
+        "Die Maus ist klein. Der Hund ist größer. Der Elefant ist am größten.",
+        "Die Maus ist am kleinsten. Der Hund ist größer. Der Elefant ist am größten.",
+        "Der Hund ist größer als die Maus. Der Elefant ist am größten."
+      ],
+      "wrong_answers": [
+        "Die Maus ist klein. Der Hund ist mehr groß. Der Elefant ist am großten."
+      ],
+      "accept_rule": "Sentences comparing the mouse, the dog and the elephant with a correct comparative (größer, kleiner) and superlative (am größten, am kleinsten).",
+      "hint_en": "die Maus, der Hund, der Elefant.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "mouse",
+              "label_de": null
+            },
+            {
+              "picture": "dog",
+              "label_de": null
+            },
+            {
+              "picture": "elephant",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Small, bigger, the biggest"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-23",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You and a friend are choosing a flat. Your friend asks which one you take. Answer with a comparison.",
+      "prompt_de": "Welche Wohnung nehmen wir, die große oder die kleine?",
+      "expected": [
+        "Die große Wohnung ist besser.",
+        "Ich nehme lieber die große Wohnung.",
+        "Die kleine Wohnung ist billiger.",
+        "Ich nehme lieber die kleine Wohnung.",
+        "Die große Wohnung ist heller."
+      ],
+      "wrong_answers": [
+        "Die große Wohnung ist mehr gut.",
+        "Ich nehme mehr gern die kleine Wohnung."
+      ],
+      "accept_rule": "An answer that picks a flat and compares with a correct comparative such as besser, lieber, billiger, größer or heller.",
+      "hint_en": "Try lieber or a comparative with -er.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-24",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: als / ist / Bonn / Berlin / größer",
+      "expected": [
+        "Berlin ist größer als Bonn."
+      ],
+      "hint_en": "Berlin is the bigger city. The als part comes at the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-vergleich-01-25",
+      "lesson_id": "A2-vergleich-01",
+      "skill_id": "grammar.comparison",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: am / ich / lese / liebsten / zu Hause",
+      "expected": [
+        "Ich lese am liebsten zu Hause.",
+        "Am liebsten lese ich zu Hause.",
+        "Ich lese zu Hause am liebsten.",
+        "Zu Hause lese ich am liebsten."
+      ],
+      "wrong_answers": [
+        "Ich am liebsten lese zu Hause."
+      ],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    }
+  ]
+}

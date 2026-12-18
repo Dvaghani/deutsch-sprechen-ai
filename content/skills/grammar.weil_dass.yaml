@@ -1,0 +1,53 @@
+skill_id: grammar.weil_dass
+kind: grammar
+level: A2
+order: 500
+topic: Alltag
+title: 'Subordinate clauses with weil and dass'
+rule_en: 'weil (because) gives a reason; dass (that) introduces content, for example what you know,
+  think, hope or say (Ich weiß, dass ...; Ich glaube, dass ...). Both start a subordinate clause: put
+  a comma before it and move the conjugated verb to the very end of the clause: Ich lerne, weil ich
+  Deutsch brauche. With two verbs the conjugated verb comes last, after the infinitive or the
+  participle: weil ich arbeiten muss; dass er gearbeitet hat. A separable verb stays in one piece at
+  the end: weil der Zug um acht ankommt. If the subordinate clause comes first, the whole clause is
+  position 1, so the main clause starts with its verb (verb, comma, verb): Weil ich müde bin, gehe ich
+  nach Hause. In speech a weil clause alone can answer Warum?: Weil ich krank bin. Pitfall: das
+  (article or pronoun, one s) and dass (conjunction, double s) are different words; use dass when it
+  introduces a whole clause.'
+examples:
+- de: Ich lerne, weil ich Deutsch brauche.
+  en: I study because I need German.
+  highlight:
+  - weil
+  - brauche
+- de: Ich weiß, dass er heute kommt.
+  en: I know that he is coming today.
+  highlight:
+  - dass
+  - kommt
+- de: Weil ich müde bin, gehe ich nach Hause.
+  en: Because I am tired, I am going home.
+  highlight:
+  - bin
+  - gehe
+- de: Ich kann nicht kommen, weil ich arbeiten muss.
+  en: I can't come because I have to work.
+  highlight:
+  - arbeiten
+  - muss
+prerequisites:
+- grammar.word_order_v2
+- grammar.modal_verbs_1
+common_errors:
+- wrong: Ich bleibe zu Hause, weil ich bin krank.
+  right: Ich bleibe zu Hause, weil ich krank bin.
+  note_en: In a weil clause the conjugated verb goes to the end.
+- wrong: Ich kann nicht kommen, weil ich muss arbeiten.
+  right: Ich kann nicht kommen, weil ich arbeiten muss.
+  note_en: With two verbs the conjugated verb muss comes last, after the infinitive.
+- wrong: Weil ich müde bin, ich gehe nach Hause.
+  right: Weil ich müde bin, gehe ich nach Hause.
+  note_en: The weil clause is position 1, so the main verb comes right after the comma.
+- wrong: Ich weiß, das er heute kommt.
+  right: Ich weiß, dass er heute kommt.
+  note_en: The conjunction that introduces a clause is dass with double s.

@@ -1,0 +1,1452 @@
+{
+  "lesson": {
+    "lesson_id": "A2-umzu-01",
+    "skill_ids": [
+      "grammar.um_zu_damit"
+    ],
+    "level": "A2",
+    "goal": "Say what you do something for with um ... zu and damit",
+    "slides": [
+      {
+        "title": "Reason or purpose?",
+        "explanation_en": "A reason answers Warum? (why?) and often uses weil. A purpose answers Wozu? (what for?, with what aim?) and uses um ... zu or damit. Weil gives the cause; um ... zu gives the aim.",
+        "examples": [
+          {
+            "de": "Ich lerne Deutsch, um hier zu arbeiten.",
+            "en": "I am learning German in order to work here.",
+            "highlight": [
+              "um",
+              "zu",
+              "arbeiten"
+            ]
+          },
+          {
+            "de": "Ich lerne Deutsch, weil ich hier arbeiten möchte.",
+            "en": "I am learning German because I would like to work here.",
+            "highlight": [
+              "weil",
+              "möchte"
+            ]
+          }
+        ],
+        "say_it": "Ich lerne Deutsch, um hier zu arbeiten.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich lerne Deutsch, weil ich hier arbeiten möchte.",
+            "after": "Ich lerne Deutsch, um hier zu arbeiten.",
+            "label_en": "reason with weil, aim with um ... zu"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Warum? asks for a reason. Wozu? asks for an aim."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A reason says why something happens. A purpose says what you want to achieve. German has a different pattern for each.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Here's a purpose. {de:Ich lerne Deutsch, um hier zu arbeiten.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And here's a reason. Its verb goes to the end of the clause. {de:Ich lerne Deutsch, weil ich hier arbeiten möchte.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Watch the reason turn into an aim. The purpose version is shorter.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "To ask about an aim, use this question. {de:Wozu lernst du Deutsch?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am learning German in order to work here?",
+              "expected": [
+                "Ich lerne Deutsch, um hier zu arbeiten."
+              ],
+              "hint_en": "Comma, um, then zu arbeiten at the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "How um ... zu is built",
+        "explanation_en": "After a comma comes um, then the middle part, and zu + infinitive at the very end. The um group has no subject and no conjugated verb of its own: the person doing it is the subject of the main clause.",
+        "examples": [
+          {
+            "de": "Ich spare Geld, um ein Auto zu kaufen.",
+            "en": "I am saving money to buy a car.",
+            "highlight": [
+              "um",
+              "zu",
+              "kaufen"
+            ]
+          },
+          {
+            "de": "Sie geht ins Fitnessstudio, um fit zu bleiben.",
+            "en": "She goes to the gym to stay fit.",
+            "highlight": [
+              "um",
+              "zu",
+              "bleiben"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Ich",
+                "role": "subject"
+              },
+              {
+                "text": "spare",
+                "role": "verb"
+              },
+              {
+                "text": "Geld,",
+                "role": "object"
+              },
+              {
+                "text": "um",
+                "role": "conjunction"
+              },
+              {
+                "text": "ein Auto",
+                "role": "object"
+              },
+              {
+                "text": "zu kaufen",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 4,
+            "caption_en": "um opens the purpose; zu kaufen closes it. No subject in between."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here's how it's built. A comma, then the word for in order to, then the middle part, and the infinitive with its little partner at the very end.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Ich spare Geld, um ein Auto zu kaufen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Look at the slots. The purpose part has no subject and no conjugated verb. I save, and I buy.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Another one. {de:Sie geht ins Fitnessstudio, um fit zu bleiben.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am saving money to buy a car?",
+              "expected": [
+                "Ich spare Geld, um ein Auto zu kaufen."
+              ]
+            },
+            {
+              "question": "How do you say: She goes to the gym to stay fit?",
+              "expected": [
+                "Sie geht ins Fitnessstudio, um fit zu bleiben."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Separable verbs and nicht",
+        "explanation_en": "Separable verbs take zu inside, as one word: um ... abzuholen, um ... einzukaufen. To say what you want to avoid, put nicht directly before zu + infinitive: um den Zug nicht zu verpassen.",
+        "examples": [
+          {
+            "de": "Ich fahre zum Bahnhof, um meine Mutter abzuholen.",
+            "en": "I am going to the station to pick up my mother.",
+            "highlight": [
+              "um",
+              "abzuholen"
+            ]
+          },
+          {
+            "de": "Er stellt den Wecker, um den Zug nicht zu verpassen.",
+            "en": "He sets the alarm so as not to miss the train.",
+            "highlight": [
+              "nicht",
+              "zu",
+              "verpassen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich hole meine Mutter ab.",
+            "after": "Ich fahre zum Bahnhof, um meine Mutter abzuholen.",
+            "label_en": "ab + zu + holen, written as one word"
+          },
+          {
+            "type": "picture_scene",
+            "pictures": [
+              {
+                "picture": "alarm_clock",
+                "label_de": "der Wecker"
+              },
+              {
+                "picture": "train",
+                "label_de": "der Zug"
+              }
+            ],
+            "caption_en": "Set the alarm, catch the train."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Separable verbs work just like in the last lesson. The small word goes inside, and it's all one word.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Ich fahre zum Bahnhof, um meine Mutter abzuholen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Watch the prefix and the stem join again. {de:Ich hole meine Mutter ab. Ich fahre zum Bahnhof, um meine Mutter abzuholen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "To say what you want to avoid, put the negation right before the infinitive part. {de:Er stellt den Wecker, um den Zug nicht zu verpassen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen to these two words. {de:Der Wecker. Der Zug.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am going to the station to pick up my mother?",
+              "expected": [
+                "Ich fahre zum Bahnhof, um meine Mutter abzuholen.",
+                "Ich gehe zum Bahnhof, um meine Mutter abzuholen."
+              ],
+              "hint_en": "abholen: ab + zu + holen."
+            }
+          ]
+        }
+      },
+      {
+        "title": "damit: another person",
+        "explanation_en": "When the purpose has its own subject, especially a different one, use damit + subject + verb at the end. Damit starts a subordinate clause, just like weil, and there is a comma before it.",
+        "examples": [
+          {
+            "de": "Ich spreche langsam, damit du mich verstehst.",
+            "en": "I speak slowly so that you understand me.",
+            "highlight": [
+              "damit",
+              "verstehst"
+            ]
+          },
+          {
+            "de": "Die Lehrerin erklärt es noch einmal, damit wir es verstehen.",
+            "en": "The teacher explains it once more so that we understand it.",
+            "highlight": [
+              "damit",
+              "verstehen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Ich",
+                "role": "subject"
+              },
+              {
+                "text": "spreche",
+                "role": "verb"
+              },
+              {
+                "text": "langsam,",
+                "role": "manner"
+              },
+              {
+                "text": "damit",
+                "role": "conjunction"
+              },
+              {
+                "text": "du",
+                "role": "subject"
+              },
+              {
+                "text": "mich",
+                "role": "object"
+              },
+              {
+                "text": "verstehst",
+                "role": "verb"
+              }
+            ],
+            "highlight_position": 7,
+            "caption_en": "damit + a new subject; the conjugated verb goes to the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Sometimes the purpose is about another person. Then you need a full clause with its own subject. It starts with a different word, and its verb goes to the end.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Ich spreche langsam, damit du mich verstehst.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "I speak, but you understand. Two different people. Look where the verb ends up.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's a teacher in class. {de:Die Lehrerin erklärt es noch einmal, damit wir es verstehen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say to a friend: I speak slowly so that you understand me?",
+              "expected": [
+                "Ich spreche langsam, damit du mich verstehst."
+              ],
+              "hint_en": "Different subject: damit, verb at the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "um ... zu or damit?",
+        "explanation_en": "Same subject: use um ... zu (damit with the same subject is also correct, but longer). Different subject: you must use damit. Um ... zu can never have its own subject or conjugated verb.",
+        "examples": [
+          {
+            "de": "Ich lerne viel, um die Prüfung zu bestehen.",
+            "en": "I study a lot in order to pass the exam.",
+            "highlight": [
+              "um",
+              "zu",
+              "bestehen"
+            ]
+          },
+          {
+            "de": "Ich lerne viel, damit ich die Prüfung bestehe.",
+            "en": "I study a lot so that I pass the exam.",
+            "highlight": [
+              "damit",
+              "ich",
+              "bestehe"
+            ]
+          },
+          {
+            "de": "Ich helfe dir, damit du die Prüfung bestehst.",
+            "en": "I am helping you so that you pass the exam.",
+            "highlight": [
+              "damit",
+              "du",
+              "bestehst"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich lerne viel, um ich die Prüfung bestehe.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich lerne viel, um die Prüfung zu bestehen.",
+              "en": "I study a lot in order to pass the exam."
+            },
+            "note_en": "um ... zu has no subject and no conjugated verb."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Same person: um ... zu. Another person: damit."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "So which one do you choose? If it's the same person, the infinitive pattern is the natural choice.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Same person, first way. {de:Ich lerne viel, um die Prüfung zu bestehen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Same person, second way. It's correct, just longer. {de:Ich lerne viel, damit ich die Prüfung bestehe.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "A different person? Only the full clause works. {de:Ich helfe dir, damit du die Prüfung bestehst.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "And never put a subject into the infinitive pattern. That's the mistake on the left.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's the short rule to remember.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am helping you so that you pass the exam?",
+              "expected": [
+                "Ich helfe dir, damit du die Prüfung bestehst."
+              ],
+              "hint_en": "Two different people: damit."
+            },
+            {
+              "question": "How do you say: I study a lot in order to pass the exam?",
+              "expected": [
+                "Ich lerne viel, um die Prüfung zu bestehen.",
+                "Ich lerne viel, damit ich die Prüfung bestehe."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Wozu? Short answers",
+        "explanation_en": "To ask for a purpose, use Wozu? (what for?). In conversation you can answer with the um group alone: Um ein Fahrrad zu kaufen. In writing, use the full sentence.",
+        "examples": [
+          {
+            "de": "Wozu brauchst du das Geld?",
+            "en": "What do you need the money for?",
+            "highlight": [
+              "Wozu"
+            ]
+          },
+          {
+            "de": "Um ein Fahrrad zu kaufen.",
+            "en": "To buy a bike.",
+            "highlight": [
+              "Um",
+              "zu",
+              "kaufen"
+            ]
+          },
+          {
+            "de": "Wozu gehst du in die Bibliothek?",
+            "en": "What are you going to the library for?",
+            "highlight": [
+              "Wozu"
+            ]
+          },
+          {
+            "de": "Um für die Prüfung zu lernen.",
+            "en": "To study for the exam.",
+            "highlight": [
+              "Um",
+              "zu",
+              "lernen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "picture_scene",
+            "pictures": [
+              {
+                "picture": "bicycle",
+                "label_de": "das Fahrrad"
+              },
+              {
+                "picture": "books",
+                "label_de": "die Bibliothek"
+              }
+            ],
+            "caption_en": "Wozu? Um ... zu ..."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "To ask about a purpose, use this question word. {de:Wozu brauchst du das Geld?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "In conversation, the answer can be just the purpose part. {de:Um ein Fahrrad zu kaufen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Try another one. {de:Wozu gehst du in die Bibliothek?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "And the short answer. {de:Um für die Prüfung zu lernen.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Your friend asks what you need the money for. Answer: To buy a bike.",
+              "expected": [
+                "Um ein Fahrrad zu kaufen.",
+                "Ich brauche das Geld, um ein Fahrrad zu kaufen."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Not every zu needs um",
+        "explanation_en": "Um ... zu only gives a purpose. After versuchen, vergessen, anfangen, Zeit haben, Lust haben or Es ist wichtig, use a plain zu group without um. And for a reason, use weil, not um ... zu.",
+        "examples": [
+          {
+            "de": "Ich versuche, Deutsch zu lernen.",
+            "en": "I am trying to learn German.",
+            "highlight": [
+              "versuche",
+              "zu",
+              "lernen"
+            ]
+          },
+          {
+            "de": "Ich gehe in die Bibliothek, um Deutsch zu lernen.",
+            "en": "I go to the library to study German.",
+            "highlight": [
+              "um",
+              "zu",
+              "lernen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich versuche, um Deutsch zu lernen.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich versuche, Deutsch zu lernen.",
+              "en": "I am trying to learn German."
+            },
+            "note_en": "versuchen takes a plain zu group; um is only for in order to."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The purpose word only goes in when you really mean in order to. After verbs like try or forget, leave it out.",
+              "cue": {
+                "target": "explanation"
+              }
+            },
+            {
+              "say": "Listen. {de:Ich versuche, Deutsch zu lernen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here it really is a purpose. Why go to the library? To study. {de:Ich gehe in die Bibliothek, um Deutsch zu lernen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "This is the mistake to avoid. Say it without the extra word. {de:Ich versuche, Deutsch zu lernen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am trying to learn German?",
+              "expected": [
+                "Ich versuche, Deutsch zu lernen."
+              ],
+              "hint_en": "No um after versuchen."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Why are you learning German?",
+        "explanation_en": "Lena asks Ravi about his German. Listen for the aim (um ... zu), the reason (weil) and the purpose with another person (damit).",
+        "examples": [
+          {
+            "de": "Ich lerne Deutsch, um hier eine Stelle zu finden.",
+            "en": "I am learning German to find a job here.",
+            "highlight": [
+              "um",
+              "zu",
+              "finden"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "After the German class",
+            "lines": [
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Wozu lernst du Deutsch, Ravi?",
+                "en": "What are you learning German for, Ravi?",
+                "highlight": [
+                  "Wozu"
+                ]
+              },
+              {
+                "speaker": "Ravi",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ich lerne Deutsch, um hier eine Stelle zu finden.",
+                "en": "I am learning German to find a job here.",
+                "highlight": [
+                  "um",
+                  "zu finden"
+                ]
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Und warum lernst du immer in der Bibliothek?",
+                "en": "And why do you always study in the library?",
+                "highlight": [
+                  "warum"
+                ]
+              },
+              {
+                "speaker": "Ravi",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Weil es dort ruhig ist. Ich lerne da, um die Prüfung zu bestehen.",
+                "en": "Because it is quiet there. I study there to pass the exam.",
+                "highlight": [
+                  "Weil",
+                  "um",
+                  "zu bestehen"
+                ]
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Soll ich langsam sprechen, damit du mich verstehst?",
+                "en": "Should I speak slowly so that you understand me?",
+                "highlight": [
+                  "damit",
+                  "verstehst"
+                ]
+              },
+              {
+                "speaker": "Ravi",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Nein, danke. Sprich ganz normal, damit ich viel lerne!",
+                "en": "No, thanks. Just speak normally so that I learn a lot!",
+                "highlight": [
+                  "damit",
+                  "lerne"
+                ]
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Lena asks Ravi about his German. Follow the conversation.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Ravi gives his aim. {de:Ich lerne Deutsch, um hier eine Stelle zu finden.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Then he gives a reason, with the verb at the end. {de:Weil es dort ruhig ist.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lena offers help. There are two people, so she needs the full clause. {de:Soll ich langsam sprechen, damit du mich verstehst?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "Answer Lena: I am learning German to find a job here.",
+              "expected": [
+                "Ich lerne Deutsch, um hier eine Stelle zu finden.",
+                "Um hier eine Stelle zu finden."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "A purpose answers Wozu?: um ... zu or damit; a reason answers Warum?: weil",
+      "um ... zu: comma, um, the middle part, zu + infinitive at the end; no subject of its own",
+      "Separable verbs take zu inside (um ... abzuholen); nicht goes right before zu + infinitive",
+      "damit + subject + verb at the end, needed when the purpose has a different subject",
+      "No um after versuchen, vergessen, Zeit haben or Lust haben"
+    ],
+    "vocab": [
+      {
+        "de": "um ... zu",
+        "en": "in order to",
+        "audio": true
+      },
+      {
+        "de": "damit",
+        "en": "so that",
+        "audio": true
+      },
+      {
+        "de": "wozu",
+        "en": "what for",
+        "audio": true,
+        "picture": "red_question_mark"
+      },
+      {
+        "de": "sparen, hat gespart",
+        "en": "to save (money)",
+        "audio": true,
+        "picture": "coin"
+      },
+      {
+        "de": "verdienen, hat verdient",
+        "en": "to earn",
+        "audio": true,
+        "picture": "money_bag"
+      },
+      {
+        "de": "verstehen, hat verstanden",
+        "en": "to understand",
+        "audio": true,
+        "picture": "ear"
+      },
+      {
+        "de": "erklären, hat erklärt",
+        "en": "to explain",
+        "audio": true,
+        "picture": "woman_teacher"
+      },
+      {
+        "de": "bestehen, hat bestanden",
+        "en": "to pass (an exam)",
+        "audio": true,
+        "picture": "check_mark_button"
+      },
+      {
+        "de": "verpassen, hat verpasst",
+        "en": "to miss (a train, a bus)",
+        "audio": true,
+        "picture": "train"
+      },
+      {
+        "de": "abholen, hat abgeholt",
+        "en": "to pick up",
+        "audio": true,
+        "picture": "station"
+      },
+      {
+        "de": "mieten, hat gemietet",
+        "en": "to rent",
+        "audio": true,
+        "picture": "house"
+      },
+      {
+        "de": "stellen, hat gestellt",
+        "en": "to put, to set (an alarm)",
+        "audio": true,
+        "picture": "alarm_clock"
+      },
+      {
+        "de": "finden, hat gefunden",
+        "en": "to find",
+        "audio": true
+      },
+      {
+        "de": "bleiben, ist geblieben",
+        "en": "to stay",
+        "audio": true
+      },
+      {
+        "de": "die Prüfung",
+        "en": "exam",
+        "audio": true,
+        "picture": "memo"
+      },
+      {
+        "de": "die Stelle",
+        "en": "job, position",
+        "audio": true,
+        "picture": "briefcase"
+      },
+      {
+        "de": "der Sprachkurs",
+        "en": "language course",
+        "audio": true,
+        "picture": "books"
+      },
+      {
+        "de": "die Bibliothek",
+        "en": "library",
+        "audio": true,
+        "picture": "books"
+      },
+      {
+        "de": "die Bäckerei",
+        "en": "bakery",
+        "audio": true,
+        "picture": "baguette_bread"
+      },
+      {
+        "de": "das Fitnessstudio",
+        "en": "gym",
+        "audio": true,
+        "picture": "person_lifting_weights"
+      },
+      {
+        "de": "der Wecker",
+        "en": "alarm clock",
+        "audio": true,
+        "picture": "alarm_clock"
+      },
+      {
+        "de": "der Bahnhof",
+        "en": "station",
+        "audio": true,
+        "picture": "station"
+      },
+      {
+        "de": "das Fahrrad",
+        "en": "bicycle",
+        "audio": true,
+        "picture": "bicycle"
+      },
+      {
+        "de": "das Geld",
+        "en": "money",
+        "audio": true,
+        "picture": "euro_banknote"
+      },
+      {
+        "de": "fit",
+        "en": "fit",
+        "audio": true,
+        "picture": "flexed_biceps"
+      },
+      {
+        "de": "noch einmal",
+        "en": "once more, again",
+        "audio": true
+      },
+      {
+        "de": "ruhig",
+        "en": "quiet",
+        "audio": true
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-umzu-01-01",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with um or damit.",
+      "prompt_de": "Ich spare Geld, ___ ein Auto zu kaufen.",
+      "expected": [
+        "Ich spare Geld, um ein Auto zu kaufen."
+      ],
+      "wrong_answers": [
+        "Ich spare Geld, damit ein Auto zu kaufen."
+      ],
+      "hint_en": "No subject, zu + infinitive at the end: um.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-02",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with um or damit.",
+      "prompt_de": "Ich spreche langsam, ___ du mich verstehst.",
+      "expected": [
+        "Ich spreche langsam, damit du mich verstehst."
+      ],
+      "wrong_answers": [
+        "Ich spreche langsam, um du mich verstehst."
+      ],
+      "hint_en": "A new subject (du) needs damit.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-03",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of abholen.",
+      "prompt_de": "Ich fahre zum Bahnhof, um meine Mutter ___.",
+      "expected": [
+        "Ich fahre zum Bahnhof, um meine Mutter abzuholen."
+      ],
+      "wrong_answers": [
+        "Ich fahre zum Bahnhof, um meine Mutter zu abholen.",
+        "Ich fahre zum Bahnhof, um meine Mutter abholen."
+      ],
+      "hint_en": "Separable: ab + zu + holen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-04",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of verstehen.",
+      "prompt_de": "Die Lehrerin erklärt es noch einmal, damit wir es ___.",
+      "expected": [
+        "Die Lehrerin erklärt es noch einmal, damit wir es verstehen."
+      ],
+      "wrong_answers": [
+        "Die Lehrerin erklärt es noch einmal, damit wir es zu verstehen."
+      ],
+      "hint_en": "damit has a subject and a conjugated verb, no zu.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-05",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with bleiben in the right form.",
+      "prompt_de": "Sie geht ins Fitnessstudio, um fit ___.",
+      "expected": [
+        "Sie geht ins Fitnessstudio, um fit zu bleiben."
+      ],
+      "wrong_answers": [
+        "Sie geht ins Fitnessstudio, um fit bleiben."
+      ],
+      "hint_en": "um ... zu + infinitive.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-06",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich lerne viel, um ich die Prüfung bestehe.",
+        "Ich lerne viel, um die Prüfung zu bestehen.",
+        "Ich lerne viel, um die Prüfung bestehen."
+      ],
+      "expected": [
+        "Ich lerne viel, um die Prüfung zu bestehen."
+      ],
+      "wrong_answers": [
+        "Ich lerne viel, um ich die Prüfung bestehe."
+      ],
+      "hint_en": "um ... zu has no subject.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-07",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose um or damit.",
+      "prompt_de": "Ich schicke dir die Adresse, ___ du das Hotel findest.",
+      "choices": [
+        "damit",
+        "um"
+      ],
+      "expected": [
+        "damit"
+      ],
+      "wrong_answers": [
+        "um"
+      ],
+      "hint_en": "The purpose has its own subject: du.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-08",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich versuche, um Deutsch zu lernen.",
+        "Ich versuche, Deutsch zu lernen.",
+        "Ich versuche, damit Deutsch lernen."
+      ],
+      "expected": [
+        "Ich versuche, Deutsch zu lernen."
+      ],
+      "wrong_answers": [
+        "Ich versuche, um Deutsch zu lernen."
+      ],
+      "hint_en": "versuchen is not a purpose: no um.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-09",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I am saving money to buy a bike.",
+      "expected": [
+        "Ich spare Geld, um ein Fahrrad zu kaufen.",
+        "Ich spare Geld, um mir ein Fahrrad zu kaufen.",
+        "Ich spare Geld, damit ich ein Fahrrad kaufen kann."
+      ],
+      "wrong_answers": [
+        "Ich spare Geld, um ein Fahrrad kaufen.",
+        "Ich spare Geld, für ein Fahrrad zu kaufen."
+      ],
+      "hint_en": "in order to: um ... zu.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-10",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I speak slowly so that you understand me. (informal you)",
+      "expected": [
+        "Ich spreche langsam, damit du mich verstehst."
+      ],
+      "wrong_answers": [
+        "Ich spreche langsam, um du mich verstehst.",
+        "Ich spreche langsam, damit du verstehst mich."
+      ],
+      "hint_en": "damit, then the verb at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-11",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He sets the alarm so as not to miss the train.",
+      "expected": [
+        "Er stellt den Wecker, um den Zug nicht zu verpassen.",
+        "Er stellt den Wecker, damit er den Zug nicht verpasst."
+      ],
+      "wrong_answers": [
+        "Er stellt den Wecker, um den Zug nicht verpassen.",
+        "Er stellt den Wecker, damit er verpasst den Zug nicht."
+      ],
+      "hint_en": "nicht goes right before zu verpassen.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-12",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: um / ich / zu / arbeiten / lerne / hier / Deutsch",
+      "expected": [
+        "Ich lerne Deutsch, um hier zu arbeiten.",
+        "Um hier zu arbeiten, lerne ich Deutsch.",
+        "Ich lerne hier Deutsch, um zu arbeiten."
+      ],
+      "wrong_answers": [
+        "Ich lerne Deutsch, um zu arbeiten hier.",
+        "Ich lerne Deutsch, um hier arbeiten zu."
+      ],
+      "hint_en": "zu arbeiten closes the um group.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-13",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: damit / du / verstehst / mich / ich / spreche / langsam",
+      "expected": [
+        "Ich spreche langsam, damit du mich verstehst.",
+        "Damit du mich verstehst, spreche ich langsam."
+      ],
+      "wrong_answers": [
+        "Ich spreche langsam, damit du verstehst mich.",
+        "Ich spreche langsam, damit verstehst du mich."
+      ],
+      "hint_en": "In the damit clause the verb goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-14",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why is the speaker going to the library?",
+      "audio_de": "Ich gehe heute in die Bibliothek, um für die Prüfung zu lernen.",
+      "choices": [
+        "um für die Prüfung zu lernen",
+        "um ein Buch zu kaufen",
+        "um Freunde zu treffen"
+      ],
+      "expected": [
+        "um für die Prüfung zu lernen"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-15",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Maria saving money for?",
+      "audio_de": "Maria spart Geld, um im Sommer nach Italien zu fahren.",
+      "choices": [
+        "eine Reise nach Italien",
+        "ein Auto",
+        "eine Wohnung"
+      ],
+      "expected": [
+        "eine Reise nach Italien"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-16",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why does the teacher speak slowly?",
+      "audio_de": "Die Lehrerin spricht langsam, damit die Kinder sie verstehen.",
+      "choices": [
+        "damit die Kinder sie verstehen",
+        "weil sie müde ist",
+        "um Zeit zu sparen"
+      ],
+      "expected": [
+        "damit die Kinder sie verstehen"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-17",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich lerne Deutsch, um hier zu arbeiten.",
+      "expected": [
+        "Ich lerne Deutsch, um hier zu arbeiten."
+      ],
+      "wrong_answers": [
+        "Ich lerne Deutsch, um hier arbeiten."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-18",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich spare Geld, um ein Auto zu kaufen.",
+      "expected": [
+        "Ich spare Geld, um ein Auto zu kaufen."
+      ],
+      "wrong_answers": [
+        "Ich spare Geld, um ein Auto kaufen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-19",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich spreche langsam, damit du mich verstehst.",
+      "expected": [
+        "Ich spreche langsam, damit du mich verstehst."
+      ],
+      "wrong_answers": [
+        "Ich spreche langsam, damit du verstehst mich."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-20",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich fahre zum Bahnhof, um meine Mutter abzuholen.",
+      "expected": [
+        "Ich fahre zum Bahnhof, um meine Mutter abzuholen."
+      ],
+      "wrong_answers": [
+        "Ich fahre zum Bahnhof, um meine Mutter zu abholen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-21",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: She goes to the gym to stay fit.",
+      "expected": [
+        "Sie geht ins Fitnessstudio, um fit zu bleiben.",
+        "Sie geht ins Fitnessstudio, damit sie fit bleibt."
+      ],
+      "wrong_answers": [
+        "Sie geht ins Fitnessstudio, um fit bleiben.",
+        "Sie geht ins Fitnessstudio, für fit zu bleiben."
+      ],
+      "hint_en": "in order to: um ... zu, not für.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-22",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say why you are learning German. Use um ... zu.",
+      "prompt_de": "Wozu lernst du Deutsch?",
+      "expected": [
+        "Ich lerne Deutsch, um hier zu arbeiten.",
+        "Um hier zu arbeiten.",
+        "Ich lerne Deutsch, um in Deutschland zu studieren.",
+        "Ich lerne Deutsch, um eine Stelle zu finden.",
+        "Ich lerne Deutsch, um mit meinen Freunden Deutsch zu sprechen."
+      ],
+      "wrong_answers": [
+        "Ich lerne Deutsch, um ich hier arbeite.",
+        "Ich lerne Deutsch, für hier zu arbeiten."
+      ],
+      "accept_rule": "A purpose with um ... zu (a full sentence or the um group alone), with zu + infinitive at the end and no subject in the um group.",
+      "hint_en": "Ich lerne Deutsch, um ... zu ...",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-23",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you need money for. Use um ... zu.",
+      "prompt_de": "Wozu brauchst du Geld?",
+      "expected": [
+        "Ich brauche Geld, um ein Auto zu kaufen.",
+        "Um eine Wohnung zu mieten.",
+        "Ich brauche Geld, um eine Reise zu machen.",
+        "Um ein Fahrrad zu kaufen.",
+        "Ich brauche Geld, um eine Wohnung zu mieten."
+      ],
+      "wrong_answers": [
+        "Ich brauche Geld, um ein Auto kaufen.",
+        "Ich brauche Geld, für ein Auto zu kaufen."
+      ],
+      "accept_rule": "A purpose with um ... zu + infinitive at the end (full sentence or the um group alone).",
+      "hint_en": "Um ... zu kaufen / zu mieten.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-24",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say why Anna goes to each place. Use um ... zu: the bakery, the library and the gym.",
+      "expected": [
+        "Anna geht in die Bäckerei, um Brot zu kaufen. Sie geht in die Bibliothek, um zu lernen. Sie geht ins Fitnessstudio, um fit zu bleiben."
+      ],
+      "wrong_answers": [
+        "Anna geht in die Bäckerei, um Brot kaufen. Sie geht in die Bibliothek, für zu lernen. Sie geht ins Fitnessstudio, um sie fit bleibt."
+      ],
+      "accept_rule": "Three places, each with an um ... zu purpose (buying bread or rolls, studying or reading, staying fit or doing sport); zu + infinitive at the end, no subject in the um group.",
+      "hint_en": "Anna geht in die Bäckerei, um ... zu kaufen.",
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "baguette_bread",
+              "label_de": null
+            },
+            {
+              "picture": "books",
+              "label_de": null
+            },
+            {
+              "picture": "person_lifting_weights",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Anna's day: bakery, library, gym"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-umzu-01-25",
+      "lesson_id": "A2-umzu-01",
+      "skill_id": "grammar.um_zu_damit",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A colleague asks why you are going to the station. Say that you are going there to pick up your sister, so that she doesn't have to take a taxi.",
+      "prompt_de": "Wozu fährst du zum Bahnhof?",
+      "expected": [
+        "Ich fahre zum Bahnhof, um meine Schwester abzuholen, damit sie kein Taxi nehmen muss.",
+        "Um meine Schwester abzuholen, damit sie kein Taxi nehmen muss.",
+        "Ich fahre zum Bahnhof, um meine Schwester abzuholen."
+      ],
+      "wrong_answers": [
+        "Ich fahre zum Bahnhof, um meine Schwester zu abholen.",
+        "Ich fahre zum Bahnhof, um meine Schwester abzuholen, um sie kein Taxi nehmen muss."
+      ],
+      "accept_rule": "um ... abzuholen for your own aim; if the sister's part is added, it needs damit + sie + verb at the end.",
+      "hint_en": "Same person: um ... zu. Your sister: damit sie ...",
+      "difficulty": 3
+    }
+  ]
+}

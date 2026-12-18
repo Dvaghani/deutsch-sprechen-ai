@@ -1,0 +1,58 @@
+skill_id: grammar.reflexive_verbs
+kind: grammar
+level: A2
+order: 450
+topic: Tagesablauf
+title: 'Reflexive verbs: mich, dich, sich'
+rule_en: 'A reflexive pronoun refers back to the subject: Ich wasche mich (I wash myself), but Ich
+  wasche das Auto. Accusative reflexive pronouns: mich, dich, sich, uns, euch, sich; er, sie, es, sie
+  (they) and polite Sie all use sich. The pronoun comes right after the conjugated verb, or after the
+  subject pronoun when that follows the verb (Am Morgen ziehe ich mich an); a separable prefix still
+  goes to the end. When the sentence has a second accusative object, such as a body part or a piece
+  of clothing, the reflexive pronoun is dative: mir, dir (sich, uns, euch stay the same): Ich wasche
+  mir die Hände. Many verbs are reflexive in German but not in English, so learn the whole pattern:
+  sich interessieren für + accusative; sich freuen auf + accusative (something coming) and sich
+  freuen über + accusative (something here or already happened); sich erinnern an + accusative; sich
+  bedanken bei + dative, für + accusative; sich fühlen, sich beeilen, sich ausruhen, sich anziehen,
+  sich umziehen. Reflexive verbs take haben in the Perfekt: Ich habe mich umgezogen (I changed my
+  clothes). umziehen without a pronoun means to move house and takes sein: Ich bin umgezogen.'
+examples:
+- de: Ich wasche mich.
+  en: I wash myself.
+  highlight:
+  - mich
+- de: Ich wasche mir die Hände.
+  en: I wash my hands.
+  highlight:
+  - mir
+- de: Sie interessiert sich für Musik.
+  en: She is interested in music.
+  highlight:
+  - sich
+  - für
+- de: Ich freue mich auf das Wochenende.
+  en: I'm looking forward to the weekend.
+  highlight:
+  - mich
+  - auf
+- de: Ich habe mich umgezogen.
+  en: I changed my clothes.
+  highlight:
+  - habe
+  - mich
+prerequisites:
+- grammar.accusative.articles
+- grammar.dative_prepositions
+common_errors:
+- wrong: Ich wasche mich die Hände.
+  right: Ich wasche mir die Hände.
+  note_en: With a second object (die Hände) the reflexive pronoun is dative.
+- wrong: Er interessiert ihn für Fußball.
+  right: Er interessiert sich für Fußball.
+  note_en: For er, sie, es, sie (they) and Sie the reflexive pronoun is always sich.
+- wrong: Ich freue mich für das Wochenende.
+  right: Ich freue mich auf das Wochenende.
+  note_en: Looking forward to something is sich freuen auf.
+- wrong: Ich bin mich umgezogen.
+  right: Ich habe mich umgezogen.
+  note_en: Reflexive verbs take haben in the Perfekt.

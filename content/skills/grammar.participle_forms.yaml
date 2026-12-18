@@ -1,0 +1,55 @@
+skill_id: grammar.participle_forms
+kind: grammar
+level: A2
+order: 400
+topic: Alltag
+title: 'Past participles: regular, strong, mixed and prefix verbs'
+rule_en: 'The past participle (Partizip II) is the verb form at the end of a Perfekt sentence. Regular
+  (weak) verbs take ge- + stem + -t: machen – gemacht, kaufen – gekauft; when the stem ends in -t or
+  -d (and some other stems), add -et: arbeiten – gearbeitet, warten – gewartet, antworten – geantwortet.
+  Strong verbs end in -en and often change the stem vowel: trinken – getrunken, finden – gefunden, helfen
+  – geholfen, sprechen – gesprochen, schreiben – geschrieben. Mixed verbs change the stem but end in -t:
+  bringen – gebracht, denken – gedacht, kennen – gekannt, wissen – gewusst. Separable verbs put ge between
+  the prefix and the stem: aufmachen – aufgemacht, anrufen – angerufen, einladen – eingeladen. Verbs with
+  an inseparable prefix (be-, ver-, er-, ent-, emp-, ge-, zer-, miss-) take no ge-: besuchen – besucht,
+  bezahlen – bezahlt, erklären – erklärt, verstehen – verstanden, vergessen – vergessen, bekommen – bekommen.
+  Verbs ending in -ieren also take no ge-: studieren – studiert, reparieren – repariert. Do
+  not add ge- to every verb: gestudiert and geverstanden are wrong. Strong and mixed participles cannot
+  be worked out from a rule; learn them with the verb.'
+examples:
+- de: Ich habe Deutsch gelernt.
+  en: I learned German.
+  highlight:
+  - gelernt
+- de: Er hat die Tür aufgemacht.
+  en: He opened the door.
+  highlight:
+  - aufgemacht
+- de: Sie hat in Berlin studiert.
+  en: She studied in Berlin.
+  highlight:
+  - studiert
+- de: Ich habe die Frage nicht verstanden.
+  en: I didn't understand the question.
+  highlight:
+  - verstanden
+- de: Wir haben Blumen mitgebracht.
+  en: We brought flowers.
+  highlight:
+  - mitgebracht
+prerequisites:
+- grammar.perfekt_haben
+- grammar.separable_verbs
+common_errors:
+- wrong: Ich habe die Frage nicht geverstanden.
+  right: Ich habe die Frage nicht verstanden.
+  note_en: Verbs with an inseparable prefix like ver- take no ge-.
+- wrong: Sie hat in Berlin gestudiert.
+  right: Sie hat in Berlin studiert.
+  note_en: Verbs ending in -ieren take no ge-.
+- wrong: Er hat ein Geschenk gebringt.
+  right: Er hat ein Geschenk gebracht.
+  note_en: bringen is a mixed verb; its participle is gebracht.
+- wrong: Ich habe dich gestern geanrufen.
+  right: Ich habe dich gestern angerufen.
+  note_en: In separable verbs ge goes between the prefix and the stem.

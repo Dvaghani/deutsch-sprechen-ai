@@ -1,0 +1,814 @@
+{
+  "lesson": {
+    "lesson_id": "A2-obwohl-01",
+    "skill_ids": ["grammar.obwohl"],
+    "level": "A2",
+    "goal": "Say that something happens although a fact speaks against it, with obwohl",
+    "slides": [
+      {
+        "title": "obwohl: although",
+        "explanation_en": "obwohl means although. It introduces a fact that makes the other part surprising. obwohl is a subordinate conjunction like weil and dass: a comma before it, and the conjugated verb at the end of its clause.",
+        "examples": [
+          {"de": "Ich gehe spazieren, obwohl es regnet.", "en": "I am going for a walk although it is raining.", "highlight": ["obwohl", "regnet"]},
+          {"de": "Er arbeitet, obwohl er krank ist.", "en": "He is working although he is ill.", "highlight": ["obwohl", "ist"]}
+        ],
+        "say_it": "Ich gehe spazieren, obwohl es regnet.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Er", "role": "subject"},
+              {"text": "arbeitet,", "role": "verb"},
+              {"text": "obwohl", "role": "conjunction"},
+              {"text": "er", "role": "subject"},
+              {"text": "krank", "role": "manner"},
+              {"text": "ist", "role": "verb"}
+            ],
+            "highlight_position": 6,
+            "caption_en": "After obwohl the conjugated verb ist goes to the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "This lesson is about doing something even though a fact speaks against it. The German word for although works just like the word for because.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen. {de:Ich gehe spazieren, obwohl es regnet.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The second part is a side clause, so its verb goes to the very end. Here the verb for to be closes the clause.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to the whole sentence. {de:Er arbeitet, obwohl er krank ist.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Remember the comma when you write it. Now say this aloud. {de:Ich gehe spazieren, obwohl es regnet.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am going for a walk although it is raining?",
+              "expected": ["Ich gehe spazieren, obwohl es regnet.", "Obwohl es regnet, gehe ich spazieren."],
+              "hint_en": "The verb for to rain is the last word."
+            },
+            {
+              "question": "How do you say: He is working although he is ill?",
+              "expected": ["Er arbeitet, obwohl er krank ist.", "Obwohl er krank ist, arbeitet er."],
+              "hint_en": "The verb for to be goes to the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "obwohl at the start",
+        "explanation_en": "The obwohl clause can also come first. Then it is position 1, and the main clause starts with its verb: Obwohl ich müde bin, lerne ich. You hear verb, comma, verb. Do not put the subject before that second verb.",
+        "examples": [
+          {"de": "Obwohl ich müde bin, lerne ich.", "en": "Although I am tired, I am studying.", "highlight": ["bin", "lerne"]},
+          {"de": "Obwohl es kalt ist, gehen wir hinaus.", "en": "Although it is cold, we are going outside.", "highlight": ["ist", "gehen"]}
+        ],
+        "say_it": "Obwohl ich müde bin, lerne ich.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Obwohl es kalt ist,", "role": "other"},
+              {"text": "gehen", "role": "verb"},
+              {"text": "wir", "role": "subject"},
+              {"text": "hinaus", "role": "place"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "The obwohl clause is position 1, so gehen is position 2."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Obwohl es kalt ist, wir gehen hinaus.", "en": null},
+            "right": {"de": "Obwohl es kalt ist, gehen wir hinaus.", "en": "Although it is cold, we are going outside."},
+            "note_en": "After the obwohl clause the verb comes first, then the subject."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You can also start with the surprising fact. Then the whole side clause is the first position. Listen. {de:Obwohl ich müde bin, lerne ich.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Look at the order. The side clause fills position one, so the main verb comes straight after the comma.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here's another one. {de:Obwohl es kalt ist, gehen wir hinaus.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "The typical mistake is to put the subject first after the comma. The verb must come first.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this aloud. You'll hear verb, comma, verb. {de:Obwohl ich müde bin, lerne ich.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Start with although. How do you say: Although I am tired, I am studying?",
+              "expected": ["Obwohl ich müde bin, lerne ich."],
+              "hint_en": "Verb, comma, verb."
+            },
+            {
+              "question": "Start with although. How do you say: Although it is cold, we are going outside?",
+              "expected": ["Obwohl es kalt ist, gehen wir hinaus.", "Obwohl es kalt ist, gehen wir raus."],
+              "hint_en": "After the comma the verb comes before the subject."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Two verbs in an obwohl clause",
+        "explanation_en": "With a modal verb or the Perfekt, the conjugated verb is the last word of the obwohl clause: obwohl ich früh aufstehen muss, obwohl sie wenig gelernt hat. A separable verb stays in one piece: obwohl der Film erst spät anfängt.",
+        "examples": [
+          {"de": "Ich sehe noch einen Film, obwohl ich früh aufstehen muss.", "en": "I am watching one more film although I have to get up early.", "highlight": ["aufstehen", "muss"]},
+          {"de": "Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat.", "en": "She passed the exam although she studied little.", "highlight": ["gelernt", "hat"]},
+          {"de": "Wir gehen ins Kino, obwohl der Film erst spät anfängt.", "en": "We are going to the cinema although the film only starts late.", "highlight": ["anfängt"]}
+        ],
+        "say_it": "Ich sehe noch einen Film, obwohl ich früh aufstehen muss.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "obwohl", "role": "conjunction"},
+              {"text": "ich", "role": "subject"},
+              {"text": "früh", "role": "time"},
+              {"text": "aufstehen", "role": "verb_part"},
+              {"text": "muss", "role": "verb"}
+            ],
+            "highlight_position": 5,
+            "caption_en": "The conjugated verb muss comes last, after the infinitive."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "With two verbs, the rule is the same as with the word for because. The conjugated verb is the very last word.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Ich sehe noch einen Film, obwohl ich früh aufstehen muss.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "In the past tense, the helper verb comes after the participle. {de:Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "A separable verb stays together at the end. {de:Wir gehen ins Kino, obwohl der Film erst spät anfängt.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Say this aloud. {de:Ich sehe noch einen Film, obwohl ich früh aufstehen muss.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am watching one more film although I have to get up early?",
+              "expected": ["Ich sehe noch einen Film, obwohl ich früh aufstehen muss.", "Obwohl ich früh aufstehen muss, sehe ich noch einen Film."],
+              "hint_en": "The modal verb is the last word."
+            },
+            {
+              "question": "How do you say: She passed the exam although she studied little?",
+              "expected": ["Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat.", "Obwohl sie wenig gelernt hat, hat sie die Prüfung bestanden."],
+              "hint_en": "The helper verb comes after the participle."
+            }
+          ]
+        }
+      },
+      {
+        "title": "obwohl or trotzdem?",
+        "explanation_en": "obwohl and trotzdem express the same contrast with different word order. obwohl stands before the fact and sends its verb to the end. trotzdem stands before the surprising result and keeps the verb in position 2. Obwohl es regnet, gehe ich spazieren means the same as Es regnet. Trotzdem gehe ich spazieren.",
+        "examples": [
+          {"de": "Obwohl es regnet, gehe ich spazieren.", "en": "Although it is raining, I am going for a walk.", "highlight": ["Obwohl", "regnet"]},
+          {"de": "Es regnet. Trotzdem gehe ich spazieren.", "en": "It is raining. I am going for a walk anyway.", "highlight": ["Trotzdem", "gehe"]}
+        ],
+        "say_it": "Obwohl es regnet, gehe ich spazieren.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Es regnet. Trotzdem gehe ich spazieren.",
+            "after": "Obwohl es regnet, gehe ich spazieren.",
+            "label_en": "same meaning: trotzdem before the result, obwohl before the fact"
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "trotzdem cannot start a subordinate clause. Not: Trotzdem es regnet, ... Use obwohl."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You know the word for anyway from the last lesson. It says the same thing in a different order. Listen. {de:Es regnet. Trotzdem gehe ich spazieren.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Now the same idea with the word for although. {de:Obwohl es regnet, gehe ich spazieren.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Watch the change. The word for although stands before the fact, and that verb goes to the end. The word for anyway stands before the result, and the verb follows right after it.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "So don't mix them up. Only the word for although can start a side clause.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this aloud. {de:Obwohl es regnet, gehe ich spazieren.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Say it with although: Although it is raining, I am going for a walk.",
+              "expected": ["Obwohl es regnet, gehe ich spazieren.", "Ich gehe spazieren, obwohl es regnet."],
+              "hint_en": "The verb for to rain goes to the end of its clause."
+            },
+            {
+              "question": "Now with anyway: It is raining. I am going for a walk anyway.",
+              "expected": ["Es regnet. Trotzdem gehe ich spazieren.", "Es regnet, trotzdem gehe ich spazieren.", "Es regnet. Ich gehe trotzdem spazieren."],
+              "hint_en": "The verb comes right after the connector."
+            }
+          ]
+        }
+      },
+      {
+        "title": "obwohl or weil?",
+        "explanation_en": "weil gives a reason: the result is what you expect. obwohl gives a fact that speaks against the result. Compare: Ich bleibe zu Hause, weil ich krank bin. Ich gehe zur Arbeit, obwohl ich krank bin. Both send the verb to the end.",
+        "examples": [
+          {"de": "Ich bleibe zu Hause, weil ich krank bin.", "en": "I am staying at home because I am ill.", "highlight": ["weil", "bin"]},
+          {"de": "Ich gehe zur Arbeit, obwohl ich krank bin.", "en": "I am going to work although I am ill.", "highlight": ["obwohl", "bin"]},
+          {"de": "Ich trinke Kaffee, obwohl es schon spät ist.", "en": "I am drinking coffee although it is already late.", "highlight": ["obwohl", "ist"]}
+        ],
+        "say_it": "Ich gehe zur Arbeit, obwohl ich krank bin.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich bleibe zu Hause, weil ich krank bin.",
+            "after": "Ich gehe zur Arbeit, obwohl ich krank bin.",
+            "label_en": "expected result with weil, surprising result with obwohl"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Good reasons, surprising choices",
+            "items": [
+              {"de": "krank", "en": "ill", "picture": "face_with_thermometer"},
+              {"de": "erkältet", "en": "having a cold", "picture": "sneezing_face"},
+              {"de": "das Fieber", "en": "fever", "picture": "thermometer"},
+              {"de": "die Arbeit", "en": "work", "picture": "briefcase"},
+              {"de": "das Meeting", "en": "meeting", "picture": "office_worker"},
+              {"de": "der Kaffee", "en": "coffee", "picture": "hot_beverage"}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now compare although with because. With because, the result is what you expect. {de:Ich bleibe zu Hause, weil ich krank bin.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "With although, the result is a surprise. {de:Ich gehe zur Arbeit, obwohl ich krank bin.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Watch the change. The fact stays the same, and in both side clauses the verb is at the end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "One more. Coffee late in the evening is not the expected choice. {de:Ich trinke Kaffee, obwohl es schon spät ist.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Here are some useful words for this topic. Listen to two of them. {de:Das Fieber. Die Arbeit.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this aloud. {de:Ich gehe zur Arbeit, obwohl ich krank bin.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am going to work although I am ill?",
+              "expected": ["Ich gehe zur Arbeit, obwohl ich krank bin.", "Obwohl ich krank bin, gehe ich zur Arbeit."],
+              "hint_en": "A surprising result."
+            },
+            {
+              "question": "How do you say: I am staying at home because I am ill?",
+              "expected": ["Ich bleibe zu Hause, weil ich krank bin.", "Weil ich krank bin, bleibe ich zu Hause."],
+              "hint_en": "An expected result."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Ill at the office",
+        "explanation_en": "Sara is surprised to see her colleague Ben at work. Listen for obwohl and the verb at the end of the clause.",
+        "examples": [
+          {"de": "Du bist ja hier, obwohl du krank bist!", "en": "You're here, although you're ill!", "highlight": ["obwohl", "bist"]}
+        ],
+        "say_it": "Du bist ja hier, obwohl du krank bist!",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Why are you here?",
+            "lines": [
+              {"speaker": "Sara", "voice": "female", "avatar": "woman_office_worker", "de": "Hallo Ben! Du bist ja hier, obwohl du krank bist!", "en": "Hi Ben! You're here, although you're ill!", "highlight": ["obwohl", "bist"]},
+              {"speaker": "Ben", "voice": "male", "avatar": "man_office_worker", "de": "Ja, das Meeting heute ist sehr wichtig. Deshalb bin ich gekommen.", "en": "Yes, the meeting today is very important. That's why I came.", "highlight": ["Deshalb"]},
+              {"speaker": "Sara", "voice": "female", "avatar": "woman_office_worker", "de": "Aber du hast Fieber, oder?", "en": "But you have a fever, don't you?", "highlight": []},
+              {"speaker": "Ben", "voice": "male", "avatar": "man_office_worker", "de": "Nur ein bisschen. Obwohl ich müde bin, kann ich arbeiten.", "en": "Only a little. Although I'm tired, I can work.", "highlight": ["Obwohl", "bin", "kann"]},
+              {"speaker": "Sara", "voice": "female", "avatar": "woman_office_worker", "de": "Das ist nicht gut. Bitte geh nach dem Meeting nach Hause!", "en": "That's not good. Please go home after the meeting!", "highlight": []},
+              {"speaker": "Ben", "voice": "male", "avatar": "man_office_worker", "de": "Okay, ich gehe nach Hause, obwohl ich noch viel Arbeit habe.", "en": "Okay, I'll go home, although I still have a lot of work.", "highlight": ["obwohl", "habe"]}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now listen to two colleagues at the office. One of them came to work although he is ill.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Sara is surprised. {de:Du bist ja hier, obwohl du krank bist!}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Ben starts with the side clause, so his main verb comes right after the comma. {de:Obwohl ich müde bin, kann ich arbeiten.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "At the end, he agrees to go home. {de:Okay, ich gehe nach Hause, obwohl ich noch viel Arbeit habe.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Say Sara's sentence aloud. {de:Du bist ja hier, obwohl du krank bist!}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Start with although. How do you say: Although I am tired, I can work?",
+              "expected": ["Obwohl ich müde bin, kann ich arbeiten."],
+              "hint_en": "Verb, comma, verb, and the infinitive last."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "The most common mistakes: the verb left in position 2 after obwohl, the subject straight after the comma, and trotzdem used like obwohl.",
+        "examples": [
+          {"de": "Obwohl ich müde bin, lerne ich.", "en": "Although I am tired, I am studying.", "highlight": ["bin", "lerne"]}
+        ],
+        "say_it": "Obwohl es regnet, gehe ich spazieren.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Obwohl ich bin müde, lerne ich.", "en": null},
+            "right": {"de": "Obwohl ich müde bin, lerne ich.", "en": "Although I am tired, I am studying."},
+            "note_en": "obwohl sends the conjugated verb to the end of its clause."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Obwohl es regnet, ich gehe spazieren.", "en": null},
+            "right": {"de": "Obwohl es regnet, gehe ich spazieren.", "en": "Although it is raining, I am going for a walk."},
+            "note_en": "After the obwohl clause the verb comes right after the comma."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Trotzdem es regnet, gehe ich spazieren.", "en": null},
+            "right": {"de": "Obwohl es regnet, gehe ich spazieren.", "en": "Although it is raining, I am going for a walk."},
+            "note_en": "trotzdem is not a conjunction; use obwohl to start the clause."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Watch out for three traps. First, after the word for although, the verb goes to the end. Listen. {de:Obwohl ich müde bin, lerne ich.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here is that first mistake next to the right sentence.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Second, when the side clause comes first, the verb comes right after the comma, before the subject.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, the word for anyway cannot start a side clause. Use the word for although instead. {de:Obwohl es regnet, gehe ich spazieren.}",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Say it once more. {de:Obwohl es regnet, gehe ich spazieren.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Start with although. How do you say: Although it is raining, I am going for a walk?",
+              "expected": ["Obwohl es regnet, gehe ich spazieren."],
+              "hint_en": "Verb, comma, verb."
+            },
+            {
+              "question": "How do you say: He is working although he is ill?",
+              "expected": ["Er arbeitet, obwohl er krank ist.", "Obwohl er krank ist, arbeitet er."],
+              "hint_en": "The verb for to be is last."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "obwohl (although) introduces a fact that makes the result surprising",
+      "Comma before obwohl; the conjugated verb goes to the end: obwohl es regnet, obwohl ich arbeiten muss",
+      "obwohl clause first: verb, comma, verb: Obwohl ich müde bin, lerne ich",
+      "Obwohl es regnet, gehe ich = Es regnet. Trotzdem gehe ich.",
+      "weil: expected result; obwohl: surprising result"
+    ],
+    "vocab": [
+      {"de": "obwohl", "en": "although", "audio": true},
+      {"de": "trotzdem", "en": "nevertheless, anyway", "audio": true},
+      {"de": "weil", "en": "because", "audio": true},
+      {"de": "krank", "en": "ill, sick", "audio": true, "picture": "face_with_thermometer"},
+      {"de": "erkältet", "en": "having a cold", "audio": true, "picture": "sneezing_face"},
+      {"de": "das Fieber", "en": "fever", "audio": true, "picture": "thermometer"},
+      {"de": "müde", "en": "tired", "audio": true, "picture": "tired_face"},
+      {"de": "kalt", "en": "cold", "audio": true, "picture": "cold_face"},
+      {"de": "spät", "en": "late", "audio": true},
+      {"de": "früh", "en": "early", "audio": true, "picture": "sunrise"},
+      {"de": "aufstehen, ist aufgestanden", "en": "to get up", "audio": true, "picture": "alarm_clock"},
+      {"de": "anfangen, hat angefangen", "en": "to start", "audio": true},
+      {"de": "die Prüfung", "en": "exam", "audio": true, "picture": "memo"},
+      {"de": "bestehen, hat bestanden", "en": "to pass (an exam)", "audio": true},
+      {"de": "die Arbeit", "en": "work", "audio": true, "picture": "briefcase"},
+      {"de": "das Meeting", "en": "meeting", "audio": true, "picture": "office_worker"},
+      {"de": "der Kollege", "en": "colleague (male)", "audio": true, "picture": "man_office_worker"},
+      {"de": "die Kollegin", "en": "colleague (female)", "audio": true, "picture": "woman_office_worker"},
+      {"de": "wichtig", "en": "important", "audio": true},
+      {"de": "hinausgehen, ist hinausgegangen", "en": "to go outside", "audio": true},
+      {"de": "spazieren gehen, ist spazieren gegangen", "en": "to go for a walk", "audio": true, "picture": "person_walking"},
+      {"de": "das Kino", "en": "cinema", "audio": true, "picture": "cinema"},
+      {"de": "der Film", "en": "film", "audio": true, "picture": "film_projector"},
+      {"de": "wenig", "en": "little, not much", "audio": true},
+      {"de": "ein bisschen", "en": "a little", "audio": true},
+      {"de": "noch", "en": "still", "audio": true},
+      {"de": "schon", "en": "already", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-obwohl-01-01",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with weil or obwohl.",
+      "prompt_de": "Ich gehe zur Arbeit, ___ ich krank bin.",
+      "expected": ["Ich gehe zur Arbeit, obwohl ich krank bin."],
+      "wrong_answers": ["Ich gehe zur Arbeit, weil ich krank bin."],
+      "hint_en": "Being ill is not a reason to go to work.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-02",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with weil or obwohl.",
+      "prompt_de": "Ich bleibe im Bett, ___ ich Fieber habe.",
+      "expected": ["Ich bleibe im Bett, weil ich Fieber habe."],
+      "wrong_answers": ["Ich bleibe im Bett, obwohl ich Fieber habe."],
+      "hint_en": "A fever is a good reason to stay in bed.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-03",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Wir gehen hinaus, obwohl es kalt ___.",
+      "expected": ["Wir gehen hinaus, obwohl es kalt ist."],
+      "wrong_answers": ["Wir gehen hinaus, obwohl es ist kalt."],
+      "hint_en": "The verb is the last word of the obwohl clause.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-04",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of lernen.",
+      "prompt_de": "Obwohl ich müde bin, ___ ich noch eine Stunde.",
+      "expected": ["Obwohl ich müde bin, lerne ich noch eine Stunde."],
+      "wrong_answers": ["Obwohl ich müde bin, ich lerne noch eine Stunde."],
+      "hint_en": "After the obwohl clause the verb comes first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-05",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of müssen.",
+      "prompt_de": "Ich sehe noch einen Film, obwohl ich früh aufstehen ___.",
+      "expected": ["Ich sehe noch einen Film, obwohl ich früh aufstehen muss."],
+      "wrong_answers": ["Ich sehe noch einen Film, obwohl ich muss früh aufstehen."],
+      "hint_en": "The modal verb is the last word.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-06",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Obwohl ich bin müde, lerne ich.", "Obwohl ich müde bin, lerne ich.", "Obwohl ich müde bin, ich lerne."],
+      "expected": ["Obwohl ich müde bin, lerne ich."],
+      "wrong_answers": ["Obwohl ich bin müde, lerne ich."],
+      "hint_en": "Verb, comma, verb.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-07",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence means the same as: Es regnet. Trotzdem gehe ich spazieren.",
+      "choices": ["Obwohl es regnet, gehe ich spazieren.", "Weil es regnet, gehe ich spazieren.", "Trotzdem es regnet, gehe ich spazieren."],
+      "expected": ["Obwohl es regnet, gehe ich spazieren."],
+      "wrong_answers": ["Trotzdem es regnet, gehe ich spazieren."],
+      "hint_en": "Only one of these words can start a subordinate clause and expresses a contrast.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-08",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right ending.",
+      "prompt_de": "Sie hat die Prüfung bestanden, ...",
+      "choices": ["obwohl sie wenig gelernt hat.", "obwohl sie hat wenig gelernt.", "obwohl hat sie wenig gelernt."],
+      "expected": ["obwohl sie wenig gelernt hat."],
+      "wrong_answers": ["obwohl sie hat wenig gelernt."],
+      "hint_en": "The helper verb is the last word.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-09",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I am going for a walk although it is raining.",
+      "expected": ["Ich gehe spazieren, obwohl es regnet.", "Obwohl es regnet, gehe ich spazieren."],
+      "wrong_answers": ["Ich gehe spazieren, weil es regnet."],
+      "hint_en": "obwohl, and regnet at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-10",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, starting with although: Although it is cold, we are going outside.",
+      "expected": ["Obwohl es kalt ist, gehen wir hinaus.", "Obwohl es kalt ist, gehen wir raus."],
+      "wrong_answers": ["Obwohl es kalt ist, wir gehen hinaus.", "Obwohl es ist kalt, gehen wir hinaus."],
+      "hint_en": "Verb, comma, verb.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-11",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He is drinking coffee although it is already late.",
+      "expected": ["Er trinkt Kaffee, obwohl es schon spät ist.", "Obwohl es schon spät ist, trinkt er Kaffee."],
+      "wrong_answers": ["Er trinkt Kaffee, obwohl es ist schon spät."],
+      "hint_en": "ist goes to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-12",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Complete the sentence Er arbeitet, ... with these words in order: ist / obwohl / krank / er",
+      "expected": ["Er arbeitet, obwohl er krank ist."],
+      "wrong_answers": ["Er arbeitet, obwohl er ist krank."],
+      "hint_en": "obwohl first, the verb last.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-13",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Complete the sentence Obwohl der Film spät anfängt, ... with these words in order: ins Kino / wir / gehen",
+      "expected": ["Obwohl der Film spät anfängt, gehen wir ins Kino."],
+      "wrong_answers": ["Obwohl der Film spät anfängt, wir gehen ins Kino."],
+      "hint_en": "The verb comes right after the comma.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-14",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Obwohl ich müde bin, lerne ich.",
+      "expected": ["Obwohl ich müde bin, lerne ich."],
+      "wrong_answers": ["Obwohl ich bin müde, lerne ich."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-15",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is Lena doing?",
+      "audio_de": "Lena geht schwimmen, obwohl das Wasser kalt ist.",
+      "choices": ["Sie geht schwimmen.", "Sie bleibt zu Hause.", "Sie trinkt einen Tee."],
+      "expected": ["Sie geht schwimmen."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-16",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What speaks against his plan?",
+      "audio_de": "Obwohl er morgen eine Prüfung hat, geht er heute ins Kino.",
+      "choices": ["Er hat morgen eine Prüfung.", "Er hat kein Geld.", "Er ist krank."],
+      "expected": ["Er hat morgen eine Prüfung."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-17",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Why is Ben at the office?",
+      "choices": ["Das Meeting ist wichtig.", "Er ist nicht krank.", "Er hat keine Arbeit."],
+      "expected": ["Das Meeting ist wichtig."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "At the office",
+          "lines": [
+            {"speaker": "Sara", "voice": "female", "avatar": "woman_office_worker", "de": "Ben, du bist hier, obwohl du Fieber hast?", "en": "Ben, you're here although you have a fever?", "highlight": ["obwohl", "hast"]},
+            {"speaker": "Ben", "voice": "male", "avatar": "man_office_worker", "de": "Ja, weil das Meeting heute sehr wichtig ist.", "en": "Yes, because the meeting today is very important.", "highlight": ["weil", "ist"]},
+            {"speaker": "Sara", "voice": "female", "avatar": "woman_office_worker", "de": "Und danach gehst du nach Hause?", "en": "And afterwards you'll go home?", "highlight": []},
+            {"speaker": "Ben", "voice": "male", "avatar": "man_office_worker", "de": "Ja, obwohl ich noch viel Arbeit habe.", "en": "Yes, although I still have a lot of work.", "highlight": ["obwohl", "habe"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-18",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich gehe spazieren, obwohl es regnet.",
+      "expected": ["Ich gehe spazieren, obwohl es regnet."],
+      "wrong_answers": ["Ich gehe spazieren, weil es regnet."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-19",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Obwohl es kalt ist, gehen wir hinaus.",
+      "expected": ["Obwohl es kalt ist, gehen wir hinaus."],
+      "wrong_answers": ["Obwohl es kalt ist, wir gehen hinaus."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-20",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat.",
+      "expected": ["Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat."],
+      "wrong_answers": ["Sie hat die Prüfung bestanden, obwohl sie hat wenig gelernt."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-21",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I am going to work although I am ill.",
+      "expected": ["Ich gehe zur Arbeit, obwohl ich krank bin.", "Obwohl ich krank bin, gehe ich zur Arbeit."],
+      "wrong_answers": ["Ich gehe zur Arbeit, obwohl ich bin krank.", "Ich gehe zur Arbeit, weil ich krank bin."],
+      "hint_en": "obwohl, and bin at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-22",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "A friend is surprised that you are learning so late. Answer with obwohl: say you are learning although you are tired.",
+      "prompt_de": "Du lernst noch? Es ist schon spät!",
+      "expected": ["Ja, ich lerne, obwohl ich müde bin.", "Obwohl ich müde bin, lerne ich.", "Ja, obwohl ich müde bin, lerne ich noch."],
+      "wrong_answers": ["Ja, ich lerne, obwohl ich bin müde.", "Obwohl ich müde bin, ich lerne."],
+      "accept_rule": "An obwohl clause with the verb at the end; if it comes first, the main verb follows the comma directly.",
+      "hint_en": "obwohl ich müde bin.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-23",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say something you do although it is cold. Use obwohl.",
+      "prompt_de": "Was machst du, obwohl es kalt ist?",
+      "expected": ["Ich gehe spazieren, obwohl es kalt ist.", "Obwohl es kalt ist, fahre ich mit dem Fahrrad.", "Ich esse ein Eis, obwohl es kalt ist.", "Obwohl es kalt ist, gehe ich schwimmen."],
+      "wrong_answers": ["Ich gehe spazieren, obwohl es ist kalt.", "Obwohl es kalt ist, ich gehe spazieren."],
+      "accept_rule": "Any activity with an obwohl clause about the cold; verb at the end of the obwohl clause and verb first after it when it comes first.",
+      "hint_en": "obwohl es kalt ist.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-24",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Look at the pictures. Say: Although it is raining, Tom is riding his bike. Start with \"Obwohl es regnet, ...\".",
+      "expected": ["Obwohl es regnet, fährt Tom Fahrrad.", "Obwohl es regnet, fährt Tom mit dem Fahrrad."],
+      "wrong_answers": ["Obwohl es regnet, Tom fährt Fahrrad.", "Obwohl es regnet, Tom fährt mit dem Fahrrad."],
+      "accept_rule": "An obwohl clause about the rain, then fährt directly after the comma and Tom after it.",
+      "hint_en": "Obwohl es regnet, fährt ...",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "cloud_with_rain", "label_de": null},
+            {"picture": "bicycle", "label_de": null}
+          ],
+          "caption_en": "What does Tom do in the rain?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-obwohl-01-25",
+      "lesson_id": "A2-obwohl-01",
+      "skill_id": "grammar.obwohl",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A colleague is surprised to see you at work. Say that you came although you have a cold, because the meeting is important.",
+      "prompt_de": "Du bist hier? Du bist doch erkältet!",
+      "expected": ["Ja, ich bin gekommen, obwohl ich erkältet bin. Das Meeting ist sehr wichtig.", "Obwohl ich erkältet bin, bin ich gekommen. Das Meeting ist wichtig.", "Ich bin hier, obwohl ich erkältet bin. Das Meeting ist sehr wichtig."],
+      "wrong_answers": ["Ich bin hier, obwohl ich bin erkältet.", "Obwohl ich erkältet bin, ich bin gekommen."],
+      "accept_rule": "An obwohl clause about the cold with bin at the end, plus a reason about the meeting; correct word order after the comma.",
+      "hint_en": "obwohl ich erkältet bin.",
+      "difficulty": 3
+    }
+  ]
+}

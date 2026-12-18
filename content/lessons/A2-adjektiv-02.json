@@ -1,0 +1,689 @@
+{
+  "lesson": {
+    "lesson_id": "A2-adjektiv-02",
+    "skill_ids": ["grammar.adjective_endings_indefinite"],
+    "level": "A2",
+    "goal": "Talk about presents, food and drinks with adjectives after ein, kein, mein and with no article",
+    "slides": [
+      {
+        "title": "ein shows no gender, so the adjective does",
+        "explanation_en": "Compare der gute Plan and ein guter Plan. After der the article already shows masculine, so the adjective only needs -e. ein shows nothing in the masculine and neuter nominative, so the adjective takes over: ein guter Plan (-er, like der), ein gutes Buch (-es, like das). Feminine is easy: eine gute Idee.",
+        "examples": [
+          {"de": "Das ist ein guter Plan.", "en": "That is a good plan.", "highlight": ["guter"]},
+          {"de": "Das ist eine gute Idee.", "en": "That is a good idea.", "highlight": ["gute"]},
+          {"de": "Das ist ein gutes Buch.", "en": "That is a good book.", "highlight": ["gutes"]}
+        ],
+        "say_it": "Das ist ein guter Plan.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Das ist der gute Plan.",
+            "after": "Das ist ein guter Plan.",
+            "label_en": "ein has no ending, so the adjective takes -er"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "The adjective takes the letter ein is missing: der Plan, ein guter Plan; das Buch, ein gutes Buch."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "After the definite article, the article shows the gender. The small article for a does not, so the adjective has to show it.", "cue": {"target": "explanation"}},
+            {"say": "{de:Das ist ein guter Plan.} That means: That is a good plan.", "cue": {"target": "example", "index": 0}},
+            {"say": "Watch the ending of the adjective change when the article changes.", "cue": {"target": "block", "index": 0}},
+            {"say": "Feminine is easy. {de:Das ist eine gute Idee.}", "cue": {"target": "example", "index": 1}},
+            {"say": "For a neuter noun, the adjective ends in s, like the neuter article. {de:Das ist ein gutes Buch.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Here's the trick. The adjective adds the last letter of the missing article.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: That is a good plan?", "expected": ["Das ist ein guter Plan."], "hint_en": "der Plan."},
+            {"question": "How do you say: That is a good book?", "expected": ["Das ist ein gutes Buch."]}
+          ]
+        }
+      },
+      {
+        "title": "The object: einen neuen ...",
+        "explanation_en": "In the accusative only the masculine changes: einen neuen Laptop. Now the article shows the case, so the adjective ends in -en. Feminine and neuter stay as in the nominative: eine schöne Tasche, ein neues Handy.",
+        "examples": [
+          {"de": "Ich habe einen neuen Laptop.", "en": "I have a new laptop.", "highlight": ["einen", "neuen"]},
+          {"de": "Ich kaufe eine schöne Tasche.", "en": "I'm buying a nice bag.", "highlight": ["schöne"]},
+          {"de": "Ich suche ein neues Handy.", "en": "I'm looking for a new mobile phone.", "highlight": ["neues"]}
+        ],
+        "say_it": "Ich habe einen neuen Laptop.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "columns": ["masculine", "feminine", "neuter"],
+            "rows": ["indefinite"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Das ist ein neuer Laptop.",
+            "after": "Ich habe einen neuen Laptop.",
+            "label_en": "Masculine object: einen neuen"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Now the object. Only the masculine article changes. Then it shows the case, so the adjective takes the long ending.", "cue": {"target": "explanation"}},
+            {"say": "Look at the table. Only the masculine form gets a new ending.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Ich habe einen neuen Laptop.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Watch both words change together.", "cue": {"target": "block", "index": 1}},
+            {"say": "Feminine stays the same. {de:Ich kaufe eine schöne Tasche.}", "cue": {"target": "example", "index": 1}},
+            {"say": "So does neuter. {de:Ich suche ein neues Handy.}", "cue": {"target": "example", "index": 2}}
+          ],
+          "checks": [
+            {"question": "How do you say: I have a new laptop?", "expected": ["Ich habe einen neuen Laptop."], "hint_en": "der Laptop, as an object."}
+          ]
+        }
+      },
+      {
+        "title": "The dative: always -en",
+        "explanation_en": "In the dative einem and einer show the case clearly, so the adjective always ends in -en: mit einem guten Freund, bei einer netten Familie, mit einem alten Auto.",
+        "examples": [
+          {"de": "Ich telefoniere mit einem guten Freund.", "en": "I'm on the phone with a good friend.", "highlight": ["einem", "guten"]},
+          {"de": "Sie wohnt bei einer netten Familie.", "en": "She lives with a nice family.", "highlight": ["einer", "netten"]},
+          {"de": "Er fährt mit einem alten Auto.", "en": "He drives an old car.", "highlight": ["einem", "alten"]}
+        ],
+        "say_it": "Sie wohnt bei einer netten Familie.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "dative",
+            "columns": ["masculine", "feminine", "neuter"],
+            "rows": ["indefinite"],
+            "highlight_changes_from": "nominative"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The dative is easy again. The article shows the case, so the adjective always takes the long ending.", "cue": {"target": "explanation"}},
+            {"say": "{de:Ich telefoniere mit einem guten Freund.}", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Sie wohnt bei einer netten Familie.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Er fährt mit einem alten Auto.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Look at the dative articles. Each one has a clear ending, so the adjective can rest.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you say: She lives with a nice family?", "expected": ["Sie wohnt bei einer netten Familie.", "Sie lebt bei einer netten Familie."]}
+          ]
+        }
+      },
+      {
+        "title": "kein and mein: like ein, plural -en",
+        "explanation_en": "kein and the possessives (mein, dein, sein, ihr, unser ...) take the same adjective endings as ein in the singular: mein neuer Kollege, kein gutes Buch. In the plural the adjective after them always ends in -en: meine guten Freunde, keine frischen Brötchen. There is no plural of ein: say gute Bücher, never eine guten Bücher.",
+        "examples": [
+          {"de": "Das ist mein neuer Kollege.", "en": "This is my new colleague.", "highlight": ["neuer"]},
+          {"de": "Ich treffe meine guten Freunde.", "en": "I am meeting my good friends.", "highlight": ["guten"]},
+          {"de": "Wir haben keine frischen Brötchen.", "en": "We have no fresh bread rolls.", "highlight": ["frischen"]}
+        ],
+        "say_it": "Ich treffe meine guten Freunde.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "nominative",
+            "columns": ["masculine", "feminine", "neuter", "plural"],
+            "rows": ["indefinite", "negative", "possessive_mein"]
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich habe eine guten Bücher.", "en": null},
+            "right": {"de": "Ich habe gute Bücher.", "en": "I have good books."},
+            "note_en": "There is no plural ein. Without an article the plural adjective ends in -e."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "The words for no and my work like the small article in the singular.", "cue": {"target": "explanation"}},
+            {"say": "{de:Das ist mein neuer Kollege.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Look at the table. The small article has no plural, but the words for no and my do.", "cue": {"target": "block", "index": 0}},
+            {"say": "In the plural, the adjective after them always takes the long ending. {de:Ich treffe meine guten Freunde.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Wir haben keine frischen Brötchen.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Don't invent a plural of the small article. Look at the mistake.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: I am meeting my good friends?", "expected": ["Ich treffe meine guten Freunde."], "hint_en": "Plural after meine: -en."}
+          ]
+        }
+      },
+      {
+        "title": "No article: the adjective does the article's job",
+        "explanation_en": "Without an article, often with food and drinks, the adjective takes the ending the article would have: heißer Kaffee (der), kalte Milch (die), kaltes Wasser (das), kalte Getränke (plural). In the masculine accusative it is -en, like den: Ich mag heißen Kaffee. In the dative it copies dem and der: mit warmer Milch.",
+        "examples": [
+          {"de": "Ich trinke kaltes Wasser.", "en": "I drink cold water.", "highlight": ["kaltes"]},
+          {"de": "Ich mag heißen Kaffee.", "en": "I like hot coffee.", "highlight": ["heißen"]},
+          {"de": "Frisches Brot ist lecker.", "en": "Fresh bread is tasty.", "highlight": ["Frisches"]},
+          {"de": "Ich trinke Tee mit warmer Milch.", "en": "I drink tea with warm milk.", "highlight": ["warmer"]}
+        ],
+        "say_it": "Ich trinke kaltes Wasser.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Food and drinks without an article",
+            "items": [
+              {"de": "heißer Kaffee", "en": "hot coffee", "picture": "hot_beverage"},
+              {"de": "kalte Milch", "en": "cold milk", "picture": "glass_of_milk"},
+              {"de": "kaltes Wasser", "en": "cold water", "picture": "droplet"},
+              {"de": "frisches Brot", "en": "fresh bread", "picture": "bread"},
+              {"de": "rote Äpfel", "en": "red apples", "picture": "red_apple"},
+              {"de": "guter Wein", "en": "good wine", "picture": "wine_glass"}
+            ]
+          },
+          {
+            "type": "transform",
+            "before": "Ich trinke das kalte Wasser.",
+            "after": "Ich trinke kaltes Wasser.",
+            "label_en": "No article: the adjective takes the s of das"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Sometimes there's no article at all, often with food and drinks. Then the adjective takes the ending the article would have.", "cue": {"target": "explanation"}},
+            {"say": "{de:Ich trinke kaltes Wasser.}", "cue": {"target": "example", "index": 0}},
+            {"say": "The article disappears, and its last letter moves to the adjective.", "cue": {"target": "block", "index": 1}},
+            {"say": "A masculine object copies the masculine object article. {de:Ich mag heißen Kaffee.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Frisches Brot ist lecker.}", "cue": {"target": "example", "index": 2}},
+            {"say": "In the dative, it copies the dative article. {de:Ich trinke Tee mit warmer Milch.}", "cue": {"target": "example", "index": 3}},
+            {"say": "Tap the cards and listen.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you say: I drink cold water?", "expected": ["Ich trinke kaltes Wasser."], "hint_en": "das Wasser."},
+            {"question": "How do you say: I like hot coffee?", "expected": ["Ich mag heißen Kaffee.", "Ich trinke gern heißen Kaffee."]}
+          ]
+        }
+      },
+      {
+        "title": "Three patterns side by side",
+        "explanation_en": "The less the article shows, the more the adjective does. der gute Wein: the article shows masculine, so -e. ein guter Wein: ein shows nothing, so the adjective takes -er. guter Wein: no article at all, so the adjective takes -er too.",
+        "examples": [
+          {"de": "Der gute Wein ist teuer.", "en": "The good wine is expensive.", "highlight": ["gute"]},
+          {"de": "Das ist ein guter Wein.", "en": "That is a good wine.", "highlight": ["guter"]},
+          {"de": "Guter Wein ist teuer.", "en": "Good wine is expensive.", "highlight": ["Guter"]}
+        ],
+        "say_it": "Guter Wein ist teuer.",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Who shows the gender? If the article does, the adjective rests with -e or -en. If the article can't, the adjective shows it with -er, -es or -e."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Let's put the three patterns side by side. The less the article shows, the more the adjective does.", "cue": {"target": "explanation"}},
+            {"say": "The definite article shows masculine, so the short ending. {de:Der gute Wein ist teuer.}", "cue": {"target": "example", "index": 0}},
+            {"say": "The small article shows nothing, so the adjective shows masculine. {de:Das ist ein guter Wein.}", "cue": {"target": "example", "index": 1}},
+            {"say": "No article at all, so again the adjective shows it. {de:Guter Wein ist teuer.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Ask yourself one question. Who shows the gender?", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you say: Good wine is expensive?", "expected": ["Guter Wein ist teuer."]}
+          ]
+        }
+      },
+      {
+        "title": "A birthday present",
+        "explanation_en": "Anna and Tim plan a present and the party for their friend Lisa. Listen for adjectives after ein and without an article.",
+        "examples": [
+          {"de": "Wir bringen einen großen Kuchen mit.", "en": "We'll bring a big cake.", "highlight": ["großen"]}
+        ],
+        "say_it": "Das ist ein guter Plan!",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Planning a present",
+            "lines": [
+              {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Lisa hat am Samstag Geburtstag. Was schenken wir ihr?", "en": "Lisa has her birthday on Saturday. What shall we give her?", "highlight": []},
+              {"speaker": "Tim", "voice": "male", "avatar": "man", "de": "Vielleicht eine schöne Tasche?", "en": "Maybe a nice bag?", "highlight": ["schöne"]},
+              {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Sie hat schon eine neue Tasche.", "en": "She already has a new bag.", "highlight": ["neue"]},
+              {"speaker": "Tim", "voice": "male", "avatar": "man", "de": "Dann ein gutes Buch? Sie liest gern.", "en": "Then a good book? She likes reading.", "highlight": ["gutes"]},
+              {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Gute Idee! Und was bringen wir zur Party mit?", "en": "Good idea! And what shall we bring to the party?", "highlight": ["Gute"]},
+              {"speaker": "Tim", "voice": "male", "avatar": "man", "de": "Wir bringen einen großen Kuchen mit.", "en": "We'll bring a big cake.", "highlight": ["großen"]},
+              {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Und kalte Getränke!", "en": "And cold drinks!", "highlight": ["kalte"]},
+              {"speaker": "Tim", "voice": "male", "avatar": "man", "de": "Ja, und rote Blumen für Lisa.", "en": "Yes, and red flowers for Lisa.", "highlight": ["rote"]},
+              {"speaker": "Anna", "voice": "female", "avatar": "woman", "de": "Super, das ist ein guter Plan!", "en": "Great, that's a good plan!", "highlight": ["guter"]}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Anna and Tim are planning a present and a party for their friend Lisa.", "cue": {"target": "block", "index": 0}},
+            {"say": "Tim has an idea for the party. {de:Wir bringen einen großen Kuchen mit.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Listen for the drinks and the flowers. They have no article, so the adjective shows the plural.", "cue": {"target": "explanation"}},
+            {"say": "Anna likes the plan. Say it with me. {de:Das ist ein guter Plan!}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "How do you say: We'll bring a big cake?", "expected": ["Wir bringen einen großen Kuchen mit."], "hint_en": "der Kuchen, as an object."}
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: forgetting -er or -es after ein, -e instead of -en after einen, and the wrong ending when there is no article.",
+        "examples": [
+          {"de": "Meine neuen Kollegen sind nett.", "en": "My new colleagues are nice.", "highlight": ["neuen"]}
+        ],
+        "say_it": "Das ist ein guter Plan.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Das ist ein gute Plan.", "en": null},
+            "right": {"de": "Das ist ein guter Plan.", "en": "That is a good plan."},
+            "note_en": "ein shows no gender, so the masculine adjective takes -er."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich habe einen neue Laptop.", "en": null},
+            "right": {"de": "Ich habe einen neuen Laptop.", "en": "I have a new laptop."},
+            "note_en": "After einen the adjective ends in -en."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich trinke kalte Wasser.", "en": null},
+            "right": {"de": "Ich trinke kaltes Wasser.", "en": "I drink cold water."},
+            "note_en": "Without an article, neuter Wasser needs -es."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are the typical mistakes. The small article shows no gender, so the adjective must. {de:Das ist ein guter Plan.}", "cue": {"target": "block", "index": 0}},
+            {"say": "After the masculine object article, use the long ending. {de:Ich habe einen neuen Laptop.}", "cue": {"target": "block", "index": 1}},
+            {"say": "With no article, the adjective takes the neuter ending. {de:Ich trinke kaltes Wasser.}", "cue": {"target": "block", "index": 2}},
+            {"say": "And in the plural after my, it's always the long ending. {de:Meine neuen Kollegen sind nett.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Say it with me. {de:Das ist ein guter Plan.}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "How do you say: I have a new laptop?", "expected": ["Ich habe einen neuen Laptop."]}
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "ein, kein and mein show no ending in the masculine and neuter nominative, so the adjective does: ein guter Plan, ein gutes Buch",
+      "After einen, einem, einer and in the plural after kein or mein: -en (einen neuen Laptop, meine guten Freunde)",
+      "No article: the adjective takes the article's ending (heißer Kaffee, kaltes Wasser, mit warmer Milch; accusative heißen Kaffee)",
+      "There is no plural ein: gute Bücher, not eine guten Bücher"
+    ],
+    "vocab": [
+      {"de": "das Geschenk", "en": "present, gift", "audio": true, "picture": "wrapped_gift"},
+      {"de": "der Geburtstag", "en": "birthday", "audio": true, "picture": "birthday_cake"},
+      {"de": "die Party", "en": "party", "audio": true, "picture": "party_popper"},
+      {"de": "das Getränk", "en": "drink", "audio": true, "picture": "tropical_drink"},
+      {"de": "die Blume", "en": "flower", "audio": true, "picture": "tulip"},
+      {"de": "der Plan", "en": "plan", "audio": true},
+      {"de": "die Idee", "en": "idea", "audio": true, "picture": "light_bulb"},
+      {"de": "der Kollege", "en": "colleague (man)", "audio": true, "picture": "man_office_worker"},
+      {"de": "die Kollegin", "en": "colleague (woman)", "audio": true, "picture": "woman_office_worker"},
+      {"de": "die Familie", "en": "family", "audio": true},
+      {"de": "der Laptop", "en": "laptop", "audio": true, "picture": "laptop"},
+      {"de": "das Handy", "en": "mobile phone", "audio": true, "picture": "mobile_phone"},
+      {"de": "die Tasche", "en": "bag", "audio": true, "picture": "handbag"},
+      {"de": "das Buch", "en": "book", "audio": true, "picture": "closed_book"},
+      {"de": "der Wein", "en": "wine", "audio": true, "picture": "wine_glass"},
+      {"de": "das Brötchen", "en": "bread roll", "audio": true, "picture": "bread"},
+      {"de": "der Kuchen", "en": "cake", "audio": true, "picture": "shortcake"},
+      {"de": "schenken", "en": "to give (as a present)", "audio": true, "picture": "wrapped_gift"},
+      {"de": "mitbringen", "en": "to bring along", "audio": true},
+      {"de": "treffen", "en": "to meet", "audio": true, "picture": "handshake"},
+      {"de": "telefonieren", "en": "to talk on the phone", "audio": true, "picture": "mobile_phone"},
+      {"de": "gut", "en": "good", "audio": true},
+      {"de": "frisch", "en": "fresh", "audio": true, "picture": "bread"},
+      {"de": "kalt", "en": "cold", "audio": true, "picture": "snowflake"},
+      {"de": "heiß", "en": "hot", "audio": true, "picture": "hot_beverage"},
+      {"de": "warm", "en": "warm", "audio": true},
+      {"de": "nett", "en": "nice, kind", "audio": true},
+      {"de": "schön", "en": "nice, beautiful", "audio": true},
+      {"de": "vielleicht", "en": "maybe", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-adjektiv-02-01",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of gut.",
+      "prompt_de": "Das ist ein ___ Plan.",
+      "expected": ["Das ist ein guter Plan."],
+      "wrong_answers": ["Das ist ein gute Plan."],
+      "hint_en": "der Plan: ein shows no gender.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-02",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of neu.",
+      "prompt_de": "Ich suche ein ___ Handy.",
+      "expected": ["Ich suche ein neues Handy."],
+      "wrong_answers": ["Ich suche ein neue Handy."],
+      "hint_en": "das Handy.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-03",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of neu.",
+      "prompt_de": "Ich habe einen ___ Laptop.",
+      "expected": ["Ich habe einen neuen Laptop."],
+      "wrong_answers": ["Ich habe einen neue Laptop.", "Ich habe einen neuer Laptop."],
+      "hint_en": "After einen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-04",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of kalt.",
+      "prompt_de": "Ich trinke ___ Wasser.",
+      "expected": ["Ich trinke kaltes Wasser."],
+      "wrong_answers": ["Ich trinke kalte Wasser."],
+      "hint_en": "No article; das Wasser.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-05",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of gut.",
+      "prompt_de": "Ich treffe meine ___ Freunde.",
+      "expected": ["Ich treffe meine guten Freunde."],
+      "wrong_answers": ["Ich treffe meine gute Freunde."],
+      "hint_en": "Plural after meine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-06",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Das ist eine gute Idee.", "Das ist eine guter Idee.", "Das ist eine guten Idee."],
+      "expected": ["Das ist eine gute Idee."],
+      "wrong_answers": ["Das ist eine guten Idee."],
+      "hint_en": "die Idee: feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-07",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich habe gute Bücher.", "Ich habe eine guten Bücher.", "Ich habe eine gute Bücher."],
+      "expected": ["Ich habe gute Bücher."],
+      "wrong_answers": ["Ich habe eine guten Bücher."],
+      "hint_en": "There is no plural ein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-08",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right form of warm.",
+      "prompt_de": "Ich trinke Tee mit ___ Milch.",
+      "choices": ["warmer", "warme", "warmen"],
+      "expected": ["warmer"],
+      "wrong_answers": ["warmen"],
+      "hint_en": "No article, dative feminine: like der.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-09",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: ist / Kollege / das / neuer / mein",
+      "expected": ["Das ist mein neuer Kollege."],
+      "wrong_answers": ["Das ist mein Kollege neuer.", "Das mein neuer Kollege ist."],
+      "hint_en": "The adjective stands between mein and the noun.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-10",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Kaffee / ich / heißen / trinke / gern",
+      "expected": ["Ich trinke gern heißen Kaffee.", "Ich trinke heißen Kaffee gern.", "Heißen Kaffee trinke ich gern."],
+      "wrong_answers": ["Ich trinke heißen gern Kaffee.", "Ich gern trinke heißen Kaffee."],
+      "hint_en": "The verb comes second; gern comes after the verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-11",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She lives with a nice family.",
+      "expected": ["Sie wohnt bei einer netten Familie.", "Sie lebt bei einer netten Familie."],
+      "wrong_answers": ["Sie wohnt bei einer nette Familie."],
+      "hint_en": "bei + dative.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-12",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We have no fresh bread rolls.",
+      "expected": ["Wir haben keine frischen Brötchen."],
+      "wrong_answers": ["Wir haben keine frische Brötchen."],
+      "hint_en": "Plural after keine.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-13",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate with schön: That is a nice present.",
+      "expected": ["Das ist ein schönes Geschenk."],
+      "wrong_answers": ["Das ist ein schöne Geschenk.", "Das ist ein schöner Geschenk."],
+      "hint_en": "das Geschenk.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-14",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wir schenken ihr eine schöne Tasche.",
+      "expected": ["Wir schenken ihr eine schöne Tasche."],
+      "wrong_answers": ["Wir schenken ihr eine schönen Tasche."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-15",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does Tom drink in the morning?",
+      "audio_de": "Am Morgen trinke ich immer heißen Kaffee mit kalter Milch.",
+      "choices": ["Kaffee mit Milch", "Tee mit Milch", "kaltes Wasser"],
+      "expected": ["Kaffee mit Milch"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-16",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What is the present?",
+      "audio_de": "Ich schenke meinem Bruder ein gutes Buch.",
+      "choices": ["ein Buch", "eine Tasche", "ein Handy"],
+      "expected": ["ein Buch"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-17",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What do they bring to the party?",
+      "choices": ["Kuchen, Getränke und Brot", "Kuchen, Wein und Blumen", "Brot, Käse und Wasser"],
+      "expected": ["Kuchen, Getränke und Brot"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "For the party",
+          "lines": [
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Was bringen wir zur Party mit?", "en": "What shall we bring to the party?", "highlight": []},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Einen großen Kuchen.", "en": "A big cake.", "highlight": ["großen"]},
+            {"speaker": "Sara", "voice": "female", "avatar": "woman", "de": "Gute Idee. Und kalte Getränke?", "en": "Good idea. And cold drinks?", "highlight": ["kalte"]},
+            {"speaker": "Max", "voice": "male", "avatar": "man", "de": "Ja, und frisches Brot.", "en": "Yes, and fresh bread.", "highlight": ["frisches"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-18",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Das ist ein guter Plan.",
+      "expected": ["Das ist ein guter Plan."],
+      "wrong_answers": ["Das ist ein gute Plan."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-19",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich trinke kaltes Wasser.",
+      "expected": ["Ich trinke kaltes Wasser."],
+      "wrong_answers": ["Ich trinke kalte Wasser."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-20",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich treffe meine guten Freunde.",
+      "expected": ["Ich treffe meine guten Freunde."],
+      "wrong_answers": ["Ich treffe meine gute Freunde."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-21",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say what you like to drink, with an adjective and no article.",
+      "prompt_de": "Was trinkst du gern?",
+      "expected": ["Ich trinke gern kaltes Wasser.", "Ich trinke gern heißen Kaffee.", "Ich trinke gern kalte Milch.", "Ich trinke gern heißen Tee."],
+      "wrong_answers": ["Ich trinke gern kalte Wasser.", "Ich trinke gern heißer Kaffee."],
+      "accept_rule": "Any drink with an adjective and no article, with the right accusative ending: heißen Kaffee or Tee, kalte Milch, kaltes Wasser, kalten Saft, guten Wein.",
+      "hint_en": "der Kaffee: heißen Kaffee; das Wasser: kaltes Wasser.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-22",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Describe your phone with ein and an adjective.",
+      "prompt_de": "Was für ein Handy hast du?",
+      "expected": ["Ich habe ein neues Handy.", "Ich habe ein altes Handy.", "Ein neues Handy.", "Ein altes Handy."],
+      "wrong_answers": ["Ich habe ein neue Handy.", "Ich habe einen neuen Handy."],
+      "accept_rule": "ein + an adjective ending in -es + Handy (neuter accusative), any fitting adjective.",
+      "hint_en": "das Handy: ein ...es Handy.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-23",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I drink tea with warm milk.",
+      "expected": ["Ich trinke Tee mit warmer Milch."],
+      "wrong_answers": ["Ich trinke Tee mit warme Milch.", "Ich trinke Tee mit warmen Milch."],
+      "hint_en": "mit + dative, no article: like der.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-24",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Describe the breakfast table. Say what there is with Es gibt + an adjective (heiß, frisch, kalt, rot) and no article.",
+      "expected": [
+        "Es gibt heißen Kaffee, frisches Brot, kaltes Wasser und rote Äpfel.",
+        "Es gibt heißen Kaffee, frisches Brot, kalte Milch und rote Äpfel."
+      ],
+      "wrong_answers": ["Es gibt heißer Kaffee, frische Brot, kalte Wasser und rote Äpfel."],
+      "accept_rule": "Es gibt + each food or drink with an adjective and no article in the accusative: heißen Kaffee, frisches Brot, kaltes Wasser, rote Äpfel; any fitting adjectives.",
+      "hint_en": "Es gibt takes the accusative: der Kaffee becomes heißen Kaffee.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "hot_beverage", "label_de": "der Kaffee"},
+            {"picture": "bread", "label_de": "das Brot"},
+            {"picture": "droplet", "label_de": "das Wasser"},
+            {"picture": "red_apple", "label_de": "die Äpfel"}
+          ],
+          "caption_en": "What is on the breakfast table?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-adjektiv-02-25",
+      "lesson_id": "A2-adjektiv-02",
+      "skill_id": "grammar.adjective_endings_indefinite",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend asks what to give Lisa for her birthday. Suggest a good book, and say you'll bring a big cake.",
+      "prompt_de": "Was schenken wir Lisa zum Geburtstag?",
+      "expected": [
+        "Wir schenken ihr ein gutes Buch. Und ich bringe einen großen Kuchen mit.",
+        "Vielleicht ein gutes Buch? Ich bringe einen großen Kuchen mit.",
+        "Ein gutes Buch. Und ich bringe einen großen Kuchen mit."
+      ],
+      "wrong_answers": ["Wir schenken ihr ein guter Buch. Und ich bringe einen große Kuchen mit.", "Vielleicht ein gute Buch? Ich bringe einen großen Kuchen mit."],
+      "accept_rule": "Suggests ein gutes Buch (neuter, -es) and says they bring einen großen Kuchen (masculine accusative, -en), with mitbringen split.",
+      "hint_en": "das Buch, der Kuchen.",
+      "difficulty": 3
+    }
+  ]
+}

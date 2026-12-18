@@ -1,0 +1,52 @@
+skill_id: grammar.adjective_endings_definite
+kind: grammar
+level: A2
+order: 470
+topic: Wohnen
+title: 'Adjective endings after der, die, das'
+rule_en: 'An adjective directly before a noun needs an ending; after sein, werden or bleiben, as a description,
+  it has no ending (Das Auto ist neu, but das neue Auto). To choose the ending, first find the gender,
+  number and case of the noun, then the article, and only then the ending; do not guess from the meaning
+  of the adjective. After the definite article and the der-words dieser, welcher and jeder there are only
+  two endings. -e in the nominative singular of all three genders (der neue Tisch, die neue Lampe, das
+  neue Sofa) and in the accusative singular of feminine and neuter (die neue Lampe, das neue Sofa). -en
+  everywhere else: masculine accusative (den neuen Tisch), the whole dative (mit dem neuen Auto, mit der
+  netten Nachbarin, mit den frischen Tomaten), the genitive and every plural (die neuen Stühle). Only an
+  adjective in front of a noun gets an ending: Die Tasche ist neue is wrong.'
+examples:
+- de: Der neue Tisch ist hier.
+  en: The new table is here.
+  highlight:
+  - neue
+- de: Ich kaufe den neuen Tisch.
+  en: I am buying the new table.
+  highlight:
+  - neuen
+- de: Ich fahre mit dem neuen Auto.
+  en: I travel in the new car.
+  highlight:
+  - neuen
+- de: Wir nehmen die kleine Lampe.
+  en: We'll take the small lamp.
+  highlight:
+  - kleine
+- de: Die neuen Stühle sind bequem.
+  en: The new chairs are comfortable.
+  highlight:
+  - neuen
+prerequisites:
+- grammar.adjectives_predicative
+- grammar.determiners_dieser_welcher
+common_errors:
+- wrong: Ich kaufe den neue Tisch.
+  right: Ich kaufe den neuen Tisch.
+  note_en: Tisch is a masculine object; after den the adjective ends in -en.
+- wrong: Der neuen Tisch ist hier.
+  right: Der neue Tisch ist hier.
+  note_en: In the nominative singular after der, die or das the adjective ends in -e.
+- wrong: Ich fahre mit dem neue Auto.
+  right: Ich fahre mit dem neuen Auto.
+  note_en: In the dative the adjective after the article always ends in -en.
+- wrong: Die Tasche ist neue.
+  right: Die Tasche ist neu.
+  note_en: After sein the adjective has no ending; only an adjective in front of a noun gets one.

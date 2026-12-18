@@ -1,0 +1,57 @@
+skill_id: grammar.future_werden
+kind: grammar
+level: A2
+order: 440
+topic: Zukunft und Pläne
+title: 'Future: present tense and werden + infinitive'
+rule_en: 'German often uses the present tense for the future when a time word makes it clear: Morgen
+  komme ich. Nächste Woche fahren wir nach Berlin. The Futur I is werden in position 2 plus the
+  infinitive of the main verb at the end: Ich werde morgen kommen. werden is irregular: ich werde,
+  du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden. In yes/no questions werden comes
+  first (Wirst du kommen?); nicht goes before the infinitive; separable verbs stay together at the end
+  (Ich werde dich anrufen). Use werden + infinitive for predictions, promises and firm intentions,
+  and for a guess about the present (Sie wird jetzt im Büro sein = she is probably in the office). As
+  a main verb werden means become or get: Ich werde Arzt. Es wird kalt. The future of become uses
+  werden twice: Ich werde Arzt werden. Do not confuse the future (werden + infinitive: Ich werde
+  bezahlen = I will pay) with the passive (werden + participle: Ich werde bezahlt = I am paid). German
+  ich will means I want, not I will.'
+examples:
+- de: Morgen komme ich.
+  en: I'm coming tomorrow.
+  highlight:
+  - komme
+- de: Du wirst Deutsch lernen.
+  en: You will learn German.
+  highlight:
+  - wirst
+  - lernen
+- de: Ich werde Arzt werden.
+  en: I will become a doctor.
+  highlight:
+  - werde
+  - werden
+- de: Morgen wird es regnen.
+  en: It will rain tomorrow.
+  highlight:
+  - wird
+  - regnen
+- de: Ich werde dich morgen anrufen.
+  en: I will call you tomorrow.
+  highlight:
+  - werde
+  - anrufen
+prerequisites:
+- grammar.modal_verbs_1
+common_errors:
+- wrong: Ich werde kommen morgen.
+  right: Ich werde morgen kommen.
+  note_en: The infinitive goes to the very end.
+- wrong: Du wirdst Deutsch lernen.
+  right: Du wirst Deutsch lernen.
+  note_en: 'du wirst has no d.'
+- wrong: Morgen will es regnen.
+  right: Morgen wird es regnen.
+  note_en: wollen means want; the English future will is werden.
+- wrong: Ich werde morgen komme.
+  right: Ich werde morgen kommen.
+  note_en: After werden the main verb is an unchanged infinitive.

@@ -1,0 +1,56 @@
+skill_id: grammar.praeteritum_regular_strong
+kind: grammar
+level: A2
+order: 430
+topic: Freizeit
+title: 'Präteritum of regular, strong and mixed verbs'
+rule_en: 'The Präteritum is a one-word past tense. It is typical of written stories, reports and the
+  news, while conversation mostly uses the Perfekt; the choice depends on context, register, region
+  and the verb, not on whether something still has an effect. Learn each verb with its principal
+  parts: gehen, ging, gegangen. Regular verbs add -te to the stem: machen – machte. Endings: ich -te,
+  du -test, er/sie/es -te, wir -ten, ihr -tet, sie/Sie -ten. Stems ending in -t or -d (and verbs like
+  regnen, öffnen) add -ete: arbeitete, wartete, regnete. Strong verbs change the stem: gehen – ging,
+  kommen – kam, sehen – sah, essen – aß, trinken – trank, fahren – fuhr, schreiben – schrieb; their
+  ich and er/sie/es forms have no ending (ich ging, er kam), the others add -st, -en, -t, -en (du
+  gingst, wir gingen, ihr gingt). Mixed verbs change the stem but take the regular -te endings:
+  denken – dachte, bringen – brachte, kennen – kannte, wissen – wusste. Separable verbs split as in
+  the present: Ich stand um sechs Uhr auf. A participle is not a simple past: Ich ging, but Ich bin
+  gegangen. Strong stems cannot be derived from one rule, so memorise them.'
+examples:
+- de: Sie arbeitete gestern.
+  en: She worked yesterday.
+  highlight:
+  - arbeitete
+- de: Er ging nach Hause.
+  en: He went home.
+  highlight:
+  - ging
+- de: Wir dachten an dich.
+  en: We thought of you.
+  highlight:
+  - dachten
+- de: Ich stand um sechs Uhr auf.
+  en: I got up at six o'clock.
+  highlight:
+  - stand
+  - auf
+- de: Ich trank einen Kaffee und las die Zeitung.
+  en: I drank a coffee and read the newspaper.
+  highlight:
+  - trank
+  - las
+prerequisites:
+- grammar.praeteritum_modals
+common_errors:
+- wrong: Er gehte nach Hause.
+  right: Er ging nach Hause.
+  note_en: 'gehen is strong: no -te, the stem changes to ging.'
+- wrong: Ich gegangen nach Hause.
+  right: Ich ging nach Hause.
+  note_en: gegangen is the participle; without a helper verb use the Präteritum ging.
+- wrong: Ich kamte um acht Uhr.
+  right: Ich kam um acht Uhr.
+  note_en: Strong verbs have no ending in the ich and er/sie/es forms.
+- wrong: Sie arbeitte gestern.
+  right: Sie arbeitete gestern.
+  note_en: Stems ending in -t or -d add an extra e before -te.

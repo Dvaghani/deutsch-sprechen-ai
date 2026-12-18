@@ -1,0 +1,1676 @@
+{
+  "lesson": {
+    "lesson_id": "A2-partizip-01",
+    "skill_ids": [
+      "grammar.participle_forms"
+    ],
+    "level": "A2",
+    "goal": "Build the past participle of regular, strong, mixed, separable, inseparable and -ieren verbs",
+    "slides": [
+      {
+        "title": "Which participle?",
+        "explanation_en": "You already know the Perfekt: haben or sein in position 2 and the participle at the end. At A2 you meet many more verbs, so you need to know how each participle is built. Ask two questions. Does it end in -t or in -en? And does ge- go at the front, in the middle, or nowhere?",
+        "examples": [
+          {
+            "de": "Ich habe Deutsch gelernt.",
+            "en": "I learned German.",
+            "highlight": [
+              "gelernt"
+            ]
+          },
+          {
+            "de": "Sie hat in Berlin studiert.",
+            "en": "She studied in Berlin.",
+            "highlight": [
+              "studiert"
+            ]
+          },
+          {
+            "de": "Er hat die Tür aufgemacht.",
+            "en": "He opened the door.",
+            "highlight": [
+              "aufgemacht"
+            ]
+          }
+        ],
+        "say_it": "Ich habe Deutsch gelernt.",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Two questions build every participle. Ending: -t for regular and mixed verbs, -en for strong verbs. ge-: at the front for simple verbs, in the middle for separable verbs, none for inseparable prefixes and -ieren verbs."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You already use the past tense with a helper verb and a participle at the end. Now we look closely at that last word, the participle.",
+              "cue": {
+                "target": "title"
+              }
+            },
+            {
+              "say": "Here's a regular verb. {de:Ich habe Deutsch gelernt.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "This verb ends in i e r e n, and it has no extra syllable at the front. {de:Sie hat in Berlin studiert.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And this one is separable, so the extra syllable sits in the middle. {de:Er hat die Tür aufgemacht.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "So ask two questions every time. Does the participle end in t or in e n? And where does the little syllable g e go: at the front, in the middle, or nowhere?",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say this sentence. {de:Ich habe Deutsch gelernt.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: He opened the door?",
+              "expected": [
+                "Er hat die Tür aufgemacht.",
+                "Er hat die Tür geöffnet."
+              ],
+              "hint_en": "The prefix of this separable verb stays in front of the extra syllable."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Regular verbs: -t or -et",
+        "explanation_en": "Regular verbs keep their stem and take ge- + stem + -t. When the stem ends in -t or -d, or in consonants that are hard to say before -t, like öffn-, add -et so you can say it: warten becomes gewartet, antworten becomes geantwortet, öffnen becomes geöffnet.",
+        "examples": [
+          {
+            "de": "Wir haben lange gewartet.",
+            "en": "We waited a long time.",
+            "highlight": [
+              "gewartet"
+            ]
+          },
+          {
+            "de": "Er hat nicht geantwortet.",
+            "en": "He didn't answer.",
+            "highlight": [
+              "geantwortet"
+            ]
+          },
+          {
+            "de": "Sie hat das Fenster geöffnet.",
+            "en": "She opened the window.",
+            "highlight": [
+              "geöffnet"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich warte lange.",
+            "after": "Ich habe lange gewartet.",
+            "label_en": "wart-en becomes ge-wart-et"
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Regular participles",
+            "items": [
+              {
+                "de": "warten – gewartet",
+                "en": "to wait – waited",
+                "picture": "hourglass_not_done"
+              },
+              {
+                "de": "antworten – geantwortet",
+                "en": "to answer – answered",
+                "picture": "speech_balloon"
+              },
+              {
+                "de": "öffnen – geöffnet",
+                "en": "to open – opened",
+                "picture": "window"
+              },
+              {
+                "de": "arbeiten – gearbeitet",
+                "en": "to work – worked",
+                "picture": "briefcase"
+              },
+              {
+                "de": "kaufen – gekauft",
+                "en": "to buy – bought",
+                "picture": "shopping_cart"
+              },
+              {
+                "de": "spielen – gespielt",
+                "en": "to play – played",
+                "picture": "soccer_ball"
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Regular verbs are the easy ones. The stem stays the same, you add a syllable in front and a t at the end. Watch. {de:Ich warte lange. Ich habe lange gewartet.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "When the stem already ends in a t sound, German adds an extra e before the final t. Listen. {de:Wir haben lange gewartet.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The same happens here. {de:Er hat nicht geantwortet.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And it happens when the stem is hard to say before a t, like the verb for to open. {de:Sie hat das Fenster geöffnet.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The grid shows six regular verbs. Two more for you. {de:Gekauft. Gespielt.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We waited a long time?",
+              "expected": [
+                "Wir haben lange gewartet."
+              ],
+              "hint_en": "Add an extra e before the final t."
+            },
+            {
+              "question": "How do you say: He didn't answer?",
+              "expected": [
+                "Er hat nicht geantwortet."
+              ],
+              "hint_en": "The stem ends in t, so the participle ends in e t."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Strong verbs: -en and often a new vowel",
+        "explanation_en": "Strong verbs end in -en, and many change the stem vowel: trinken – getrunken, finden – gefunden, helfen – geholfen, sprechen – gesprochen. There is no rule for the vowel, so learn the participle together with the verb.",
+        "examples": [
+          {
+            "de": "Ich habe meinen Schlüssel gefunden.",
+            "en": "I found my key.",
+            "highlight": [
+              "gefunden"
+            ]
+          },
+          {
+            "de": "Er hat mit dem Chef gesprochen.",
+            "en": "He spoke to the boss.",
+            "highlight": [
+              "gesprochen"
+            ]
+          },
+          {
+            "de": "Wir haben unsere Freunde getroffen.",
+            "en": "We met our friends.",
+            "highlight": [
+              "getroffen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Strong participles",
+            "items": [
+              {
+                "de": "trinken – getrunken",
+                "en": "to drink – drunk",
+                "picture": "hot_beverage"
+              },
+              {
+                "de": "finden – gefunden",
+                "en": "to find – found",
+                "picture": "magnifying_glass_tilted_left"
+              },
+              {
+                "de": "helfen – geholfen",
+                "en": "to help – helped",
+                "picture": "handshake"
+              },
+              {
+                "de": "sprechen – gesprochen",
+                "en": "to speak – spoken",
+                "picture": "speaking_head"
+              },
+              {
+                "de": "treffen – getroffen",
+                "en": "to meet – met",
+                "picture": "people_hugging"
+              },
+              {
+                "de": "schreiben – geschrieben",
+                "en": "to write – written",
+                "picture": "writing_hand"
+              },
+              {
+                "de": "backen – gebacken",
+                "en": "to bake – baked",
+                "picture": "cupcake"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Learn strong verbs in pairs, like English sing – sung: finden – gefunden, helfen – geholfen. Saying the pair aloud a few times works better than any rule."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Strong verbs don't end in t. Their participle ends in e n, and the vowel in the middle often changes. Listen. {de:Ich habe meinen Schlüssel gefunden.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here the vowel changes from e to o. {de:Er hat mit dem Chef gesprochen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And here from e to o as well. {de:Wir haben unsere Freunde getroffen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Look at the grid. There's no rule for the new vowel, so learn each pair like a little song. {de:Trinken, getrunken. Helfen, geholfen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say the pair aloud a few times and it will stick.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I found my key?",
+              "expected": [
+                "Ich habe meinen Schlüssel gefunden."
+              ],
+              "hint_en": "The participle ends in e n and has a new vowel."
+            },
+            {
+              "question": "How do you say: He helped me?",
+              "expected": [
+                "Er hat mir geholfen."
+              ],
+              "hint_en": "The vowel changes from e to o."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Mixed verbs: a new vowel, but -t",
+        "explanation_en": "A small group of verbs mixes both patterns: the stem changes like a strong verb, but the ending is -t like a regular verb. The four you need most: bringen – gebracht, denken – gedacht, kennen – gekannt, wissen – gewusst.",
+        "examples": [
+          {
+            "de": "Er hat Blumen gebracht.",
+            "en": "He brought flowers.",
+            "highlight": [
+              "gebracht"
+            ]
+          },
+          {
+            "de": "Ich habe an dich gedacht.",
+            "en": "I thought of you.",
+            "highlight": [
+              "gedacht"
+            ]
+          },
+          {
+            "de": "Hast du das gewusst?",
+            "en": "Did you know that?",
+            "highlight": [
+              "gewusst"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Mixed participles",
+            "items": [
+              {
+                "de": "bringen – gebracht",
+                "en": "to bring – brought",
+                "picture": "bouquet"
+              },
+              {
+                "de": "denken – gedacht",
+                "en": "to think – thought",
+                "picture": "thought_balloon"
+              },
+              {
+                "de": "kennen – gekannt",
+                "en": "to know (a person) – known",
+                "picture": "busts_in_silhouette"
+              },
+              {
+                "de": "wissen – gewusst",
+                "en": "to know (a fact) – known",
+                "picture": "light_bulb"
+              }
+            ]
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Er hat Blumen gebringt.",
+              "en": null
+            },
+            "right": {
+              "de": "Er hat Blumen gebracht.",
+              "en": "He brought flowers."
+            },
+            "note_en": "bringen is a mixed verb: new stem brach-, ending -t."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A few verbs are mixed. The stem changes, but the ending is a t, just like a regular verb. English does the same with bring and brought. {de:Er hat Blumen gebracht.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The verb for to think works the same way. {de:Ich habe an dich gedacht.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And the verb for to know a fact. {de:Hast du das gewusst?}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "There are only four you need now. Here they are in the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Don't build the regular form for these verbs. Listen to the right one. {de:Er hat Blumen gebracht.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you tell a friend: I thought of you?",
+              "expected": [
+                "Ich habe an dich gedacht."
+              ],
+              "hint_en": "A new stem, but the ending is t."
+            },
+            {
+              "question": "How do you ask a friend: Did you know that?",
+              "expected": [
+                "Hast du das gewusst?"
+              ],
+              "hint_en": "Put the helper verb first and the participle at the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Separable verbs: ge in the middle",
+        "explanation_en": "Separable verbs (aufmachen, anrufen, einladen, mitbringen) put ge between the prefix and the rest of the participle. The participle is still one word: aufgemacht, angerufen, eingeladen, mitgebracht.",
+        "examples": [
+          {
+            "de": "Ich habe dich gestern angerufen.",
+            "en": "I called you yesterday.",
+            "highlight": [
+              "angerufen"
+            ]
+          },
+          {
+            "de": "Wir haben alle Freunde eingeladen.",
+            "en": "We invited all our friends.",
+            "highlight": [
+              "eingeladen"
+            ]
+          },
+          {
+            "de": "Sie hat einen Kuchen mitgebracht.",
+            "en": "She brought a cake.",
+            "highlight": [
+              "mitgebracht"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich mache die Tür auf.",
+            "after": "Ich habe die Tür aufgemacht.",
+            "label_en": "auf + ge + macht: one word at the end"
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Wir",
+                "role": "subject"
+              },
+              {
+                "text": "haben",
+                "role": "verb"
+              },
+              {
+                "text": "alle Freunde",
+                "role": "object"
+              },
+              {
+                "text": "eingeladen",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 4,
+            "caption_en": "The prefix comes back to the verb: ein + ge + laden."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In the present, the prefix of a separable verb jumps to the end. In the past, it joins the participle again, and the extra syllable goes in the middle. Watch. {de:Ich mache die Tür auf. Ich habe die Tür aufgemacht.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to this one. {de:Ich habe dich gestern angerufen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The prefix, then the extra syllable, then the rest. {de:Wir haben alle Freunde eingeladen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Here's the same sentence on its own. {de:Wir haben alle Freunde eingeladen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And one more. {de:Sie hat einen Kuchen mitgebracht.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you tell a friend: I called you yesterday?",
+              "expected": [
+                "Ich habe dich gestern angerufen.",
+                "Gestern habe ich dich angerufen."
+              ],
+              "hint_en": "The extra syllable goes after the prefix."
+            },
+            {
+              "question": "How do you say: She brought a cake?",
+              "expected": [
+                "Sie hat einen Kuchen mitgebracht.",
+                "Sie hat einen Kuchen gebracht."
+              ],
+              "hint_en": "Prefix, extra syllable, then the mixed form of to bring."
+            }
+          ]
+        }
+      },
+      {
+        "title": "No ge-: inseparable prefixes and -ieren",
+        "explanation_en": "Prefixes that never split off (be-, ver-, er-, ent-, emp-, ge-, zer-, miss-) take no ge-: besucht, bezahlt, erklärt, verstanden, vergessen, bekommen. Verbs in -ieren take no ge- either: studiert, repariert, probiert. The ending still follows the verb type: verstehen is strong, so verstanden.",
+        "examples": [
+          {
+            "de": "Ich habe die Frage nicht verstanden.",
+            "en": "I didn't understand the question.",
+            "highlight": [
+              "verstanden"
+            ]
+          },
+          {
+            "de": "Wir haben die Rechnung bezahlt.",
+            "en": "We paid the bill.",
+            "highlight": [
+              "bezahlt"
+            ]
+          },
+          {
+            "de": "Er hat das Fahrrad repariert.",
+            "en": "He repaired the bike.",
+            "highlight": [
+              "repariert"
+            ]
+          }
+        ],
+        "say_it": "Ich habe die Frage nicht verstanden.",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Participles without ge-",
+            "items": [
+              {
+                "de": "besuchen – besucht",
+                "en": "to visit – visited",
+                "picture": "house"
+              },
+              {
+                "de": "bezahlen – bezahlt",
+                "en": "to pay – paid",
+                "picture": "credit_card"
+              },
+              {
+                "de": "erklären – erklärt",
+                "en": "to explain – explained",
+                "picture": "teacher"
+              },
+              {
+                "de": "erzählen – erzählt",
+                "en": "to tell – told",
+                "picture": "left_speech_bubble"
+              },
+              {
+                "de": "verstehen – verstanden",
+                "en": "to understand – understood",
+                "picture": "thinking_face"
+              },
+              {
+                "de": "vergessen – vergessen",
+                "en": "to forget – forgotten",
+                "picture": "person_shrugging"
+              },
+              {
+                "de": "bekommen – bekommen",
+                "en": "to get – got",
+                "picture": "package"
+              },
+              {
+                "de": "studieren – studiert",
+                "en": "to study – studied",
+                "picture": "graduation_cap"
+              },
+              {
+                "de": "reparieren – repariert",
+                "en": "to repair – repaired",
+                "picture": "wrench"
+              },
+              {
+                "de": "probieren – probiert",
+                "en": "to try – tried",
+                "picture": "spoon"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "If the first syllable is not stressed, there is no ge-: beZAHLT, verSTANden, stuDIERT. Separable prefixes are stressed (AUFgemacht) and keep ge in the middle."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some prefixes never leave the verb. Verbs with them get no extra syllable at all. Listen. {de:Ich habe die Frage nicht verstanden.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The same with this one. {de:Wir haben die Rechnung bezahlt.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Verbs that end in i e r e n don't take it either. {de:Er hat das Fahrrad repariert.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The grid shows the most common ones. Notice two strong verbs that look exactly like their infinitive. {de:Ich habe es vergessen. Ich habe ein Paket bekommen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's a trick. Listen to the stress. If the first syllable isn't stressed, there's no extra syllable at the front.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Say this. {de:Ich habe die Frage nicht verstanden.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We paid the bill?",
+              "expected": [
+                "Wir haben die Rechnung bezahlt."
+              ],
+              "hint_en": "This prefix never splits off, so no extra syllable."
+            },
+            {
+              "question": "How do you say: She studied in Berlin?",
+              "expected": [
+                "Sie hat in Berlin studiert."
+              ],
+              "hint_en": "Verbs in i e r e n take no extra syllable."
+            }
+          ]
+        }
+      },
+      {
+        "title": "The party is tonight",
+        "explanation_en": "Lisa and Max are getting ready for a party. Listen for all the participle types: separable (eingeladen, angerufen, abgeholt), inseparable (vergessen), strong (gebacken, geschrieben) and regular (gekauft, geantwortet).",
+        "examples": [
+          {
+            "de": "Hast du alle Freunde eingeladen?",
+            "en": "Did you invite all the friends?",
+            "highlight": [
+              "eingeladen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Getting ready for the party",
+            "lines": [
+              {
+                "speaker": "Lisa",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Max, die Party ist heute Abend. Hast du alle Freunde eingeladen?",
+                "en": "Max, the party is tonight. Did you invite all the friends?",
+                "highlight": [
+                  "eingeladen"
+                ]
+              },
+              {
+                "speaker": "Max",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ja, ich habe gestern alle angerufen.",
+                "en": "Yes, I called everyone yesterday.",
+                "highlight": [
+                  "angerufen"
+                ]
+              },
+              {
+                "speaker": "Lisa",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Super! Und hast du den Kuchen abgeholt?",
+                "en": "Great! And did you pick up the cake?",
+                "highlight": [
+                  "abgeholt"
+                ]
+              },
+              {
+                "speaker": "Max",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Oh nein, das habe ich vergessen!",
+                "en": "Oh no, I forgot that!",
+                "highlight": [
+                  "vergessen"
+                ]
+              },
+              {
+                "speaker": "Lisa",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Kein Problem. Ich habe heute Morgen einen Kuchen gebacken.",
+                "en": "No problem. I baked a cake this morning.",
+                "highlight": [
+                  "gebacken"
+                ]
+              },
+              {
+                "speaker": "Max",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Toll! Und ich habe Saft und Wasser gekauft.",
+                "en": "Great! And I bought juice and water.",
+                "highlight": [
+                  "gekauft"
+                ]
+              },
+              {
+                "speaker": "Lisa",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Hat Anna geantwortet?",
+                "en": "Did Anna answer?",
+                "highlight": [
+                  "geantwortet"
+                ]
+              },
+              {
+                "speaker": "Max",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ja, sie hat eine Nachricht geschrieben. Sie bringt Blumen mit.",
+                "en": "Yes, she wrote a message. She's bringing flowers.",
+                "highlight": [
+                  "geschrieben"
+                ]
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Lisa and Max are having a party tonight. Lisa checks that everything is ready. Here's her first question. {de:Hast du alle Freunde eingeladen?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the whole conversation and notice each participle at the end of the sentence.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Max forgot something. {de:Oh nein, das habe ich vergessen!}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "But Lisa has a solution. {de:Ich habe heute Morgen einen Kuchen gebacken.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "At the end, Anna's answer comes in as a message. {de:Ja, sie hat eine Nachricht geschrieben.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How does Max say: I called everyone yesterday?",
+              "expected": [
+                "Ich habe gestern alle angerufen.",
+                "Gestern habe ich alle angerufen."
+              ],
+              "hint_en": "A separable verb with the extra syllable in the middle."
+            },
+            {
+              "question": "How do you say: I forgot that?",
+              "expected": [
+                "Das habe ich vergessen.",
+                "Ich habe das vergessen."
+              ],
+              "hint_en": "The participle looks like the infinitive."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "The most common participle mistakes: ge- on a verb with an inseparable prefix or -ieren, ge- in front of a separable prefix, and the unchanged stem in a mixed verb.",
+        "examples": [
+          {
+            "de": "Sie hat in Berlin studiert.",
+            "en": "She studied in Berlin.",
+            "highlight": [
+              "studiert"
+            ]
+          }
+        ],
+        "say_it": "Sie hat in Berlin studiert.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich habe die Frage nicht geverstanden.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich habe die Frage nicht verstanden.",
+              "en": "I didn't understand the question."
+            },
+            "note_en": "ver- never splits off, so there is no ge-."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Sie hat in Berlin gestudiert.",
+              "en": null
+            },
+            "right": {
+              "de": "Sie hat in Berlin studiert.",
+              "en": "She studied in Berlin."
+            },
+            "note_en": "-ieren verbs take no ge-."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich habe dich gestern geanrufen.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich habe dich gestern angerufen.",
+              "en": "I called you yesterday."
+            },
+            "note_en": "Separable verbs: ge goes after the prefix."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Three traps to avoid. First, don't add an extra syllable to a verb whose prefix never splits off. Listen. {de:Ich habe die Frage nicht verstanden.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, verbs in i e r e n never take it. {de:Sie hat in Berlin studiert.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Third, with separable verbs it goes after the prefix, never in front of it. {de:Ich habe dich gestern angerufen.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Not sure? Go back to the two questions: which ending, and where does the extra syllable go? Say this. {de:Sie hat in Berlin studiert.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I didn't understand the question?",
+              "expected": [
+                "Ich habe die Frage nicht verstanden."
+              ],
+              "hint_en": "No extra syllable with this prefix."
+            },
+            {
+              "question": "How do you say: He repaired the bike?",
+              "expected": [
+                "Er hat das Fahrrad repariert.",
+                "Er hat das Rad repariert."
+              ],
+              "hint_en": "Verbs in i e r e n take no extra syllable."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "Regular verbs: ge- + stem + -t (gekauft); after -t, -d and stems like öffn- add -et (gewartet, geöffnet)",
+      "Strong verbs end in -en and often change the vowel (gefunden, gesprochen, getroffen); learn them with the verb",
+      "Mixed verbs change the stem but end in -t: gebracht, gedacht, gekannt, gewusst",
+      "Separable verbs: ge in the middle (angerufen, eingeladen, mitgebracht)",
+      "No ge- after inseparable prefixes (bezahlt, verstanden, vergessen) or with -ieren verbs (studiert, repariert)"
+    ],
+    "vocab": [
+      {
+        "de": "warten, hat gewartet",
+        "en": "to wait",
+        "audio": true,
+        "picture": "hourglass_not_done"
+      },
+      {
+        "de": "antworten, hat geantwortet",
+        "en": "to answer",
+        "audio": true,
+        "picture": "speech_balloon"
+      },
+      {
+        "de": "öffnen, hat geöffnet",
+        "en": "to open",
+        "audio": true,
+        "picture": "window"
+      },
+      {
+        "de": "finden, hat gefunden",
+        "en": "to find",
+        "audio": true,
+        "picture": "magnifying_glass_tilted_left"
+      },
+      {
+        "de": "helfen, hat geholfen",
+        "en": "to help",
+        "audio": true,
+        "picture": "handshake"
+      },
+      {
+        "de": "sprechen, hat gesprochen",
+        "en": "to speak",
+        "audio": true,
+        "picture": "speaking_head"
+      },
+      {
+        "de": "treffen, hat getroffen",
+        "en": "to meet",
+        "audio": true,
+        "picture": "people_hugging"
+      },
+      {
+        "de": "backen, hat gebacken",
+        "en": "to bake",
+        "audio": true,
+        "picture": "cupcake"
+      },
+      {
+        "de": "bringen, hat gebracht",
+        "en": "to bring",
+        "audio": true,
+        "picture": "bouquet"
+      },
+      {
+        "de": "denken, hat gedacht",
+        "en": "to think",
+        "audio": true,
+        "picture": "thought_balloon"
+      },
+      {
+        "de": "kennen, hat gekannt",
+        "en": "to know (a person, a place)",
+        "audio": true,
+        "picture": "busts_in_silhouette"
+      },
+      {
+        "de": "wissen, hat gewusst",
+        "en": "to know (a fact)",
+        "audio": true,
+        "picture": "light_bulb"
+      },
+      {
+        "de": "aufmachen, hat aufgemacht",
+        "en": "to open",
+        "audio": true,
+        "picture": "door"
+      },
+      {
+        "de": "anrufen, hat angerufen",
+        "en": "to call (on the phone)",
+        "audio": true,
+        "picture": "telephone_receiver"
+      },
+      {
+        "de": "einladen, hat eingeladen",
+        "en": "to invite",
+        "audio": true,
+        "picture": "envelope"
+      },
+      {
+        "de": "mitbringen, hat mitgebracht",
+        "en": "to bring along",
+        "audio": true,
+        "picture": "wrapped_gift"
+      },
+      {
+        "de": "besuchen, hat besucht",
+        "en": "to visit",
+        "audio": true,
+        "picture": "house"
+      },
+      {
+        "de": "bezahlen, hat bezahlt",
+        "en": "to pay",
+        "audio": true,
+        "picture": "credit_card"
+      },
+      {
+        "de": "erklären, hat erklärt",
+        "en": "to explain",
+        "audio": true,
+        "picture": "teacher"
+      },
+      {
+        "de": "erzählen, hat erzählt",
+        "en": "to tell (a story)",
+        "audio": true,
+        "picture": "left_speech_bubble"
+      },
+      {
+        "de": "verstehen, hat verstanden",
+        "en": "to understand",
+        "audio": true,
+        "picture": "thinking_face"
+      },
+      {
+        "de": "vergessen, hat vergessen",
+        "en": "to forget",
+        "audio": true,
+        "picture": "person_shrugging"
+      },
+      {
+        "de": "bekommen, hat bekommen",
+        "en": "to get, to receive",
+        "audio": true,
+        "picture": "package"
+      },
+      {
+        "de": "studieren, hat studiert",
+        "en": "to study (at university)",
+        "audio": true,
+        "picture": "graduation_cap"
+      },
+      {
+        "de": "reparieren, hat repariert",
+        "en": "to repair",
+        "audio": true,
+        "picture": "wrench"
+      },
+      {
+        "de": "probieren, hat probiert",
+        "en": "to try, to taste",
+        "audio": true,
+        "picture": "spoon"
+      },
+      {
+        "de": "die Nachricht",
+        "en": "message",
+        "audio": true,
+        "picture": "mobile_phone_with_arrow"
+      },
+      {
+        "de": "die Blume",
+        "en": "flower",
+        "audio": true,
+        "picture": "tulip"
+      },
+      {
+        "de": "die Frage",
+        "en": "question",
+        "audio": true,
+        "picture": "red_question_mark"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-partizip-01-01",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of verstehen.",
+      "prompt_de": "Ich habe die Frage nicht ___.",
+      "expected": [
+        "Ich habe die Frage nicht verstanden."
+      ],
+      "wrong_answers": [
+        "Ich habe die Frage nicht geverstanden.",
+        "Ich habe die Frage nicht verstehet."
+      ],
+      "hint_en": "ver- never splits off: no ge-.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-02",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of studieren.",
+      "prompt_de": "Sie hat drei Jahre in Berlin ___.",
+      "expected": [
+        "Sie hat drei Jahre in Berlin studiert."
+      ],
+      "wrong_answers": [
+        "Sie hat drei Jahre in Berlin gestudiert."
+      ],
+      "hint_en": "Verbs in -ieren take no ge-.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-03",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of anrufen.",
+      "prompt_de": "Er hat seine Mutter ___.",
+      "expected": [
+        "Er hat seine Mutter angerufen."
+      ],
+      "wrong_answers": [
+        "Er hat seine Mutter geanrufen.",
+        "Er hat seine Mutter angeruft."
+      ],
+      "hint_en": "anrufen is separable and strong: an + ge + rufen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-04",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of warten.",
+      "prompt_de": "Wir haben lange ___.",
+      "expected": [
+        "Wir haben lange gewartet."
+      ],
+      "wrong_answers": [
+        "Wir haben lange gewart.",
+        "Wir haben lange gewarten."
+      ],
+      "hint_en": "The stem ends in -t, so add -et.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-05",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the participle of bringen.",
+      "prompt_de": "Er hat Blumen ___.",
+      "expected": [
+        "Er hat Blumen gebracht."
+      ],
+      "wrong_answers": [
+        "Er hat Blumen gebringt.",
+        "Er hat Blumen gebrungen."
+      ],
+      "hint_en": "bringen is a mixed verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-06",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right participle of bezahlen.",
+      "prompt_de": "Wir haben die Rechnung ___.",
+      "choices": [
+        "bezahlt",
+        "gebezahlt",
+        "bezahlen"
+      ],
+      "expected": [
+        "bezahlt"
+      ],
+      "wrong_answers": [
+        "gebezahlt"
+      ],
+      "hint_en": "be- never splits off.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-07",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich habe an dich gedenkt.",
+        "Ich habe an dich gedacht.",
+        "Ich habe an dich gedachten."
+      ],
+      "expected": [
+        "Ich habe an dich gedacht."
+      ],
+      "wrong_answers": [
+        "Ich habe an dich gedenkt."
+      ],
+      "hint_en": "denken is a mixed verb.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-08",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right participle of einladen.",
+      "prompt_de": "Wir haben alle Freunde ___.",
+      "choices": [
+        "geeinladen",
+        "eingeladen",
+        "eingeladet"
+      ],
+      "expected": [
+        "eingeladen"
+      ],
+      "wrong_answers": [
+        "geeinladen"
+      ],
+      "hint_en": "Separable: ge goes in the middle.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-09",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I forgot my key.",
+      "expected": [
+        "Ich habe meinen Schlüssel vergessen."
+      ],
+      "wrong_answers": [
+        "Ich habe meinen Schlüssel gevergessen.",
+        "Ich habe vergessen meinen Schlüssel."
+      ],
+      "hint_en": "vergessen: the participle looks like the infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-10",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She helped me.",
+      "expected": [
+        "Sie hat mir geholfen."
+      ],
+      "wrong_answers": [
+        "Sie hat mir gehelft.",
+        "Sie hat mir gehelfen."
+      ],
+      "hint_en": "helfen is strong: the vowel changes.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-11",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: He repaired the bike.",
+      "expected": [
+        "Er hat das Fahrrad repariert.",
+        "Er hat das Rad repariert."
+      ],
+      "wrong_answers": [
+        "Er hat das Fahrrad gerepariert."
+      ],
+      "hint_en": "-ieren verbs take no ge-.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-12",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did Tom do?",
+      "audio_de": "Tom hat die Tür aufgemacht und das Fenster geöffnet.",
+      "choices": [
+        "He opened the door and the window.",
+        "He closed the door and the window.",
+        "He opened only the window."
+      ],
+      "expected": [
+        "He opened the door and the window."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-13",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Who did Anna meet yesterday?",
+      "audio_de": "Anna hat gestern ihre Kollegin getroffen und lange mit ihr gesprochen.",
+      "choices": [
+        "her colleague",
+        "her sister",
+        "her teacher"
+      ],
+      "expected": [
+        "her colleague"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-14",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What did the teacher do?",
+      "audio_de": "Ich habe die Hausaufgaben nicht verstanden. Der Lehrer hat sie noch einmal erklärt.",
+      "choices": [
+        "He explained the homework again.",
+        "He forgot the homework.",
+        "He gave more homework."
+      ],
+      "expected": [
+        "He explained the homework again."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-15",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wir haben alle Freunde eingeladen.",
+      "expected": [
+        "Wir haben alle Freunde eingeladen."
+      ],
+      "wrong_answers": [
+        "Wir haben alle Freunde geeinladen."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-16",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich habe die Frage nicht verstanden.",
+      "expected": [
+        "Ich habe die Frage nicht verstanden."
+      ],
+      "wrong_answers": [
+        "Ich habe die Frage nicht geverstanden."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-17",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Sie hat einen Kuchen mitgebracht.",
+      "expected": [
+        "Sie hat einen Kuchen mitgebracht."
+      ],
+      "wrong_answers": [
+        "Sie hat einen Kuchen mitgebringt."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-18",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er hat drei Jahre in Berlin studiert.",
+      "expected": [
+        "Er hat drei Jahre in Berlin studiert."
+      ],
+      "wrong_answers": [
+        "Er hat drei Jahre in Berlin gestudiert."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-19",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say who you visited at the weekend.",
+      "prompt_de": "Wen hast du am Wochenende besucht?",
+      "expected": [
+        "Ich habe meine Oma besucht.",
+        "Ich habe meine Eltern besucht.",
+        "Ich habe einen Freund besucht.",
+        "Ich habe meine Schwester besucht."
+      ],
+      "wrong_answers": [
+        "Ich habe meine Oma gebesucht.",
+        "Ich bin meine Oma besucht."
+      ],
+      "accept_rule": "Any sentence Ich habe ... besucht with an accusative object; the participle is besucht without ge-.",
+      "hint_en": "besuchen – besucht, with haben.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-20",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question: did you understand the homework?",
+      "prompt_de": "Hast du die Hausaufgaben verstanden?",
+      "expected": [
+        "Ja, ich habe die Hausaufgaben verstanden.",
+        "Nein, ich habe die Hausaufgaben nicht verstanden.",
+        "Ja, ich habe sie verstanden.",
+        "Nein, ich habe sie nicht verstanden."
+      ],
+      "wrong_answers": [
+        "Ja, ich habe die Hausaufgaben geverstanden.",
+        "Nein, ich habe sie nicht geverstanden."
+      ],
+      "accept_rule": "Yes or no with ich habe ... verstanden; the participle has no ge-.",
+      "hint_en": "verstehen – verstanden.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-21",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I called you yesterday. (to a friend)",
+      "expected": [
+        "Ich habe dich gestern angerufen.",
+        "Gestern habe ich dich angerufen."
+      ],
+      "wrong_answers": [
+        "Ich habe dich gestern geanrufen.",
+        "Ich habe dich gestern angeruft."
+      ],
+      "hint_en": "an + ge + rufen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-22",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Max did today. Start with \"Max hat heute ...\".",
+      "expected": [
+        "Max hat heute ein Geschenk gekauft, das Fahrrad repariert und seine Oma angerufen."
+      ],
+      "wrong_answers": [
+        "Max hat heute ein Geschenk gekauft, das Fahrrad gerepariert und seine Oma geanrufen."
+      ],
+      "accept_rule": "Max hat + the three activities (buying a present, repairing the bike, calling his grandmother), with gekauft, repariert and angerufen.",
+      "hint_en": "kaufen – gekauft, reparieren – repariert, anrufen – angerufen.",
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "wrapped_gift",
+              "label_de": null
+            },
+            {
+              "picture": "bicycle",
+              "label_de": null
+            },
+            {
+              "picture": "wrench",
+              "label_de": null
+            },
+            {
+              "picture": "telephone_receiver",
+              "label_de": null
+            },
+            {
+              "picture": "old_woman",
+              "label_de": null
+            }
+          ],
+          "caption_en": "What did Max do today?"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-23",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A friend asks if everything is ready for the party. Say that you invited all your friends and that Anna brought a cake.",
+      "prompt_de": "Ist alles fertig für die Party?",
+      "expected": [
+        "Ja, ich habe alle Freunde eingeladen und Anna hat einen Kuchen mitgebracht.",
+        "Ich habe alle Freunde eingeladen und Anna hat einen Kuchen mitgebracht.",
+        "Ja, ich habe alle meine Freunde eingeladen und Anna hat einen Kuchen mitgebracht.",
+        "Ich habe alle meine Freunde eingeladen und Anna hat einen Kuchen mitgebracht."
+      ],
+      "wrong_answers": [
+        "Ja, ich habe alle Freunde geeinladen und Anna hat einen Kuchen mitgebringt."
+      ],
+      "accept_rule": "Two Perfekt clauses with eingeladen and mitgebracht at the end of their clauses.",
+      "hint_en": "Both verbs are separable: ge goes in the middle.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-24",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: hat / Lisa / einen Kuchen / gebacken",
+      "expected": [
+        "Lisa hat einen Kuchen gebacken.",
+        "Einen Kuchen hat Lisa gebacken."
+      ],
+      "wrong_answers": [
+        "Lisa hat gebacken einen Kuchen."
+      ],
+      "hint_en": "The participle goes to the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-partizip-01-25",
+      "lesson_id": "A2-partizip-01",
+      "skill_id": "grammar.participle_forms",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: ich / dich / habe / gestern / angerufen",
+      "expected": [
+        "Ich habe dich gestern angerufen.",
+        "Gestern habe ich dich angerufen.",
+        "Dich habe ich gestern angerufen."
+      ],
+      "wrong_answers": [
+        "Ich habe angerufen dich gestern.",
+        "Gestern ich habe dich angerufen."
+      ],
+      "hint_en": "habe in position 2, the participle at the end.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+skill_id: grammar.obwohl
+kind: grammar
+level: A2
+order: 520
+topic: Arbeit
+title: 'Although: obwohl'
+rule_en: 'obwohl (although) introduces a fact that makes the other fact surprising: Ich gehe spazieren,
+  obwohl es regnet. obwohl is a subordinate conjunction like weil and dass: a comma separates the
+  clauses and the conjugated verb goes to the end of the obwohl clause. With two verbs the conjugated
+  verb comes last (obwohl ich früh aufstehen muss; obwohl sie wenig gelernt hat), and a separable
+  verb stays in one piece (obwohl der Film spät anfängt). The obwohl clause can come before or after
+  the main clause. If it comes first, it is position 1, so the main clause starts with its verb (verb,
+  comma, verb): Obwohl ich müde bin, lerne ich. Do not put the subject before that verb. obwohl and
+  trotzdem express the same contrast with different word order: Obwohl es regnet, gehe ich spazieren
+  means the same as Es regnet. Trotzdem gehe ich spazieren. Compare weil, which gives a reason: Ich
+  bleibe zu Hause, weil ich krank bin, but Ich arbeite, obwohl ich krank bin. Pitfall: Obwohl ich bin
+  müde is not standard German, and trotzdem cannot replace obwohl at the start of a subordinate
+  clause.'
+examples:
+- de: Obwohl ich müde bin, lerne ich.
+  en: Although I am tired, I study.
+  highlight:
+  - Obwohl
+  - bin
+  - lerne
+- de: Ich gehe spazieren, obwohl es regnet.
+  en: I go for a walk although it is raining.
+  highlight:
+  - obwohl
+  - regnet
+- de: Obwohl es kalt ist, gehen wir hinaus.
+  en: Although it is cold, we go outside.
+  highlight:
+  - ist
+  - gehen
+- de: Er arbeitet, obwohl er krank ist.
+  en: He is working although he is ill.
+  highlight:
+  - obwohl
+  - ist
+prerequisites:
+- grammar.deshalb_trotzdem
+common_errors:
+- wrong: Obwohl ich bin müde, lerne ich.
+  right: Obwohl ich müde bin, lerne ich.
+  note_en: obwohl sends the conjugated verb to the end of its clause.
+- wrong: Obwohl es kalt ist, wir gehen hinaus.
+  right: Obwohl es kalt ist, gehen wir hinaus.
+  note_en: The obwohl clause is position 1, so the main verb comes right after the comma.
+- wrong: Trotzdem es regnet, gehe ich spazieren.
+  right: Obwohl es regnet, gehe ich spazieren.
+  note_en: trotzdem is an adverb, not a conjunction; to start a subordinate clause, use obwohl.
+- wrong: Ich gehe zur Arbeit, weil ich krank bin.
+  right: Ich gehe zur Arbeit, obwohl ich krank bin.
+  note_en: Being ill is not a reason to go to work; for a surprising contrast use obwohl.

@@ -1,0 +1,1666 @@
+{
+  "lesson": {
+    "lesson_id": "A2-perfekt-01",
+    "skill_ids": [
+      "grammar.perfekt_haben_sein"
+    ],
+    "level": "A2",
+    "goal": "Choose haben or sein in the Perfekt, also for travel verbs, verbs with an object and fixed phrases like geboren",
+    "slides": [
+      {
+        "title": "haben or sein?",
+        "explanation_en": "The Perfekt is the normal spoken past. It does not copy the English present perfect: Ich habe gestern gearbeitet simply means I worked yesterday. Most verbs take haben. sein is used for movement from one place to another, for a change of state, and by sein, bleiben and passieren.",
+        "examples": [
+          {
+            "de": "Ich habe einen Kaffee getrunken.",
+            "en": "I drank a coffee.",
+            "highlight": [
+              "habe",
+              "getrunken"
+            ]
+          },
+          {
+            "de": "Sie ist nach Berlin gefahren.",
+            "en": "She travelled to Berlin.",
+            "highlight": [
+              "ist",
+              "gefahren"
+            ]
+          },
+          {
+            "de": "Wir sind zu Hause geblieben.",
+            "en": "We stayed at home.",
+            "highlight": [
+              "sind",
+              "geblieben"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "German uses the Perfekt where English uses the simple past: Ich habe gestern gearbeitet = I worked yesterday. Don't look for the English have."
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "Default: haben. Only three groups take sein: moving from A to B, changing state, and the verbs sein, bleiben and passieren."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You know both helper verbs already. Now let's sharpen the choice between them, because the harder verbs at this level need it.",
+              "cue": {
+                "target": "title"
+              }
+            },
+            {
+              "say": "First, the past tense with a helper verb is simply the spoken past. It doesn't mean the same as the English present perfect.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Most verbs take the helper for to have. {de:Ich habe einen Kaffee getrunken.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "A trip from one place to another takes the helper for to be. {de:Sie ist nach Berlin gefahren.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And staying somewhere takes it too, even though nobody moves. {de:Wir sind zu Hause geblieben.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "So start with the first helper, and only switch when the verb is in one of the three groups on screen.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We stayed at home?",
+              "expected": [
+                "Wir sind zu Hause geblieben."
+              ],
+              "hint_en": "Staying takes the helper for to be."
+            },
+            {
+              "question": "How do you say: She travelled to Berlin?",
+              "expected": [
+                "Sie ist nach Berlin gefahren.",
+                "Sie ist nach Berlin gereist."
+              ],
+              "hint_en": "A trip from A to B."
+            }
+          ]
+        }
+      },
+      {
+        "title": "From A to B: more sein verbs",
+        "explanation_en": "Many separable verbs of travel take sein because you change place: umziehen (move house), einsteigen (get on), aussteigen (get off), umsteigen (change trains), abfahren (leave), ankommen (arrive). The participle goes to the end as usual.",
+        "examples": [
+          {
+            "de": "Wir sind nach Hamburg umgezogen.",
+            "en": "We moved to Hamburg.",
+            "highlight": [
+              "sind",
+              "umgezogen"
+            ]
+          },
+          {
+            "de": "Ich bin in Köln umgestiegen.",
+            "en": "I changed trains in Cologne.",
+            "highlight": [
+              "bin",
+              "umgestiegen"
+            ]
+          },
+          {
+            "de": "Der Zug ist pünktlich abgefahren.",
+            "en": "The train left on time.",
+            "highlight": [
+              "ist",
+              "abgefahren"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Travelling: verbs with sein",
+            "items": [
+              {
+                "de": "umziehen – ist umgezogen",
+                "en": "to move house",
+                "picture": "house"
+              },
+              {
+                "de": "einsteigen – ist eingestiegen",
+                "en": "to get on",
+                "picture": "train"
+              },
+              {
+                "de": "aussteigen – ist ausgestiegen",
+                "en": "to get off",
+                "picture": "station"
+              },
+              {
+                "de": "umsteigen – ist umgestiegen",
+                "en": "to change (trains, buses)",
+                "picture": "railway_car"
+              },
+              {
+                "de": "abfahren – ist abgefahren",
+                "en": "to leave, to depart",
+                "picture": "high_speed_train"
+              },
+              {
+                "de": "ankommen – ist angekommen",
+                "en": "to arrive",
+                "picture": "airplane_arrival"
+              }
+            ]
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Ich",
+                "role": "subject"
+              },
+              {
+                "text": "bin",
+                "role": "verb"
+              },
+              {
+                "text": "in Köln",
+                "role": "place"
+              },
+              {
+                "text": "umgestiegen",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 2,
+            "caption_en": "bin in position 2, the participle at the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "When you travel, you keep changing place, so these verbs all take the helper for to be. Look at the grid.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Moving house is a change of place too. {de:Wir sind nach Hamburg umgezogen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's someone changing trains. {de:Ich bin in Köln umgestiegen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The helper verb is in position two, and the participle closes the sentence.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "The train itself moves as well. {de:Der Zug ist pünktlich abgefahren.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say with umziehen: We moved to Hamburg?",
+              "expected": [
+                "Wir sind nach Hamburg umgezogen."
+              ],
+              "hint_en": "Moving house is a change of place."
+            },
+            {
+              "question": "How do you say: I changed trains in Cologne?",
+              "expected": [
+                "Ich bin in Köln umgestiegen.",
+                "In Köln bin ich umgestiegen."
+              ],
+              "hint_en": "A separable verb of travel."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Change of state, and passieren",
+        "explanation_en": "Verbs that describe a change from one state to another take sein: werden (become), einschlafen (fall asleep), aufwachen (wake up). passieren (happen) takes sein as well, so the question is Was ist passiert?",
+        "examples": [
+          {
+            "de": "Was ist passiert?",
+            "en": "What happened?",
+            "highlight": [
+              "ist",
+              "passiert"
+            ]
+          },
+          {
+            "de": "Er ist Arzt geworden.",
+            "en": "He became a doctor.",
+            "highlight": [
+              "ist",
+              "geworden"
+            ]
+          },
+          {
+            "de": "Das Baby ist endlich eingeschlafen.",
+            "en": "The baby finally fell asleep.",
+            "highlight": [
+              "ist",
+              "eingeschlafen"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "werden",
+            "en": "to become",
+            "tense": "perfect",
+            "forms": {
+              "ich": "bin geworden",
+              "du": "bist geworden",
+              "er_sie_es": "ist geworden",
+              "wir": "sind geworden",
+              "ihr": "seid geworden",
+              "sie_Sie": "sind geworden"
+            },
+            "highlight": [
+              "er_sie_es"
+            ],
+            "irregular_note_en": "werden takes sein; the participle is geworden."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Was hat passiert?",
+              "en": null
+            },
+            "right": {
+              "de": "Was ist passiert?",
+              "en": "What happened?"
+            },
+            "note_en": "passieren takes sein."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "If something changes from one state into another, the helper is the verb for to be. The verb for to become is the clearest example. Look at the table.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Er ist Arzt geworden.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Falling asleep is a change of state too. {de:Das Baby ist endlich eingeschlafen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "And here's a question you'll hear a lot. Many learners use the wrong helper. {de:Was ist passiert?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "So remember the right side of this pair.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask: What happened?",
+              "expected": [
+                "Was ist passiert?",
+                "Was ist denn passiert?"
+              ],
+              "hint_en": "This verb takes the helper for to be."
+            },
+            {
+              "question": "How do you say: He became a doctor?",
+              "expected": [
+                "Er ist Arzt geworden."
+              ],
+              "hint_en": "A change of state."
+            }
+          ]
+        }
+      },
+      {
+        "title": "With an object: haben",
+        "explanation_en": "The same verb can take different helpers. fahren without an object is movement and takes sein. With an accusative object (you drive something or someone) it takes haben: Ich habe das Auto gefahren.",
+        "examples": [
+          {
+            "de": "Ich bin nach Berlin gefahren.",
+            "en": "I went to Berlin.",
+            "highlight": [
+              "bin",
+              "gefahren"
+            ]
+          },
+          {
+            "de": "Ich habe das Auto gefahren.",
+            "en": "I drove the car.",
+            "highlight": [
+              "habe",
+              "gefahren"
+            ]
+          },
+          {
+            "de": "Er hat seinen Sohn zum Bahnhof gefahren.",
+            "en": "He drove his son to the station.",
+            "highlight": [
+              "hat",
+              "gefahren"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich bin nach Berlin gefahren.",
+            "after": "Ich habe das Auto gefahren.",
+            "label_en": "an accusative object: sein becomes haben"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Ask: is there an accusative object (den, die, das + noun)? Then the helper is haben, even for a verb of movement."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Here's a sentence you know. Someone travels to Berlin. {de:Ich bin nach Berlin gefahren.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now the person drives something. The car is the object, and the helper changes. {de:Ich habe das Auto gefahren.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Watch the two sentences side by side.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The object can also be a person. {de:Er hat seinen Sohn zum Bahnhof gefahren.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "So ask yourself: is there an object? If yes, use the helper for to have.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I drove the car?",
+              "expected": [
+                "Ich habe das Auto gefahren."
+              ],
+              "hint_en": "The car is the object."
+            },
+            {
+              "question": "How do you say: I went to Berlin?",
+              "expected": [
+                "Ich bin nach Berlin gefahren."
+              ],
+              "hint_en": "No object, just a trip."
+            }
+          ]
+        }
+      },
+      {
+        "title": "It sounds like movement, but it's haben",
+        "explanation_en": "Some verbs feel like movement but have an accusative object, so they take haben: besuchen (visit someone), abholen (pick someone up), verpassen (miss the train), treffen (meet someone).",
+        "examples": [
+          {
+            "de": "Ich habe meine Oma besucht.",
+            "en": "I visited my grandma.",
+            "highlight": [
+              "habe",
+              "besucht"
+            ]
+          },
+          {
+            "de": "Ich habe dich am Bahnhof abgeholt.",
+            "en": "I picked you up at the station.",
+            "highlight": [
+              "habe",
+              "abgeholt"
+            ]
+          },
+          {
+            "de": "Wir haben den Zug verpasst.",
+            "en": "We missed the train.",
+            "highlight": [
+              "haben",
+              "verpasst"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich bin meine Oma besucht.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich habe meine Oma besucht.",
+              "en": "I visited my grandma."
+            },
+            "note_en": "besuchen has an object (meine Oma), so it takes haben."
+          },
+          {
+            "type": "vocab_grid",
+            "title_en": "Movement verbs with haben",
+            "items": [
+              {
+                "de": "besuchen – hat besucht",
+                "en": "to visit",
+                "picture": "house"
+              },
+              {
+                "de": "abholen – hat abgeholt",
+                "en": "to pick up",
+                "picture": "automobile"
+              },
+              {
+                "de": "verpassen – hat verpasst",
+                "en": "to miss (a train)",
+                "picture": "hourglass_done"
+              },
+              {
+                "de": "treffen – hat getroffen",
+                "en": "to meet",
+                "picture": "people_hugging"
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "A visit sounds like travelling, so learners often pick the wrong helper. But you visit someone. There's an object. Listen. {de:Ich habe meine Oma besucht.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Compare the two sides.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "You pick someone up, so again it's the helper for to have. {de:Ich habe dich am Bahnhof abgeholt.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And you miss something, like a train. {de:Wir haben den Zug verpasst.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Here are four verbs to remember with the first helper.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I visited my grandma?",
+              "expected": [
+                "Ich habe meine Oma besucht."
+              ],
+              "hint_en": "There's an object."
+            },
+            {
+              "question": "How do you say: We missed the train?",
+              "expected": [
+                "Wir haben den Zug verpasst."
+              ],
+              "hint_en": "You miss something, so it's the helper for to have."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Standing, sitting, lying, and being born",
+        "explanation_en": "In the north of Germany and in most textbooks, stehen, sitzen and liegen take haben. In southern Germany, Austria and Switzerland people say ist gestanden, ist gesessen, ist gelegen. Both are correct in their region. Being born is different: Ich bin 1995 geboren is short for the passive Ich bin geboren worden, so geboren is not a normal sein participle.",
+        "examples": [
+          {
+            "de": "Wir haben zwei Stunden im Stau gestanden.",
+            "en": "We were stuck in a traffic jam for two hours.",
+            "highlight": [
+              "haben",
+              "gestanden"
+            ]
+          },
+          {
+            "de": "Ich habe den ganzen Tag gesessen.",
+            "en": "I sat all day.",
+            "highlight": [
+              "habe",
+              "gesessen"
+            ]
+          },
+          {
+            "de": "Ich bin in Berlin geboren.",
+            "en": "I was born in Berlin.",
+            "highlight": [
+              "bin",
+              "geboren"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "culture",
+            "text_en": "Region matters: a speaker from Munich or Vienna says ich bin gesessen, someone from Hamburg says ich habe gesessen. Learn haben, and don't be surprised by sein."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Ich bin in Berlin geboren is a passive form (geboren worden). Use it as a fixed phrase: Wann bist du geboren? Wo bist du geboren?"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Verbs for standing, sitting and lying don't move anywhere. In most of Germany they take the helper for to have. {de:Wir haben zwei Stunden im Stau gestanden.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's another one. {de:Ich habe den ganzen Tag gesessen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "In the south, in Austria and in Switzerland, people use the other helper. Both are fine in their region.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Being born is a special case. It's really a passive form, so just learn it as a phrase. {de:Ich bin in Berlin geboren.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "You'll hear these two questions a lot. {de:Wann bist du geboren? Wo bist du geboren?}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I was born in Berlin?",
+              "expected": [
+                "Ich bin in Berlin geboren.",
+                "Ich wurde in Berlin geboren."
+              ],
+              "hint_en": "Use it as a fixed phrase with the helper for to be."
+            },
+            {
+              "question": "How do you ask a friend: Where were you born?",
+              "expected": [
+                "Wo bist du geboren?",
+                "Wo wurdest du geboren?"
+              ],
+              "hint_en": "Question word, then the helper, then the participle."
+            }
+          ]
+        }
+      },
+      {
+        "title": "How was your weekend?",
+        "explanation_en": "Anna and Jonas talk about the weekend. Notice how they switch: haben for gekocht, getroffen, geregnet and besucht; sein for gefahren, geschwommen, passiert, zurückgefahren and geblieben.",
+        "examples": [
+          {
+            "de": "Ich bin mit dem Zug an den See gefahren.",
+            "en": "I took the train to the lake.",
+            "highlight": [
+              "bin",
+              "gefahren"
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "After the weekend",
+            "lines": [
+              {
+                "speaker": "Anna",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Hallo Jonas! Wie war dein Wochenende?",
+                "en": "Hi Jonas! How was your weekend?",
+                "highlight": []
+              },
+              {
+                "speaker": "Jonas",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Toll! Ich bin mit dem Zug an den See gefahren.",
+                "en": "Great! I took the train to the lake.",
+                "highlight": [
+                  "bin",
+                  "gefahren"
+                ]
+              },
+              {
+                "speaker": "Anna",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Hast du dort Freunde getroffen?",
+                "en": "Did you meet friends there?",
+                "highlight": [
+                  "Hast",
+                  "getroffen"
+                ]
+              },
+              {
+                "speaker": "Jonas",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ja, wir haben zusammen gekocht und sind geschwommen.",
+                "en": "Yes, we cooked together and went swimming.",
+                "highlight": [
+                  "haben",
+                  "gekocht",
+                  "sind",
+                  "geschwommen"
+                ]
+              },
+              {
+                "speaker": "Anna",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Und was ist dann passiert?",
+                "en": "And what happened then?",
+                "highlight": [
+                  "ist",
+                  "passiert"
+                ]
+              },
+              {
+                "speaker": "Jonas",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Danach hat es geregnet. Wir sind früh zurückgefahren.",
+                "en": "Afterwards it rained. We went back early.",
+                "highlight": [
+                  "hat",
+                  "geregnet",
+                  "sind",
+                  "zurückgefahren"
+                ]
+              },
+              {
+                "speaker": "Anna",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Schade! Ich bin zu Hause geblieben und habe meine Oma besucht.",
+                "en": "What a pity! I stayed at home and visited my grandma.",
+                "highlight": [
+                  "bin",
+                  "geblieben",
+                  "habe",
+                  "besucht"
+                ]
+              },
+              {
+                "speaker": "Jonas",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Das ist auch schön.",
+                "en": "That's nice too.",
+                "highlight": []
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Jonas tells Anna about his weekend. Here's how his story starts. {de:Ich bin mit dem Zug an den See gefahren.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen to the whole conversation. Notice how the helper verb changes from sentence to sentence.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "In one sentence Jonas uses both helpers. {de:Ja, wir haben zusammen gekocht und sind geschwommen.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Anna asks what happened next. {de:Und was ist dann passiert?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "And Anna stayed at home. {de:Ich bin zu Hause geblieben und habe meine Oma besucht.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I took the train to the lake?",
+              "expected": [
+                "Ich bin mit dem Zug an den See gefahren.",
+                "Ich bin mit dem Zug zum See gefahren."
+              ],
+              "hint_en": "A trip from A to B."
+            },
+            {
+              "question": "How do you say: We went back early?",
+              "expected": [
+                "Wir sind früh zurückgefahren."
+              ],
+              "hint_en": "Travelling back is movement."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "The most common helper mistakes at this level: haben with passieren, haben with travel verbs like umsteigen, and sein with verbs that have an object, like besuchen.",
+        "examples": [
+          {
+            "de": "Was ist passiert?",
+            "en": "What happened?",
+            "highlight": [
+              "ist"
+            ]
+          }
+        ],
+        "say_it": "Was ist passiert?",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Was hat passiert?",
+              "en": null
+            },
+            "right": {
+              "de": "Was ist passiert?",
+              "en": "What happened?"
+            },
+            "note_en": "passieren takes sein."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Wir haben in Köln umgestiegen.",
+              "en": null
+            },
+            "right": {
+              "de": "Wir sind in Köln umgestiegen.",
+              "en": "We changed trains in Cologne."
+            },
+            "note_en": "umsteigen is a change of place without an object: sein."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich bin meine Oma besucht.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich habe meine Oma besucht.",
+              "en": "I visited my grandma."
+            },
+            "note_en": "besuchen has an object: haben."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Three traps to avoid. First, the verb for to happen always takes the helper for to be. {de:Was ist passiert?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, changing trains is movement from one place to another. {de:Wir sind in Köln umgestiegen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, a verb with an object takes the helper for to have, even when it sounds like travelling. {de:Ich habe meine Oma besucht.}",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Ask the two questions each time. Is there an object? Does someone change place or state? Say this. {de:Was ist passiert?}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: We changed trains in Cologne?",
+              "expected": [
+                "Wir sind in Köln umgestiegen.",
+                "In Köln sind wir umgestiegen."
+              ],
+              "hint_en": "Change of place."
+            },
+            {
+              "question": "How do you tell a friend: I picked you up?",
+              "expected": [
+                "Ich habe dich abgeholt."
+              ],
+              "hint_en": "There's an object."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "The Perfekt is the normal spoken past: Ich habe gestern gearbeitet = I worked yesterday",
+      "Most verbs take haben; sein for moving from A to B (umziehen, umsteigen, abfahren), change of state (werden, einschlafen), and sein, bleiben, passieren",
+      "With an accusative object the helper is haben: Ich habe das Auto gefahren, Ich habe meine Oma besucht",
+      "stehen, sitzen, liegen take haben in the north and sein in the south, Austria and Switzerland",
+      "Ich bin ... geboren is a passive phrase (geboren worden), not a normal sein participle"
+    ],
+    "vocab": [
+      {
+        "de": "umziehen, ist umgezogen",
+        "en": "to move (house)",
+        "audio": true,
+        "picture": "house"
+      },
+      {
+        "de": "einsteigen, ist eingestiegen",
+        "en": "to get on (a train, a bus)",
+        "audio": true,
+        "picture": "train"
+      },
+      {
+        "de": "aussteigen, ist ausgestiegen",
+        "en": "to get off",
+        "audio": true,
+        "picture": "station"
+      },
+      {
+        "de": "umsteigen, ist umgestiegen",
+        "en": "to change (trains, buses)",
+        "audio": true,
+        "picture": "railway_car"
+      },
+      {
+        "de": "abfahren, ist abgefahren",
+        "en": "to leave, to depart",
+        "audio": true,
+        "picture": "high_speed_train"
+      },
+      {
+        "de": "ankommen, ist angekommen",
+        "en": "to arrive",
+        "audio": true,
+        "picture": "airplane_arrival"
+      },
+      {
+        "de": "fahren, ist gefahren",
+        "en": "to go, to travel (by vehicle)",
+        "audio": true,
+        "picture": "bus"
+      },
+      {
+        "de": "fahren, hat gefahren",
+        "en": "to drive (a car, someone)",
+        "audio": true,
+        "picture": "automobile"
+      },
+      {
+        "de": "fliegen, ist geflogen",
+        "en": "to fly",
+        "audio": true,
+        "picture": "airplane_departure"
+      },
+      {
+        "de": "schwimmen, ist geschwommen",
+        "en": "to swim",
+        "audio": true,
+        "picture": "person_swimming"
+      },
+      {
+        "de": "werden, ist geworden",
+        "en": "to become",
+        "audio": true
+      },
+      {
+        "de": "passieren, ist passiert",
+        "en": "to happen",
+        "audio": true,
+        "picture": "red_exclamation_mark"
+      },
+      {
+        "de": "einschlafen, ist eingeschlafen",
+        "en": "to fall asleep",
+        "audio": true,
+        "picture": "sleeping_face"
+      },
+      {
+        "de": "bleiben, ist geblieben",
+        "en": "to stay",
+        "audio": true,
+        "picture": "house_with_garden"
+      },
+      {
+        "de": "besuchen, hat besucht",
+        "en": "to visit",
+        "audio": true,
+        "picture": "old_woman"
+      },
+      {
+        "de": "abholen, hat abgeholt",
+        "en": "to pick up",
+        "audio": true,
+        "picture": "oncoming_automobile"
+      },
+      {
+        "de": "verpassen, hat verpasst",
+        "en": "to miss (a train, a bus)",
+        "audio": true,
+        "picture": "hourglass_done"
+      },
+      {
+        "de": "treffen, hat getroffen",
+        "en": "to meet",
+        "audio": true,
+        "picture": "people_hugging"
+      },
+      {
+        "de": "stehen, hat gestanden",
+        "en": "to stand",
+        "audio": true,
+        "picture": "person_standing"
+      },
+      {
+        "de": "sitzen, hat gesessen",
+        "en": "to sit",
+        "audio": true,
+        "picture": "chair"
+      },
+      {
+        "de": "liegen, hat gelegen",
+        "en": "to lie (be lying)",
+        "audio": true,
+        "picture": "bed"
+      },
+      {
+        "de": "regnen, hat geregnet",
+        "en": "to rain",
+        "audio": true,
+        "picture": "cloud_with_rain"
+      },
+      {
+        "de": "geboren",
+        "en": "born",
+        "audio": true,
+        "picture": "baby"
+      },
+      {
+        "de": "der See",
+        "en": "lake",
+        "audio": true,
+        "picture": "water_wave"
+      },
+      {
+        "de": "der Stau",
+        "en": "traffic jam",
+        "audio": true,
+        "picture": "oncoming_automobile"
+      },
+      {
+        "de": "der Flughafen",
+        "en": "airport",
+        "audio": true,
+        "picture": "airplane"
+      },
+      {
+        "de": "der Zug",
+        "en": "train",
+        "audio": true,
+        "picture": "train"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-perfekt-01-01",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben or sein.",
+      "prompt_de": "Wir ___ in Köln umgestiegen.",
+      "expected": [
+        "Wir sind in Köln umgestiegen."
+      ],
+      "wrong_answers": [
+        "Wir haben in Köln umgestiegen."
+      ],
+      "hint_en": "Changing trains is a change of place.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-02",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben or sein.",
+      "prompt_de": "Was ___ passiert?",
+      "expected": [
+        "Was ist passiert?"
+      ],
+      "wrong_answers": [
+        "Was hat passiert?"
+      ],
+      "hint_en": "passieren takes sein.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-03",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben or sein.",
+      "prompt_de": "Ich ___ meine Oma besucht.",
+      "expected": [
+        "Ich habe meine Oma besucht."
+      ],
+      "wrong_answers": [
+        "Ich bin meine Oma besucht."
+      ],
+      "hint_en": "besuchen has an object.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-04",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben or sein.",
+      "prompt_de": "Er ___ seinen Sohn zum Bahnhof gefahren.",
+      "expected": [
+        "Er hat seinen Sohn zum Bahnhof gefahren."
+      ],
+      "wrong_answers": [
+        "Er ist seinen Sohn zum Bahnhof gefahren."
+      ],
+      "hint_en": "fahren with an object takes haben.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-05",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of haben or sein.",
+      "prompt_de": "Sie ___ Ärztin geworden.",
+      "expected": [
+        "Sie ist Ärztin geworden.",
+        "Sie sind Ärztin geworden."
+      ],
+      "wrong_answers": [
+        "Sie hat Ärztin geworden."
+      ],
+      "hint_en": "werden is a change of state.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-06",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right helper verb.",
+      "prompt_de": "Der Zug ___ pünktlich abgefahren.",
+      "choices": [
+        "ist",
+        "hat"
+      ],
+      "expected": [
+        "ist"
+      ],
+      "wrong_answers": [
+        "hat"
+      ],
+      "hint_en": "The train changes place.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-07",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Wir sind den Zug verpasst.",
+        "Wir haben den Zug verpasst.",
+        "Wir haben den Zug geverpasst."
+      ],
+      "expected": [
+        "Wir haben den Zug verpasst."
+      ],
+      "wrong_answers": [
+        "Wir sind den Zug verpasst."
+      ],
+      "hint_en": "verpassen has an object.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-08",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich bin das Auto gefahren.",
+        "Ich habe das Auto gefahren.",
+        "Ich habe das Auto gefahrt."
+      ],
+      "expected": [
+        "Ich habe das Auto gefahren."
+      ],
+      "wrong_answers": [
+        "Ich bin das Auto gefahren."
+      ],
+      "hint_en": "With an object, fahren takes haben.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-09",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate with umziehen: We moved to Hamburg.",
+      "expected": [
+        "Wir sind nach Hamburg umgezogen."
+      ],
+      "wrong_answers": [
+        "Wir haben nach Hamburg umgezogen.",
+        "Wir sind nach Hamburg geumgezogen."
+      ],
+      "hint_en": "umziehen: change of place, ge in the middle.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-10",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I picked you up at the station. (to a friend)",
+      "expected": [
+        "Ich habe dich am Bahnhof abgeholt.",
+        "Ich habe dich vom Bahnhof abgeholt."
+      ],
+      "wrong_answers": [
+        "Ich bin dich am Bahnhof abgeholt."
+      ],
+      "hint_en": "abholen has an object.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-11",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: What happened?",
+      "expected": [
+        "Was ist passiert?",
+        "Was ist denn passiert?"
+      ],
+      "wrong_answers": [
+        "Was hat passiert?"
+      ],
+      "hint_en": "passieren takes sein.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-12",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Where did the speaker change trains?",
+      "audio_de": "Ich bin um acht Uhr in den Zug eingestiegen und in Köln umgestiegen.",
+      "choices": [
+        "in Cologne",
+        "in Berlin",
+        "in Hamburg"
+      ],
+      "expected": [
+        "in Cologne"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-13",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why did they arrive late?",
+      "audio_de": "Wir haben zwei Stunden im Stau gestanden und sind sehr spät angekommen.",
+      "choices": [
+        "They were stuck in a traffic jam for two hours.",
+        "They missed the train.",
+        "They got up late."
+      ],
+      "expected": [
+        "They were stuck in a traffic jam for two hours."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-14",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What did Tom do at the weekend?",
+      "choices": [
+        "He stayed at home and visited his parents.",
+        "He went to Berlin.",
+        "He moved to Hamburg."
+      ],
+      "expected": [
+        "He stayed at home and visited his parents."
+      ],
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Monday morning",
+          "lines": [
+            {
+              "speaker": "Lena",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Bist du am Wochenende nach Berlin gefahren?",
+              "en": "Did you go to Berlin at the weekend?",
+              "highlight": [
+                "Bist",
+                "gefahren"
+              ]
+            },
+            {
+              "speaker": "Tom",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Nein, ich bin zu Hause geblieben.",
+              "en": "No, I stayed at home.",
+              "highlight": [
+                "bin",
+                "geblieben"
+              ]
+            },
+            {
+              "speaker": "Lena",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Was hast du gemacht?",
+              "en": "What did you do?",
+              "highlight": [
+                "hast",
+                "gemacht"
+              ]
+            },
+            {
+              "speaker": "Tom",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Ich habe meine Eltern besucht.",
+              "en": "I visited my parents.",
+              "highlight": [
+                "habe",
+                "besucht"
+              ]
+            }
+          ]
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-15",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wir sind gestern Abend spät angekommen.",
+      "expected": [
+        "Wir sind gestern Abend spät angekommen."
+      ],
+      "wrong_answers": [
+        "Wir haben gestern Abend spät angekommen."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-16",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Wir sind nach Hamburg umgezogen.",
+      "expected": [
+        "Wir sind nach Hamburg umgezogen."
+      ],
+      "wrong_answers": [
+        "Wir haben nach Hamburg umgezogen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-17",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich habe den Bus verpasst.",
+      "expected": [
+        "Ich habe den Bus verpasst."
+      ],
+      "wrong_answers": [
+        "Ich bin den Bus verpasst."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-18",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Er ist Arzt geworden.",
+      "expected": [
+        "Er ist Arzt geworden."
+      ],
+      "wrong_answers": [
+        "Er hat Arzt geworden."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-19",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say where you were born.",
+      "prompt_de": "Wo bist du geboren?",
+      "expected": [
+        "Ich bin in Berlin geboren.",
+        "Ich bin in Hamburg geboren.",
+        "Ich wurde in Berlin geboren."
+      ],
+      "wrong_answers": [
+        "Ich habe in Berlin geboren."
+      ],
+      "accept_rule": "Ich bin in <place> geboren (or Ich wurde in <place> geboren), with any city or country.",
+      "hint_en": "Use the fixed phrase: Ich bin in ... geboren.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-20",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say one thing you did at the weekend. Pick the right helper verb.",
+      "prompt_de": "Was hast du am Wochenende gemacht?",
+      "expected": [
+        "Ich bin zu Hause geblieben.",
+        "Ich habe meine Freunde getroffen.",
+        "Ich bin an den See gefahren.",
+        "Ich habe meine Eltern besucht."
+      ],
+      "wrong_answers": [
+        "Ich habe zu Hause geblieben.",
+        "Ich bin meine Freunde getroffen.",
+        "Ich bin meine Eltern besucht."
+      ],
+      "accept_rule": "Any Perfekt sentence with the correct helper: sein for change of place or state, bleiben, sein, passieren; haben otherwise.",
+      "hint_en": "Object? haben. From A to B or bleiben? sein.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-21",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: We missed the train.",
+      "expected": [
+        "Wir haben den Zug verpasst."
+      ],
+      "wrong_answers": [
+        "Wir sind den Zug verpasst.",
+        "Wir haben den Zug geverpasst."
+      ],
+      "hint_en": "verpassen has an object and no ge-.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-22",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Lena did on her trip. Start with \"Lena ist ...\".",
+      "expected": [
+        "Lena ist mit dem Bus zum Flughafen gefahren, hat einen Kaffee getrunken und ist nach Berlin geflogen."
+      ],
+      "wrong_answers": [
+        "Lena hat mit dem Bus zum Flughafen gefahren, hat einen Kaffee getrunken und hat nach Berlin geflogen."
+      ],
+      "accept_rule": "Three Perfekt parts: by bus to the airport (ist gefahren), a coffee (hat getrunken), the flight (ist geflogen); the helper must match each verb.",
+      "hint_en": "fahren and fliegen without an object take sein; trinken takes haben.",
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "bus",
+              "label_de": null
+            },
+            {
+              "picture": "hot_beverage",
+              "label_de": null
+            },
+            {
+              "picture": "airplane_departure",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Lena's trip to Berlin. What did she do?"
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-23",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You arrive late at work. Your colleague asks why. Say that you missed the bus and waited a long time.",
+      "prompt_de": "Warum bist du so spät gekommen?",
+      "expected": [
+        "Ich habe den Bus verpasst und lange gewartet.",
+        "Ich habe den Bus verpasst und dann lange gewartet.",
+        "Ich habe den Bus verpasst. Dann habe ich lange gewartet."
+      ],
+      "wrong_answers": [
+        "Ich bin den Bus verpasst und lange gewartet.",
+        "Ich habe den Bus verpasst und lange gewart."
+      ],
+      "accept_rule": "Two Perfekt clauses with haben: den Bus verpasst and lange gewartet.",
+      "hint_en": "Both verbs take haben.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-24",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: sind / wir / in Köln / umgestiegen",
+      "expected": [
+        "Wir sind in Köln umgestiegen.",
+        "In Köln sind wir umgestiegen."
+      ],
+      "wrong_answers": [
+        "Wir sind umgestiegen in Köln.",
+        "In Köln wir sind umgestiegen."
+      ],
+      "hint_en": "Helper in position 2, participle at the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-perfekt-01-25",
+      "lesson_id": "A2-perfekt-01",
+      "skill_id": "grammar.perfekt_haben_sein",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: hat / den Zug / er / verpasst / gestern",
+      "expected": [
+        "Er hat gestern den Zug verpasst.",
+        "Gestern hat er den Zug verpasst.",
+        "Er hat den Zug gestern verpasst.",
+        "Den Zug hat er gestern verpasst."
+      ],
+      "wrong_answers": [
+        "Er hat verpasst gestern den Zug.",
+        "Gestern er hat den Zug verpasst."
+      ],
+      "hint_en": "hat in position 2, the participle at the end.",
+      "difficulty": 2
+    }
+  ]
+}

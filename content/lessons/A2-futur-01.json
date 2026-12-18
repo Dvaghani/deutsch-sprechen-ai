@@ -1,0 +1,1647 @@
+{
+  "lesson": {
+    "lesson_id": "A2-futur-01",
+    "skill_ids": [
+      "grammar.future_werden"
+    ],
+    "level": "A2",
+    "goal": "Talk about plans, predictions and promises with the present tense and werden + infinitive",
+    "slides": [
+      {
+        "title": "Future plans with the present tense",
+        "explanation_en": "German often uses the present tense for the future. A time word like morgen, nächste Woche or am Samstag makes it clear that you mean the future. For everyday plans this is the most common way.",
+        "examples": [
+          {
+            "de": "Morgen komme ich.",
+            "en": "I'm coming tomorrow.",
+            "highlight": [
+              "komme"
+            ]
+          },
+          {
+            "de": "Nächste Woche fahren wir nach Berlin.",
+            "en": "Next week we're going to Berlin.",
+            "highlight": [
+              "fahren"
+            ]
+          },
+          {
+            "de": "Am Samstag besuche ich meine Oma.",
+            "en": "On Saturday I'm visiting my grandma.",
+            "highlight": [
+              "besuche"
+            ]
+          }
+        ],
+        "say_it": "Am Samstag besuche ich meine Oma.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Morgen",
+                "role": "time"
+              },
+              {
+                "text": "komme",
+                "role": "verb"
+              },
+              {
+                "text": "ich",
+                "role": "subject"
+              }
+            ],
+            "highlight_position": 2,
+            "caption_en": "A time word first, the verb stays in position 2."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "With a time word, the present tense is enough. Ich komme morgen is a perfectly normal way to talk about a plan."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Good news first. For everyday plans, German often doesn't need a future tense at all. The present tense plus a time word does the job.",
+              "cue": {
+                "target": "title"
+              }
+            },
+            {
+              "say": "Listen. {de:Morgen komme ich.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "The time word sits in front, and the verb stays in position two.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's a trip next week. {de:Nächste Woche fahren wir nach Berlin.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "And a plan for Saturday. {de:Am Samstag besuche ich meine Oma.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Remember: with a time word, the present tense is enough.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Say it aloud. {de:Am Samstag besuche ich meine Oma.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I'm coming tomorrow?",
+              "expected": [
+                "Ich komme morgen.",
+                "Morgen komme ich.",
+                "Ich werde morgen kommen."
+              ],
+              "hint_en": "Present tense plus the word for tomorrow is enough."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Futur I: werden + infinitive",
+        "explanation_en": "The future tense puts a form of werden in position 2 and the infinitive of the main verb at the very end. werden is irregular: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden.",
+        "examples": [
+          {
+            "de": "Du wirst Deutsch lernen.",
+            "en": "You will learn German.",
+            "highlight": [
+              "wirst",
+              "lernen"
+            ]
+          },
+          {
+            "de": "Ich werde morgen kommen.",
+            "en": "I will come tomorrow.",
+            "highlight": [
+              "werde",
+              "kommen"
+            ]
+          },
+          {
+            "de": "Er wird uns helfen.",
+            "en": "He will help us.",
+            "highlight": [
+              "wird",
+              "helfen"
+            ]
+          }
+        ],
+        "say_it": "Du wirst Deutsch lernen.",
+        "blocks": [
+          {
+            "type": "conjugation_table",
+            "verb": "werden",
+            "en": "will (future); to become",
+            "tense": "present",
+            "forms": {
+              "ich": "werde",
+              "du": "wirst",
+              "er_sie_es": "wird",
+              "wir": "werden",
+              "ihr": "werdet",
+              "sie_Sie": "werden"
+            },
+            "highlight": [
+              "du",
+              "er_sie_es"
+            ],
+            "irregular_note_en": "du wirst has no d; er/sie/es wird has no ending."
+          },
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Ich",
+                "role": "subject"
+              },
+              {
+                "text": "werde",
+                "role": "verb"
+              },
+              {
+                "text": "morgen",
+                "role": "time"
+              },
+              {
+                "text": "kommen",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 4,
+            "caption_en": "werde in position 2, the infinitive kommen at the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The real future tense works like a frame, just like a modal verb. A form of the helper sits in position two, and the main verb waits at the end.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Listen. {de:Ich werde morgen kommen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "The helper is irregular. Look at the two highlighted forms. {de:Du wirst. Er wird.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's the form for you, talking to a friend. {de:Du wirst Deutsch lernen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "And the form for he. {de:Er wird uns helfen.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "The main verb at the end never changes. It's always the plain infinitive. Repeat. {de:Du wirst Deutsch lernen.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you tell a friend: You will learn German?",
+              "expected": [
+                "Du wirst Deutsch lernen."
+              ],
+              "hint_en": "The du form of the helper has no d."
+            },
+            {
+              "question": "How do you say: He will help us?",
+              "expected": [
+                "Er wird uns helfen."
+              ],
+              "hint_en": "Helper in position two, infinitive at the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Predictions, promises and guesses",
+        "explanation_en": "Use werden + infinitive for predictions (the weather, the future), for promises and firm intentions, and when there is no time word to show the future. It can also express a guess about now: Sie wird jetzt im Büro sein means She's probably in the office now.",
+        "examples": [
+          {
+            "de": "Morgen wird es regnen.",
+            "en": "It will rain tomorrow.",
+            "highlight": [
+              "wird",
+              "regnen"
+            ]
+          },
+          {
+            "de": "Ich werde dich anrufen.",
+            "en": "I will call you.",
+            "highlight": [
+              "werde",
+              "anrufen"
+            ]
+          },
+          {
+            "de": "Sie wird jetzt im Büro sein.",
+            "en": "She's probably in the office now.",
+            "highlight": [
+              "wird",
+              "sein"
+            ]
+          }
+        ],
+        "say_it": "Morgen wird es regnen.",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Prediction, promise, guess: these are the typical jobs of werden + infinitive. For simple plans with a time word, the present tense is more common."
+          },
+          {
+            "type": "picture_scene",
+            "pictures": [
+              {
+                "picture": "cloud_with_rain",
+                "label_de": "Morgen wird es regnen."
+              },
+              {
+                "picture": "telephone_receiver",
+                "label_de": "Ich werde dich anrufen."
+              },
+              {
+                "picture": "office_building",
+                "label_de": "Sie wird jetzt im Büro sein."
+              }
+            ],
+            "caption_en": "Prediction, promise, guess"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "So when do you need the helper for the future? First, for predictions, like a weather forecast. {de:Morgen wird es regnen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, for promises. It sounds firmer than the present tense. {de:Ich werde dich anrufen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, for a guess about right now. This one doesn't talk about the future at all. {de:Sie wird jetzt im Büro sein.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "That means: she's probably in the office now.",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Keep these three jobs in mind: prediction, promise and guess.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Say the forecast. {de:Morgen wird es regnen.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: It will rain tomorrow?",
+              "expected": [
+                "Morgen wird es regnen.",
+                "Es wird morgen regnen.",
+                "Morgen regnet es.",
+                "Es regnet morgen."
+              ],
+              "hint_en": "The helper for it is the same as for he."
+            },
+            {
+              "question": "How do you promise a friend: I will call you?",
+              "expected": [
+                "Ich werde dich anrufen."
+              ],
+              "hint_en": "The separable verb stays together at the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Questions, nicht and separable verbs",
+        "explanation_en": "In a yes/no question werden comes first; after a question word it is in position 2. nicht goes before the infinitive, or before the word it negates: nicht lange bleiben. Separable verbs stay together as one word at the end: anrufen, aufstehen.",
+        "examples": [
+          {
+            "de": "Wirst du morgen kommen?",
+            "en": "Will you come tomorrow?",
+            "highlight": [
+              "Wirst",
+              "kommen"
+            ]
+          },
+          {
+            "de": "Was wirst du am Wochenende machen?",
+            "en": "What will you do at the weekend?",
+            "highlight": [
+              "wirst",
+              "machen"
+            ]
+          },
+          {
+            "de": "Ich werde nicht lange bleiben.",
+            "en": "I won't stay long.",
+            "highlight": [
+              "nicht",
+              "bleiben"
+            ]
+          },
+          {
+            "de": "Wir werden um sechs Uhr aufstehen.",
+            "en": "We will get up at six o'clock.",
+            "highlight": [
+              "werden",
+              "aufstehen"
+            ]
+          }
+        ],
+        "say_it": "Was wirst du am Wochenende machen?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {
+                "text": "Was",
+                "role": "question_word"
+              },
+              {
+                "text": "wirst",
+                "role": "verb"
+              },
+              {
+                "text": "du",
+                "role": "subject"
+              },
+              {
+                "text": "am Wochenende",
+                "role": "time"
+              },
+              {
+                "text": "machen",
+                "role": "verb_part"
+              }
+            ],
+            "highlight_position": 2,
+            "caption_en": "Question word first, wirst second, the infinitive last."
+          },
+          {
+            "type": "transform",
+            "before": "Ich rufe dich morgen an.",
+            "after": "Ich werde dich morgen anrufen.",
+            "label_en": "The separable verb joins up again at the end: anrufen."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "In a yes or no question, the helper jumps to the front. {de:Wirst du morgen kommen?}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "With a question word, the helper stays in position two. {de:Was wirst du am Wochenende machen?}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the slots. The infinitive is always last.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "The word for not comes before the infinitive. If it negates another word, it goes before that word, as here: not long. {de:Ich werde nicht lange bleiben.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "Separable verbs don't split in the future. The whole infinitive goes to the end. {de:Ich rufe dich morgen an. Ich werde dich morgen anrufen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "One more. {de:Wir werden um sechs Uhr aufstehen.}",
+              "cue": {
+                "target": "example",
+                "index": 3
+              }
+            },
+            {
+              "say": "Ask your friend. {de:Was wirst du am Wochenende machen?}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you ask a friend: What will you do at the weekend?",
+              "expected": [
+                "Was wirst du am Wochenende machen?",
+                "Was machst du am Wochenende?"
+              ],
+              "hint_en": "Question word, then the helper, the infinitive last."
+            },
+            {
+              "question": "How do you say: I won't stay long?",
+              "expected": [
+                "Ich werde nicht lange bleiben.",
+                "Ich bleibe nicht lange."
+              ],
+              "hint_en": "The negation goes before the word for long, and the infinitive is last."
+            }
+          ]
+        }
+      },
+      {
+        "title": "werden on its own means become",
+        "explanation_en": "Without an infinitive, werden is a main verb meaning become or get: Ich werde Arzt. Es wird kalt. Jobs take no article. For the future of become you need werden twice: Ich werde Arzt werden. The first werde marks the future, the final werden means become.",
+        "examples": [
+          {
+            "de": "Im Herbst wird es früh dunkel.",
+            "en": "In autumn it gets dark early.",
+            "highlight": [
+              "wird"
+            ]
+          },
+          {
+            "de": "Sie wird Lehrerin.",
+            "en": "She's becoming a teacher.",
+            "highlight": [
+              "wird"
+            ]
+          },
+          {
+            "de": "Ich werde Arzt werden.",
+            "en": "I will become a doctor.",
+            "highlight": [
+              "werde",
+              "werden"
+            ]
+          }
+        ],
+        "say_it": "Ich werde Arzt werden.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich werde Arzt.",
+            "after": "Ich werde Arzt werden.",
+            "label_en": "Future of become: werden twice"
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Don't mix up the future and the passive. Ich werde bezahlen means I will pay. Ich werde bezahlt means I am paid."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The same verb has a second job. On its own, it means to become, or to get.",
+              "cue": {
+                "target": "title"
+              }
+            },
+            {
+              "say": "Listen. {de:Im Herbst wird es früh dunkel.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "With jobs, there's no article. {de:Sie wird Lehrerin.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "For the future of become, you use the verb twice. The first one marks the future, the last one means become. {de:Ich werde Arzt. Ich werde Arzt werden.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen again. {de:Ich werde Arzt werden.}",
+              "cue": {
+                "target": "example",
+                "index": 2
+              }
+            },
+            {
+              "say": "One warning. With an infinitive it's the future, but with a participle it's the passive. {de:Ich werde bezahlen. Ich werde bezahlt.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Say it aloud. {de:Ich werde Arzt werden.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: She will become a teacher?",
+              "expected": [
+                "Sie wird Lehrerin werden.",
+                "Sie wird Lehrerin."
+              ],
+              "hint_en": "No article with the job; the verb twice for the future."
+            },
+            {
+              "question": "How do you say: It's getting cold?",
+              "expected": [
+                "Es wird kalt."
+              ],
+              "hint_en": "The verb on its own means to get."
+            }
+          ]
+        }
+      },
+      {
+        "title": "New Year's Eve: plans for next year",
+        "explanation_en": "It's New Year's Eve. Lena and Max talk about their plans for next year. Notice werden + infinitive for intentions, the present tense with a time word, and werden as become.",
+        "examples": [
+          {
+            "de": "Nächstes Jahr werde ich mehr Sport machen.",
+            "en": "Next year I'll do more sport.",
+            "highlight": [
+              "werde",
+              "machen"
+            ]
+          }
+        ],
+        "say_it": "Nächstes Jahr werde ich mehr Sport machen.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Plans for next year",
+            "lines": [
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Max, was wirst du nächstes Jahr anders machen?",
+                "en": "Max, what will you do differently next year?",
+                "highlight": [
+                  "wirst",
+                  "machen"
+                ]
+              },
+              {
+                "speaker": "Max",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Nächstes Jahr werde ich mehr Sport machen. Und ich werde weniger Kaffee trinken.",
+                "en": "Next year I'll do more sport. And I'll drink less coffee.",
+                "highlight": [
+                  "werde",
+                  "machen",
+                  "trinken"
+                ]
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Das sagst du jedes Jahr!",
+                "en": "You say that every year!",
+                "highlight": []
+              },
+              {
+                "speaker": "Max",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Ja, aber dieses Mal werde ich es schaffen. Und du?",
+                "en": "Yes, but this time I'll manage it. And you?",
+                "highlight": [
+                  "werde",
+                  "schaffen"
+                ]
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Ich werde eine Ausbildung machen. Ich werde Krankenpflegerin werden.",
+                "en": "I'm going to do a training course. I'm going to become a nurse.",
+                "highlight": [
+                  "werde",
+                  "machen",
+                  "werden"
+                ]
+              },
+              {
+                "speaker": "Max",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Toll! Wann fängst du an?",
+                "en": "Great! When do you start?",
+                "highlight": [
+                  "fängst",
+                  "an"
+                ]
+              },
+              {
+                "speaker": "Lena",
+                "voice": "female",
+                "avatar": "woman",
+                "de": "Im September. Vorher fahre ich noch nach Spanien.",
+                "en": "In September. Before that I'm going to Spain.",
+                "highlight": [
+                  "fahre"
+                ]
+              },
+              {
+                "speaker": "Max",
+                "voice": "male",
+                "avatar": "man",
+                "de": "Super! Das wird bestimmt toll.",
+                "en": "Great! That will be wonderful.",
+                "highlight": [
+                  "wird"
+                ]
+              }
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "It's New Year's Eve, and two friends talk about their plans. Listen for the future forms.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lena asks the big question. {de:Max, was wirst du nächstes Jahr anders machen?}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Here's Max's first answer. {de:Nächstes Jahr werde ich mehr Sport machen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Lena has a plan too. Notice the verb twice: future plus become. {de:Ich werde Krankenpflegerin werden.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "For a fixed date, she simply uses the present tense. {de:Im September. Vorher fahre ich noch nach Spanien.}",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Now say your own resolution, like Max. {de:Nächstes Jahr werde ich mehr Sport machen.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Next year I'll do more sport?",
+              "expected": [
+                "Nächstes Jahr werde ich mehr Sport machen.",
+                "Ich werde nächstes Jahr mehr Sport machen.",
+                "Nächstes Jahr mache ich mehr Sport.",
+                "Ich mache nächstes Jahr mehr Sport."
+              ],
+              "hint_en": "After the time phrase, the helper comes next."
+            },
+            {
+              "question": "How do you say: I'll drink less coffee?",
+              "expected": [
+                "Ich werde weniger Kaffee trinken."
+              ],
+              "hint_en": "The infinitive goes to the end."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "The main verb goes to the very end as a plain infinitive. du wirst and er wird are irregular. And English will is not German will: ich will means I want.",
+        "examples": [
+          {
+            "de": "Ich werde morgen kommen.",
+            "en": "I will come tomorrow.",
+            "highlight": [
+              "werde",
+              "kommen"
+            ]
+          },
+          {
+            "de": "Morgen wird es regnen.",
+            "en": "It will rain tomorrow.",
+            "highlight": [
+              "wird"
+            ]
+          }
+        ],
+        "say_it": "Morgen wird es regnen.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Ich werde kommen morgen.",
+              "en": null
+            },
+            "right": {
+              "de": "Ich werde morgen kommen.",
+              "en": "I will come tomorrow."
+            },
+            "note_en": "The infinitive goes to the very end."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Du wirdst Deutsch lernen.",
+              "en": null
+            },
+            "right": {
+              "de": "Du wirst Deutsch lernen.",
+              "en": "You will learn German."
+            },
+            "note_en": "du wirst: there is no d."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {
+              "de": "Morgen will es regnen.",
+              "en": null
+            },
+            "right": {
+              "de": "Morgen wird es regnen.",
+              "en": "It will rain tomorrow."
+            },
+            "note_en": "wollen means want. The English will is werden."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Three traps. First, don't put the infinitive in the middle. It goes to the very end.",
+              "cue": {
+                "target": "block",
+                "index": 0
+              }
+            },
+            {
+              "say": "Listen. {de:Ich werde morgen kommen.}",
+              "cue": {
+                "target": "example",
+                "index": 0
+              }
+            },
+            {
+              "say": "Second, the form for you, talking to a friend, has no d sound. {de:Du wirst Deutsch lernen.}",
+              "cue": {
+                "target": "block",
+                "index": 1
+              }
+            },
+            {
+              "say": "Third, a false friend. The German verb that sounds like will actually means want. For the future, use the other helper. {de:Morgen wird es regnen.}",
+              "cue": {
+                "target": "example",
+                "index": 1
+              }
+            },
+            {
+              "say": "Look at the pair once more. Rain can't want anything!",
+              "cue": {
+                "target": "block",
+                "index": 2
+              }
+            },
+            {
+              "say": "Say it correctly. {de:Morgen wird es regnen.}",
+              "cue": {
+                "target": "say_it"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I will come tomorrow?",
+              "expected": [
+                "Ich werde morgen kommen.",
+                "Morgen werde ich kommen.",
+                "Ich komme morgen.",
+                "Morgen komme ich."
+              ],
+              "hint_en": "Infinitive at the end."
+            },
+            {
+              "question": "How do you tell a friend: You will learn German?",
+              "expected": [
+                "Du wirst Deutsch lernen."
+              ],
+              "hint_en": "No d in this form."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "With a time word the present tense is enough: Morgen komme ich.",
+      "Futur I = werden in position 2 + infinitive at the end: Ich werde morgen kommen.",
+      "werden: werde, wirst, wird, werden, werdet, werden",
+      "werden + infinitive for predictions, promises and guesses about now",
+      "werden alone means become: Ich werde Arzt. Future: Ich werde Arzt werden.",
+      "ich will means I want, not I will"
+    ],
+    "vocab": [
+      {
+        "de": "werden, ist geworden",
+        "en": "will (future); to become",
+        "audio": true
+      },
+      {
+        "de": "morgen",
+        "en": "tomorrow",
+        "audio": true
+      },
+      {
+        "de": "übermorgen",
+        "en": "the day after tomorrow",
+        "audio": true
+      },
+      {
+        "de": "nächste Woche",
+        "en": "next week",
+        "audio": true,
+        "picture": "spiral_calendar"
+      },
+      {
+        "de": "nächstes Jahr",
+        "en": "next year",
+        "audio": true,
+        "picture": "calendar"
+      },
+      {
+        "de": "bald",
+        "en": "soon",
+        "audio": true
+      },
+      {
+        "de": "später",
+        "en": "later",
+        "audio": true
+      },
+      {
+        "de": "bestimmt",
+        "en": "certainly, surely",
+        "audio": true
+      },
+      {
+        "de": "vielleicht",
+        "en": "maybe",
+        "audio": true
+      },
+      {
+        "de": "die Zukunft",
+        "en": "future",
+        "audio": true,
+        "picture": "crystal_ball"
+      },
+      {
+        "de": "der Plan, die Pläne",
+        "en": "plan",
+        "audio": true,
+        "picture": "memo"
+      },
+      {
+        "de": "die Ausbildung, die Ausbildungen",
+        "en": "vocational training",
+        "audio": true,
+        "picture": "graduation_cap"
+      },
+      {
+        "de": "der Krankenpfleger, die Krankenpfleger",
+        "en": "nurse (male)",
+        "audio": true,
+        "picture": "man_health_worker"
+      },
+      {
+        "de": "die Krankenpflegerin, die Krankenpflegerinnen",
+        "en": "nurse (female)",
+        "audio": true,
+        "picture": "woman_health_worker"
+      },
+      {
+        "de": "der Arzt, die Ärzte",
+        "en": "doctor (male)",
+        "audio": true,
+        "picture": "man_health_worker"
+      },
+      {
+        "de": "die Ärztin, die Ärztinnen",
+        "en": "doctor (female)",
+        "audio": true,
+        "picture": "woman_health_worker"
+      },
+      {
+        "de": "die Prüfung, die Prüfungen",
+        "en": "exam",
+        "audio": true,
+        "picture": "memo"
+      },
+      {
+        "de": "die Reise, die Reisen",
+        "en": "trip, journey",
+        "audio": true,
+        "picture": "luggage"
+      },
+      {
+        "de": "anrufen, hat angerufen",
+        "en": "to call (on the phone)",
+        "audio": true,
+        "picture": "telephone_receiver"
+      },
+      {
+        "de": "besuchen, hat besucht",
+        "en": "to visit",
+        "audio": true,
+        "picture": "house"
+      },
+      {
+        "de": "bleiben, ist geblieben",
+        "en": "to stay",
+        "audio": true
+      },
+      {
+        "de": "schaffen, hat geschafft",
+        "en": "to manage, to make it",
+        "audio": true,
+        "picture": "trophy"
+      },
+      {
+        "de": "anfangen, hat angefangen",
+        "en": "to start, to begin",
+        "audio": true
+      },
+      {
+        "de": "regnen, hat geregnet",
+        "en": "to rain",
+        "audio": true,
+        "picture": "cloud_with_rain"
+      },
+      {
+        "de": "dunkel",
+        "en": "dark",
+        "audio": true,
+        "picture": "night_with_stars"
+      },
+      {
+        "de": "anders",
+        "en": "differently",
+        "audio": true
+      },
+      {
+        "de": "weniger",
+        "en": "less",
+        "audio": true
+      },
+      {
+        "de": "dieses Mal",
+        "en": "this time",
+        "audio": true
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-futur-01-01",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of werden.",
+      "prompt_de": "Ich ___ morgen kommen.",
+      "expected": [
+        "Ich werde morgen kommen."
+      ],
+      "wrong_answers": [
+        "Ich wird morgen kommen.",
+        "Ich will morgen kommen."
+      ],
+      "hint_en": "ich werde.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-02",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of werden.",
+      "prompt_de": "Du ___ Deutsch lernen.",
+      "expected": [
+        "Du wirst Deutsch lernen."
+      ],
+      "wrong_answers": [
+        "Du wirdst Deutsch lernen.",
+        "Du werdest Deutsch lernen."
+      ],
+      "hint_en": "du wirst, without d.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-03",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of werden.",
+      "prompt_de": "Er ___ uns helfen.",
+      "expected": [
+        "Er wird uns helfen."
+      ],
+      "wrong_answers": [
+        "Er werdet uns helfen.",
+        "Er werd uns helfen."
+      ],
+      "hint_en": "er wird.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-04",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of werden.",
+      "prompt_de": "Ihr ___ das bestimmt schaffen.",
+      "expected": [
+        "Ihr werdet das bestimmt schaffen."
+      ],
+      "wrong_answers": [
+        "Ihr werden das bestimmt schaffen.",
+        "Ihr wird das bestimmt schaffen."
+      ],
+      "hint_en": "ihr werdet.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-05",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with anrufen in the right form.",
+      "prompt_de": "Ich werde dich morgen ___.",
+      "expected": [
+        "Ich werde dich morgen anrufen."
+      ],
+      "wrong_answers": [
+        "Ich werde dich morgen anrufe.",
+        "Ich werde dich morgen rufe an."
+      ],
+      "hint_en": "After werden the separable verb stays together as an infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-06",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Morgen ___ es regnen.",
+      "choices": [
+        "wird",
+        "will",
+        "werdet"
+      ],
+      "expected": [
+        "wird"
+      ],
+      "wrong_answers": [
+        "will"
+      ],
+      "hint_en": "wollen means want.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-07",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": [
+        "Ich werde morgen kommen.",
+        "Ich werde kommen morgen.",
+        "Ich werde morgen komme."
+      ],
+      "expected": [
+        "Ich werde morgen kommen."
+      ],
+      "wrong_answers": [
+        "Ich werde kommen morgen."
+      ],
+      "hint_en": "The infinitive goes to the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-08",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence means: I will become a doctor?",
+      "choices": [
+        "Ich werde Arzt werden.",
+        "Ich will Arzt werden.",
+        "Ich wurde Arzt."
+      ],
+      "expected": [
+        "Ich werde Arzt werden."
+      ],
+      "wrong_answers": [
+        "Ich will Arzt werden."
+      ],
+      "hint_en": "The first werde marks the future, the last werden means become. ich will means I want.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-09",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: We will visit our grandma.",
+      "expected": [
+        "Wir werden unsere Oma besuchen."
+      ],
+      "wrong_answers": [
+        "Wir werden besuchen unsere Oma.",
+        "Wir werden unsere Oma besucht."
+      ],
+      "hint_en": "Infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-10",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: It will rain tomorrow.",
+      "expected": [
+        "Morgen wird es regnen.",
+        "Es wird morgen regnen.",
+        "Morgen regnet es.",
+        "Es regnet morgen."
+      ],
+      "wrong_answers": [
+        "Morgen will es regnen.",
+        "Morgen es wird regnen."
+      ],
+      "hint_en": "Use werden, not wollen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-11",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: She will become a doctor.",
+      "expected": [
+        "Sie wird Ärztin werden.",
+        "Sie wird Ärztin."
+      ],
+      "wrong_answers": [
+        "Sie will Ärztin werden.",
+        "Sie wird eine Ärztin werden."
+      ],
+      "hint_en": "No article with jobs; werden twice for the future of become.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-12",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When is the speaker going to Hamburg?",
+      "audio_de": "Nächste Woche fahre ich nach Hamburg.",
+      "choices": [
+        "nächste Woche",
+        "heute",
+        "am Wochenende"
+      ],
+      "expected": [
+        "nächste Woche"
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-13",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What will the weather be like at the weekend?",
+      "audio_de": "Am Wochenende wird es kalt und es wird schneien.",
+      "choices": [
+        "kalt mit Schnee",
+        "warm und sonnig",
+        "kalt mit Regen"
+      ],
+      "expected": [
+        "kalt mit Schnee"
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-14",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What will Anna become?",
+      "choices": [
+        "Lehrerin",
+        "Ärztin",
+        "Krankenpflegerin"
+      ],
+      "expected": [
+        "Lehrerin"
+      ],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "After school",
+          "lines": [
+            {
+              "speaker": "Tom",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Was wirst du nach der Schule machen?",
+              "en": "What will you do after school?",
+              "highlight": [
+                "wirst",
+                "machen"
+              ]
+            },
+            {
+              "speaker": "Anna",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Ich werde in Berlin studieren.",
+              "en": "I'm going to study in Berlin.",
+              "highlight": [
+                "werde",
+                "studieren"
+              ]
+            },
+            {
+              "speaker": "Tom",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Und was wirst du werden?",
+              "en": "And what will you become?",
+              "highlight": [
+                "wirst",
+                "werden"
+              ]
+            },
+            {
+              "speaker": "Anna",
+              "voice": "female",
+              "avatar": "woman",
+              "de": "Ich werde Lehrerin werden. Und du?",
+              "en": "I'm going to become a teacher. And you?",
+              "highlight": [
+                "werde",
+                "werden"
+              ]
+            },
+            {
+              "speaker": "Tom",
+              "voice": "male",
+              "avatar": "man",
+              "de": "Ich mache eine Ausbildung. Ich werde Krankenpfleger.",
+              "en": "I'm doing a training course. I'm becoming a nurse.",
+              "highlight": [
+                "werde"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-15",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich werde dich morgen anrufen.",
+      "expected": [
+        "Ich werde dich morgen anrufen."
+      ],
+      "wrong_answers": [
+        "Ich werde dich morgen an rufen."
+      ],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-16",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Du wirst Deutsch lernen.",
+      "expected": [
+        "Du wirst Deutsch lernen."
+      ],
+      "wrong_answers": [
+        "Du wirdst Deutsch lernen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-17",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Morgen wird es regnen.",
+      "expected": [
+        "Morgen wird es regnen."
+      ],
+      "wrong_answers": [
+        "Morgen will es regnen."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-18",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich werde Arzt werden.",
+      "expected": [
+        "Ich werde Arzt werden."
+      ],
+      "wrong_answers": [
+        "Ich werde Arzt worden."
+      ],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-19",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question about your weekend.",
+      "prompt_de": "Was wirst du am Wochenende machen?",
+      "expected": [
+        "Ich werde meine Oma besuchen.",
+        "Ich werde lange schlafen.",
+        "Ich werde Sport machen.",
+        "Ich besuche meine Freunde.",
+        "Ich werde zu Hause bleiben."
+      ],
+      "wrong_answers": [
+        "Ich werde meine Oma besuche.",
+        "Ich werde besuchen meine Oma."
+      ],
+      "accept_rule": "A plan with Ich werde ... + infinitive at the end, or the present tense (Ich besuche ...).",
+      "hint_en": "Ich werde ... and the infinitive at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-20",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Answer the question: say one thing you will do next year.",
+      "prompt_de": "Was wirst du nächstes Jahr machen?",
+      "expected": [
+        "Nächstes Jahr werde ich mehr Sport machen.",
+        "Ich werde nächstes Jahr nach Spanien fahren.",
+        "Nächstes Jahr werde ich eine Ausbildung machen.",
+        "Ich werde mehr Deutsch lernen."
+      ],
+      "wrong_answers": [
+        "Nächstes Jahr ich werde mehr Sport machen.",
+        "Ich werde mehr Sport machen nächstes Jahr."
+      ],
+      "accept_rule": "A plan for next year with a form of werden in position 2 and the infinitive at the end, or the present tense (Nächstes Jahr mache ich ...).",
+      "hint_en": "After Nächstes Jahr the helper comes next.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-21",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I will help you. (to a friend)",
+      "expected": [
+        "Ich werde dir helfen."
+      ],
+      "wrong_answers": [
+        "Ich will dir helfen.",
+        "Ich werde helfen dir."
+      ],
+      "hint_en": "werden, not wollen; helfen takes dir.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-22",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say what Tom will do in the summer. Start with \"Im Sommer wird Tom ...\".",
+      "expected": [
+        "Im Sommer wird Tom nach Spanien fliegen, viel lesen und fotografieren."
+      ],
+      "wrong_answers": [
+        "Im Sommer Tom wird nach Spanien fliegen, viel lesen und fotografieren.",
+        "Im Sommer wird Tom fliegen nach Spanien, lesen und fotografieren."
+      ],
+      "accept_rule": "Tom wird + three infinitives at the end of their parts: fliegen (to Spain), lesen, fotografieren.",
+      "hint_en": "One wird, then the infinitives.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {
+              "picture": "airplane",
+              "label_de": null
+            },
+            {
+              "picture": "open_book",
+              "label_de": null
+            },
+            {
+              "picture": "camera",
+              "label_de": null
+            }
+          ],
+          "caption_en": "Tom's plans for the summer"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-23",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "A colleague asks about your plans after the German course. Say that you will do a training course and then work in Munich.",
+      "prompt_de": "Was wirst du nach dem Kurs machen?",
+      "expected": [
+        "Ich werde eine Ausbildung machen und dann in München arbeiten.",
+        "Ich werde eine Ausbildung machen. Dann werde ich in München arbeiten."
+      ],
+      "wrong_answers": [
+        "Ich werde machen eine Ausbildung und dann in München arbeiten.",
+        "Ich will eine Ausbildung machen und dann in München arbeite."
+      ],
+      "accept_rule": "Both plans with werde in position 2 and the infinitives machen and arbeiten at the end, or in the present tense (Ich mache ... und arbeite dann ...).",
+      "hint_en": "Ich werde ... machen, dann ... arbeiten.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-24",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: werde / ich / am Samstag / besuchen / meine Oma",
+      "expected": [
+        "Ich werde am Samstag meine Oma besuchen.",
+        "Am Samstag werde ich meine Oma besuchen.",
+        "Ich werde meine Oma am Samstag besuchen.",
+        "Meine Oma werde ich am Samstag besuchen."
+      ],
+      "wrong_answers": [
+        "Ich werde besuchen am Samstag meine Oma.",
+        "Am Samstag ich werde meine Oma besuchen."
+      ],
+      "hint_en": "werde in position 2, besuchen at the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-futur-01-25",
+      "lesson_id": "A2-futur-01",
+      "skill_id": "grammar.future_werden",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order to make a question: du / wirst / was / morgen / machen",
+      "expected": [
+        "Was wirst du morgen machen?"
+      ],
+      "wrong_answers": [
+        "Was du wirst morgen machen?",
+        "Was wirst du machen morgen?"
+      ],
+      "hint_en": "Question word, wirst, du, the infinitive last.",
+      "difficulty": 2
+    }
+  ]
+}

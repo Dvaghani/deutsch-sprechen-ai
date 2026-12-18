@@ -1,0 +1,55 @@
+skill_id: grammar.messages_register
+kind: grammar
+level: A2
+order: 600
+topic: Kontakte
+title: 'Messages and register: du or Sie, greeting, reason, request, closing'
+rule_en: 'A short message, email or voice message has a fixed shape: greeting, news or reason, request,
+  next step and closing. Choose the register first and keep it consistent: du, dein, dir with friends
+  and family; Sie, Ihr, Ihnen (always capitalised) with people you address as Herr or Frau. Do not mix a
+  formal Herr/Frau greeting with du. Informal greetings: Liebe Anna, / Lieber Tom, / Hallo Tom,; formal:
+  Sehr geehrte Frau Müller, / Sehr geehrter Herr Weber, / Guten Tag, Frau Müller,. Liebe and geehrte go
+  with a woman, lieber and geehrter with a man. After the greeting comma the text continues in lowercase
+  unless the next word needs a capital (a noun, a name, Sie). Give a complete reason with weil + the
+  conjugated verb at the end (weil ich arbeiten muss) or denn + main-clause order (denn ich muss
+  arbeiten). Make a request with Könnten Sie ...? (formal) or Kannst du ...? (informal), the second verb
+  at the end; könnten with umlaut is polite, konnten without umlaut is past tense. Standard closings such
+  as Viele Grüße, Liebe Grüße or Mit freundlichen Grüßen have no comma after them; the name follows on
+  the next line. A voice message: Guten Tag, hier ist + name / Ich rufe an, weil ... / Könnten Sie mich
+  bitte zurückrufen? / Vielen Dank und auf Wiederhören!'
+examples:
+- de: Sehr geehrte Frau Müller, vielen Dank für Ihre E-Mail.
+  en: Dear Ms Müller, thank you very much for your email.
+  highlight:
+  - geehrte
+  - Ihre
+- de: Ich kann nicht kommen, weil ich arbeiten muss.
+  en: I can't come because I have to work.
+  highlight:
+  - muss
+- de: Könnten Sie mir einen neuen Termin geben?
+  en: Could you give me a new appointment?
+  highlight:
+  - Könnten
+  - mir
+- de: Lieber Tom, danke für deine Nachricht.
+  en: Dear Tom, thanks for your message.
+  highlight:
+  - Lieber
+  - deine
+prerequisites:
+- grammar.weil_dass
+- grammar.polite_konjunktiv
+common_errors:
+- wrong: Sehr geehrte Frau Müller, kannst du mir helfen?
+  right: Sehr geehrte Frau Müller, könnten Sie mir helfen?
+  note_en: A formal greeting with Frau or Herr goes with Sie, not du; keep one register.
+- wrong: Sehr geehrte Herr Weber,
+  right: Sehr geehrter Herr Weber,
+  note_en: For a man the greeting takes the -er ending (geehrter, lieber).
+- wrong: Ich kann nicht kommen, weil ich muss arbeiten.
+  right: Ich kann nicht kommen, weil ich arbeiten muss.
+  note_en: After weil the conjugated verb goes to the end of the clause.
+- wrong: Vielen Dank für deine E-Mail, Frau Müller.
+  right: Vielen Dank für Ihre E-Mail, Frau Müller.
+  note_en: When you say Sie to someone, the possessive is Ihr (Ihre E-Mail), not dein.

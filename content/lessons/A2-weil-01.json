@@ -1,0 +1,824 @@
+{
+  "lesson": {
+    "lesson_id": "A2-weil-01",
+    "skill_ids": ["grammar.weil_dass"],
+    "level": "A2",
+    "goal": "Give reasons with weil and say what you know or think with dass",
+    "slides": [
+      {
+        "title": "weil gives a reason",
+        "explanation_en": "weil means because. It starts a subordinate clause: write a comma before it, and the conjugated verb moves to the very end of the clause. The main clause before the comma keeps its normal order.",
+        "examples": [
+          {"de": "Ich lerne Deutsch, weil ich in Berlin arbeite.", "en": "I am learning German because I work in Berlin.", "highlight": ["weil", "arbeite"]},
+          {"de": "Ich lerne, weil ich Deutsch brauche.", "en": "I study because I need German.", "highlight": ["weil", "brauche"]}
+        ],
+        "say_it": "Ich lerne, weil ich Deutsch brauche.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Ich", "role": "subject"},
+              {"text": "lerne,", "role": "verb"},
+              {"text": "weil", "role": "conjunction"},
+              {"text": "ich", "role": "subject"},
+              {"text": "Deutsch", "role": "object"},
+              {"text": "brauche", "role": "verb"}
+            ],
+            "highlight_position": 6,
+            "caption_en": "After weil the conjugated verb brauche goes to the end."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Today you'll learn to give reasons. The German word for because does something special to the sentence.",
+              "cue": {"target": "title"}
+            },
+            {
+              "say": "Listen to the first example. {de:Ich lerne Deutsch, weil ich in Berlin arbeite.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The second part starts with the word for because. It is a side clause, and its verb waits until the very end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here's another one. Listen for the verb at the end. {de:Ich lerne, weil ich Deutsch brauche.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "When you write it, put a comma before the word for because. Now say it yourself. {de:Ich lerne, weil ich Deutsch brauche.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I study because I need German?",
+              "expected": ["Ich lerne, weil ich Deutsch brauche.", "Weil ich Deutsch brauche, lerne ich."],
+              "hint_en": "Put the verb for to need at the end."
+            },
+            {
+              "question": "How do you say: I am learning German because I work in Berlin?",
+              "expected": ["Ich lerne Deutsch, weil ich in Berlin arbeite.", "Weil ich in Berlin arbeite, lerne ich Deutsch."],
+              "hint_en": "The verb for to work goes last."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Answering Warum?",
+        "explanation_en": "Warum? (why?) asks for a reason. In conversation you can answer with the weil clause alone: Weil ich krank bin. Every verb waits at the end: ich bin krank becomes weil ich krank bin. In writing, use the full sentence with a main clause.",
+        "examples": [
+          {"de": "Warum kommst du nicht?", "en": "Why aren't you coming?", "highlight": ["Warum"]},
+          {"de": "Weil ich krank bin.", "en": "Because I am ill.", "highlight": ["Weil", "bin"]},
+          {"de": "Sie kommt heute nicht, weil sie keine Zeit hat.", "en": "She isn't coming today because she has no time.", "highlight": ["weil", "hat"]}
+        ],
+        "say_it": "Weil ich krank bin.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Ich bin krank.",
+            "after": "Ich bleibe zu Hause, weil ich krank bin.",
+            "label_en": "after weil, bin moves to the end"
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "In speech, Weil ... on its own is a natural short answer to Warum? In a message, write the whole sentence."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The question word for why asks for a reason. Listen. {de:Warum kommst du nicht?}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "In conversation you can answer with just the reason. {de:Weil ich krank bin.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "Watch the sentence change. The verb for to be leaves position two and goes to the end. {de:Ich bin krank. Ich bleibe zu Hause, weil ich krank bin.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "The same happens with every verb. {de:Sie kommt heute nicht, weil sie keine Zeit hat.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "That short answer is fine when you speak. In a message, write the full sentence.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this answer aloud. {de:Weil ich krank bin.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "A friend asks why you aren't coming. Answer: Because I am ill.",
+              "expected": ["Weil ich krank bin.", "Ich komme nicht, weil ich krank bin."],
+              "hint_en": "The verb for to be goes last."
+            },
+            {
+              "question": "How do you say: She isn't coming today because she has no time?",
+              "expected": ["Sie kommt heute nicht, weil sie keine Zeit hat.", "Weil sie keine Zeit hat, kommt sie heute nicht."],
+              "hint_en": "The verb for to have goes to the end of the reason."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Two verbs in a weil clause",
+        "explanation_en": "With a modal verb or the Perfekt the clause has two verbs. The conjugated verb goes last, after the infinitive or the participle: weil ich arbeiten muss, weil er lange gearbeitet hat. A separable verb stays in one piece at the end: weil der Zug erst um neun ankommt.",
+        "examples": [
+          {"de": "Ich kann nicht kommen, weil ich arbeiten muss.", "en": "I can't come because I have to work.", "highlight": ["arbeiten", "muss"]},
+          {"de": "Er schläft, weil er lange gearbeitet hat.", "en": "He is sleeping because he worked for a long time.", "highlight": ["gearbeitet", "hat"]},
+          {"de": "Ich komme später, weil der Zug erst um neun ankommt.", "en": "I'm coming later because the train only arrives at nine.", "highlight": ["ankommt"]}
+        ],
+        "say_it": "Ich kann nicht kommen, weil ich arbeiten muss.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "weil", "role": "conjunction"},
+              {"text": "ich", "role": "subject"},
+              {"text": "morgen", "role": "time"},
+              {"text": "arbeiten", "role": "verb_part"},
+              {"text": "muss", "role": "verb"}
+            ],
+            "highlight_position": 5,
+            "caption_en": "The conjugated verb muss comes last, after the infinitive."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Separable verbs do not split in a weil clause: weil er um sieben aufsteht, not weil er um sieben steht auf."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Some sentences have two verbs, like a modal verb plus an infinitive. In a side clause, the conjugated verb comes last of all.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen. {de:Ich kann nicht kommen, weil ich arbeiten muss.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The past tense works the same way. The helper verb goes after the participle. {de:Er schläft, weil er lange gearbeitet hat.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "A separable verb stays in one piece at the end. {de:Ich komme später, weil der Zug erst um neun ankommt.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "So the prefix never stands alone in this kind of clause. Listen. {de:Er ist müde, weil er um fünf Uhr aufsteht.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Repeat this sentence. {de:Ich kann nicht kommen, weil ich arbeiten muss.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I can't come because I have to work?",
+              "expected": ["Ich kann nicht kommen, weil ich arbeiten muss.", "Weil ich arbeiten muss, kann ich nicht kommen."],
+              "hint_en": "The modal verb goes after the infinitive, at the very end."
+            },
+            {
+              "question": "How do you say: He is sleeping because he worked for a long time?",
+              "expected": ["Er schläft, weil er lange gearbeitet hat.", "Weil er lange gearbeitet hat, schläft er."],
+              "hint_en": "The helper verb comes after the participle."
+            }
+          ]
+        }
+      },
+      {
+        "title": "dass: what you know, think or hope",
+        "explanation_en": "dass means that. It introduces content: what you know, think, hope or say. Typical openers are Ich weiß, dass ... Ich glaube, dass ... Ich hoffe, dass ... It works like weil: a comma, then the verb at the end. Do not confuse dass (that, a conjunction) with das (the, this).",
+        "examples": [
+          {"de": "Ich weiß, dass er heute kommt.", "en": "I know that he is coming today.", "highlight": ["dass", "kommt"]},
+          {"de": "Ich glaube, dass der Termin morgen ist.", "en": "I think that the appointment is tomorrow.", "highlight": ["dass", "ist"]},
+          {"de": "Ich hoffe, dass du bald wieder gesund bist.", "en": "I hope that you are well again soon.", "highlight": ["dass", "bist"]}
+        ],
+        "say_it": "Ich hoffe, dass du bald wieder gesund bist.",
+        "blocks": [
+          {
+            "type": "transform",
+            "before": "Er kommt heute.",
+            "after": "Ich weiß, dass er heute kommt.",
+            "label_en": "after dass, kommt moves to the end"
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "dass with double s joins two clauses. das with one s is an article or means this: Das ist gut."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "The second word in this lesson means that. It introduces what you know, think, hope or say. Watch. {de:Er kommt heute. Ich weiß, dass er heute kommt.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to the example again. {de:Ich weiß, dass er heute kommt.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Here's what someone thinks. {de:Ich glaube, dass der Termin morgen ist.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "And a wish for a friend who is ill. {de:Ich hoffe, dass du bald wieder gesund bist.}",
+              "cue": {"target": "example", "index": 2}
+            },
+            {
+              "say": "Careful with the spelling. The word for that, with a double s, links two clauses. With one s, it is an article or means this. {de:Das ist gut.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say this aloud. {de:Ich hoffe, dass du bald wieder gesund bist.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I know that he is coming today?",
+              "expected": ["Ich weiß, dass er heute kommt."],
+              "hint_en": "Put the verb for to come at the end."
+            },
+            {
+              "question": "How do you say: I think that the appointment is tomorrow?",
+              "expected": ["Ich glaube, dass der Termin morgen ist.", "Ich denke, dass der Termin morgen ist."],
+              "hint_en": "Start with I think, then the clause with the verb last."
+            }
+          ]
+        }
+      },
+      {
+        "title": "When the reason comes first",
+        "explanation_en": "You can start with the weil clause. The whole clause then counts as position 1, so the main clause starts with its verb: Weil ich müde bin, gehe ich nach Hause. You hear verb, comma, verb.",
+        "examples": [
+          {"de": "Weil ich müde bin, gehe ich nach Hause.", "en": "Because I am tired, I am going home.", "highlight": ["bin", "gehe"]},
+          {"de": "Weil es regnet, nehmen wir den Bus.", "en": "Because it is raining, we are taking the bus.", "highlight": ["regnet", "nehmen"]}
+        ],
+        "say_it": "Weil ich müde bin, gehe ich nach Hause.",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Weil ich müde bin,", "role": "other"},
+              {"text": "gehe", "role": "verb"},
+              {"text": "ich", "role": "subject"},
+              {"text": "nach Hause", "role": "place"}
+            ],
+            "highlight_position": 2,
+            "caption_en": "The whole weil clause is position 1, so gehe is position 2."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Weil ich müde bin, ich gehe nach Hause.", "en": null},
+            "right": {"de": "Weil ich müde bin, gehe ich nach Hause.", "en": "Because I am tired, I am going home."},
+            "note_en": "After the weil clause the verb comes first, then the subject."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "You can also put the reason first. Then the whole side clause counts as the first position.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "So the main verb comes right after the comma. Listen. {de:Weil ich müde bin, gehe ich nach Hause.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "You hear two verbs side by side, one before the comma and one after it. {de:Weil es regnet, nehmen wir den Bus.}",
+              "cue": {"target": "example", "index": 1}
+            },
+            {
+              "say": "A very common mistake is to put the subject right after the comma. The verb has to come first there.",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Say the correct sentence aloud. {de:Weil ich müde bin, gehe ich nach Hause.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "Start with the reason. How do you say: Because I am tired, I am going home?",
+              "expected": ["Weil ich müde bin, gehe ich nach Hause."],
+              "hint_en": "Verb, comma, verb."
+            },
+            {
+              "question": "Start with the reason. How do you say: Because it is raining, we are taking the bus?",
+              "expected": ["Weil es regnet, nehmen wir den Bus."],
+              "hint_en": "After the comma the verb comes before the subject."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Moving an appointment",
+        "explanation_en": "Mister Brandt calls a doctor's practice because he cannot come to his appointment. Listen for weil and dass and for the verb at the end of each clause.",
+        "examples": [
+          {"de": "Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss.", "en": "I have an appointment tomorrow, but I can't come because I have to work.", "highlight": ["weil", "muss"]}
+        ],
+        "say_it": "Das geht leider nicht, weil ich arbeiten muss.",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "On the phone with the practice",
+            "lines": [
+              {"speaker": "Frau Klein", "voice": "female", "avatar": "woman_health_worker", "de": "Praxis Weber, guten Morgen.", "en": "Weber practice, good morning.", "highlight": []},
+              {"speaker": "Herr Brandt", "voice": "male", "avatar": "man_office_worker", "de": "Guten Morgen, hier ist Brandt. Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss.", "en": "Good morning, this is Brandt. I have an appointment tomorrow, but I can't come because I have to work.", "highlight": ["weil", "muss"]},
+              {"speaker": "Frau Klein", "voice": "female", "avatar": "woman_health_worker", "de": "Kein Problem. Können Sie am Donnerstag um vierzehn Uhr kommen?", "en": "No problem. Can you come on Thursday at two p.m.?", "highlight": []},
+              {"speaker": "Herr Brandt", "voice": "male", "avatar": "man_office_worker", "de": "Das geht leider nicht, weil ich am Donnerstag bis fünfzehn Uhr arbeite.", "en": "Unfortunately that doesn't work, because I work until three p.m. on Thursday.", "highlight": ["weil", "arbeite"]},
+              {"speaker": "Frau Klein", "voice": "female", "avatar": "woman_health_worker", "de": "Dann vielleicht am Freitag um neun Uhr?", "en": "Then maybe on Friday at nine?", "highlight": []},
+              {"speaker": "Herr Brandt", "voice": "male", "avatar": "man_office_worker", "de": "Ja, das passt. Ich weiß, dass Sie viel zu tun haben. Vielen Dank!", "en": "Yes, that suits me. I know that you are very busy. Thank you very much!", "highlight": ["dass", "haben"]},
+              {"speaker": "Frau Klein", "voice": "female", "avatar": "woman_health_worker", "de": "Gern. Bis Freitag!", "en": "You're welcome. See you on Friday!", "highlight": []}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Now let's hear these clauses in a real phone call. A man calls a doctor's practice to move his appointment.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Here is his problem. Listen for the verb at the very end. {de:Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "The receptionist offers Thursday, but he works that day. Listen to his answer. {de:Das geht leider nicht, weil ich am Donnerstag bis fünfzehn Uhr arbeite.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "At the end he is polite and uses the word for that. {de:Ich weiß, dass Sie viel zu tun haben.}",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "This sentence is useful whenever you have to say no politely. Repeat it. {de:Das geht leider nicht, weil ich arbeiten muss.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: Unfortunately that doesn't work, because I have to work?",
+              "expected": ["Das geht leider nicht, weil ich arbeiten muss.", "Leider geht das nicht, weil ich arbeiten muss."],
+              "hint_en": "The modal verb is the last word."
+            }
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: the verb left in position 2 after weil, the modal verb before the infinitive, and das instead of dass.",
+        "examples": [
+          {"de": "Ich bleibe zu Hause, weil ich krank bin.", "en": "I am staying at home because I am ill.", "highlight": ["weil", "bin"]}
+        ],
+        "say_it": "Ich bleibe zu Hause, weil ich krank bin.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich bleibe zu Hause, weil ich bin krank.", "en": null},
+            "right": {"de": "Ich bleibe zu Hause, weil ich krank bin.", "en": "I am staying at home because I am ill."},
+            "note_en": "In a weil clause the conjugated verb goes to the end."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich kann nicht kommen, weil ich muss arbeiten.", "en": null},
+            "right": {"de": "Ich kann nicht kommen, weil ich arbeiten muss.", "en": "I can't come because I have to work."},
+            "note_en": "With two verbs the conjugated verb comes last."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich weiß, das er heute kommt.", "en": null},
+            "right": {"de": "Ich weiß, dass er heute kommt.", "en": "I know that he is coming today."},
+            "note_en": "The word that starts the clause is dass with double s."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {
+              "say": "Before the exercises, watch out for three traps. First, after the word for because, the verb does not stay in position two. It goes to the end.",
+              "cue": {"target": "block", "index": 0}
+            },
+            {
+              "say": "Listen to the right order. {de:Ich bleibe zu Hause, weil ich krank bin.}",
+              "cue": {"target": "example", "index": 0}
+            },
+            {
+              "say": "Second, with two verbs, the conjugated one is the very last word. {de:Ich kann nicht kommen, weil ich arbeiten muss.}",
+              "cue": {"target": "block", "index": 1}
+            },
+            {
+              "say": "Third, when you write, the word for that has a double s. You can't hear it, but you can see it.",
+              "cue": {"target": "block", "index": 2}
+            },
+            {
+              "say": "Say this sentence aloud. {de:Ich bleibe zu Hause, weil ich krank bin.}",
+              "cue": {"target": "say_it"}
+            }
+          ],
+          "checks": [
+            {
+              "question": "How do you say: I am staying at home because I am ill?",
+              "expected": ["Ich bleibe zu Hause, weil ich krank bin.", "Weil ich krank bin, bleibe ich zu Hause."],
+              "hint_en": "The verb for to be is the last word."
+            },
+            {
+              "question": "How do you say: I hope that you have time?",
+              "expected": ["Ich hoffe, dass du Zeit hast.", "Ich hoffe, dass Sie Zeit haben."],
+              "hint_en": "The verb for to have goes last."
+            }
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "weil (because) gives a reason; dass (that) gives what you know, think, hope or say",
+      "Comma before weil and dass; the conjugated verb goes to the end of the clause: weil ich krank bin",
+      "Two verbs: the conjugated verb comes last: weil ich arbeiten muss, dass er gearbeitet hat",
+      "Reason first: verb, comma, verb: Weil ich müde bin, gehe ich nach Hause",
+      "dass (conjunction) is not das (article, this)"
+    ],
+    "vocab": [
+      {"de": "weil", "en": "because", "audio": true},
+      {"de": "dass", "en": "that (conjunction)", "audio": true},
+      {"de": "warum", "en": "why", "audio": true, "picture": "thinking_face"},
+      {"de": "der Grund", "en": "reason", "audio": true},
+      {"de": "wissen, hat gewusst", "en": "to know (a fact)", "audio": true, "picture": "light_bulb"},
+      {"de": "glauben, hat geglaubt", "en": "to believe, to think", "audio": true},
+      {"de": "denken, hat gedacht", "en": "to think", "audio": true},
+      {"de": "hoffen, hat gehofft", "en": "to hope", "audio": true},
+      {"de": "brauchen, hat gebraucht", "en": "to need", "audio": true},
+      {"de": "krank", "en": "ill, sick", "audio": true, "picture": "face_with_thermometer"},
+      {"de": "gesund", "en": "healthy, well", "audio": true},
+      {"de": "müde", "en": "tired", "audio": true, "picture": "tired_face"},
+      {"de": "die Zeit", "en": "time", "audio": true, "picture": "hourglass_not_done"},
+      {"de": "der Termin", "en": "appointment", "audio": true, "picture": "spiral_calendar"},
+      {"de": "die Praxis", "en": "(doctor's) practice", "audio": true, "picture": "hospital"},
+      {"de": "der Zug", "en": "train", "audio": true, "picture": "train"},
+      {"de": "der Bus", "en": "bus", "audio": true, "picture": "bus"},
+      {"de": "die Verspätung", "en": "delay", "audio": true, "picture": "hourglass_done"},
+      {"de": "ankommen, ist angekommen", "en": "to arrive", "audio": true},
+      {"de": "regnen, hat geregnet", "en": "to rain", "audio": true, "picture": "cloud_with_rain"},
+      {"de": "bleiben, ist geblieben", "en": "to stay", "audio": true},
+      {"de": "zu Hause", "en": "at home", "audio": true, "picture": "house"},
+      {"de": "nach Hause", "en": "home (direction)", "audio": true},
+      {"de": "leider", "en": "unfortunately", "audio": true},
+      {"de": "später", "en": "later", "audio": true},
+      {"de": "bald", "en": "soon", "audio": true},
+      {"de": "lange", "en": "for a long time", "audio": true},
+      {"de": "Das passt.", "en": "That suits me.", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-weil-01-01",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with weil or dass.",
+      "prompt_de": "Ich lerne Deutsch, ___ ich in Wien arbeite.",
+      "expected": ["Ich lerne Deutsch, weil ich in Wien arbeite."],
+      "wrong_answers": ["Ich lerne Deutsch, dass ich in Wien arbeite."],
+      "hint_en": "The second part is a reason.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-02",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with das or dass.",
+      "prompt_de": "Ich weiß, ___ du heute keine Zeit hast.",
+      "expected": ["Ich weiß, dass du heute keine Zeit hast."],
+      "wrong_answers": ["Ich weiß, das du heute keine Zeit hast."],
+      "hint_en": "The word that starts a clause has a double s.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-03",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of sein.",
+      "prompt_de": "Ich komme heute nicht, weil ich krank ___.",
+      "expected": ["Ich komme heute nicht, weil ich krank bin."],
+      "wrong_answers": ["Ich komme heute nicht, weil ich bin krank."],
+      "hint_en": "ich goes with bin, and it stays at the end.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-04",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of müssen.",
+      "prompt_de": "Sie kommt später, weil sie noch arbeiten ___.",
+      "expected": ["Sie kommt später, weil sie noch arbeiten muss."],
+      "wrong_answers": ["Sie kommt später, weil sie muss noch arbeiten."],
+      "hint_en": "The modal verb is the last word of the weil clause.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-05",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of nehmen.",
+      "prompt_de": "Weil es regnet, ___ wir den Bus.",
+      "expected": ["Weil es regnet, nehmen wir den Bus."],
+      "wrong_answers": ["Weil es regnet, wir nehmen den Bus."],
+      "hint_en": "After the weil clause the verb comes first.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-06",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich gehe nach Hause, weil ich bin müde.", "Ich gehe nach Hause, weil ich müde bin.", "Ich gehe nach Hause, weil müde ich bin."],
+      "expected": ["Ich gehe nach Hause, weil ich müde bin."],
+      "wrong_answers": ["Ich gehe nach Hause, weil ich bin müde."],
+      "hint_en": "The verb goes to the end of the weil clause.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-07",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right ending.",
+      "prompt_de": "Ich kann nicht kommen, ...",
+      "choices": ["weil ich muss arbeiten.", "weil ich arbeiten muss.", "weil muss ich arbeiten."],
+      "expected": ["weil ich arbeiten muss."],
+      "wrong_answers": ["weil ich muss arbeiten."],
+      "hint_en": "The modal verb comes after the infinitive.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-08",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Choose the right word.",
+      "prompt_de": "Ich hoffe, ___ du bald wieder gesund bist.",
+      "choices": ["dass", "das", "weil"],
+      "expected": ["dass"],
+      "wrong_answers": ["das"],
+      "hint_en": "It introduces what you hope.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-09",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I am staying at home because I am ill.",
+      "expected": ["Ich bleibe zu Hause, weil ich krank bin.", "Weil ich krank bin, bleibe ich zu Hause."],
+      "wrong_answers": ["Ich bleibe zu Hause, weil ich bin krank."],
+      "hint_en": "The verb for to be goes last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-10",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: I know that the appointment is tomorrow.",
+      "expected": ["Ich weiß, dass der Termin morgen ist."],
+      "wrong_answers": ["Ich weiß, dass der Termin ist morgen.", "Ich weiß, das der Termin morgen ist."],
+      "hint_en": "dass sends ist to the end.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-11",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate, starting with the reason: Because I am tired, I am going home.",
+      "expected": ["Weil ich müde bin, gehe ich nach Hause."],
+      "wrong_answers": ["Weil ich müde bin, ich gehe nach Hause.", "Weil ich bin müde, gehe ich nach Hause."],
+      "hint_en": "Verb, comma, verb.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-12",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Complete the sentence Ich lerne Deutsch, ... with these words in order: brauche / weil / für die Arbeit / ich / es",
+      "expected": ["Ich lerne Deutsch, weil ich es für die Arbeit brauche."],
+      "wrong_answers": ["Ich lerne Deutsch, weil ich brauche es für die Arbeit."],
+      "hint_en": "weil first, the verb last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-13",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Complete the sentence Ich glaube, ... with these words in order: kommt / dass / morgen / er",
+      "expected": ["Ich glaube, dass er morgen kommt."],
+      "wrong_answers": ["Ich glaube, dass er kommt morgen.", "Ich glaube, dass kommt er morgen."],
+      "hint_en": "dass first, the verb last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-14",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Ich kann nicht kommen, weil ich arbeiten muss.",
+      "expected": ["Ich kann nicht kommen, weil ich arbeiten muss."],
+      "wrong_answers": ["Ich kann nicht kommen, weil ich muss arbeiten."],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-15",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. Why isn't Anna coming today?",
+      "audio_de": "Anna kommt heute nicht, weil sie krank ist.",
+      "choices": ["Sie ist krank.", "Sie muss arbeiten.", "Sie hat keine Zeit."],
+      "expected": ["Sie ist krank."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-16",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. When does the course start?",
+      "audio_de": "Ich weiß, dass der Kurs um neun Uhr beginnt.",
+      "choices": ["um neun Uhr", "um zehn Uhr", "um acht Uhr"],
+      "expected": ["um neun Uhr"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-17",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. Why is Tom coming later?",
+      "choices": ["Der Zug hat Verspätung.", "Er ist krank.", "Er muss arbeiten."],
+      "expected": ["Der Zug hat Verspätung."],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "Where are you?",
+          "lines": [
+            {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Hallo Tom, wo bist du?", "en": "Hi Tom, where are you?", "highlight": []},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Ich bin noch im Zug. Ich komme später, weil der Zug Verspätung hat.", "en": "I'm still on the train. I'm coming later because the train is delayed.", "highlight": ["weil", "hat"]},
+            {"speaker": "Lisa", "voice": "female", "avatar": "woman", "de": "Kein Problem. Ich glaube, dass die anderen auch später kommen.", "en": "No problem. I think the others are coming later too.", "highlight": ["dass", "kommen"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Gut. Bis gleich!", "en": "Good. See you soon!", "highlight": []}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-18",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich lerne Deutsch, weil ich in Berlin arbeite.",
+      "expected": ["Ich lerne Deutsch, weil ich in Berlin arbeite."],
+      "wrong_answers": ["Ich lerne Deutsch, weil ich arbeite in Berlin."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-19",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Ich glaube, dass er heute keine Zeit hat.",
+      "expected": ["Ich glaube, dass er heute keine Zeit hat."],
+      "wrong_answers": ["Ich glaube, dass er hat heute keine Zeit."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-20",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Weil es regnet, nehmen wir den Bus.",
+      "expected": ["Weil es regnet, nehmen wir den Bus."],
+      "wrong_answers": ["Weil es regnet, wir nehmen den Bus."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-21",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: I can't come because I have to work.",
+      "expected": ["Ich kann nicht kommen, weil ich arbeiten muss.", "Weil ich arbeiten muss, kann ich nicht kommen."],
+      "wrong_answers": ["Ich kann nicht kommen, weil ich muss arbeiten."],
+      "hint_en": "The modal verb is the last word.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-22",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say why you are learning German. Use weil.",
+      "prompt_de": "Warum lernst du Deutsch?",
+      "expected": ["Ich lerne Deutsch, weil ich in Deutschland arbeite.", "Weil ich in Deutschland wohne.", "Ich lerne Deutsch, weil ich es für die Arbeit brauche.", "Weil meine Familie Deutsch spricht."],
+      "wrong_answers": ["Weil ich arbeite in Deutschland.", "Ich lerne Deutsch, weil ich brauche es für die Arbeit."],
+      "accept_rule": "Any reason in a weil clause with the conjugated verb at the end; the main clause is optional.",
+      "hint_en": "Weil ich ... and the verb last.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-23",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "A colleague asks why you are so tired. Give a reason in the past with weil.",
+      "prompt_de": "Warum bist du so müde?",
+      "expected": ["Weil ich schlecht geschlafen habe.", "Weil ich lange gearbeitet habe.", "Weil ich wenig geschlafen habe."],
+      "wrong_answers": ["Weil ich habe schlecht geschlafen.", "Weil ich lange habe gearbeitet."],
+      "accept_rule": "A weil clause in the Perfekt with the participle before the final habe or bin.",
+      "hint_en": "Participle first, then habe at the very end.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-24",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "Say why Tom is staying in bed today. Start with \"Tom bleibt heute im Bett, weil ...\".",
+      "expected": ["Tom bleibt heute im Bett, weil er krank ist.", "Tom bleibt heute im Bett, weil er Fieber hat."],
+      "wrong_answers": ["Tom bleibt heute im Bett, weil er ist krank.", "Tom bleibt heute im Bett, weil er hat Fieber."],
+      "accept_rule": "A weil clause giving illness as the reason, with the conjugated verb at the end.",
+      "hint_en": "weil er krank ... and the verb last.",
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "person_in_bed", "label_de": null},
+            {"picture": "face_with_thermometer", "label_de": null}
+          ],
+          "caption_en": "Why is Tom staying in bed?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-weil-01-25",
+      "lesson_id": "A2-weil-01",
+      "skill_id": "grammar.weil_dass",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You call a doctor's practice. Say that you have an appointment tomorrow but can't come because you have to work.",
+      "prompt_de": "Praxis Weber, guten Morgen.",
+      "expected": ["Guten Morgen, ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss.", "Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich arbeiten muss."],
+      "wrong_answers": ["Ich habe morgen einen Termin, aber ich kann nicht kommen, weil ich muss arbeiten."],
+      "accept_rule": "Mentions the appointment tomorrow and gives the reason in a weil clause with arbeiten muss at the end.",
+      "hint_en": "weil ich arbeiten muss.",
+      "difficulty": 3
+    }
+  ]
+}

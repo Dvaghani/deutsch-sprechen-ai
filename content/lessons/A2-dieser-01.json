@@ -1,0 +1,694 @@
+{
+  "lesson": {
+    "lesson_id": "A2-dieser-01",
+    "skill_ids": ["grammar.determiners_dieser_welcher"],
+    "level": "A2",
+    "goal": "Point at things, ask which one, what kind and how many while shopping with dieser, welcher, jeder and wie viel",
+    "slides": [
+      {
+        "title": "dieser: this one here",
+        "explanation_en": "dieser means this. It points at one particular thing. Its ending copies the definite article: der becomes dieser, die becomes diese, das becomes dieses, and plural die becomes diese.",
+        "examples": [
+          {"de": "Dieser Pullover ist schön.", "en": "This jumper is nice.", "highlight": ["Dieser"]},
+          {"de": "Diese Jacke ist zu teuer.", "en": "This jacket is too expensive.", "highlight": ["Diese"]},
+          {"de": "Dieses Auto ist neu.", "en": "This car is new.", "highlight": ["Dieses"]},
+          {"de": "Diese Schuhe sind bequem.", "en": "These shoes are comfortable.", "highlight": ["Diese"]}
+        ],
+        "say_it": "Dieser Pullover ist schön.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "nominative",
+            "columns": ["masculine", "feminine", "neuter", "plural"],
+            "rows": ["definite"]
+          },
+          {
+            "type": "callout",
+            "tone": "memory_trick",
+            "text_en": "The ending copies the article: der and dieser, die and diese, das and dieses."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "This word points at one particular thing, like this one here. Its ending copies the article of the noun.", "cue": {"target": "explanation"}},
+            {"say": "{de:Dieser Pullover ist schön.} That means: This jumper is nice.", "cue": {"target": "example", "index": 0}},
+            {"say": "Look at the articles. The masculine article ends in r, and so does the word for this.", "cue": {"target": "block", "index": 0}},
+            {"say": "{de:Diese Jacke ist zu teuer.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Dieses Auto ist neu.}", "cue": {"target": "example", "index": 2}},
+            {"say": "In the plural, it looks like the feminine form. {de:Diese Schuhe sind bequem.}", "cue": {"target": "example", "index": 3}},
+            {"say": "Remember the trick. The ending copies the article.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "How do you say: This car is new?", "expected": ["Dieses Auto ist neu."], "hint_en": "Auto is neuter: das Auto."},
+            {"question": "How do you say: This jacket is too expensive?", "expected": ["Diese Jacke ist zu teuer."]}
+          ]
+        }
+      },
+      {
+        "title": "diesen, diesem: the case changes the ending",
+        "explanation_en": "dieser changes with the case exactly like der. In the accusative only the masculine changes: den becomes diesen. In the dative: dem becomes diesem, der becomes dieser, plural den becomes diesen. Feminine, neuter and plural stay the same in the accusative.",
+        "examples": [
+          {"de": "Ich nehme diesen Pullover.", "en": "I'll take this jumper.", "highlight": ["diesen"]},
+          {"de": "Ich kaufe diese Tasche.", "en": "I'm buying this bag.", "highlight": ["diese"]},
+          {"de": "Ich fahre mit diesem Bus.", "en": "I'm taking this bus.", "highlight": ["diesem"]},
+          {"de": "Wir sprechen mit dieser Verkäuferin.", "en": "We are talking to this shop assistant.", "highlight": ["dieser"]}
+        ],
+        "say_it": "Ich nehme diesen Pullover.",
+        "blocks": [
+          {
+            "type": "article_table",
+            "case": "accusative",
+            "columns": ["masculine", "feminine", "neuter", "plural"],
+            "rows": ["definite"],
+            "highlight_changes_from": "nominative"
+          },
+          {
+            "type": "transform",
+            "before": "Dieser Pullover ist schön.",
+            "after": "Ich nehme diesen Pullover.",
+            "label_en": "Masculine object: dieser becomes diesen"
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "This word changes with the case, exactly like the article.", "cue": {"target": "explanation"}},
+            {"say": "A masculine object changes, just like the article does. {de:Ich nehme diesen Pullover.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Look at the table. Only the masculine article changes in the accusative.", "cue": {"target": "block", "index": 0}},
+            {"say": "Watch the ending change when the jumper becomes the object.", "cue": {"target": "block", "index": 1}},
+            {"say": "Feminine stays the same. {de:Ich kaufe diese Tasche.}", "cue": {"target": "example", "index": 1}},
+            {"say": "After a dative preposition it changes again, like the dative article. {de:Ich fahre mit diesem Bus.}", "cue": {"target": "example", "index": 2}},
+            {"say": "{de:Wir sprechen mit dieser Verkäuferin.}", "cue": {"target": "example", "index": 3}}
+          ],
+          "checks": [
+            {"question": "How do you say: I'll take this jumper?", "expected": ["Ich nehme diesen Pullover."], "hint_en": "Pullover is masculine and the object."}
+          ]
+        }
+      },
+      {
+        "title": "welcher: which one?",
+        "explanation_en": "welcher asks which one, when you choose from things you can see or already know. It has the same endings as der and dieser: welcher, welche, welches, welchen. The answer often uses dieser: Diesen hier.",
+        "examples": [
+          {"de": "Welcher Pullover gefällt dir?", "en": "Which jumper do you like?", "highlight": ["Welcher"]},
+          {"de": "Welche Tasche nimmst du?", "en": "Which bag are you taking?", "highlight": ["Welche"]},
+          {"de": "Welchen Computer kaufen Sie?", "en": "Which computer are you buying?", "highlight": ["Welchen"]},
+          {"de": "Welchen Rucksack nimmst du? Diesen hier.", "en": "Which backpack are you taking? This one here.", "highlight": ["Welchen", "Diesen"]}
+        ],
+        "say_it": "Welchen Computer kaufen Sie?",
+        "blocks": [
+          {
+            "type": "word_order",
+            "tokens": [
+              {"text": "Welchen Computer", "role": "question_word"},
+              {"text": "kaufen", "role": "verb"},
+              {"text": "Sie", "role": "subject"}
+            ],
+            "highlight_position": 1,
+            "caption_en": "welcher and its noun stand together at the start; the verb comes second."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "text_en": "Answer a welcher question with dieser: Welche Tasche? Diese hier."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "To ask which one, use this question word. It takes the same endings as the article.", "cue": {"target": "explanation"}},
+            {"say": "{de:Welcher Pullover gefällt dir?} That means: Which jumper do you like?", "cue": {"target": "example", "index": 0}},
+            {"say": "{de:Welche Tasche nimmst du?}", "cue": {"target": "example", "index": 1}},
+            {"say": "Here the computer is the object, so the masculine ending changes. {de:Welchen Computer kaufen Sie?}", "cue": {"target": "example", "index": 2}},
+            {"say": "The question word and the noun stand together at the start. The verb comes second.", "cue": {"target": "block", "index": 0}},
+            {"say": "Answer with the word for this. {de:Welchen Rucksack nimmst du? Diesen hier.}", "cue": {"target": "example", "index": 3}}
+          ],
+          "checks": [
+            {"question": "How do you ask a friend: Which bag are you taking?", "expected": ["Welche Tasche nimmst du?"]},
+            {"question": "How do you ask a friend: Which jumper do you like?", "expected": ["Welcher Pullover gefällt dir?", "Welchen Pullover magst du?"], "hint_en": "The jumper is the subject of gefallen."}
+          ]
+        }
+      },
+      {
+        "title": "jeder and manche",
+        "explanation_en": "jeder means every or each. It takes the der endings and normally goes with a singular noun: jeder Tag, jede Woche, jedes Kind. As a time expression it is often masculine accusative: jeden Tag, jeden Samstag. manche means some and normally goes with a plural noun: manche Leute.",
+        "examples": [
+          {"de": "Jedes Hemd kostet dreißig Euro.", "en": "Every shirt costs thirty euros.", "highlight": ["Jedes"]},
+          {"de": "Ich gehe jeden Samstag einkaufen.", "en": "I go shopping every Saturday.", "highlight": ["jeden"]},
+          {"de": "Jede Woche kaufe ich ein Buch.", "en": "Every week I buy a book.", "highlight": ["Jede"]},
+          {"de": "Manche Leute kaufen Kleidung nur online.", "en": "Some people only buy clothes online.", "highlight": ["Manche"]}
+        ],
+        "say_it": "Ich gehe jeden Samstag einkaufen.",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich gehe jede Tage einkaufen.", "en": null},
+            "right": {"de": "Ich gehe jeden Tag einkaufen.", "en": "I go shopping every day."},
+            "note_en": "jeder goes with a singular noun. Tag is masculine and a time in the accusative: jeden Tag."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "This word means every or each. It takes the same endings as the article and goes with a singular noun.", "cue": {"target": "explanation"}},
+            {"say": "{de:Jedes Hemd kostet dreißig Euro.}", "cue": {"target": "example", "index": 0}},
+            {"say": "For a time, you often hear the masculine accusative form. {de:Ich gehe jeden Samstag einkaufen.}", "cue": {"target": "example", "index": 1}},
+            {"say": "{de:Jede Woche kaufe ich ein Buch.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Don't use a plural noun after it. Look at the mistake.", "cue": {"target": "block", "index": 0}},
+            {"say": "For some, use another word with a plural noun. {de:Manche Leute kaufen Kleidung nur online.}", "cue": {"target": "example", "index": 3}}
+          ],
+          "checks": [
+            {"question": "How do you say: I go shopping every Saturday?", "expected": ["Ich gehe jeden Samstag einkaufen.", "Jeden Samstag gehe ich einkaufen."], "hint_en": "Samstag is masculine."}
+          ]
+        }
+      },
+      {
+        "title": "wie viel or wie viele?",
+        "explanation_en": "wie viel asks about an amount you cannot count: wie viel Wasser, wie viel Geld, wie viel Zeit. It also asks for a price: Wie viel kostet das? wie viele asks about countable things in the plural: wie viele Bücher, wie viele Kinder.",
+        "examples": [
+          {"de": "Wie viel kostet diese Jacke?", "en": "How much does this jacket cost?", "highlight": ["Wie viel"]},
+          {"de": "Wie viel Wasser trinkst du?", "en": "How much water do you drink?", "highlight": ["Wie viel"]},
+          {"de": "Wie viele Bücher hast du?", "en": "How many books do you have?", "highlight": ["Wie viele"]}
+        ],
+        "say_it": "Wie viel kostet diese Jacke?",
+        "blocks": [
+          {
+            "type": "vocab_grid",
+            "title_en": "Can you count it?",
+            "items": [
+              {"de": "wie viel Geld", "en": "how much money", "picture": "money_bag"},
+              {"de": "wie viel Wasser", "en": "how much water", "picture": "droplet"},
+              {"de": "wie viel Zeit", "en": "how much time", "picture": "hourglass_done"},
+              {"de": "wie viele Bücher", "en": "how many books", "picture": "books"},
+              {"de": "wie viele Äpfel", "en": "how many apples", "picture": "red_apple"},
+              {"de": "wie viele Taschen", "en": "how many bags", "picture": "handbag"}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "There are two questions for how much and how many.", "cue": {"target": "explanation"}},
+            {"say": "For a price, ask like this. {de:Wie viel kostet diese Jacke?}", "cue": {"target": "example", "index": 0}},
+            {"say": "For something you can't count, use the short form. {de:Wie viel Wasser trinkst du?}", "cue": {"target": "example", "index": 1}},
+            {"say": "For things you can count, add an e and use a plural noun. {de:Wie viele Bücher hast du?}", "cue": {"target": "example", "index": 2}},
+            {"say": "Look at the two groups. Money, water and time can't be counted. Books, apples and bags can.", "cue": {"target": "block", "index": 0}}
+          ],
+          "checks": [
+            {"question": "How do you ask a friend: How many books do you have?", "expected": ["Wie viele Bücher hast du?"]},
+            {"question": "How do you ask: How much does this jacket cost?", "expected": ["Wie viel kostet diese Jacke?", "Was kostet diese Jacke?"]}
+          ]
+        }
+      },
+      {
+        "title": "welcher or was für ein?",
+        "explanation_en": "welcher asks which one of several things you can choose from. was für ein asks what kind of thing. Don't translate both as welcher. In was für ein the verb decides the case of ein, not für: Was für einen Computer brauchst du? In the plural there is no ein: Was für Schuhe suchst du?",
+        "examples": [
+          {"de": "Welche Tasche nimmst du? Diese hier.", "en": "Which bag are you taking? This one here.", "highlight": ["Welche"]},
+          {"de": "Was für eine Tasche suchen Sie?", "en": "What kind of bag are you looking for?", "highlight": ["Was für eine"]},
+          {"de": "Was für einen Computer brauchst du? Einen Laptop.", "en": "What kind of computer do you need? A laptop.", "highlight": ["Was für einen"]}
+        ],
+        "say_it": "Was für eine Tasche suchen Sie?",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text_en": "Welche Tasche? Which of these bags. Was für eine Tasche? What kind of bag: big, small, for work."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Was für ein Computer brauchst du?", "en": null},
+            "right": {"de": "Was für einen Computer brauchst du?", "en": "What kind of computer do you need?"},
+            "note_en": "brauchen takes an accusative object, so ein becomes einen. für does not decide the case here."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Be careful. These two questions look similar in English, but they ask different things.", "cue": {"target": "explanation"}},
+            {"say": "The first asks which one, out of the things in front of you. {de:Welche Tasche nimmst du? Diese hier.}", "cue": {"target": "example", "index": 0}},
+            {"say": "The second asks what kind. {de:Was für eine Tasche suchen Sie?}", "cue": {"target": "example", "index": 1}},
+            {"say": "Read the tip to see the difference.", "cue": {"target": "block", "index": 0}},
+            {"say": "The verb decides the case here. {de:Was für einen Computer brauchst du? Einen Laptop.}", "cue": {"target": "example", "index": 2}},
+            {"say": "Here's a typical mistake. The computer is a masculine object, so the small article needs the accusative ending.", "cue": {"target": "block", "index": 1}}
+          ],
+          "checks": [
+            {"question": "Ask politely: What kind of bag are you looking for?", "expected": ["Was für eine Tasche suchen Sie?"], "hint_en": "You ask about the kind, not about one bag on the shelf."}
+          ]
+        }
+      },
+      {
+        "title": "In the clothes shop",
+        "explanation_en": "Listen to Jonas in a clothes shop. He asks what kind, which one and how much, and the shop assistant answers with dieser and jeder.",
+        "examples": [
+          {"de": "Welche Jacken sind im Angebot?", "en": "Which jackets are on sale?", "highlight": ["Welche"]}
+        ],
+        "say_it": "Kann ich diese Jacke anprobieren?",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "title_en": "Buying a jacket",
+            "lines": [
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Guten Tag! Kann ich Ihnen helfen?", "en": "Hello! Can I help you?", "highlight": []},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Ja, ich suche eine Jacke.", "en": "Yes, I'm looking for a jacket.", "highlight": []},
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Was für eine Jacke suchen Sie?", "en": "What kind of jacket are you looking for?", "highlight": ["Was für eine"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Eine Jacke für den Winter. Wie viel kostet diese Jacke hier?", "en": "A jacket for the winter. How much does this jacket here cost?", "highlight": ["Wie viel", "diese"]},
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Diese Jacke kostet neunzig Euro.", "en": "This jacket costs ninety euros.", "highlight": ["Diese"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Das ist zu teuer. Welche Jacken sind im Angebot?", "en": "That's too expensive. Which jackets are on sale?", "highlight": ["Welche"]},
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Diese hier. Jede Jacke kostet nur fünfzig Euro.", "en": "These here. Every jacket costs only fifty euros.", "highlight": ["Diese", "Jede"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Super! Kann ich diese Jacke anprobieren?", "en": "Great! Can I try on this jacket?", "highlight": ["diese"]},
+              {"speaker": "Verkäuferin", "voice": "female", "avatar": "woman", "de": "Natürlich. Welche Größe haben Sie?", "en": "Of course. What size are you?", "highlight": ["Welche"]},
+              {"speaker": "Jonas", "voice": "male", "avatar": "man", "de": "Größe achtundvierzig.", "en": "Size forty-eight.", "highlight": []}
+            ]
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Listen to Jonas in a clothes shop. He's looking for a jacket for the winter.", "cue": {"target": "block", "index": 0}},
+            {"say": "The first jacket is too expensive, so he asks this. {de:Welche Jacken sind im Angebot?}", "cue": {"target": "example", "index": 0}},
+            {"say": "Then he wants to try one on. Say it with me. {de:Kann ich diese Jacke anprobieren?}", "cue": {"target": "say_it"}},
+            {"say": "Notice how the shop assistant asks what kind of jacket he wants, and how she points with the word for this.", "cue": {"target": "explanation"}}
+          ],
+          "checks": [
+            {"question": "How do you ask: Which jackets are on sale?", "expected": ["Welche Jacken sind im Angebot?"]}
+          ]
+        }
+      },
+      {
+        "title": "Typical mistakes",
+        "explanation_en": "These are the mistakes learners make most often: forgetting the accusative ending of dieser and welcher, and using wie viele for things you cannot count.",
+        "examples": [
+          {"de": "Ich gehe jeden Tag einkaufen.", "en": "I go shopping every day.", "highlight": ["jeden"]}
+        ],
+        "say_it": "Welchen Computer kaufen Sie?",
+        "blocks": [
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Ich nehme dieser Pullover.", "en": null},
+            "right": {"de": "Ich nehme diesen Pullover.", "en": "I'll take this jumper."},
+            "note_en": "Pullover is masculine and the object, so dieser becomes diesen, like der becomes den."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Welcher Computer kaufen Sie?", "en": null},
+            "right": {"de": "Welchen Computer kaufen Sie?", "en": "Which computer are you buying?"},
+            "note_en": "Computer is the object of kaufen: masculine accusative welchen."
+          },
+          {
+            "type": "contrast_pair",
+            "wrong": {"de": "Wie viele Wasser trinkst du?", "en": null},
+            "right": {"de": "Wie viel Wasser trinkst du?", "en": "How much water do you drink?"},
+            "note_en": "You cannot count water, so ask with wie viel."
+          }
+        ],
+        "narration": {
+          "steps": [
+            {"say": "Here are the typical mistakes. A masculine object needs the accusative ending. {de:Ich nehme diesen Pullover.}", "cue": {"target": "block", "index": 0}},
+            {"say": "The same is true for the question word. {de:Welchen Computer kaufen Sie?}", "cue": {"target": "block", "index": 1}},
+            {"say": "You can't count water, so use the short question. {de:Wie viel Wasser trinkst du?}", "cue": {"target": "block", "index": 2}},
+            {"say": "And every day takes a singular noun. {de:Ich gehe jeden Tag einkaufen.}", "cue": {"target": "example", "index": 0}},
+            {"say": "Say it with me. {de:Welchen Computer kaufen Sie?}", "cue": {"target": "say_it"}}
+          ],
+          "checks": [
+            {"question": "Ask politely: Which computer are you buying?", "expected": ["Welchen Computer kaufen Sie?"], "hint_en": "Masculine accusative."}
+          ]
+        }
+      }
+    ],
+    "key_points": [
+      "dieser, welcher and jeder take the endings of der: dieser, diesen, diesem; diese; dieses",
+      "welcher asks which one; was für ein asks what kind (the verb decides the case of ein)",
+      "jeder + singular noun (jeden Tag, jede Woche); manche + plural noun (manche Leute)",
+      "wie viel + something you cannot count or a price; wie viele + a countable plural"
+    ],
+    "vocab": [
+      {"de": "dieser", "en": "this", "audio": true},
+      {"de": "welcher", "en": "which", "audio": true},
+      {"de": "jeder", "en": "every, each", "audio": true},
+      {"de": "manche", "en": "some (plural)", "audio": true},
+      {"de": "wie viel", "en": "how much", "audio": true, "picture": "money_bag"},
+      {"de": "wie viele", "en": "how many", "audio": true, "picture": "books"},
+      {"de": "was für ein", "en": "what kind of", "audio": true},
+      {"de": "das Geschäft", "en": "shop", "audio": true, "picture": "shopping_bags"},
+      {"de": "die Verkäuferin", "en": "shop assistant (woman)", "audio": true, "picture": "woman"},
+      {"de": "der Verkäufer", "en": "shop assistant (man)", "audio": true, "picture": "man"},
+      {"de": "der Pullover", "en": "jumper, sweater", "audio": true},
+      {"de": "die Jacke", "en": "jacket", "audio": true},
+      {"de": "das Hemd", "en": "shirt", "audio": true},
+      {"de": "die Tasche", "en": "bag", "audio": true, "picture": "handbag"},
+      {"de": "der Rucksack", "en": "backpack", "audio": true, "picture": "backpack"},
+      {"de": "die Uhr", "en": "watch", "audio": true, "picture": "watch"},
+      {"de": "das Handy", "en": "mobile phone", "audio": true, "picture": "mobile_phone"},
+      {"de": "der Computer", "en": "computer", "audio": true, "picture": "desktop_computer"},
+      {"de": "der Laptop", "en": "laptop", "audio": true, "picture": "laptop"},
+      {"de": "das Buch", "en": "book", "audio": true, "picture": "closed_book"},
+      {"de": "die Leute", "en": "people", "audio": true, "picture": "busts_in_silhouette"},
+      {"de": "die Größe", "en": "size", "audio": true},
+      {"de": "das Angebot", "en": "special offer; im Angebot = on sale", "audio": true},
+      {"de": "nehmen", "en": "to take", "audio": true},
+      {"de": "suchen", "en": "to look for", "audio": true},
+      {"de": "gefallen", "en": "to please; Das gefällt mir = I like it", "audio": true},
+      {"de": "anprobieren", "en": "to try on", "audio": true},
+      {"de": "bequem", "en": "comfortable", "audio": true},
+      {"de": "hier", "en": "here", "audio": true}
+    ]
+  },
+  "exercises": [
+    {
+      "exercise_id": "ex-a2-dieser-01-01",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of dieser.",
+      "prompt_de": "Ich nehme ___ Pullover.",
+      "expected": ["Ich nehme diesen Pullover."],
+      "wrong_answers": ["Ich nehme dieser Pullover."],
+      "hint_en": "Pullover is masculine and the object.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-02",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of dieser.",
+      "prompt_de": "___ Auto ist neu.",
+      "expected": ["Dieses Auto ist neu."],
+      "wrong_answers": ["Dieser Auto ist neu."],
+      "hint_en": "das Auto: the ending copies das.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-03",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of welcher.",
+      "prompt_de": "___ Tasche nimmst du?",
+      "expected": ["Welche Tasche nimmst du?"],
+      "wrong_answers": ["Welcher Tasche nimmst du?"],
+      "hint_en": "die Tasche: feminine.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-04",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with the right form of jeder.",
+      "prompt_de": "Ich gehe ___ Samstag einkaufen.",
+      "expected": ["Ich gehe jeden Samstag einkaufen."],
+      "wrong_answers": ["Ich gehe jeder Samstag einkaufen.", "Ich gehe jede Samstag einkaufen."],
+      "hint_en": "der Samstag, used as a time in the accusative.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-05",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "fill_blank",
+      "prompt_en": "Fill in the gap with viel or viele.",
+      "prompt_de": "Wie ___ Geld hast du?",
+      "expected": ["Wie viel Geld hast du?"],
+      "wrong_answers": ["Wie viele Geld hast du?"],
+      "hint_en": "Can you count money as a noun?",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-06",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Welchen Computer kaufen Sie?", "Welcher Computer kaufen Sie?", "Welches Computer kaufen Sie?"],
+      "expected": ["Welchen Computer kaufen Sie?"],
+      "wrong_answers": ["Welcher Computer kaufen Sie?"],
+      "hint_en": "The computer is the object.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-07",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "You work in a shop and want to know what kind of bag a customer wants. Which question fits?",
+      "choices": ["Was für eine Tasche suchen Sie?", "Welche Tasche ist das?", "Wie viel Tasche suchen Sie?"],
+      "expected": ["Was für eine Tasche suchen Sie?"],
+      "hint_en": "You ask about the kind of bag.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-08",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "multiple_choice",
+      "prompt_en": "Which sentence is correct?",
+      "choices": ["Ich trinke jeden Morgen Kaffee.", "Ich trinke jede Morgen Kaffee.", "Ich trinke jeder Morgen Kaffee."],
+      "expected": ["Ich trinke jeden Morgen Kaffee."],
+      "wrong_answers": ["Ich trinke jeder Morgen Kaffee."],
+      "hint_en": "der Morgen, as a time in the accusative.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-09",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: diesen / ich / Rucksack / nehme",
+      "expected": ["Ich nehme diesen Rucksack.", "Diesen Rucksack nehme ich."],
+      "wrong_answers": ["Ich diesen Rucksack nehme."],
+      "hint_en": "The verb comes second.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-10",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "reorder",
+      "prompt_en": "Put the words in order: Jacke / welche / du / nimmst",
+      "expected": ["Welche Jacke nimmst du?"],
+      "wrong_answers": ["Welche nimmst du Jacke?", "Welche Jacke du nimmst?"],
+      "hint_en": "The question word and its noun stay together at the start.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-11",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate: This bag is too expensive.",
+      "expected": ["Diese Tasche ist zu teuer."],
+      "wrong_answers": ["Dieser Tasche ist zu teuer.", "Dieses Tasche ist zu teuer."],
+      "hint_en": "die Tasche.",
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-12",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (to a friend): How many books do you have?",
+      "expected": ["Wie viele Bücher hast du?"],
+      "hint_en": "Books can be counted.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-13",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "write",
+      "type": "translate",
+      "prompt_en": "Translate (to a friend): Which jumper do you like?",
+      "expected": ["Welcher Pullover gefällt dir?", "Welchen Pullover magst du?"],
+      "wrong_answers": ["Welchen Pullover gefällt dir?"],
+      "hint_en": "With gefallen the jumper is the subject.",
+      "difficulty": 3
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-14",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "listen",
+      "type": "dictation",
+      "prompt_en": "Listen and write the sentence.",
+      "audio_de": "Wie viel kostet dieser Rucksack?",
+      "expected": ["Wie viel kostet dieser Rucksack?"],
+      "wrong_answers": ["Wie viel kostet diesen Rucksack?"],
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-15",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. What does the speaker buy?",
+      "audio_de": "Diese Tasche ist zu teuer. Ich nehme diesen Rucksack.",
+      "choices": ["den Rucksack", "die Tasche", "die Uhr"],
+      "expected": ["den Rucksack"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-16",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen. How much does each jacket cost today?",
+      "audio_de": "Heute kostet jede Jacke nur fünfzig Euro.",
+      "choices": ["50 Euro", "15 Euro", "90 Euro"],
+      "expected": ["50 Euro"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-17",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "listen",
+      "type": "multiple_choice",
+      "prompt_en": "Listen to the dialogue. What kind of computer does Tom need?",
+      "choices": ["einen Laptop für die Uni", "einen Computer für das Büro", "ein Handy für die Arbeit"],
+      "expected": ["einen Laptop für die Uni"],
+      "difficulty": 2,
+      "blocks": [
+        {
+          "type": "dialogue",
+          "title_en": "A new computer",
+          "lines": [
+            {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Was für einen Computer brauchst du?", "en": "What kind of computer do you need?", "highlight": ["Was für einen"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Einen Laptop für die Uni.", "en": "A laptop for university.", "highlight": []},
+            {"speaker": "Mia", "voice": "female", "avatar": "woman", "de": "Und welchen Laptop findest du gut?", "en": "And which laptop do you think is good?", "highlight": ["welchen"]},
+            {"speaker": "Tom", "voice": "male", "avatar": "man", "de": "Diesen hier. Er ist leicht und nicht zu teuer.", "en": "This one here. It's light and not too expensive.", "highlight": ["Diesen"]}
+          ]
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-18",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Welchen Computer kaufen Sie?",
+      "expected": ["Welchen Computer kaufen Sie?"],
+      "wrong_answers": ["Welcher Computer kaufen Sie?"],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-19",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Jedes Hemd kostet dreißig Euro.",
+      "expected": ["Jedes Hemd kostet dreißig Euro."],
+      "wrong_answers": ["Jeder Hemd kostet dreißig Euro."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-20",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "speak",
+      "type": "read_aloud",
+      "prompt_en": "Read the sentence aloud.",
+      "prompt_de": "Manche Leute kaufen Kleidung nur online.",
+      "expected": ["Manche Leute kaufen Kleidung nur online."],
+      "difficulty": 1
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-21",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "A friend asks which bag you are taking. Point at one with dieser.",
+      "prompt_de": "Welche Tasche nimmst du?",
+      "expected": ["Ich nehme diese Tasche.", "Ich nehme diese hier.", "Diese hier.", "Diese Tasche."],
+      "wrong_answers": ["Ich nehme dieser Tasche.", "Ich nehme diesen Tasche."],
+      "accept_rule": "Any answer that picks a bag with diese (feminine accusative), with or without ich nehme and hier.",
+      "hint_en": "die Tasche: diese.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-22",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "speak",
+      "type": "answer_question",
+      "prompt_en": "Say how often you go shopping, with jeden or jede.",
+      "prompt_de": "Wie oft gehst du einkaufen?",
+      "expected": ["Ich gehe jeden Tag einkaufen.", "Ich gehe jeden Samstag einkaufen.", "Ich gehe jede Woche einkaufen.", "Jeden Samstag.", "Jede Woche."],
+      "wrong_answers": ["Ich gehe jede Tage einkaufen.", "Ich gehe jeder Samstag einkaufen."],
+      "accept_rule": "jeden + a masculine time (Tag, Samstag, Montag, Morgen) or jede Woche, always with a singular noun.",
+      "hint_en": "Ich gehe jeden ... einkaufen.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-23",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "speak",
+      "type": "translate",
+      "prompt_en": "Say in German: Which jacket is on sale?",
+      "expected": ["Welche Jacke ist im Angebot?"],
+      "wrong_answers": ["Welcher Jacke ist im Angebot?"],
+      "hint_en": "on sale = im Angebot.",
+      "difficulty": 2
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-24",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "speak",
+      "type": "describe_picture",
+      "prompt_en": "You are in a shop. Point at each thing and say you'll take it, with the right form of dieser.",
+      "expected": [
+        "Ich nehme diesen Rucksack, diese Tasche und dieses Handy.",
+        "Ich nehme diesen Rucksack. Ich nehme diese Tasche. Ich nehme dieses Handy."
+      ],
+      "wrong_answers": ["Ich nehme dieser Rucksack, diese Tasche und dieses Handy."],
+      "accept_rule": "Ich nehme + diesen Rucksack, diese Tasche and dieses Handy, in one or several sentences.",
+      "hint_en": "der Rucksack, die Tasche, das Handy, all as objects.",
+      "difficulty": 3,
+      "blocks": [
+        {
+          "type": "picture_scene",
+          "pictures": [
+            {"picture": "backpack", "label_de": "der Rucksack"},
+            {"picture": "handbag", "label_de": "die Tasche"},
+            {"picture": "mobile_phone", "label_de": "das Handy"}
+          ],
+          "caption_en": "What do you take?"
+        }
+      ]
+    },
+    {
+      "exercise_id": "ex-a2-dieser-01-25",
+      "lesson_id": "A2-dieser-01",
+      "skill_id": "grammar.determiners_dieser_welcher",
+      "mode": "speak",
+      "type": "roleplay",
+      "prompt_en": "You are in a clothes shop. Ask how much this jumper costs and whether you can try it on.",
+      "prompt_de": "Guten Tag! Kann ich Ihnen helfen?",
+      "expected": [
+        "Ja, wie viel kostet dieser Pullover? Kann ich ihn anprobieren?",
+        "Wie viel kostet dieser Pullover? Kann ich ihn anprobieren?",
+        "Wie viel kostet dieser Pullover? Kann ich diesen Pullover anprobieren?",
+        "Was kostet dieser Pullover? Kann ich ihn anprobieren?"
+      ],
+      "wrong_answers": ["Wie viel kostet diesen Pullover? Kann ich ihn anprobieren?", "Wie viele kostet dieser Pullover? Kann ich ihn anprobieren?"],
+      "accept_rule": "Asks the price with wie viel (or was) kostet dieser Pullover and asks to try it on with anprobieren; diesen Pullover or ihn as the object.",
+      "hint_en": "The jumper is the subject of kosten, but the object of anprobieren.",
+      "difficulty": 3
+    }
+  ]
+}

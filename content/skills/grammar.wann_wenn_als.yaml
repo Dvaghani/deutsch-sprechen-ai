@@ -1,0 +1,57 @@
+skill_id: grammar.wann_wenn_als
+kind: grammar
+level: A2
+order: 530
+topic: Freizeit
+title: wann, wenn, als and dann
+rule_en: 'English "when" has three German equivalents. Wann asks at what time, in a direct question
+  (Wann kommst du?) or an indirect one (Ich weiß nicht, wann du kommst.). Wenn means "if" (a condition)
+  and "when" or "whenever" for present and future situations and for repeated occasions in the past:
+  Wenn ich Zeit habe, komme ich. Immer wenn ich bei Oma war, durfte ich lange fernsehen. Als introduces
+  a single past situation or a single past period, and that period can last years: Als ich ein Kind
+  war, wohnte ich in Indien. Wenn and als start a subordinate clause, so the conjugated verb goes to
+  the end of that clause, after a comma. When the wenn or als clause comes first, it fills position 1,
+  so the main clause starts with its conjugated verb: Wenn ich Zeit habe, komme ich. Dann ("then") is
+  a main-clause adverb; after a wenn clause it is optional and takes position 1 itself: Wenn ich Zeit
+  habe, dann komme ich.'
+examples:
+- de: Wann beginnt der Kurs?
+  en: When does the course start?
+  highlight:
+  - Wann
+- de: Wenn ich Zeit habe, komme ich.
+  en: If I have time, I will come.
+  highlight:
+  - Wenn
+  - habe
+  - komme
+- de: Als ich ein Kind war, wohnte ich in Indien.
+  en: When I was a child, I lived in India.
+  highlight:
+  - Als
+  - war
+- de: Immer wenn ich bei Oma war, durfte ich lange fernsehen.
+  en: Whenever I was at Grandma's, I was allowed to watch TV for a long time.
+  highlight:
+  - wenn
+- de: Wenn es regnet, dann bleiben wir zu Hause.
+  en: If it rains, then we stay at home.
+  highlight:
+  - Wenn
+  - dann
+prerequisites:
+- grammar.weil_dass
+- grammar.praeteritum_modals
+common_errors:
+- wrong: Wenn ich ein Kind war, wohnte ich in Indien.
+  right: Als ich ein Kind war, wohnte ich in Indien.
+  note_en: Childhood is one single period in the past, so it takes als, even though it lasted years.
+- wrong: Wann ich Zeit habe, komme ich.
+  right: Wenn ich Zeit habe, komme ich.
+  note_en: Wann only asks about a time; for "if" or "whenever" use wenn.
+- wrong: Wenn ich Zeit habe, ich komme.
+  right: Wenn ich Zeit habe, komme ich.
+  note_en: The wenn clause fills position 1, so the main clause starts with its verb.
+- wrong: Wenn ich habe Zeit, komme ich.
+  right: Wenn ich Zeit habe, komme ich.
+  note_en: In the wenn clause the conjugated verb goes to the end.
