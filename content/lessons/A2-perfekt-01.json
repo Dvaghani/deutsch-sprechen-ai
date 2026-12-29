@@ -449,7 +449,7 @@
               }
             },
             {
-              "say": "So ask yourself: is there an object? If yes, use the helper for to have.",
+              "say": "So ask yourself: is there an accusative object? If yes, use the helper for to have.",
               "cue": {
                 "target": "block",
                 "index": 1

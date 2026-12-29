@@ -1350,7 +1350,9 @@
       "prompt_en": "Translate: Tea is as expensive as coffee.",
       "expected": [
         "Tee ist so teuer wie Kaffee.",
-        "Der Tee ist so teuer wie der Kaffee."
+        "Der Tee ist so teuer wie der Kaffee.",
+        "Tee ist genauso teuer wie Kaffee.",
+        "Der Tee ist genauso teuer wie der Kaffee."
       ],
       "wrong_answers": [
         "Tee ist so teuer als Kaffee."

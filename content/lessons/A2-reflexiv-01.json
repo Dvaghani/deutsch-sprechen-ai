@@ -399,7 +399,7 @@
       },
       {
         "title": "mir and dir: with a body part or clothes",
-        "explanation_en": "When the sentence has a second object, such as a body part or a piece of clothing, that object is accusative and the reflexive pronoun becomes dative: mir, dir. Only ich and du change; sich, uns and euch stay the same.",
+        "explanation_en": "When the verb takes an accusative object as well as a reflexive pronoun, the reflexive pronoun is dative: mir, dir. The accusative object can be a body part or a piece of clothing. Only ich and du change; sich, uns and euch stay the same.",
         "examples": [
           {
             "de": "Ich wasche mir die Hände.",

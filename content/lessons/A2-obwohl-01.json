@@ -492,7 +492,7 @@
       "skill_id": "grammar.obwohl",
       "mode": "write",
       "type": "fill_blank",
-      "prompt_en": "Fill in the gap with weil or obwohl.",
+      "prompt_en": "Fill in the gap with weil or obwohl. Give the reason for staying in bed.",
       "prompt_de": "Ich bleibe im Bett, ___ ich Fieber habe.",
       "expected": ["Ich bleibe im Bett, weil ich Fieber habe."],
       "wrong_answers": ["Ich bleibe im Bett, obwohl ich Fieber habe."],

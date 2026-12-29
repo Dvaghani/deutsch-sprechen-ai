@@ -1495,6 +1495,7 @@
   "würde": [{"lemma_id": "werden_v", "note_en": "Konjunktiv II of werden (ich/er/sie/es): would"}],
   "würden": [{"lemma_id": "werden_v", "note_en": "Konjunktiv II of werden (wir/sie/Sie): would"}],
   "würdest": [{"lemma_id": "werden_v", "note_en": "Konjunktiv II of werden (du): would"}],
+  "würdet": [{"lemma_id": "werden_v", "note_en": "Konjunktiv II of werden (ihr): would"}],
   "yilmaz": [{"lemma_id": "Yilmaz_prop"}],
   "zahlen": [{"lemma_id": "zahlen_v", "note_en": "infinitive; also the wir, sie (they) and Sie form (present)"}],
   "zahn": [{"lemma_id": "Zahn_n"}],
