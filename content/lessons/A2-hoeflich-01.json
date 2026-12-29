@@ -425,7 +425,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate politely with würden: Would you please close the door?",
-      "expected": ["Würden Sie bitte die Tür schließen?", "Würden Sie die Tür bitte schließen?", "Würdest du bitte die Tür schließen?", "Würdest du die Tür bitte schließen?", "Würdet ihr bitte die Tür schließen?", "Würdet ihr die Tür bitte schließen?", "Würden Sie bitte die Tür zumachen?", "Würdest du bitte die Tür zumachen?"],
+      "expected": ["Würden Sie bitte die Tür schließen?", "Würden Sie die Tür bitte schließen?", "Würdest du bitte die Tür schließen?", "Würdest du die Tür bitte schließen?", "Würdet ihr bitte die Tür schließen?", "Würdet ihr die Tür bitte schließen?", "Würden Sie bitte die Tür zumachen?", "Würden Sie die Tür bitte zumachen?", "Würdest du bitte die Tür zumachen?", "Würdest du die Tür bitte zumachen?", "Würdet ihr bitte die Tür zumachen?", "Würdet ihr die Tür bitte zumachen?"],
       "wrong_answers": ["Würden Sie bitte die Tür schließt?", "Würden Sie bitte schließen die Tür?"],
       "hint_en": "The infinitive goes to the end.",
       "difficulty": 2
