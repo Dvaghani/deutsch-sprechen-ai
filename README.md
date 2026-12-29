@@ -7,8 +7,8 @@ keep making so they come back in the next session.
 **Try it:** [deutsch-sprechen-ai.vercel.app](https://deutsch-sprechen-ai.vercel.app/), free while
 the beta lasts, with daily limits per visitor. You need a microphone.
 
-> **Status:** early and under active development. The curriculum covers **A1** (37 lessons) and the
-> tutor explains in English. Expect rough edges and breaking changes.
+> **Status:** early and under active development. The curriculum covers **A1** (37 lessons) and
+> **A2** (21 lessons). The tutor explains in English. Expect rough edges and breaking changes.
 
 ## Features
 
