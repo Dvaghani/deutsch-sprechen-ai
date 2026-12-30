@@ -607,7 +607,7 @@
       "mode": "write",
       "type": "translate",
       "prompt_en": "Translate: I know that the appointment is tomorrow.",
-      "expected": ["Ich weiß, dass der Termin morgen ist."],
+      "expected": ["Ich weiß, dass der Termin morgen ist.", "Ich weiß, dass morgen der Termin ist."],
       "wrong_answers": ["Ich weiß, dass der Termin ist morgen.", "Ich weiß, das der Termin morgen ist."],
       "hint_en": "dass sends ist to the end.",
       "difficulty": 2
